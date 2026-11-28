@@ -1046,11 +1046,16 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                             pick, opts = _choose_multiselect(page, loc, str(val))
                         except Exception:
                             pick = None
-                        if not pick and key == "how_did_you_hear" and opts:
-                            from .base import neutral_source_option
-                            alt = neutral_source_option(opts)
-                            if alt:
+                    if not pick and (key == "how_did_you_hear" or f["id"] == "source") and opts:
+                        from .base import neutral_source_option
+                        alt = neutral_source_option([o for o in opts if "(+" not in o])
+                        if alt:
+                            page.keyboard.press("Escape")
+                            page.wait_for_timeout(500)
+                            try:
                                 pick, opts = _choose_multiselect(page, loc, alt)
+                            except Exception:
+                                pick = None
                     if not pick and not req and (is_fos or key == "discipline"):
                         page.keyboard.press("Escape")
                         log.append({"label": label, "key": "discipline", "value": "<optional, left blank>", "ok": True})

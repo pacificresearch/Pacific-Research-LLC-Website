@@ -141,7 +141,8 @@ def neutral_source_option(options: list[str]) -> str | None:
     """'How did you hear' with no careers-site option: a true, neutral pick (Andrew 11/6: anything easy, never untrue)."""
     opts = [o for o in options if o and not re.match(r"^(select|please select|--)", o, re.I)]
     for rx in (r"(company|corporate|career).*(site|website|page)|careers? (site|page|website)|website",
-               r"job board|indeed|linkedin|internet|online|search engine|google|glassdoor|social|ziprecruiter"):
+               r"other (job )?board|other website|internet|online|search engine|google|^job board",
+               r"job board|indeed|linkedin|glassdoor|social|ziprecruiter"):
         hit = next((o for o in opts if re.search(rx, o, re.I) and not UNSAFE_SOURCE.search(o)), None)
         if hit:
             return hit
