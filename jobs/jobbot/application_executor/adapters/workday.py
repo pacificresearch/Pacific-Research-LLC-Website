@@ -450,6 +450,9 @@ def _choose_multiselect(page, field, text, exact=False):
     if sub and not selected:
         # hierarchical prompt (e.g. Website -> specific site): take the employer's own careers site
         nxt = next((t for t in sub if re.search(r"career|company|corporate|website", t, re.I)), sub[0] if len(sub) == 1 else None)
+        if not nxt and re.search(r"website|career", text, re.I):  # e.g. Job Board -> [Glassdoor, ..., Other Job Board]
+            from .base import neutral_source_option
+            nxt = neutral_source_option(sub)
         if not nxt:
             page.keyboard.press("Escape")
             return None, sub
