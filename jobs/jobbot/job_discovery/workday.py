@@ -21,6 +21,18 @@ def _posted(s: str | None) -> str | None:
     return (date.today() - timedelta(days=int(m.group(1)))).isoformat() if m else None
 
 
+def _known_paths(employer: str) -> set[str]:
+    """externalPath of every Workday posting we already hold for this employer (job_url ends with it)."""
+    try:
+        from .. import application_tracker as db
+        with db.connect() as c:
+            urls = [r[0] for r in c.execute("SELECT job_url FROM jobs WHERE ats='workday' AND employer=? "
+                                            "AND job_url IS NOT NULL", (employer,))]
+    except Exception:
+        return set()
+    return {m.group(1) for u in urls if (m := re.search(r"(/job/.+)$", u))}
+
+
 def fetch(e: dict, terms: dict):
     t, n, site = e["tenant"], e["wd"], e["site"]
     base = f"https://{t}.{n}.myworkdayjobs.com/wday/cxs/{t}/{site}"
@@ -28,6 +40,7 @@ def fetch(e: dict, terms: dict):
     max_pages = e.get("max_pages", 2)
     max_details = e.get("max_details", 60)
     seen, details, fails = set(), 0, 0
+    known = _known_paths(e["name"])  # postings already in the DB need no detail fetch (the slow, rate-limited part)
     for q in queries:
         for page in range(max_pages):
             try:
@@ -41,7 +54,7 @@ def fetch(e: dict, terms: dict):
                 if not path or path in seen:
                     continue
                 seen.add(path)
-                if not relevant_title(p.get("title", ""), terms):
+                if not relevant_title(p.get("title", ""), terms) or path in known:
                     continue
                 if details >= max_details:
                     return
