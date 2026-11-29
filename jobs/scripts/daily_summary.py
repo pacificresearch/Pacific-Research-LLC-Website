@@ -15,9 +15,37 @@ from jobbot import application_tracker as db  # noqa: E402
 from jobbot.config import home  # noqa: E402
 
 PT = timezone(timedelta(hours=-8))
-LANES = {"A": "Clinical research", "B": "Program / operations", "C": "International",
-         "D": "Big tech", "E": "Startups", "F": "UN / WHO / global health"}
-TARGET = {"A": 8, "B": 3, "C": 4, "D": 5, "E": 5, "F": 7}
+import re  # noqa: E402
+
+# Andrew 11/20 lanes (25/day). Lane is derived from employer + title here; the DB 'category' is the older scheme.
+LANES = {"A": "A · Clinical research", "B": "B · CRO/sponsor clinical PM", "C": "C · eClinical / health-tech",
+         "D": "D · Health program / ops", "E": "E · International scope"}
+TARGET = {"A": 9, "B": 6, "C": 4, "D": 3, "E": 3}
+_E = re.compile(r"international|global health|\bPATH\b|FHI ?360|jhpiego|clinton health|\bCHAI\b|\bRTI\b|rescue committee|"
+                r"usaid|\bUN(DP|ICEF|OPS|HCR)?\b|world health|WHO\b|hoover institution", re.I)
+_C = re.compile(r"veeva|eclinical|suvoda|florence|science 37|medable|medidata|signant|yprime|clario|oracle health sciences|"
+                r"advarra|wcg|greenphire|castor|openclinica|bioclinica", re.I)
+_A_COORD = re.compile(r"research coordinator|\bCRC\b|translational research coordinator|research supervisor", re.I)
+_B = re.compile(r"syneos|\bICON\b|iqvia|parexel|fortrea|medpace|worldwide clinical|\bPPD\b|thermo fisher|johnson & johnson|"
+                r"amgen|pfizer|bristol|\bBMS\b|gilead|regeneron|moderna|lilly|\bGSK\b|novartis|sanofi|astrazeneca|merck|"
+                r"abbvie|eisai|takeda|genentech|roche|biogen|vertex|bayer|novo nordisk|labcorp|premier research|precision", re.I)
+_A = re.compile(r"clinical research|clinical trial|research (project|program|operations)? ?manager|scientific research|"
+                r"research program|site director|research site|translational", re.I)
+
+
+def lane(r) -> str:
+    emp, title = r["employer"] or "", r["title"] or ""
+    if _E.search(emp) or _E.search(title):
+        return "E"
+    if _C.search(emp):
+        return "C"
+    if _A_COORD.search(title):
+        return "A"
+    if _B.search(emp):
+        return "B"
+    if _A.search(title):
+        return "A"
+    return "D"
 
 
 def pt_day(ts: str | None) -> str | None:
@@ -34,17 +62,13 @@ def main(day: str) -> str:
     target = sum(TARGET.values())
     lines = [f"# Job applications — {day}", "",
              f"**{len(confirmed)} confirmed today** (target {target}) · **{total_all} confirmed all-time**", "",
-             "## Breakdown by lane", "", "| Lane | Today | % of today | Target % |", "|---|---|---|---|"]
+             "## Breakdown by lane", "", "| Lane | Today | Target |", "|---|---|---|"]
     for k, name in LANES.items():
-        n = sum(1 for r in confirmed if r["category"] == k)
-        pct = f"{100 * n / len(confirmed):.0f}%" if confirmed else "—"
-        lines.append(f"| {name} | {n} | {pct} | {100 * TARGET[k] / target:.0f}% |")
-    brazil = sum(1 for r in confirmed if any(x in (r["location"] or "").lower()
-                                             for x in ("brazil", "são paulo", "sao paulo", "rio de janeiro", "bra-")))
-    lines += ["", f"Brazil (Rio / São Paulo): {brazil} ({100 * brazil / len(confirmed):.0f}% of today; target ~5%)"
-              if confirmed else "Brazil (Rio / São Paulo): 0", "", "## Applied today (employer-confirmed)", ""]
-    for r in sorted(confirmed, key=lambda r: (r["category"] or "", r["employer"])):
-        lines.append(f"- [{LANES.get(r['category'], r['category'])}] **{r['employer']}** — {r['title']} ({r['location'] or 'n/a'})")
+        n = sum(1 for r in confirmed if lane(r) == k)
+        lines.append(f"| {name} | {n} | {TARGET[k]} |")
+    lines += ["", "## Applied today (employer-confirmed)", ""]
+    for r in sorted(confirmed, key=lambda r: (lane(r), r["employer"])):
+        lines.append(f"- [{LANES[lane(r)]}] **{r['employer']}** — {r['title']} ({r['location'] or 'n/a'})")
     if not confirmed:
         lines.append("- none")
     touched = [r for r in rows if pt_day(r["updated_at"]) == day and not r["confirmation"]]
