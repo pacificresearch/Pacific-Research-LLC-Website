@@ -14,6 +14,7 @@ Blocked (NEEDS_HUMAN_ACTION). Review mode stops on the Review step; submit mode 
 """
 from __future__ import annotations
 
+import os
 import re
 from datetime import date
 
@@ -679,6 +680,14 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                 up.nth(idx).set_input_files(app_row["resume_path"])
             page.wait_for_timeout(6000)  # Workday parses the resume and may prefill work history
             log.append({"label": "Resume upload", "key": "resume", "value": "<file:resume.pdf>", "ok": True})
+        if not page.locator(A("file-upload-successful")).count():
+            # some tenants (Penn) 403 a given PDF at the attachments endpoint but accept the same resume as DOCX
+            docx = re.sub(r"\.pdf$", ".docx", app_row["resume_path"] or "", flags=re.I)
+            if docx.endswith(".docx") and os.path.exists(docx) and page.locator("input[type=file]").count():
+                page.locator("input[type=file]").last.set_input_files(docx)
+                page.wait_for_timeout(6000)
+                log.append({"label": "Resume upload (docx fallback)", "key": "resume", "value": "<file:resume.docx>",
+                            "ok": bool(page.locator(A("file-upload-successful")).count())})
         if not page.locator(A("file-upload-successful")).count():
             _upload_via_chooser(page, app_row["resume_path"], log)
         blockers += fill_work_experience(page, pr, log)
