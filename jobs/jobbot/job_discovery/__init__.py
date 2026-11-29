@@ -90,8 +90,15 @@ def run(only: list[str] | None = None, limit_employers: int | None = None) -> di
             db.source_error(src, str(ex))
             return src, local, str(ex)[:200]
 
-    with ThreadPoolExecutor(max_workers=cfg.get("discovery_workers", 8)) as ex:
-        for src, local, err in ex.map(one, entries):
+    # Workday hosts share one rate limiter, so Workday sources serialize; give them their own small
+    # pool so they never occupy every worker and starve Greenhouse/Lever/iCIMS/Oracle for hours.
+    slow = [e for e in entries if e["ats"] == "workday"]
+    fast = [e for e in entries if e["ats"] != "workday"]
+    workers = cfg.get("discovery_workers", 8)
+    with ThreadPoolExecutor(max_workers=workers) as fx, ThreadPoolExecutor(max_workers=2) as sx:
+        futures = [fx.submit(one, e) for e in fast] + [sx.submit(one, e) for e in slow]
+        for f in futures:
+            src, local, err = f.result()
             for k, v in local.items():
                 stats[k] += v
             if err:
