@@ -634,6 +634,25 @@ def _settle(page, max_s: int = 25) -> None:
         page.wait_for_timeout(1000)
 
 
+def _upload_via_chooser(page, path, log) -> bool:
+    """Fallback when the hidden file input is absent or ignored (e.g. Penn): click 'Select files'."""
+    btn = page.locator(A("select-files")).last
+    if not btn.count():
+        btn = page.get_by_text(re.compile(r"^\s*select files\s*$", re.I)).last
+    if not btn.count():
+        return False
+    try:
+        with page.expect_file_chooser(timeout=8000) as fc:
+            btn.click()
+        fc.value.set_files(path)
+        page.wait_for_timeout(6000)
+        ok = bool(page.locator(A("file-upload-successful")).count())
+        log.append({"label": "Resume upload (chooser)", "key": "resume", "value": "<file:resume.pdf>", "ok": ok})
+        return ok
+    except Exception:
+        return False
+
+
 def fill_step(page, job, pr, app_row, log) -> list[str]:
     """Fill the current Workday step. Returns blockers (empty = step complete)."""
     _settle(page)
@@ -660,6 +679,8 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                 up.nth(idx).set_input_files(app_row["resume_path"])
             page.wait_for_timeout(6000)  # Workday parses the resume and may prefill work history
             log.append({"label": "Resume upload", "key": "resume", "value": "<file:resume.pdf>", "ok": True})
+        if not page.locator(A("file-upload-successful")).count():
+            _upload_via_chooser(page, app_row["resume_path"], log)
         blockers += fill_work_experience(page, pr, log)
     done_labels: set[str] = set()
     for _pass in range(3):  # conditional questions appear only after earlier answers: re-scan for new fields
