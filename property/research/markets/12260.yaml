@@ -1,0 +1,134 @@
+# research/markets/12260.yaml — Augusta-Richmond County, GA-SC (Richmond + Columbia GA; Aiken SC). Filled 2026-11-30 from primary sources where marked verified.
+cbsa: "12260"
+name: "Augusta-Richmond County, GA-SC"
+retrieved_at: "2026-11-30"
+cities: ["Augusta", "North Augusta", "Aiken"]
+single_employer_dependence: false
+energy_boom_watch: false
+risks:
+  - "Federal concentration: Fort Gordon (renamed from Fort Eisenhower 2025-06; Army Cyber Center of Excellence, NSA Georgia) ~31,000 military+civilian and ~$2.4B/yr, plus Savannah River Site (NNSA/DOE, Aiken County) — exposed to DoD/DOE budget, NNSA pit-production schedule (SRPPF Main Processing Building baselined only 2026-10; GAO has flagged cost/schedule risk) and any future base realignment"
+  - "Two-state CBSA: Georgia side (Richmond, Columbia) assesses all real property at 40% of FMV with the arm's-length sale price capping next-year FMV (O.C.G.A. 48-5-2(3)); South Carolina side (Aiken County — North Augusta, Aiken) assesses non-owner-occupied residential at 6% vs 4% legal residence and an arm's-length sale is an Assessable Transfer of Interest that resets value to market (SC Code 12-37-3140) — this file's landlord_law/tax_rules cover Richmond County, GA only; SC-side listings need the Aiken County assessor checked separately"
+  - "Georgia statewide bar on local rental registries (O.C.G.A. 36-74-30) is under repeated repeal pressure (2025-26 bills HB 399 and others would allow registries for owners of 10/20+ rentals or 4+ unit buildings); Augusta-Richmond County is also rewriting its zoning ordinance (draft published 2026-10-14) with new short-term-rental limits aimed at Masters-week rentals"
+  - "GF Casting Solutions (350 jobs, Augusta Corporate Park) was divested by Georg Fischer to Nemak in 2026 — ownership change on a flagship 2024 announcement; georgia.org page says facility is operational under Nemak as of 2026-11-24"
+  - "Augusta EDA employer headcounts carry a 2021 copyright and no as-of date — treat all employer figures as stale"
+major_employers:
+  - "U.S. Army Cyber Center of Excellence & Fort Gordon (defense, ~31,000 military+civilian per Army.mil 2025-03; Augusta EDA lists 29,252) — https://www.army.mil/article/284246"
+  - "Augusta University (university, ~6,775 per Augusta EDA, undated/2021) — https://augustaeda.org/business-industry/largest-employers/"
+  - "NSA Georgia / NSA Augusta (federal, ~6,000 per Augusta EDA, undated/2021) — https://augustaeda.org/business-industry/largest-employers/"
+  - "Augusta University Hospitals / Wellstar MCG Health (hospital, ~5,341 per Augusta EDA, undated/2021; Wellstar-AU partnership formed 2023) — https://augustaeda.org/business-industry/largest-employers/"
+  - "Richmond County School System (education, ~4,398 per Augusta EDA, undated/2021) — https://augustaeda.org/business-industry/largest-employers/"
+  - "E-Z-GO / Textron Specialized Vehicles (manufacturing, ~1,350 per Augusta EDA, undated/2021; largest manufacturer) — https://augustaeda.org/business-industry/largest-employers/"
+state_income_tax: "Georgia flat 4.99% for TY2026 (GA DOR Important Tax Updates: 'reduced to a flat rate of 4.99%'); SC side (Aiken County) TY2026 two brackets 1.99% to $29,999 / 5.21% at $30,000+ (SC DOR IL #26-20) — https://dor.georgia.gov/important-tax-updates"
+cost_of_living: ""
+
+catalysts:
+  - name: "Savannah River Plutonium Processing Facility (SRPPF) — NNSA pit production at Savannah River Site (Aiken County, SC; in CBSA)"
+    company: "NNSA / Savannah River Nuclear Solutions (Fluor-led)"
+    sector: "federal"
+    investment_usd: 0
+    jobs: 2100
+    avg_wage: null
+    announced: "2020-11"
+    start: "2025"
+    completion: "early 2030s"
+    status: under_construction
+    source_url: "https://public.srs.gov/?p=22546"
+    verified: true
+  - name: "Aurubis Richmond multimetal recycling plant (Augusta Corporate Park) — first US multimetal recycler; expansion stage from 2026"
+    company: "Aurubis AG"
+    sector: "manufacturing"
+    investment_usd: 800000000
+    jobs: 240
+    avg_wage: null
+    announced: "2021-11"
+    start: "2022"
+    completion: "2025-09"
+    status: completed
+    source_url: "https://www.aurubis.com/richmond/media/Press-Releases/aurubis-richmond-first-us-multimetal-recycling-plant-starts-production-of-strategic-metals"
+    verified: true
+  - name: "Wellstar Columbia County Medical Center (Grovetown) — Columbia County's first hospital, 100 beds"
+    company: "Wellstar MCG Health (Wellstar Health System + Augusta University Health System)"
+    sector: "hospital"
+    investment_usd: 0
+    jobs: 0
+    avg_wage: null
+    announced: "2023"
+    start: "2024-04"
+    completion: "2026-08"
+    status: completed
+    source_url: "https://jagwire.augusta.edu/au-celebrates-the-new-wellstar-columbia-county-medical-center/"
+    verified: true
+  - name: "GF Casting Solutions / Nemak aluminum structural castings plant (Augusta Corporate Park)"
+    company: "GF Casting Solutions AG (divested to Nemak 2026)"
+    sector: "manufacturing"
+    investment_usd: 184000000
+    jobs: 350
+    avg_wage: null
+    announced: "2024-05"
+    start: ""
+    completion: "2027"
+    status: under_construction
+    source_url: "https://georgia.org/press-releases/2024/georgia-lands-350-new-jobs-e-mobility-manufacturing"
+    verified: true
+  - name: "AmbioPharm peptide API manufacturing expansion (North Augusta, Aiken County SC)"
+    company: "AmbioPharm, Inc."
+    sector: "biotech"
+    investment_usd: 118960000
+    jobs: 202
+    avg_wage: null
+    announced: "2026-06"
+    start: ""
+    completion: "2027"
+    status: announced
+    source_url: "https://governor.sc.gov/node/6191"
+    verified: true
+
+incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI
+  - program: "Georgia Dream Homeownership Program — Standard down payment assistance (GA DCA), 0% deferred second mortgage; statewide incl. Richmond/Columbia County. NOTE: matrix v.2026-7-8 lists '2-4 Unit Properties' as INELIGIBLE, so NOT applicable to a 2-4 unit purchase"
+    dollar_value: 10000
+    cash_or_noncash: cash
+    eligibility: "first-time homebuyer (no owned/occupied primary residence in last 3 years; waived for US military veterans who have not previously received bond-financed mortgage assistance); household income limits by MSA/county per Seller Guide; 640 minimum credit score (660 manufactured); liquid assets after closing capped at $20,000 or 20% of sales price; FHA/VA/USDA/conventional 30-year fixed first mortgage through a participating lender; PEN (protectors/educators/nurses) and CHOICE (disability) tiers 6% up to $12,500"
+    minimum_income: "none stated; maximum household income limits apply (see Seller Guide for Augusta MSA figure)"
+    employment_requirement: "none for Standard tier; PEN tier requires protector/educator/nurse occupation"
+    home_purchase_requirement: "purchase-money transaction; single-family 1-unit detached/attached, manufactured, or approved condo ONLY — 2-4 unit properties ineligible; sales price up to $625,000 or MSA/county maximum; 5% of price or $10,000, whichever is less; homebuyer education required ($50 online course)"
+    residency_requirement: "primary residence only"
+    minimum_stay: "deferred repayment — 0% second mortgage, no monthly payments, repaid on sale/refinance/move-out (not forgiven)"
+    application_deadline: "none; lender reserves funds via DCA portal (75-day reservation)"
+    funding_availability: "open as of matrix v. 2026-7-8"
+    source_url: "https://dca.georgia.gov/document/resources/georgia-dream-standard-matrix/download"
+    verified: true
+
+landlord_law:
+  verified: false                # GA statutes cited from prior-run code-publisher reads (FindLaw/legis.ga.gov) not re-read this run; 36-74-30 registry ban read only via bill texts/secondary (justia/findlaw 403/404 this run); Augusta code not opened
+  rent_control: "no — state preemption, O.C.G.A. 44-7-19 (no county or municipality may regulate the amount of rent on privately owned residential rental property)"
+  just_cause_eviction: "no — Georgia has no just-cause requirement; tenancy at will / holdover and nonpayment proceed under O.C.G.A. 44-7-50 (3-business-day pay-or-vacate notice before filing, HB 404 eff. 2024-07-01), 7-day answer after summons (44-7-51)"
+  eviction_timeline_days: 30
+  rental_licensing: "no — Georgia bars local governments from requiring registration of residential rental property (O.C.G.A. 36-74-30, since 2003; exception only for vacant/foreclosed registries under 44-14-14); no Augusta-Richmond County rental registration, license or inspection program found. 2025-26 bills (HB 399 and others) would carve out owners of 10/20+ rentals or 4+ unit buildings — not confirmed enacted. Augusta-Richmond County requires an occupational tax certificate (business license) for businesses operating in the county; whether a 2-4 unit landlord must hold one is UNKNOWN (city tightened licensing enforcement 2026-08 after an apartment-complex investigation). Draft 2026 zoning rewrite adds short-term-rental (<30 day) rules — long-term rentals not affected as drafted"
+  rental_license_fee_annual: null
+  inspection_frequency: "none found — 36-74-30 also requires probable cause for local inspection of residential rental property; complaint-based code enforcement only"
+  lead_rules: "federal only (pre-1978 housing: EPA/HUD Section 1018 disclosure — pamphlet, known-hazard disclosure, Lead Warning Statement, records kept 3 years); no Augusta-Richmond or Columbia County lead ordinance found"
+  certificate_of_occupancy_rules: "none found — no point-of-sale CO or rental inspection located for Augusta-Richmond County (UNKNOWN; municipal code not opened this run)"
+  security_deposit_limits: "capped at two months' rent for leases entered/renewed on or after 2024-07-01 (O.C.G.A. 44-7-30.1, HB 404 Safe at Home Act); escrow/surety and itemized return within 30 days (44-7-31 to 44-7-34)"
+  local_landlord_taxes_fees: "none Augusta-specific found; Georgia assesses all real property at 40% of FMV with no owner-occupied vs rental ratio split (Richmond County 2026 millage rates adopted 2026-09, reported lower than 2025 — figures not read). SC side (Aiken County): 6% assessment ratio on non-owner-occupied residential"
+  utility_obligations: "landlord must keep premises fit for human habitation (44-7-13, HB 404) and cannot cut off utilities defined as cooling, heat, light and water (44-7-14.1); no statutory requirement that landlord pay utilities — allocation by lease"
+  sources:
+    - "https://www.legis.ga.gov/api/legislation/document/20232024/229083"
+    - "https://codes.findlaw.com/ga/title-44-property/ga-code-sect-44-7-19.html"
+    - "https://codes.findlaw.com/ga/title-44-property/ga-code-sect-44-7-50.html"
+    - "https://codes.findlaw.com/ga/title-44-property/ga-code-sect-44-7-51.html"
+    - "https://law.justia.com/codes/georgia/2019/title-36/provisions-applicable-to-counties-and-municipal-corporations/chapter-74/article-2/section-36-74-30/"
+    - "https://www.legis.ga.gov/api/legislation/document/20252026/231888"
+    - "https://gaappleseed.org/?p=4394"
+    - "https://www.wrdw.com/2026/08/27/augusta-moves-close-business-licensing-gaps-after-apartment-complex-investigation/"
+    - "https://www.wrdw.com/2026/10/20/how-augusta-zoning-changes-could-curb-home-rentals-masters-week/"
+    - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
+
+tax_rules:
+  verified: true
+  post_sale_treatment: "Georgia assesses at 40% of fair market value, set annually by the Richmond County Board of Assessors (annual notice of assessment mailed late June/July; 45-day appeal window; 2026 notices approved 2026-06-22). The most recent arm's-length bona fide sale price is the maximum allowable FMV for the next taxable year (O.C.G.A. 48-5-2(3), read 2026-11-30), and assessors commonly move value to the sale price, so a buyer paying above the prior assessment should expect the assessment to rise toward the purchase price. No separate rental ratio and no cap on non-homestead rental property (HB 581 floating homestead cap applies to homesteads only). Every parcel must be appraised at least every three years. Seller's bill is not the buyer's bill. SC side (Aiken County): sale is an Assessable Transfer of Interest resetting value to market at the 6% non-owner-occupied ratio (SC Code 12-37-3140) — HIGH"
+  risk: "MEDIUM"
+  assessor_url: "https://www.augustarichmondtaxassessor.com/"
+  treasurer_url: "https://www.arctax.com/"
+  source_url: "https://codes.findlaw.com/ga/title-48-revenue-and-taxation/ga-code-sect-48-5-2.html"
+
+listings: {}                     # per RentCast listing id: contractual_rent {monthly_gross, source, verified}, units_verified, legal_units_verified, owner_pays_utilities, vacant_units, immediate_rehab, insurance_quote {annual_premium, source}

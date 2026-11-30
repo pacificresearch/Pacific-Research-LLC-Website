@@ -1,0 +1,147 @@
+# research/markets/20020.yaml — Dothan, AL (Houston + Geneva + Henry counties). Filled 2026-11-30 from primary sources where marked verified.
+cbsa: "20020"
+name: "Dothan, AL"
+retrieved_at: "2026-11-30"
+cities: ["Dothan"]
+single_employer_dependence: false
+energy_boom_watch: false
+risks:
+  - "hospital-and-government concentration: Southeast Health (3,400+), the two school systems (~2,000) and the City of Dothan (~1,243) are the three largest employers on the city's list; healthcare is the growth engine and Alabama Medicaid/CON politics ride through it"
+  - "Fort Novosel (Army Aviation Center of Excellence) is the regional anchor but sits in Dale County, which is in the Ozark micropolitan area / Dothan-Enterprise-Ozark CSA, NOT the Dothan MSA (Houston, Geneva, Henry); its payroll feeds the metro indirectly and its on-post headcount is UNKNOWN from a primary source"
+  - "AL assesses non-owner-occupied residential as Class II at 20% vs Class III 10% owner-occupied, and the Act 2024-344 7% cap resets on change of ownership — an investor buying from a homesteaded seller should expect the bill to roughly double; absolute dollars stay low because Dothan's total millage is only 36.0"
+  - "the 2024-2026 announced catalysts are small (15-120 jobs each); the only nine-figure items are the hospital tower ($81M, no jobs figure published) and the Fort Novosel barracks (outside the MSA)"
+  - "Michelin (550 on the city list) has had no new investment announcement since the 2015 $22M expansion found in this sweep; Wayne Farms/Pilgrim's poultry (1,000) is commodity-cycle exposed"
+major_employers:
+  - "Southeast Health / Southeast Alabama Medical Center (hospital, 3,400+ team members per 2025-11 company release; city list shows 2,322) — https://www.southeasthealth.org/southeast-health-breaks-ground-on-er-expansion-and-patient-tower-2/"
+  - "Dothan City + Houston County School Systems (education, ~2,000; City of Dothan demographics page, undated) — https://dothan.org/331/Demographics"
+  - "City of Dothan (municipal government, ~1,243; undated city list) — https://dothan.org/331/Demographics"
+  - "Flowers Hospital / Triad of Alabama (hospital, ~1,184; undated city list) — https://dothan.org/331/Demographics"
+  - "Wayne Farms (poultry processing, ~1,000) / Southern Nuclear Farley plant (power, ~950) / AAA Cooper Transportation (trucking, ~648) / Michelin North America (tire manufacturing, ~550) — undated city list — https://dothan.org/331/Demographics"
+  - "Fort Novosel — U.S. Army Aviation Center of Excellence (federal/defense; Dale County, outside the MSA; on-post headcount UNKNOWN from primary source) — https://www.army.mil/article/275281/fort_novosel_breaks_ground_on_100_million_barracks_complex"
+state_income_tax: "graduated 2% / 4% / 5%; 5% applies above $3,000 taxable (single) or $6,000 (MFJ) — Alabama DOR FAQ — https://www.revenue.alabama.gov/faqs/what-is-alabamas-individual-income-tax-rate/"
+cost_of_living: ""
+
+catalysts:
+  - name: "Southeast Health Emergency Department and Patient Tower expansion (ED doubles to 38,000 sq ft, +52 inpatient beds to 455 capacity)"
+    company: "Southeast Health / Houston County Health Care Authority"
+    sector: "hospital"
+    investment_usd: 81000000
+    jobs: 0
+    avg_wage: null
+    announced: "2025-11"
+    start: "2025-11"
+    completion: "2027"
+    status: under_construction
+    source_url: "https://www.southeasthealth.org/southeast-health-breaks-ground-on-er-expansion-and-patient-tower-2/"
+    verified: true
+  - name: "Construction Partners, Inc. new corporate headquarters and data processing center"
+    company: "Construction Partners, Inc."
+    sector: "other"
+    investment_usd: 20000000
+    jobs: 60
+    avg_wage: null
+    announced: "2026-03"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://www.madeinalabama.com/2026/03/construction-partners-to-invest-20-million-in-new-dothan-headquarters/"
+    verified: true
+  - name: "Southern Roots Nut Co. pecan processing and regional shipping hub (Houston County)"
+    company: "Southern Roots Nut Co."
+    sector: "manufacturing"
+    investment_usd: 16600000
+    jobs: 120
+    avg_wage: null
+    announced: "2024-03"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://governor.alabama.gov/newsroom/2024/03/governor-ivey-announces-southern-roots-nut-co-plans-alabama-processing-facility-creating-120-jobs-in-dothan/"
+    verified: true
+  - name: "Dothan Warehouse 120,000 sq ft temperature-controlled storage expansion"
+    company: "Dothan Warehouse"
+    sector: "logistics"
+    investment_usd: 5200000
+    jobs: 50
+    avg_wage: null
+    announced: "2024-12"
+    start: ""
+    completion: "2026"
+    status: announced
+    source_url: "https://www.madeinalabama.com/2024/12/dothan-warehouse-launching-5-2-million-growth-project-creating-50-jobs/"
+    verified: true
+  - name: "Fort Novosel AIT barracks complex (320-soldier barracks, DFAC, battalion HQ; Dale County — outside the Dothan MSA, inside the CSA)"
+    company: "U.S. Army / B.L. Harbert International"
+    sector: "defense"
+    investment_usd: 100000000
+    jobs: 0
+    avg_wage: null
+    announced: "2024-03"
+    start: "2024-04"
+    completion: ""
+    status: under_construction
+    source_url: "https://www.army.mil/article/275281/fort_novosel_breaks_ground_on_100_million_barracks_complex"
+    verified: true
+  - name: "Growing Alabama allocation to Dothan Industrial Development Board for Houston County Distribution Park site preparation (no tenant named)"
+    company: "Alabama Department of Commerce / Dothan Industrial Development Board"
+    sector: "logistics"
+    investment_usd: 3260000
+    jobs: 0
+    avg_wage: null
+    announced: "2025-07"
+    start: ""
+    completion: ""
+    status: speculative
+    source_url: "https://governor.alabama.gov/newsroom/2025/07/governor-ivey-announces-over-25-9-million-in-growing-alabama-allocations-to-drive-statewide-economic-growth/"
+    verified: true
+
+incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI
+  - program: "Alabama Housing Finance Authority (AHFA) Step Up — statewide down payment assistance structured as a repayable 10-year second mortgage paired with a 30-year fixed first mortgage; NOT a grant. No City of Dothan or Houston County homebuyer program was found. Eligibility of a 2-4 unit owner-occupied purchase is UNKNOWN (AHFA page does not state property type)"
+    dollar_value: 10000
+    cash_or_noncash: noncash
+    eligibility: "household income $172,800 or less regardless of size or location; minimum 640 credit score; DTI 45% or lower; homeownership education course; HFA Advantage conventional, FHA, VA or USDA loan through a participating lender"
+    minimum_income: "none stated; maximum $172,800"
+    employment_requirement: "none"
+    home_purchase_requirement: "new or existing home in Alabama; assistance is 4% of sales price up to $10,000 as a 10-year second mortgage serviced by ServiSolutions; sales price limit and first-time-buyer requirement not stated on program page"
+    residency_requirement: "not stated on program page (owner-occupancy is standard for the underlying loan types; UNKNOWN)"
+    minimum_stay: "not stated; second mortgage amortizes over 10 years"
+    application_deadline: "none listed; through participating lenders"
+    funding_availability: "open as of 2026-11 (program page live)"
+    source_url: "https://www.ahfa.com/programs/homeownership/available-programs/step-up"
+    verified: true
+
+landlord_law:
+  verified: true
+  rent_control: "no — state preemption, Ala. Code 11-80-8.1(b): a local governmental unit shall not enact, maintain, or enforce an ordinance, resolution, or rule that would have the effect of controlling the amount of rent charged for leasing private property"
+  just_cause_eviction: "no — Alabama Uniform Residential Landlord and Tenant Act (Ala. Code Title 35 Ch. 9A) has no just-cause requirement; termination for material noncompliance is by written notice with a termination date not less than seven business days after receipt, curable within the seven business days (35-9A-421(a)); nonpayment follows the same section's seven-business-day notice"
+  eviction_timeline_days: 7
+  rental_licensing: "no long-term rental registration or licensing ordinance found for the City of Dothan; the city's short-term rental ordinances (2022-267, 2022-268, 2023-32) require a business license and lodging tax for STRs only; the city business license page says a license is required for 'any type of business, trade, profession, or home occupation' and does not mention residential rentals — whether a small landlord must hold one is UNKNOWN"
+  rental_license_fee_annual: null
+  inspection_frequency: "no routine rental inspection cycle found; City of Dothan adopted the 2021 International Property Maintenance Code by Ordinance 2024-343 effective 2025-01-01 (complaint/code-enforcement basis)"
+  lead_rules: "federal only (pre-1978 housing: EPA/HUD Section 1018 disclosure — pamphlet, known-hazard disclosure, available reports, Lead Warning Statement in lease, signed records kept 3 years); no City of Dothan or Houston County lead ordinance found"
+  certificate_of_occupancy_rules: "no point-of-sale certificate of occupancy or rental inspection requirement found for the City of Dothan"
+  security_deposit_limits: "capped at one month's periodic rent, except for pets, changes to the premises, or increased liability risks (35-9A-201(a)); itemized accounting and refund within 60 days of termination and delivery of possession (35-9A-201(b)-(c))"
+  local_landlord_taxes_fees: "no local landlord-specific tax or fee found; non-owner-occupied residential is Class II assessed at 20% vs Class III 10% owner-occupied (Houston County exemptions page examples show 10% with homestead, 20% without); total millage in Dothan 36.0 (state 6.5 + county 19.0 + city/school 10.5); Dothan sales tax 9% combined"
+  utility_obligations: "landlord must maintain electrical, plumbing, sanitary, heating, ventilating and A/C facilities in good and safe working order, arrange garbage removal, and supply running water, reasonable hot water and reasonable heat unless the unit's heat/hot water is generated by an installation within the tenant's exclusive control supplied by a direct public utility connection (35-9A-204(a)(4)-(6))"
+  sources:
+    - "https://www.lawserver.com/law/state/alabama/al-code/alabama_code_11-80-8.1"
+    - "https://www.lawserver.com/law/state/alabama/al-code/alabama_code_35-9a-421"
+    - "https://www.lawserver.com/law/state/alabama/al-code/alabama_code_35-9a-201"
+    - "https://www.lawserver.com/law/state/alabama/al-code/alabama_code_35-9a-204"
+    - "https://alison.legislature.state.al.us/code-of-alabama?section=11-80-8.1"
+    - "https://dothan.org/777/Short-Term-Rentals"
+    - "https://dothan.org/344/Business-License"
+    - "https://dothan.org/432/Adopted-Building-Codes"
+    - "https://dothan.org/170/Taxes"
+    - "https://houstoncountyal.gov/revenue/exemptions/"
+    - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
+
+tax_rules:
+  verified: true
+  post_sale_treatment: "No sale-triggered reassessment as such, but three mechanisms move the buyer's bill: (1) Houston County appraisers review property annually for changes found through building permits, owner requests, or recent sales, and all Alabama counties run the ALDOR annual-equalization program (one quarter of the county reviewed each year, 100% over a four-year cycle); 2026 valuation notices mail June 30 with written appeals postmarked by July 30; (2) the Act 2024-344 7% cap on annual increases in taxable assessed value (base year 2024-10-01, in force through the fiscal year beginning 2027-10-01) is reset to true assessed value for the tax year after a change of ownership (exceptions: transfers between spouses/family for nominal consideration, death, foreclosure/tax-sale redemption) and also on a change of assessment class; (3) a rental loses Class III (10%) and is assessed as Class II (20%), so a homesteaded seller's bill doubles before any value change. The new owner must bring the deed to the Revenue Commissioner to be assessed for the next tax year; tax year runs Oct 1-Sep 30, due Oct 1, delinquent after Dec 31, and the bill usually stays in the prior owner's name for the first cycle. Dothan total millage 36.0."
+  risk: "HIGH"
+  assessor_url: "https://houstoncountyal.gov/revenue/appraisal/"
+  treasurer_url: "https://houstoncountyal.gov/revenue/collections/"
+  source_url: "https://www.revenue.alabama.gov/property-tax/7-cap-information-hb73-act-2024-344/"
+
+listings: {}                     # per RentCast listing id: contractual_rent {monthly_gross, source, verified}, units_verified, legal_units_verified, owner_pays_utilities, vacant_units, immediate_rehab, insurance_quote {annual_premium, source}

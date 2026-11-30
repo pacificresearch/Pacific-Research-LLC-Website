@@ -1,0 +1,118 @@
+# research/markets/25060.yaml — Gulfport-Biloxi, MS (Harrison + Hancock + Jackson counties). Filled 2026-11-30 from primary sources where marked verified; UNKNOWN left blank.
+cbsa: "25060"
+name: "Gulfport-Biloxi, MS"
+retrieved_at: "2026-11-30"
+cities: ["Gulfport", "Biloxi"]
+single_employer_dependence: false
+energy_boom_watch: false
+risks:
+  - "Windstorm/coastal insurance is the dominant cost risk: Harrison, Hancock and Jackson are Mississippi Windstorm Underwriting Association (windpool) counties; the windpool raised rates 16% effective 2026-01-01 after the legislature ended state reinsurance subsidies (Insurance Business, 2026); no premium figure is assumed — get a quote per listing"
+  - "Hurricane/flood exposure (Katrina 2005 footprint); NFIP flood zone status and elevation certificate must be checked per listing before underwriting"
+  - "Mississippi assesses non-owner-occupied residential as Class II at 15% of true value vs 10% for owner-occupied Class I: an investor buying a homesteaded duplex sees taxable value rise 50% on transfer with no change in market value (MS DOR)"
+  - "Employment base is federal/defense-heavy (Keesler AFB, NCBC Gulfport, Ingalls Shipbuilding in Pascagoula) plus casino gaming — stable but exposed to DoD budget cycles and discretionary spending"
+  - "PCC GulfChem's $540M DeLisle chlor-alkali plant (84 jobs, announced 2024-12) was terminated by the company in 2026-05 — largest recent private catalyst is gone"
+  - "Port of Gulfport 46-ft channel deepening ($548M) is recommended but unauthorized and unfunded as of 2026-06"
+major_employers:
+  - "Keesler Air Force Base (defense, 11,276 per Harrison County Business Climate 2025 / JobsEQ 2023-24; FY2023 base pamphlet cites 14,363 assigned personnel) — https://cooperativeenergy.com/wp-content/uploads/2025/02/Harrison-County-Business-Climate-2025.pdf"
+  - "Ingalls Shipbuilding / HII (shipbuilding, Pascagoula — Jackson County; ~11,300 per USNI News 2024-10; HII calls it Mississippi's largest manufacturing employer) — https://hii.com/news/hii-and-navy-break-ground-on-new-customer-support-complex-at-ingalls-shipbuilding/"
+  - "Naval Construction Battalion Center Gulfport (defense, ~5,500 per Harrison County Business Climate 2025) — https://cooperativeenergy.com/wp-content/uploads/2025/02/Harrison-County-Business-Climate-2025.pdf"
+  - "Memorial Hospital at Gulfport (hospital, ~4,800 per Harrison County Business Climate 2025) — https://cooperativeenergy.com/wp-content/uploads/2025/02/Harrison-County-Business-Climate-2025.pdf"
+  - "Beau Rivage Resort & Casino / MGM (gaming, ~2,930 per Harrison County Business Climate 2025) — https://cooperativeenergy.com/wp-content/uploads/2025/02/Harrison-County-Business-Climate-2025.pdf"
+  - "Harrison County School District (education, ~2,200 per Harrison County Business Climate 2025) — https://cooperativeenergy.com/wp-content/uploads/2025/02/Harrison-County-Business-Climate-2025.pdf"
+state_income_tax: "TY2026 flat 4.0% on taxable income over $10,000 (0% on first $10,000); HB 1 (2025) steps the rate to 3.75% (2027), 3.5% (2028), 3.25% (2029), 3.0% (2030+), with revenue-trigger cuts of 0.2-0.3 pts/yr possible from 2031 toward full elimination — https://www.dor.ms.gov/individual/tax-rates and https://www.dor.ms.gov/forms-resources/laws-regulations/2025-legislation"
+cost_of_living: ""
+
+catalysts:
+  - name: "Gulf Ship shipyard modernization (Gulfport)"
+    company: "Gulf Ship (Edison Chouest Offshore subsidiary)"
+    sector: "manufacturing"
+    investment_usd: 43810000
+    jobs: 121
+    avg_wage: null
+    announced: "2026-09"
+    start: ""
+    completion: "2027-Q4"
+    status: announced
+    source_url: "https://mississippi.org/news/gulf-ship-expanding-in-gulfport/"
+    verified: true
+  - name: "HII / Navy customer support complex at Ingalls Shipbuilding (Pascagoula)"
+    company: "HII Ingalls Shipbuilding and U.S. Navy SUPSHIP Gulf Coast"
+    sector: "defense"
+    investment_usd: 50000000
+    jobs: 0
+    avg_wage: null
+    announced: "2026-11"
+    start: "2026-11"
+    completion: "2028-06"
+    status: under_construction
+    source_url: "https://hii.com/news/hii-and-navy-break-ground-on-new-customer-support-complex-at-ingalls-shipbuilding/"
+    verified: true                 # 101,000 sq ft; houses ~600 SUPSHIP personnel already in Pascagoula — no new-job figure stated
+  - name: "Port of Gulfport federal channel deepening (36 ft to 46 ft)"
+    company: "Mississippi State Port Authority / U.S. Army Corps of Engineers"
+    sector: "transport"
+    investment_usd: 548000000
+    jobs: 0
+    avg_wage: null
+    announced: "2026-06"
+    start: ""
+    completion: ""
+    status: speculative            # Chief's Report signed; needs WRDA authorization and appropriation; no construction timetable
+    source_url: "https://governorreeves.ms.gov/port-of-gulfport-reaches-major-milestone-as-u-s-army-corps-recommends-channel-deepening/"
+    verified: true
+  - name: "Port of Gulfport rail and infrastructure improvements (MARAD PIDP FY2025 grant)"
+    company: "Mississippi State Port Authority / U.S. Maritime Administration"
+    sector: "transport"
+    investment_usd: 11250000
+    jobs: 0
+    avg_wage: null
+    announced: "2026-05"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://www.wlox.com/2026/05/01/usdot-awards-port-gulfport-1125-million-infrastructure-improvements/"
+    verified: false                # local press only; MARAD award page not opened this run
+  - name: "PCC GulfChem chlor-alkali plant (DeLisle, Chemours site) — TERMINATED"
+    company: "PCC GulfChem Corporation (PCC SE)"
+    sector: "manufacturing"
+    investment_usd: 540000000
+    jobs: 84
+    avg_wage: null
+    announced: "2024-12"
+    start: ""
+    completion: ""
+    status: cancelled
+    source_url: "https://pcc.eu/en/investment/construction-of-a-chlor-alkali-plant-in-the-usa/"
+    verified: false                # termination (May 2026) read on PCC's own project page; $540M / 84 jobs come from press coverage of the 2024-12 MDA announcement, MDA release not opened
+
+incentives: []                   # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI. None found for Harrison/Hancock/Jackson: MHC DPA14 ($14K) is limited to Coahoma, Tunica and Washington counties (mshomecorp.com, 2024-02); MHC statewide Smart Solution/MRB7 exist but primary terms were not read this run and are owner-occupant programs
+
+landlord_law:
+  verified: false                 # statute items trace to FindLaw copies of Miss. Code 89-8 (current to 2025-01-01), not the Legislature's site; rent-control preemption cite and eviction timeline are UNKNOWN; local negatives are 'none found'
+  rent_control: "no local rent control in Gulfport or Biloxi found; an explicit state preemption statute is UNKNOWN — secondary sources cite conflicting Miss. Code sections (89-8-25, 21-17-5) and none was read this run"
+  just_cause_eviction: "no — Miss. Code 89-8-19: month-to-month ends on 30 days' written notice by either party (week-to-week 7 days), no cause required; no notice required for a substantial violation materially affecting health or safety"
+  eviction_timeline_days: null    # UNKNOWN — Miss. Code 89-7-27 nonpayment notice and justice-court removal timeline not read this run
+  rental_licensing: "none found for long-term rentals in Gulfport or Biloxi; Biloxi regulates short-term rentals separately (STR certificate of occupancy, annual fee and fire inspection per biloxi.ms.us STR regulations) — not applicable to a long-term 2-4 unit"
+  rental_license_fee_annual: null
+  inspection_frequency: "none periodic found — Gulfport and Biloxi code enforcement act on complaint; no routine rental inspection program located on either city site"
+  lead_rules: "federal only — pre-1978 units: EPA/HUD Lead Disclosure Rule (Title X §1018): EPA pamphlet, disclosure of known LBP/hazards and records, Lead Warning Statement in lease, keep 3 years; no Gulfport, Biloxi or Harrison County lead rental ordinance found"
+  certificate_of_occupancy_rules: "none on sale or re-rent found for Gulfport or Biloxi long-term rentals"
+  security_deposit_limits: "Miss. Code 89-8-21: no statutory cap; deductions limited to unpaid rent, damage beyond ordinary wear, cleaning and other costs of tenant default, by itemized written notice; balance returned within 45 days of termination, delivery of possession and tenant demand; bad-faith withholding = up to $200 plus actual damages"
+  local_landlord_taxes_fees: "no rental-specific local tax or fee found; non-owner-occupied residential is Class II real property assessed at 15% of true value vs 10% Class I owner-occupied (MS DOR) — see tax_rules"
+  utility_obligations: "Miss. Code 89-8-23: landlord must comply with building/housing codes materially affecting health and safety and keep the unit, plumbing and heating/cooling in substantially the same condition as at lease start (reasonable wear excepted); no statutory duty to pay utilities; written good-faith shift of duties to tenant allowed (89-8-23(3))"
+  sources:
+    - "https://codes.findlaw.com/ms/title-89-real-and-personal-property/ms-code-sect-89-8-19/"
+    - "https://codes.findlaw.com/ms/title-89-real-and-personal-property/ms-code-sect-89-8-21/"
+    - "https://codes.findlaw.com/ms/title-89-real-and-personal-property/ms-code-sect-89-8-23/"
+    - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
+    - "https://biloxi.ms.us/wp-content/uploads/2019/01/STRregulations01092019.pdf"
+    - "https://www.dor.ms.gov/county-services/local-property-appraisal"
+
+tax_rules:
+  verified: true                  # ratios and 4-year cycle read on MS DOR; Harrison County assessor site (co.harrison.ms.us) blocked by bot challenge this run, so county-specific cycle year and sale-trigger practice are UNKNOWN
+  post_sale_treatment: "Two effects. (1) Classification: an owner-occupied Class I property (10% of true value, often with homestead exemption) becomes Class II (15% of true value) when bought by an investor, so taxable value rises 50% on transfer even with no change in appraised value — the seller's bill is never the buyer's bill. (2) Valuation: Mississippi requires real property to be revalued at least once every four years (MS DOR Local Property Appraisal); whether an arm's-length sale itself triggers an interim revaluation in Harrison County is UNKNOWN (DOR page silent; county assessor page not readable this run). Harrison County's 2025 rolls were equalized July 2025 with August appeal deadlines (Board of Supervisors public notice). Taxes are assessed to the owner of record on January 1."
+  risk: "HIGH"                    # certain 10%->15% ratio jump on investor purchase plus periodic reappraisal that captures post-2020 coastal appreciation
+  assessor_url: "https://co.harrison.ms.us/"
+  treasurer_url: "https://co.harrison.ms.us/"
+  source_url: "https://www.dor.ms.gov/county-services/local-property-appraisal"
+
+listings: {}                     # per RentCast listing id: contractual_rent {monthly_gross, source, verified}, units_verified, legal_units_verified, owner_pays_utilities, vacant_units, immediate_rehab, insurance_quote {annual_premium, source}

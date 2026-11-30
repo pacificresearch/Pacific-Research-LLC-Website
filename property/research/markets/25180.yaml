@@ -1,0 +1,123 @@
+# research/markets/25180.yaml — Hagerstown-Martinsburg, MD-WV (Washington County, MD principal; Berkeley County, WV). Filled 2026-11-30 from primary sources where marked verified.
+cbsa: "25180"
+name: "Hagerstown-Martinsburg, MD-WV"
+retrieved_at: "2026-11-30"
+cities: ["Hagerstown", "Martinsburg"]
+single_employer_dependence: false
+energy_boom_watch: false
+risks:
+  - "Two-state metro with two tax regimes: Maryland side carries state income tax to 6.5% (TY2026) plus Washington County 2.95% local income tax; West Virginia side 2.11-4.58% and phasing down (SB 392, 2026) — underwrite the state line, not the CBSA"
+  - "Maryland SDAT triennial reassessment: increases phase in over 3 years and the Homestead Tax Credit cap (10% state / 5% Washington County) applies ONLY to owner-occupied principal residences — a rental absorbs the full phased increase"
+  - "Maryland Renters' Rights and Stabilization Act of 2024: security deposits capped at 1 month's rent (Real Prop. 8-203(b)(1), eff. 2024-10-01); 10-day written notice before a failure-to-pay-rent filing (8-401(c))"
+  - "No Maryland rent-control preemption: Local Government Art. 13-923 (1976 enabling act) lets Washington County commissioners regulate rent increases; none adopted, but Hagerstown City Council held a rent-stabilization work session 2026-03-03 (discussion only, no proposal)"
+  - "Hagerstown rental licensing + Maryland MDE pre-1978 lead registry: $75/unit/yr city license + $75/unit/yr MDE registration + lead inspection certificate at every tenant turnover — recurring per-unit compliance cost on the mostly pre-1978 city housing stock"
+  - "Washington County enacted a 12-month data-center application moratorium 2026-06-30; the Martin Farm/Burkholder Lane data center is speculative, not a catalyst"
+major_employers:
+  - "Meritus Health (hospital, ~4,400 per Washington County DBED major-employers table, undated) — https://www.washco-md.net/dbd/talent-workforce/"
+  - "Washington County Public Schools (public sector, ~3,705 per DBED table) — https://www.washco-md.net/dbd/talent-workforce/"
+  - "FedEx Ground (logistics, ~2,654 per DBED table) — https://www.washco-md.net/dbd/talent-workforce/"
+  - "State of Maryland (state government, ~1,855 per DBED table) — https://www.washco-md.net/dbd/talent-workforce/"
+  - "Volvo Group / Mack Trucks powertrain plant (manufacturing, ~1,836 per DBED table) — https://www.washco-md.net/dbd/talent-workforce/"
+  - "Amazon (logistics, ~1,200 per DBED table) — https://www.washco-md.net/dbd/talent-workforce/"
+  - "Hitachi Rail Hagerstown (manufacturing, 500+ direct per Governor's office 2025-09-08) — https://governor.maryland.gov/news/press/pages/Hitachi-Rail-Digital-Rail-Factory-Grand-Opening-to-Create-More-than-500-Direct-Advanced-Manufacturing-Jobs-in-Maryland.aspx"
+state_income_tax: "MD (Washington County) TY2026: state 2% to $1,000 rising to 4.75% at $3,001-$100,000 single, 5-5.75% to $500,000, 6.25% $500,001-$1M and 6.5% over $1M (new 2025); plus Washington County local income tax 2.95% — https://www.marylandcomptroller.gov/content/dam/mdcomp/md/state-payroll/memos/2026/2026-maryland-state-and-local-withholding-information.pdf ; WV (Berkeley County) TY2026: 2.11% to $10,000 up to 4.58% over $60,000 after SB 392 5% cut retroactive to 2026-01-01, with further automatic cuts under WV Code 11-21-4h — https://tax.wv.gov/Individuals/Pages/PersonalIncomeTaxReductionBill.aspx"
+cost_of_living: ""
+
+catalysts:
+  - name: "Hitachi Rail digital railcar factory (Hagerstown) — WMATA 8000-series and Baltimore Metro cars"
+    company: "Hitachi Rail"
+    sector: "manufacturing"
+    investment_usd: 100000000
+    jobs: 500
+    avg_wage: null
+    announced: "2022-03"
+    start: "2023"
+    completion: "2025-09"
+    status: completed
+    source_url: "https://governor.maryland.gov/news/press/pages/Hitachi-Rail-Digital-Rail-Factory-Grand-Opening-to-Create-More-than-500-Direct-Advanced-Manufacturing-Jobs-in-Maryland.aspx"
+    verified: true
+  - name: "Meritus School of Osteopathic Medicine — D.M. Bowman Academic Hall (200,000 sf) + Meritus Commons (340 apartments), Robinwood Drive; first class of 90 enrolled 2025-07; investment $ UNKNOWN (company cites $268M capital impacts 2023-2026, 1,595 projected jobs — projections, not direct hires)"
+    company: "Meritus Health"
+    sector: "university"
+    investment_usd: 0
+    jobs: 0
+    avg_wage: null
+    announced: "2022"
+    start: "2023"
+    completion: "2025-07"
+    status: completed
+    source_url: "https://www.meritushealth.com/about/news/meritus-school-of-osteopathic-medicine-receives-approval-for-the-first-class-in-the-fall-of-2025"
+    verified: true
+  - name: "Meritus Park multi-use stadium (downtown Hagerstown; Atlantic League Flying Boxcars; ~3,900 seats)"
+    company: "Maryland Stadium Authority / Downtown Baseball LLC; owned-operated by Hagerstown-Washington County Industrial Foundation (CHIEF)"
+    sector: "other"
+    investment_usd: 90000000
+    jobs: 0
+    avg_wage: null
+    announced: "2021"
+    start: "2022"
+    completion: "2024-05"
+    status: completed
+    source_url: "https://hagerstownmd.org/1867/Meritus-Park"
+    verified: true
+  - name: "Martin Farm / Burkholder Lane data center proposal (Diversified Capital) — county-wide 12-month data-center application moratorium adopted 2026-06-30 (vote 4-1), expires ~2027-06; no investment, jobs or approvals on record"
+    company: "Diversified Capital (per advocacy petition; unverified)"
+    sector: "data_center"
+    investment_usd: 0
+    jobs: 0
+    avg_wage: null
+    announced: ""
+    start: ""
+    completion: ""
+    status: speculative
+    source_url: "https://www.washco-md.net/washington-county-board-of-county-commissioners-approves-temporary-moratorium-on-data-center-applications/"
+    verified: true
+
+incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI
+  - program: "Hagerstown Homeownership Initiative (Invest Hagerstown) — 0% deferred loan-to-grant, forgiven after 5 years; NOTE: eligible properties are single-family attached/detached, townhome or condo only, so NOT applicable to a 2-4 unit purchase; adding rental units at/after sale is an ineligible use"
+    dollar_value: 7500
+    cash_or_noncash: cash
+    eligibility: "purchase of a pre-owned single-family dwelling (SF attached, SF detached, townhome, privately owned condo) within City of Hagerstown corporate limits; purchase price no more than 100% of the city's average home sale price (NAR-determined); lender financing with LTV not below 80%; no more than $250 cash back at settlement; one award per household; no income limit stated in guidelines (vs. 09/28/2026)"
+    minimum_income: "none stated"
+    employment_requirement: "none stated"
+    home_purchase_requirement: "pre-owned single-family/townhome/condo inside city limits; price cap = city average sale price; application at least 30 days before settlement"
+    residency_requirement: "must maintain the structure as primary residence"
+    minimum_stay: "5 years — sale, transfer, refinance or non-occupancy before 5 years makes the full loan immediately due"
+    application_deadline: "none — reviewed continuously, first-come first-served, by Dept. of Housing & Community Development (301-739-8577)"
+    funding_availability: "subject to funding availability; a 2025 press report said FY2026 funds were exhausted (third-party, not confirmed on the city page) — UNKNOWN for FY2027"
+    source_url: "https://www.hagerstownmd.org/DocumentCenter/View/19997"
+    verified: true
+
+landlord_law:
+  verified: false
+  rent_control: "no ordinance — Maryland has no statewide rent control and no state preemption; Local Government Art. 13-923 (1976 enabling act) authorizes Washington County commissioners to regulate rent increases but none has been adopted; Hagerstown council work session on rent stabilization 2026-03-03 ended with no proposal (localnews1.org). WV side: no enacted preemption statute found (HB 3435 / SB 168 of 2025 introduced only) — UNKNOWN"
+  just_cause_eviction: "no — Maryland has no statewide just-cause requirement and none found for Hagerstown/Washington County; failure to pay rent: landlord must give 10-day written notice of intent to file (Real Prop. 8-401(c), Judiciary form DC-CV-115) before summary ejectment; after judgment tenant must surrender within 4 days (8-401(e)); warrant of restitution lapses if not ordered within 60 days; extreme-weather stays"
+  eviction_timeline_days: null
+  rental_licensing: "yes — City of Hagerstown Rental Licensing Program (since 2003): $75 per rental unit, nonrefundable, license year to June 30; every residential rental (SF, duplex, triplex, fourplex, apartments) must be registered and licensed before a tenant moves in; exemptions: new construction for 4 years after CO, owner-occupied with no more than one rental unit, Hagerstown Housing Authority, PEP-renovated units (4 yrs); significant late fees after 30 days; on sale, new owner must notify within 30 days (transfer fee $25/license at 30-60 days) and after 60 days must apply for a new license at $75; license revocable on a violation-point system (unit vacated within 60 days)"
+  rental_license_fee_annual: 75
+  inspection_frequency: "exterior inspection annually (no appointment); interior inspection no more than once every 4 years and only at tenant turnover, scheduled at least 3 business days before move-in (smoke detectors, egress, ceiling height); passed HHA Section 8 initial inspection may substitute if current and done while vacant"
+  lead_rules: "federal pre-1978 disclosure PLUS Maryland Reduction of Lead Risk in Housing law: owners of rental units built before 1978 must register with MDE Lead Rental Registry ($75 fee per unit, annual renewal by Dec 31, new registration on change of ownership) and provide a valid lead inspection certificate at each tenant turnover unless the unit is certified lead-free; City of Hagerstown requires lead paint registration numbers / supplemental lead form with the rental application and will not issue a license without current lead inspection results"
+  certificate_of_occupancy_rules: "no point-of-sale CO or resale inspection found for Hagerstown; rental license is tied to owner — new owner must notify within 30 days of transfer or re-license ($75) after 60 days; interior inspection due at next tenant turnover"
+  security_deposit_limits: "capped at 1 month's rent per dwelling unit regardless of number of tenants (Real Prop. 8-203(b)(1), Renters' Rights and Stabilization Act of 2024, eff. 2024-10-01; up to 2 months only in the narrow 8-203(b)(2) cases); tenant may recover up to 3x the excess plus attorney fees; return with simple interest within 45 days of tenancy end, itemized damages list by first-class mail within 45 days; up to threefold damages for unreasonable withholding"
+  local_landlord_taxes_fees: "Washington County real property tax $0.9280 per $100 (FY2026, DLS) plus City of Hagerstown municipal rate (UNKNOWN — not retrieved); Washington County local income tax 2.95% on resident owners; city rental license $75/unit/yr; MDE lead registry $75/unit/yr on pre-1978 units; Washington County recordation/transfer taxes per DLS table (not itemized here)"
+  utility_obligations: ""
+  sources:
+    - "https://mgaleg.maryland.gov/2026RS/Statute_Web/grp/8-203.pdf"
+    - "https://mgaleg.maryland.gov/2026RS/Statute_Web/grp/8-401.pdf"
+    - "https://hagerstownmd.org/1790/Rental-Licensing"
+    - "https://www.hagerstownmd.org/DocumentCenter/View/20040/Rental-Licensing-Program-brochure-2025_"
+    - "https://mde.maryland.gov/programs/land/LeadPoisoningPrevention/Pages/rentalowners.aspx"
+    - "https://legalfix.com/statutes/state-codes/maryland/local-government/division-iii/title-13/subtitle-9/part-iv/sect-13-923"
+    - "https://localnews1.org/hagerstown-weighs-rent-stabilization-as-officials-explore-housing-supply-solutions/"
+    - "https://dls.maryland.gov/pubs/prod/NoPblTabPDF/2026CountyLocalTaxRates.pdf"
+    - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
+
+tax_rules:
+  verified: false
+  post_sale_treatment: "Maryland (Washington County): no reassessment on sale. SDAT reappraises every property once every three years on a staggered area schedule (Washington County Area 1 eff. 2025-01-01/next 2028; Area 2 eff. 2023/next 2026-01-01; Area 3 eff. 2024/next 2027). County news release 2026-01-09 confirms the 2026 Group 2 reassessment covered parts of Washington County; which area a given Hagerstown parcel sits in must be checked on the SDAT reassessment-area map. Any assessment increase is phased in equally over 3 years (decreases take effect at once). The Homestead Tax Credit cap — 10% state, 5% Washington County — applies only to an owner-occupied principal residence on a one-time application, so a non-owner-occupied 2-4 unit gets the full phased increase; a sale price above the SDAT value is market evidence for the next triennial. Risk is a step-up at the next triennial, not a sale-triggered reset. West Virginia (Berkeley County, Martinsburg): property is assessed annually as of July 1 at 60% of true and actual value (WV Code 11-3-1; statute page not readable at retrieval, cited from search excerpts) — no cap, so a recorded sale price can flow straight into the next year's value; county-specific practice UNVERIFIED."
+  risk: "MEDIUM"
+  assessor_url: "https://dat.maryland.gov/realproperty/Pages/Maryland-Assessment-Offices.aspx"
+  treasurer_url: "https://www.washco-md.net/treasurers-office/"
+  source_url: "https://dat.maryland.gov/realproperty/Pages/Washington-County-Reassessment-Areas.aspx"
+
+listings: {}                     # per RentCast listing id: contractual_rent {monthly_gross, source, verified}, units_verified, legal_units_verified, owner_pays_utilities, vacant_units, immediate_rehab, insurance_quote {annual_premium, source}

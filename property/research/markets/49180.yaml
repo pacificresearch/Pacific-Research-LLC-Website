@@ -1,0 +1,120 @@
+# research/markets/49180.yaml — Winston-Salem, NC (Forsyth County). Filled 2026-11-30 from primary sources where marked verified; UNKNOWN left blank.
+cbsa: "49180"
+name: "Winston-Salem, NC"
+retrieved_at: "2026-11-30"
+cities: ["Winston-Salem"]
+single_employer_dependence: false
+energy_boom_watch: false
+risks:
+  - "Hanesbrands, the city's largest public company and a century-old HQ employer, was acquired by Gildan on 2025-12-01; Gildan keeps its HQ in Montreal and promises only a 'strong presence' in Winston-Salem — white-collar headcount at risk (Gildan FAQ; press reports $200M synergy target)"
+  - "Innovation Quarter Phase II (28 acres, up to 2.7M sq ft) has a refreshed master plan and $25M of completed horizontal infrastructure but no committed vertical investment, tenant or job total yet"
+  - "Employment base leans on healthcare/eds-and-meds (Atrium Health Wake Forest Baptist, Novant, Wake Forest University) and local government — stable but reimbursement/budget exposed"
+  - "Forsyth reappraised effective 2025-01-01 on a four-year cycle; next reappraisal (likely 2029, inferred) will capture 2023-28 appreciation; county + city rates are re-set every June"
+major_employers:
+  - "Atrium Health Wake Forest Baptist (hospital/academic medical center, headcount UNKNOWN; Innovation Quarter district alone 4,000+ FTE per 2025-11 release) — https://newsroom.wakehealth.edu/news-releases/2025/11/innovation-quarter-unveils-refreshed-master-plan-and-new-renderings-for-phase-ii-expansion"
+  - "Winston-Salem/Forsyth County Schools (education, ~5,500 per WStoday, undated) — https://wstoday.6amcity.com/city-guide/work/top-industries-employers-winston-salem-nc"
+  - "Truist Financial (banking, ~4,000 local per WStoday, undated) — https://wstoday.6amcity.com/city-guide/work/top-industries-employers-winston-salem-nc"
+  - "Novant Health / Forsyth Medical Center (hospital, headcount UNKNOWN) — https://businessnc.com/winston-salem-groups-plot-strategic-plan/"
+  - "Hanesbrands / Gildan (apparel HQ operations, headcount UNKNOWN; acquisition closed 2025-12-01) — https://gildancorp.com/en/gildan-and-hanesbrands-homepage/"
+  - "Wake Forest University (university, headcount UNKNOWN) — https://businessnc.com/winston-salem-groups-plot-strategic-plan/"
+state_income_tax: "flat 3.99% for tax years after 2025 (NCDOR Tax Rate Schedules: 'For Taxable Years after 2025, the North Carolina individual income tax rate is 3.99%'); NCDOR notes further trigger-based cuts may apply from TY2027 — https://www.ncdor.gov/taxes-forms/individual-income-tax/tax-rate-schedules"
+cost_of_living: ""
+
+catalysts:
+  - name: "Innovation Quarter Phase II expansion (28 acres, up to 2.7M sq ft)"
+    company: "Innovation Quarter / Advocate Health (Atrium Health Wake Forest Baptist)"
+    sector: "biotech"
+    investment_usd: 25000000       # Advocate Health horizontal infrastructure completed 2025; vertical build-out $ not stated
+    jobs: 0
+    avg_wage: null
+    announced: "2025-11"
+    start: "2025"
+    completion: ""
+    status: announced
+    source_url: "https://newsroom.wakehealth.edu/news-releases/2025/11/innovation-quarter-unveils-refreshed-master-plan-and-new-renderings-for-phase-ii-expansion"
+    verified: true
+  - name: "Atrium Health Wake Forest Baptist Eye Institute (635 Vine St, Innovation Quarter)"
+    company: "Atrium Health Wake Forest Baptist"
+    sector: "hospital"
+    investment_usd: 100000000
+    jobs: 200
+    avg_wage: null
+    announced: "2023-09"
+    start: "2025-05"
+    completion: "2026"
+    status: under_construction     # 165,000 sq ft renovation; opening 'in 2026' per 2025-05 release — opening not confirmed this run
+    source_url: "https://newsroom.wakehealth.edu/news-releases/2025/05/renovations-begin-on-atrium-health-wake-forest-baptist-eye-institute"
+    verified: true
+  - name: "GMAX Industries first North American production facility (144,000 sq ft, Winston-Salem)"
+    company: "GMAX Industries, Inc."
+    sector: "manufacturing"
+    investment_usd: 11400000
+    jobs: 36
+    avg_wage: 66667
+    announced: "2025-07"
+    start: ""
+    completion: ""
+    status: announced              # One NC Fund $75K (2025-07) plus $175K Rural Infrastructure Authority building-reuse grant (2026-02)
+    source_url: "https://www.commerce.nc.gov/news/press-releases/2025/07/11/health-care-company-gmax-industries-selects-forsyth-county-its-first-north-american-production-site"
+    verified: true
+  - name: "Excel Interior Door headquarters relocation and production site (Winston-Salem)"
+    company: "Excel Interior Door"
+    sector: "manufacturing"
+    investment_usd: 10500000
+    jobs: 37
+    avg_wage: null
+    announced: "2024-06"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://www.commerce.nc.gov/news/press-releases/2024/06/26/door-manufacturer-locate-headquarters-and-new-production-site-forsyth-county"
+    verified: false                # NC Commerce release surfaced in search; page not opened this run
+
+incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI
+  - program: "Forsyth County Community & Economic Development homebuyer assistance — NCHFA Community Partners Loan Pool (CPLP, county-wide incl. Winston-Salem, up to $50,000) and AHOP-HOME (up to $40,000, outside Winston-Salem and Walkertown limits); 0% deferred second mortgage; NOTE: eligible property types are single-family, townhouse, condo, modular and new manufactured only — NOT applicable to a 2-4 unit purchase"
+    dollar_value: 50000
+    cash_or_noncash: cash
+    eligibility: "first-time homebuyer (HUD definition); household income at or below 80% AMI (eff. 2026-06-01: 1 person $53,400 … 4 persons $76,250 … 8 persons $100,650); mortgage-ready with acceptable credit and no unpaid judgments; liquid-asset limit $5,000 for AHOP; assistance capped at 25% of sales price, minimum $1,000"
+    minimum_income: "none stated; verifiable consistent income required; maximum is 80% AMI"
+    employment_requirement: "none"
+    home_purchase_requirement: "existing or new single-family, townhouse, Fannie Mae-approved condo, modular, or new HUD-code manufactured home in Forsyth County; max sales price $268,000 existing / $305,000 new (eff. 2025-12-01); 8-hour homeownership class before closing"
+    residency_requirement: "must occupy as principal residence; HUD recapture if buyer stops residing (24 CFR 92.254(a)(4))"
+    minimum_stay: "loan due in full on sale, refinance, or move-out; HOME affordability period up to 30 years, terminated on transfer of title with recapture"
+    application_deadline: "none; first-come first-served — AHOP grant year 2026-07-01 to 2027-06-30, CPLP calendar 2026"
+    funding_availability: "funds reserved case-by-case and not guaranteed; may expire early on demand (county page, 2026)"
+    source_url: "https://forsyth.cc/housing/CEDHomebuyers.aspx"
+    verified: true
+
+landlord_law:
+  verified: false                 # NC statute cites (G.S. 42-14.1, 42-26 ff., 42-28, 42-36.2, 42-42, 42-51, 160D-1207) follow the standing NC frame used in the Greenville and Hickory files; ncleg.gov pages were not re-opened this run, and the Winston-Salem local items are 'none found' negatives from secondary sources
+  rent_control: "no — state preemption, G.S. 42-14.1(a): no county or city may enact, maintain, or enforce any ordinance regulating the amount of rent for privately owned residential or commercial rental property"
+  just_cause_eviction: "no — no just-cause statute in NC Ch. 42 and no Winston-Salem ordinance found; landlord uses summary ejectment (G.S. 42-26 et seq.) for breach, holdover or lease expiry"
+  eviction_timeline_days: 30      # statutory floor ≈ summons appearance ≤7 business days from issuance (G.S. 42-28) + 10-day appeal window (G.S. 7A-228) + sheriff executes writ ≤5 days of receipt (G.S. 42-36.2) + notice/filing time; uncontested cases typically ~3-5 weeks
+  rental_licensing: "no — no citywide rental registration or permit program found for Winston-Salem (third-party rule sites only; cityofws.org not confirmed); G.S. 160D-1207(c) bars local permits-to-lease and general rental registration except for individual properties with >4 verified violations/12 mo, 2+ in 30 days, or top-10% crime/disorder; a 1995 local act reportedly authorized the city to require rental owners to name an agent for service of process (ncleg.gov library doc, not read this run)"
+  rental_license_fee_annual: null  # none; statutory cap $500/12-month period applies only to violation-flagged properties (G.S. 160D-1207)
+  inspection_frequency: "none periodic — G.S. 160D-1207(a) limits inspections to reasonable cause (complaint, visible violation, >2 verified violations/12 mo) or designated blighted areas; Winston-Salem enforces its Minimum Housing Code on complaint through Community Development (third-party report; city code chapter not confirmed)"
+  lead_rules: "federal only — pre-1978 units: EPA/HUD Lead Disclosure Rule (Title X §1018): EPA pamphlet, disclosure of known LBP/hazards and records, Lead Warning Statement in lease, keep 3 years; no Winston-Salem or Forsyth County lead rental ordinance found"
+  certificate_of_occupancy_rules: "none on sale or re-rent found for Winston-Salem; G.S. 160D-1207(c) bars conditioning a CO on enrollment in any rental program or inspection before utility service"
+  security_deposit_limits: "G.S. 42-51(b): max 1.5 months' rent for month-to-month tenancies, 2 months' rent for terms longer than month-to-month; must be held in NC trust account or bonded"
+  local_landlord_taxes_fees: "none rental-specific — G.S. 160D-1207(c) bars fees/taxes levied only on rental property; ad valorem property tax FY2026: Forsyth County $0.5540 + City of Winston-Salem $0.5890 = $1.143 per $100 assessed (forsyth.cc Tax Rates)"
+  utility_obligations: "G.S. 42-42: landlord must maintain electrical, plumbing, sanitary, heating, ventilating and A/C systems; heat capable of 65°F Nov 1-Mar 31; smoke alarms (10-yr lithium on replacement) and CO alarm per level where fossil-fuel appliance or attached garage; landlord may bill tenants for water/sewer under G.S. 42-42.1; no local master-metering rule found"
+  sources:
+    - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-14.1.html"
+    - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-51.html"
+    - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-28.html"
+    - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-36.2.html"
+    - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-42.html"
+    - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-1207.html"
+    - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
+    - "https://www.forsyth.cc/Tax/taxRates.aspx"
+    - "https://canons.sog.unc.edu/periodic-inspections-permits-registration-residential-rental-property-changes-2017"
+
+tax_rules:
+  verified: true                  # reappraisal page and FY2026 rates read on forsyth.cc; next-reappraisal year is an inference from the stated four-year practice, not a county statement
+  post_sale_treatment: "No reassessment on sale. Forsyth County holds the value set at the last general reappraisal until the next one; the Assessor reviews every recorded sale only to build the next Schedule of Values, and an individual sale does not reset the parcel (G.S. 105-287(b) bars interim changes for general market movement). Forsyth reappraises every four years in practice since 1988 (statutory max 8, G.S. 105-286); current values effective 2025-01-01; next reappraisal likely effective 2029-01-01 (inferred from the four-year practice — the county page does not state the year). A buyer inherits the 2025 value through the FY2028-29 bill. FY2026 rate: county $0.5540 + City of Winston-Salem $0.5890 per $100 assessed."
+  risk: "LOW"                     # 2025 reset is fresh; ~3 bills of stable assessed value before the 2029 reappraisal; rate re-set annually by commissioners/council
+  assessor_url: "https://www.forsyth.cc/Tax/real_estate.aspx"
+  treasurer_url: "https://www.forsyth.cc/Tax/collections.aspx"
+  source_url: "https://www.forsyth.cc/Tax/revaluation.aspx"
+
+listings: {}                     # per RentCast listing id: contractual_rent {monthly_gross, source, verified}, units_verified, legal_units_verified, owner_pays_utilities, vacant_units, immediate_rehab, insurance_quote {annual_premium, source}
