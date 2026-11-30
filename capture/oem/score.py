@@ -74,6 +74,19 @@ def abilityone(m):
 def is_large(m):
     return (m.get("size_signal") or "").lower().startswith("large")
 
+BRAND = {}
+UNNAMED_MULT = 3.0   # ASSUMPTION: most awards never name the brand; named awards are ~1/3 of a brand's real sales
+NO_EVIDENCE_HAIRCUT = 0.5  # ASSUMPTION: a line with no brand-named award at all is discounted vs the PSC-slice estimate
+
+def load_brand():
+    p = os.path.join(HERE, "data", "brand_demand.json"); q = os.path.join(HERE, "data", "brand_demand_review.json")
+    if not (os.path.exists(p) and os.path.exists(q)):
+        return
+    B, R = json.load(open(p)), json.load(open(q))
+    for name, v in B.items():
+        ok = name in R["accepted"] or any(name.startswith(x) for x in R["accepted_prefix"])
+        BRAND[name] = dict(v, accepted=ok)
+
 def econ(m, D):
     pscs = [p for p in (m.get("psc_codes") or []) if p in D] or []
     if not pscs:
@@ -86,6 +99,18 @@ def econ(m, D):
     a1 = abilityone(m)
     fac *= 0.3 if a1 in ("HIGH", "CONFIRMED") else (0.7 if a1 == "MEDIUM" else 1.0)
     rev = min((sdv * CAPTURE_SDV + sb * CAPTURE_SB) * fac, SLICE_REV_CAP)
+    ev = BRAND.get(m["manufacturer"])
+    basis = "PSC slice (no brand-named award found — UNEVIDENCED)"
+    if ev and ev.get("accepted") and ev.get("all"):
+        a = ev["all"]
+        # VERIFIED: brand-named award dollars FY24-25 that went to resellers (not the maker), /2 per year,
+        # scaled for unnamed awards (ASSUMPTION), shared with existing resellers, entrant share.
+        resold = max(a["to_others"], 0) / 2 * UNNAMED_MULT
+        rev = resold / (a["resellers"] + 1) * BRAND_ENTRANT_SHARE
+        rev = min(rev, SLICE_REV_CAP * 4)
+        basis = f"brand-named awards: ${a['to_others']:,} resold FY24-25 by {a['resellers']} resellers (VERIFIED), x{UNNAMED_MULT} unnamed (ASSUMPTION)"
+    elif not m.get("sdvosb_brand_dollars_fy24_25"):
+        rev *= NO_EVIDENCE_HAIRCUT
     gm = GM_BY_GROUP.get(pscs[0][:2], GM_DEFAULT)
     bd = m.get("sdvosb_brand_dollars_fy24_25")
     if bd:
@@ -102,7 +127,9 @@ def econ(m, D):
     p0 = D[pscs[0]]
     avg_award = (p0["sdv"] * 2 / p0["awards"]) if p0["awards"] else None
     growth = (p0["fy25"] / p0["fy23"] - 1) if p0["fy23"] > 0 else 0
-    return dict(rev=rev, gm=gm, net=net, wc=wc, avg_award=avg_award, growth=growth, p0=p0, pscs=pscs)
+    if m.get("sdvosb_brand_dollars_fy24_25"):
+        basis = f"brand SDVOSB set-aside awards ${m['sdvosb_brand_dollars_fy24_25']:,} FY24-25 (VERIFIED, brand named; floor)"
+    return dict(rev=rev, gm=gm, net=net, wc=wc, avg_award=avg_award, growth=growth, p0=p0, pscs=pscs, basis=basis)
 
 def clamp(x, a=0, b=100):
     return max(a, min(b, x))
@@ -158,7 +185,7 @@ COLUMNS = ["Profitability rank", "Score (0-100)", "Manufacturer", "Industry", "P
   "Email source URL", "Telephone", "Size / NMR status", "US-made", "Federal procurement spending (primary PSC, FY25 $)",
   "SDVOSB set-aside $/yr (primary PSC, FY24-25 avg)", "Historical awards (SDVOSB set-aside, FY24-25, primary PSC)",
   "Incumbent concentration (top winner share)", "Relevant PSC codes", "NAICS",
-  "Est. annual revenue potential (ASSUMPTION-based)", "Est. gross margin % (ASSUMPTION)", "Est. gross profit",
+  "Est. annual revenue potential (ASSUMPTION-based)", "Revenue basis (evidence)", "Est. gross margin % (ASSUMPTION)", "Est. gross profit",
   "Est. net profit (ASSUMPTION-based)", "Competitive intensity", "Partnership requirements", "Working capital need (receivables, est.)",
   "Wholesale pricing", "Payment terms", "Direct shipping capability", "Manufacturer authorization availability",
   "Existing federal presence", "Regulatory requirements", "Active contract opportunities", "Date contacted", "Response received",
@@ -166,7 +193,7 @@ COLUMNS = ["Profitability rank", "Score (0-100)", "Manufacturer", "Industry", "P
   "Sub-scores profit/win/demand/wc/ease/recur/ops"]
 
 def main():
-    D = load_demand()
+    D = load_demand(); load_brand()
     M = json.load(open(os.path.join(HERE, "manufacturers.json")))
     for m in M:
         ps = [x for x in (m.get("psc_codes") or []) if x in D]
@@ -205,7 +232,7 @@ def main():
           "SDVOSB set-aside $/yr (primary PSC, FY24-25 avg)": round(p0["sdv"]),
           "Historical awards (SDVOSB set-aside, FY24-25, primary PSC)": int(p0["awards"]),
           "Incumbent concentration (top winner share)": p0["top"], "Relevant PSC codes": ", ".join(x["pscs"]), "NAICS": m.get("naics"),
-          "Est. annual revenue potential (ASSUMPTION-based)": round(x["rev"]), "Est. gross margin % (ASSUMPTION)": round(x["gm"] * 100),
+          "Est. annual revenue potential (ASSUMPTION-based)": round(x["rev"]), "Revenue basis (evidence)": x["basis"], "Est. gross margin % (ASSUMPTION)": round(x["gm"] * 100),
           "Est. gross profit": round(x["rev"] * x["gm"]), "Est. net profit (ASSUMPTION-based)": round(x["net"]),
           "Competitive intensity": intensity, "Partnership requirements": m.get("dealer_program"),
           "Working capital need (receivables, est.)": round(x["wc"]), "Wholesale pricing": "UNKNOWN — request in outreach",

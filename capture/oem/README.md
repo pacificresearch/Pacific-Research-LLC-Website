@@ -157,3 +157,26 @@ quote, confirm the authorization letter, compute landed cost (product,
 freight, financing, fulfillment), estimate net profit, check pricing against
 past awards on USAspending, and present the result to Andrew for **bid
 approval**. A quote to the Government is never sent without Andrew.
+
+## Profit evidence per manufacturer (added 2026-11-30)
+
+`data/brand_demand.py` searches USAspending for FY24–25 awards whose
+**description names the brand**, and splits the dollars into awards to the
+maker itself and awards to resellers. The keyword search is fuzzy, so every
+match was reviewed by hand. Only brands whose matched descriptions really are
+that product are accepted (`data/brand_demand_review.json`). Generic names like
+"National Guard", "Seating" and "Code Blue" are rejected as false matches.
+
+Result: brand-named federal purchases of small-maker products are small,
+mostly $20K–$500K over two years. Midmark ($10.6M resold by 14 resellers), A-dec
+($5.0M) and BK Technologies ($4.1M) lead the small list. Large medical OEMs are an
+order of magnitude above that (Stryker $31.6M in SDVOSB set-asides alone).
+
+The database's revenue basis column now says which evidence each estimate
+rests on:
+- *brand SDVOSB set-aside awards* (verified; a floor),
+- *brand-named awards resold* (verified, ×3 for awards that do not name the
+  brand: ASSUMPTION), or
+- *PSC slice: UNEVIDENCED* (no brand-named award found; estimate halved).
+
+**Outreach goes in order of estimated net profit, evidence-backed lines first.**
