@@ -55,6 +55,15 @@ def is_small(m):
     s = (m.get("size_signal") or "").lower()
     return s.startswith("small")
 
+def likely_small(m):
+    t = ((m.get("size_signal") or "") + " " + (m.get("notes") or "")).lower()
+    return (not is_small(m) and not is_large(m)
+            and re.search(r"family|privately|private,|employee-owned|esop|woman-owned|veteran-owned|small business", t) is not None)
+
+def abilityone(m):
+    g = re.search(r"AbilityOne overlap:\s*(\w+)", m.get("notes") or "", re.I)
+    return g.group(1).upper() if g else ""
+
 def is_large(m):
     return (m.get("size_signal") or "").lower().startswith("large")
 
@@ -65,7 +74,9 @@ def econ(m, D):
     # A manufacturer competes for a slice of each PSC it makes; primary PSC full weight, others half.
     sdv = sum(D[p]["sdv"] * (1 if i == 0 else 0.5) for i, p in enumerate(pscs))
     sb = sum(D[p]["sb"] * (1 if i == 0 else 0.5) for i, p in enumerate(pscs))
-    fac = LARGE_OEM_FACTOR if is_large(m) else (1.0 if is_small(m) else 0.6)
+    fac = LARGE_OEM_FACTOR if is_large(m) else (1.0 if is_small(m) else (0.8 if likely_small(m) else 0.6))
+    a1 = abilityone(m)
+    fac *= 0.3 if a1 in ("HIGH", "CONFIRMED") else (0.7 if a1 == "MEDIUM" else 1.0)
     rev = (sdv * CAPTURE_SDV + sb * CAPTURE_SB) * fac
     gm = GM_BY_GROUP.get(pscs[0][:2], GM_DEFAULT)
     wc = rev * PAYMENT_DAYS / 365 * (1 - gm)          # receivables tied up
@@ -85,7 +96,9 @@ def score(m, D):
     s = {}
     s["profit"] = clamp(25 * math.log10(max(e["net"], 1) / 1000 + 1) * 1.6)       # ~$100K net -> ~80
     win = 50
-    win += 20 if is_small(m) else (-20 if is_large(m) else 0)
+    win += 20 if is_small(m) else (-20 if is_large(m) else (10 if likely_small(m) else 0))
+    win -= {"HIGH": 25, "CONFIRMED": 40, "MEDIUM": 10}.get(abilityone(m), 0)
+    win -= 30 if m.get("outreach_hold") else 0
     win += 10 if (m.get("us_made") or "").lower().startswith("yes") else 0
     w = e["p0"]["winners"]
     nwin = int(re.sub(r"\D", "", w) or 0)
@@ -162,7 +175,7 @@ def main():
           "Partnership application URL": m.get("partner_url"), "Contact name": m.get("contact_name"),
           "Contact title": m.get("contact_title"), "Contact email": m.get("contact_email"),
           "Email source URL": m.get("contact_email_source_url"), "Telephone": m.get("phone"),
-          "Size / NMR status": (m.get("size_signal") or "unknown") + (" — NMR-compliant source if small & US-made" if is_small(m) else (" — NOT usable on set-asides > SAT without class waiver" if is_large(m) else " — size UNVERIFIED")),
+          "Size / NMR status": (m.get("size_signal") or "unknown") + (" — NMR-compliant source if small & US-made" if is_small(m) else (" — NOT usable on set-asides > SAT without class waiver" if is_large(m) else (" — LIKELY small (ownership signal), headcount UNVERIFIED" if likely_small(m) else " — size UNVERIFIED"))),
           "US-made": m.get("us_made"), "Federal procurement spending (primary PSC, FY25 $)": round(p0["fy25"]),
           "SDVOSB set-aside $/yr (primary PSC, FY24-25 avg)": round(p0["sdv"]),
           "Historical awards (SDVOSB set-aside, FY24-25, primary PSC)": int(p0["awards"]),
@@ -177,7 +190,7 @@ def main():
           "Active contract opportunities": m.get("active_opps") or "", "Date contacted": last.get("date", ""),
           "Response received": last.get("response", ""), "Follow-up date": last.get("follow_up", ""),
           "Partnership status": last.get("status", "Not contacted"), "Next action": last.get("next_action", m.get("next_action", "")),
-          "Do not contact": "YES" if m.get("do_not_contact") else "", "Supporting sources": " | ".join(m.get("sources") or []),
+          "Do not contact": "YES" if m.get("do_not_contact") else (("HOLD: " + m["outreach_hold"]) if m.get("outreach_hold") else ""), "Supporting sources": " | ".join(m.get("sources") or []),
           "Sub-scores profit/win/demand/wc/ease/recur/ops": "/".join(str(round(x[k])) for k in ["profit","win","demand","wc","ease","recur","ops"]),
         })
     with open(os.path.join(HERE, "PRG_Global_Manufacturer_Distributor_Database.csv"), "w", newline="") as f:
