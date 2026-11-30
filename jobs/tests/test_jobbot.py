@@ -50,6 +50,8 @@ class Normalization(unittest.TestCase):
         self.assertEqual(parse_salary("$55-$65 per hour")["salary_min"], 55 * 2080)
         self.assertEqual(parse_salary("€70.000 - €85.000")["salary_currency"], "EUR")
         self.assertEqual(parse_salary("no money here"), {})
+        self.assertEqual(parse_salary("The estimated salary range is 58,680 to 96,166 USD annually")["salary_max"], 96166)
+        self.assertEqual(parse_salary("Salary Range: $79,800.00 - $139,600.00")["salary_max"], 139600)
 
     def test_location(self):
         self.assertEqual(classify_location("Irvine, CA")[0], "united states")

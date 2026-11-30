@@ -89,6 +89,10 @@ def parse_salary(text: str | None) -> dict:
     m = re.search(_MONEY + r"\s*(?:-|to)\s*" + _MONEY + r"(?:\s*(?:per|/|a)\s*(hour|hr|year|yr|annum|annually|month))?",
                   t, re.I)
     if not m:
+        # Trailing-currency form, e.g. "salary range ... is 58,680 to 96,166 USD annually" (Dimagi 11/30)
+        m = re.search(r"(?:salary|compensation|pay)[^.]{0,80}?\b(\d{1,3}(?:,\d{3})+)()\s*(?:-|to)\s*(\d{1,3}(?:,\d{3})+)()"
+                      r"\s*(?:USD|US dollars|EUR|GBP|CHF)(?:\s*(?:per|/|a)?\s*(hour|year|annum|annually|month))?", t, re.I)
+    if not m:
         return {}
 
     def num(v, k):
