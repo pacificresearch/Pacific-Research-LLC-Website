@@ -120,7 +120,23 @@
    "https://www.aadcomed.com/find-a-rep/",
    "https://highergov.com/awardee/aadco-medical-inc-10054168"
   ],
-  "slice": "B_hospital_lab"
+  "slice": "B_hospital_lab",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "danielled@aadcomed.com printed at https://www.aadcomed.com/find-a-rep/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Abatement Technologies, Inc.",
@@ -181,7 +197,23 @@
    "https://www.abbottrubber.com/about-us",
    "https://www.abbottrubber.com/contact"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@abbottrubber.com printed at https://www.abbottrubber.com/contact"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Accent Signage Systems (a Rowmark brand)",
@@ -269,7 +301,23 @@
    "https://www.accuratelockandhardware.com/about-us",
    "https://www.accuratelockandhardware.com/find-a-distributor/"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@accuratelockandhardware.com printed at https://accuratelockandhardware.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Adrian Steel",
@@ -328,7 +376,23 @@
    "https://www.advancelifts.com/",
    "https://www.advancelifts.com/contact-us/"
   ],
-  "slice": "H_comms_vehicle"
+  "slice": "H_comms_vehicle",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@advancelifts.com printed at https://www.advancelifts.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Advance Tabco",
@@ -801,7 +865,23 @@
   "sources": [
    "https://www.amigomobility.com/"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "service@myamigo.com printed at https://www.amigomobility.com/ — email domain myamigo.com != site amigomobility.com — reviewed 11/30: printed on the firm's own page; alias domain of the same firm"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Ampac USA",
@@ -1152,7 +1232,23 @@
    "https://www.artcobell.com/",
    "https://www.artcobell.com/dealer-locator"
   ],
-  "slice": "C_furniture"
+  "slice": "C_furniture",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "customersupport@artcobell.com printed at https://www.artcobell.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Atlas Container Corporation",
@@ -1302,7 +1398,23 @@
    "https://bigbooth.com/gsa/",
    "https://bigbooth.com/contact-us/"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@bigbooth.com printed at https://bigbooth.com/contact-us/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Bailey Manufacturing Company",
@@ -1330,7 +1442,23 @@
   "sources": [
    "https://www.baileymfg.com"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "baileymfg@baileymfg.com printed at https://www.baileymfg.com"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Ballymore",
@@ -1390,7 +1518,23 @@
    "https://www.bardhvac.com/find-a-rep/",
    "https://www.bardhvac.com/about-bard/"
   ],
-  "slice": "F_hvac_electrical"
+  "slice": "F_hvac_electrical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@bardhvac.com printed at https://www.bardhvac.com/contact-us/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Baudville",
@@ -1560,7 +1704,23 @@
   "sources": [
    "https://www.belson.com/"
   ],
-  "slice": "C_furniture"
+  "slice": "C_furniture",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@belson.com printed at https://www.belson.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Berkeley Nucleonics Corporation",
@@ -1712,7 +1872,23 @@
   "sources": [
    "https://www.birdcronin.com"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@birdcronin.com printed at https://www.birdcronin.com"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Bird Technologies",
@@ -1771,7 +1947,23 @@
    "https://www.bktechnologies.com/about-us/",
    "https://www.bktechnologies.com/about-us/"
   ],
-  "slice": "H_comms_vehicle"
+  "slice": "H_comms_vehicle",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "care@bktechnologies.com printed at https://www.bktechnologies.com/contact-us/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Blickman",
@@ -1977,7 +2169,23 @@
    "https://www.bommer.com/about-us/",
    "https://www.bommer.com/contact-us/"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "customerservice@bommer.com printed at https://www.bommer.com/contact-us/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Bondhus Corporation",
@@ -2210,7 +2418,23 @@
    "https://www.busseinc.com",
    "https://busseinc.com/government-sales/"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "mail@busseinc.com printed at https://busseinc.com/government-sales/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "C-Line Products, Inc.",
@@ -2794,7 +3018,23 @@
    "https://www.sur-seal.com/",
    "https://www.sur-seal.com/about/"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@cohesivecomponents.com printed at https://www.sur-seal.com/contact/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Coldspring",
@@ -2859,7 +3099,23 @@
    "https://www.commandaccess.com/distributors/",
    "https://www.commandaccess.com/contact/"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "orders@commandaccess.com printed at https://www.commandaccess.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "ComplianceSigns.com",
@@ -3148,7 +3404,23 @@
    "https://www.cortechusa.com/",
    "https://www.cortechusa.com/dealers"
   ],
-  "slice": "B_hospital_lab"
+  "slice": "B_hospital_lab",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@cortechusa.com printed at https://www.cortechusa.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Cotterman Company",
@@ -3322,7 +3594,23 @@
    "https://www.darran.com/",
    "https://www.darran.com/contact-us"
   ],
-  "slice": "C_furniture"
+  "slice": "C_furniture",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@darran.com printed at https://www.darran.com/contact-us"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Datrex Inc.",
@@ -4182,7 +4470,23 @@
    "https://www.electroswitch.com/service-support/find-a-sales-representative",
    "https://www.electroswitch.com/about-us"
   ],
-  "slice": "F_hvac_electrical"
+  "slice": "F_hvac_electrical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@electroswitch.com printed at https://www.electroswitch.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Elzetta Design, LLC",
@@ -4418,7 +4722,23 @@
    "https://www.ericson.com/en/content/contact-us",
    "https://www.ericson.com/en/catalog/node/products-jobsite-power-protection-power-distribution-units"
   ],
-  "slice": "F_hvac_electrical"
+  "slice": "F_hvac_electrical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "jeremy.dixon@Ericson.com printed at https://www.ericson.com/en/content/contact-us"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Estwing Manufacturing",
@@ -4505,7 +4825,23 @@
    "https://www.exergen.com",
    "https://www.exergen.com/contact-us/"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "orders@exergen.com printed at https://www.exergen.com/contact-us/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "EZ-ACCESS (Homecare Products, Inc.)",
@@ -4536,7 +4872,23 @@
    "https://www.ezaccess.com/pages/become-a-dealer",
    "https://www.ezaccess.com/pages/contact"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "customerrequest@ezaccess.com printed at https://www.ezaccess.com/pages/contact"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Falcon Electric, Inc.",
@@ -4947,7 +5299,23 @@
    "https://www.fleetwoodfurniture.com/",
    "https://www.fleetwoodfurniture.com/become-a-dealer"
   ],
-  "slice": "C_furniture"
+  "slice": "C_furniture",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@fleetwoodfurniture.com printed at https://www.fleetwoodfurniture.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Flow Sciences, Inc.",
@@ -6003,7 +6371,23 @@
    "https://www.hartwellmedical.com/us-sales/",
    "https://www.hartwellmedical.com/dealer-marketing-area/"
   ],
-  "slice": "G_safety"
+  "slice": "G_safety",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "customerservice@hartwellmedical.com printed at https://www.hartwellmedical.com/us-sales/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Hatco Corporation",
@@ -6149,7 +6533,23 @@
   "sources": [
    "https://www.hmark.com"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "healthmark@hmark.com printed at https://www.hmark.com"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Helmer Scientific",
@@ -6414,7 +6814,23 @@
    "https://www.hosemaster.com/",
    "https://www.hosemaster.com/about-us/who-we-are"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@hosemaster.com printed at https://www.hosemaster.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Hougen Manufacturing",
@@ -6475,7 +6891,23 @@
    "https://www.hudsonlock.com/about-us/",
    "https://www.hudsonlock.com/distributors/"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "customerservice@hudsonlock.com printed at https://www.hudsonlock.com/contact-us/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Humphrys Flag Company",
@@ -7154,7 +7586,23 @@
    "https://www.junkinsafety.com/contact",
    "https://www.junkinsafety.com/about"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@junkinsafety.com printed at https://www.junkinsafety.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Kason Industries",
@@ -7183,7 +7631,23 @@
    "https://www.kasonind.com/",
    "https://www.kasonind.com/index.php/about"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@kasonind.com printed at https://www.kasonind.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Kay Park Recreation",
@@ -7413,7 +7877,23 @@
    "https://www.knapeandvogt.com/pages/about-us",
    "https://www.knapeandvogt.com/pages/contact"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "customerservice@kv.com printed at https://www.knapeandvogt.com/pages/contact — email domain kv.com != site knapeandvogt.com — reviewed 11/30: printed on the firm's own page; alias domain of the same firm"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Knapheide Manufacturing",
@@ -7565,7 +8045,23 @@
    "https://www.kwalu.com/contact-a-rep/",
    "https://www.kwalu.com/"
   ],
-  "slice": "B_hospital_lab"
+  "slice": "B_hospital_lab",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "CMcCarthy@kwalu.com printed at https://www.kwalu.com/contact-a-rep/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "KwiKool (Kwikool International)",
@@ -8827,7 +9323,23 @@
   "sources": [
    "https://www.mercurymed.com"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "uscustomerservice@mercurymed.com printed at https://www.mercurymed.com"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Mettler Electronics Corp.",
@@ -8911,7 +9423,23 @@
   "sources": [
    "https://www.microlinesurgical.com"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "customerservice@microlinesurgical.com printed at https://www.microlinesurgical.com"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Midmark Corporation",
@@ -8998,7 +9526,23 @@
    "https://minutemanups.com/power-partner-program/",
    "https://minutemanups.com/contact/"
   ],
-  "slice": "F_hvac_electrical"
+  "slice": "F_hvac_electrical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@minutemanups.com printed at https://minutemanups.com/contact/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Mission Solar Energy",
@@ -9343,7 +9887,23 @@
   "sources": [
    "https://www.muellersportsmed.com"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sportcare@muellersportsmed.com printed at https://www.muellersportsmed.com"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Murdock Manufacturing",
@@ -9431,7 +9991,23 @@
    "https://nesbearings.com/",
    "https://nesbearings.com/contact-us/"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@nesbearings.com printed at https://nesbearings.com/contact-us/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "National Foam",
@@ -9488,7 +10064,23 @@
    "https://www.ngp.com/",
    "https://www.ngp.com/ngp/contact-us"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "quotes@ngp.com printed at https://www.ngp.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "NELCO Worldwide",
@@ -9840,7 +10432,23 @@
    "https://www.nustep.com/contact-us/",
    "https://www.nustep.com/find-your-representative/"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@nustep.com printed at https://www.nustep.com/contact-us/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Nyco Products Company",
@@ -9928,7 +10536,23 @@
    "https://www.ofs.com/",
    "https://www.ofs.com/contact-us"
   ],
-  "slice": "C_furniture"
+  "slice": "C_furniture",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@ofs.com printed at https://www.ofs.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Ohio Medical",
@@ -9958,7 +10582,23 @@
    "https://www.ohiomedical.com/about-us/",
    "https://www.ohiomedical.com/contact-us/"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "ussalessupport@ohiomedical.com printed at https://www.ohiomedical.com/contact-us/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Olsun Electrics Corporation",
@@ -10047,7 +10687,23 @@
    "https://www.ottoexcellence.com/contact-us",
    "https://www.ottoexcellence.com/about-us"
   ],
-  "slice": "F_hvac_electrical"
+  "slice": "F_hvac_electrical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@ottoexcellence.com printed at https://www.ottoexcellence.com/contact-us"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Palmer Hamilton",
@@ -10107,7 +10763,23 @@
    "https://www.panelbuilt.com/gsa-codes/",
    "https://www.panelbuilt.com/corporate-contact-information/become-a-dealer/"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "Info@PanelBuilt.com printed at https://www.panelbuilt.com/gsa-codes/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Par-Kut International",
@@ -10137,7 +10809,23 @@
    "https://www.parkut.com/about-us/",
    "https://www.parkut.com/about-us/faqs/"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@parkut.com printed at https://www.parkut.com/about-us/faqs/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Paragon Films, Inc.",
@@ -10283,7 +10971,23 @@
    "https://www.parkerlabs.com/",
    "https://www.parkerlabs.com/contact-us/"
   ],
-  "slice": "B_hospital_lab"
+  "slice": "B_hospital_lab",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "parker@parkerlabs.com printed at https://www.parkerlabs.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "PBC Linear",
@@ -10313,7 +11017,23 @@
    "https://www.pbclinear.com/pages/about",
    "https://www.pbclinear.com/pages/sales-support"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@pbclinear.com printed at https://www.pbclinear.com/pages/contact-us"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Peak Beam Systems, Inc.",
@@ -10427,7 +11147,23 @@
    "https://www.penflex.com/",
    "https://www.penflex.com/contact-us/"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@penflex.com printed at https://www.penflex.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Perlick Corporation",
@@ -10658,7 +11394,23 @@
    "https://plastomatic.com/distributors/",
    "https://plastomatic.com/contact/"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@plastomatic.com printed at https://plastomatic.com/contact/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Polar King International, Inc.",
@@ -10747,7 +11499,23 @@
    "https://polarproducts.com",
    "https://polarproducts.com/pages/gsa-contract"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "polar@polarproducts.com printed at https://polarproducts.com/pages/gsa-contract"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Polymer Packaging, Inc.",
@@ -10836,7 +11604,23 @@
    "https://www.portafab.com/find-dealer.html",
    "https://www.portafab.com/distributor-center.html"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@portafab.com printed at https://www.portafab.com/contact-us.html"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Portland Bolt & Manufacturing",
@@ -11213,7 +11997,23 @@
    "https://pryorproducts.com/",
    "https://pryorproducts.com/contact/"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "pryorproducts@pryorproducts.com printed at https://pryorproducts.com/contact/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Pulpdent Corporation",
@@ -11626,7 +12426,23 @@
    "https://www.richardsind.com/about/",
    "https://www.richardsind.com/contact-us/"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@richardsind.com printed at https://www.richardsind.com/contact-us/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Rifton Equipment",
@@ -11654,7 +12470,23 @@
   "sources": [
    "https://www.rifton.com"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@rifton.com printed at https://www.rifton.com"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Rigid Lifelines",
@@ -11716,7 +12548,23 @@
    "https://www.ritron.com/about/",
    "https://www.ritron.com/find-a-dealer/"
   ],
-  "slice": "H_comms_vehicle"
+  "slice": "H_comms_vehicle",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "ritron@ritron.com printed at https://www.ritron.com/contact-us/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "RKI Instruments",
@@ -12419,7 +13267,23 @@
   "sources": [
    "https://www.scottspecialties.com"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "customer.service@scottspecialties.com printed at https://www.scottspecialties.com"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Seating Inc.",
@@ -12477,7 +13341,23 @@
    "https://www.sdcsecurity.com/about-sdc",
    "https://www.sdcsecurity.com/contact"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@sdcsecurity.com printed at https://www.sdcsecurity.com/contact"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Sellars Absorbent Materials",
@@ -12919,7 +13799,23 @@
    "https://www.skil-care.com",
    "https://skil-care.com/pages/become-a-dealer"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "customerservice@skil-care.com printed at https://skil-care.com/pages/become-a-dealer"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Skytron, LLC",
@@ -13335,7 +14231,23 @@
    "https://www.staffordmfg.com/about-stafford/",
    "https://www.staffordmfg.com/distributor-locator/"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@staffordmfg.com printed at https://www.staffordmfg.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Stander, Inc.",
@@ -13364,7 +14276,23 @@
    "https://www.stander.com",
    "https://stander.com/pages/reseller"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@stander.com printed at https://stander.com/pages/reseller"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Star Safety Technologies (Star Headlight & Lantern)",
@@ -13422,7 +14350,23 @@
    "https://www.starrco.com/",
    "https://www.starrco.com/us/dealership-opportunities/"
   ],
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@starrco.com printed at https://www.starrco.com/us/dealership-opportunities/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "START PAC",
@@ -13452,7 +14396,23 @@
    "https://startpac.com/about/",
    "https://startpac.com/become-a-dealer/"
   ],
-  "slice": "H_comms_vehicle"
+  "slice": "H_comms_vehicle",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "eve@startpac.com printed at https://startpac.com/become-a-dealer/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "StatPacks",
@@ -13683,7 +14643,23 @@
    "https://supertechx-ray.com/",
    "https://www.supertechx-ray.com/aboutus.php"
   ],
-  "slice": "B_hospital_lab"
+  "slice": "B_hospital_lab",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@supertechx-ray.com printed at https://supertechx-ray.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "SureFire, LLC",
@@ -14044,7 +15020,23 @@
    "https://www.brewercompany.com",
    "https://brewercompany.com/contact/"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "customerservice@brewercompany.com printed at https://brewercompany.com/contact/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "The Libman Company",
@@ -14193,7 +15185,23 @@
    "https://www.wordencompany.com/",
    "https://www.wordencompany.com/dealers"
   ],
-  "slice": "C_furniture"
+  "slice": "C_furniture",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "phuesdash@wordencompany.com printed at https://www.wordencompany.com/dealers"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Therma-Stor LLC",
@@ -14310,7 +15318,23 @@
   "sources": [
    "https://www.tidiproducts.com"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "excellence@tidiproducts.com printed at https://www.tidiproducts.com"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "TNT Rescue Systems",
@@ -14369,7 +15393,23 @@
    "https://www.tommygate.com/",
    "https://www.tommygate.com/company"
   ],
-  "slice": "H_comms_vehicle"
+  "slice": "H_comms_vehicle",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@tommygate.com printed at https://www.tommygate.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "TOPS Products (incl. former Cardinal Brands)",
@@ -14576,7 +15616,23 @@
    "https://www.trystar.com/industry/government/",
    "https://www.trystar.com/products/portable-power-distribution/"
   ],
-  "slice": "F_hvac_electrical"
+  "slice": "F_hvac_electrical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "services@trystar.com printed at https://www.trystar.com/product/100-1200-amp-contactor-style-ats/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Tymetal Corp.",
@@ -14907,7 +15963,23 @@
    "https://vestil.com/",
    "https://vestil.com/"
   ],
-  "slice": "H_comms_vehicle"
+  "slice": "H_comms_vehicle",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@vestil.com printed at https://vestil.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Via Seating",
@@ -15175,7 +16247,23 @@
    "https://www.wabaum.com",
    "https://wabaum.com/united-states-dealerinquiry/"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@wabaum.com printed at https://wabaum.com/united-states-dealerinquiry/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "W.S. Darley & Co.",
@@ -15207,7 +16295,23 @@
    "https://www.darley.com/how-we-do-it/government-contracts/",
    "https://www.darley.com/who-we-serve/oems-dealers/"
   ],
-  "slice": "G_safety"
+  "slice": "G_safety",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "cfparts@darley.com printed at https://www.darley.com/contact/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Wabash Valley",
@@ -15383,7 +16487,23 @@
    "https://westernenterprises.com/about/",
    "https://westernenterprises.com/distributors/"
   ],
-  "slice": "B_hospital_lab"
+  "slice": "B_hospital_lab",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@westernenterprises.com printed at https://westernenterprises.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Whelen Engineering",
