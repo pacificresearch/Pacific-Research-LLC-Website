@@ -57,8 +57,8 @@ def screen(job: dict, facts: dict) -> dict:
         add("animal_research", "fail", "role involves animal research (Andrew 11/11: excluded)",
             next((s for s in sents if re.search(r"animal|vivarium|in vivo|rodent|mice|murine|primate|iacuc|veterinar", s, re.I)), ""))
 
-    # 0b. Andrew 11/30: pay floor — skip roles whose ADVERTISED top of range is under $90K ----
-    floor = float(facts.get("min_posted_pay_max", 90000))
+    # 0b. Andrew 11/30: pay floor — skip roles whose ADVERTISED top of range is under $120K ----
+    floor = float(facts.get("min_posted_pay_max", 120000))
     smax = job.get("salary_max")
     if smax is None and (job.get("salary_currency") in (None, "USD")):
         from .job_normalization import parse_salary
