@@ -33,7 +33,9 @@ GM_DEFAULT = 0.10
 CAPTURE_SDV = 0.010
 CAPTURE_SB = 0.0025
 LARGE_OEM_FACTOR = 0.35     # large OEM: only sub-SAT SB set-asides (13 CFR 121.406(c)) + unrestricted
-OPEX_PER_LINE = 3000        # annual cost to carry a line: quoting time, registration, samples
+OPEX_PER_LINE = 3000
+BRAND_ENTRANT_SHARE = 0.30  # ASSUMPTION: new reseller vs incumbents of the same brand
+GM_CAPITAL = 0.07           # ASSUMPTION: reseller margin on OEM capital equipment (OEM sets price)        # annual cost to carry a line: quoting time, registration, samples
 PAYMENT_DAYS = 30           # Prompt Payment Act net-30; cost of carrying receivables
 COST_OF_CAPITAL = 0.12
 CONSUMABLE = re.compile(r"suppl|disposab|consumab|glove|wound|dressing|filter|paper|toner|label|"
@@ -74,11 +76,21 @@ def econ(m, D):
     # A manufacturer competes for a slice of each PSC it makes; primary PSC full weight, others half.
     sdv = sum(D[p]["sdv"] * (1 if i == 0 else 0.5) for i, p in enumerate(pscs))
     sb = sum(D[p]["sb"] * (1 if i == 0 else 0.5) for i, p in enumerate(pscs))
-    fac = LARGE_OEM_FACTOR if is_large(m) else (1.0 if is_small(m) else (0.8 if likely_small(m) else 0.6))
+    fac = 1.0 if m.get("sdvosb_brand_dollars_fy24_25") else LARGE_OEM_FACTOR if is_large(m) else (1.0 if is_small(m) else (0.8 if likely_small(m) else 0.6))
     a1 = abilityone(m)
     fac *= 0.3 if a1 in ("HIGH", "CONFIRMED") else (0.7 if a1 == "MEDIUM" else 1.0)
     rev = (sdv * CAPTURE_SDV + sb * CAPTURE_SB) * fac
     gm = GM_BY_GROUP.get(pscs[0][:2], GM_DEFAULT)
+    bd = m.get("sdvosb_brand_dollars_fy24_25")
+    if bd:
+        # VERIFIED: this brand's own SDVOSB set-aside dollars (USAspending award descriptions,
+        # FY24-25) — large OEMs DO reach SDVOSB set-asides through authorized SDVOSB resellers.
+        # ASSUMPTION: a new authorized reseller takes 30% of an equal share in years 1-2, at a
+        # capital-equipment reseller margin of 7%.
+        n = len(m.get("existing_sdvosb_resellers") or []) or 1
+        brand_rev = bd / 2 / (n + 1) * BRAND_ENTRANT_SHARE
+        rev = max(rev, 0) + brand_rev
+        gm = GM_CAPITAL
     wc = rev * PAYMENT_DAYS / 365 * (1 - gm)          # receivables tied up
     net = rev * gm - OPEX_PER_LINE - wc * COST_OF_CAPITAL
     p0 = D[pscs[0]]
@@ -96,7 +108,10 @@ def score(m, D):
     s = {}
     s["profit"] = clamp(25 * math.log10(max(e["net"], 1) / 1000 + 1) * 1.6)       # ~$100K net -> ~80
     win = 50
-    win += 20 if is_small(m) else (-20 if is_large(m) else (10 if likely_small(m) else 0))
+    if m.get("sdvosb_brand_dollars_fy24_25"):
+        win += 5   # proven SDVOSB channel for this brand; authorization is the gate, scored under ease
+    else:
+        win += 20 if is_small(m) else (-20 if is_large(m) else (10 if likely_small(m) else 0))
     win -= {"HIGH": 25, "CONFIRMED": 40, "MEDIUM": 10}.get(abilityone(m), 0)
     win -= 30 if m.get("outreach_hold") else 0
     win += 10 if (m.get("us_made") or "").lower().startswith("yes") else 0

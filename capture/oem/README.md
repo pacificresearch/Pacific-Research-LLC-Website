@@ -38,7 +38,30 @@ Verified against 13 CFR 121.406 and 125.6 (Cornell LII, 2026-11-30):
   to a 404 (legacy.sba.gov), and a waiver request goes to nmrwaivers@sba.gov.
   Check the solicitation; a CO can also request an individual waiver.
 
-So **small US manufacturers rank first**: they are compliant on every set-aside
+**Correction (2026-11-30, from the award data; Andrew asked "where are the medical
+types?").** The largest SDVOSB set-aside medical dollars do NOT go to small-maker
+products. Across the top 1,000 SDVOSB set-aside awards in medical PSCs for FY24–25
+($614M; `data/medical_sdvosb_top1000_awards_fy24_25.json`), SDVOSB resellers sell
+**large-OEM capital equipment**. Counting only awards that name the brand:
+
+| OEM | SDVOSB set-aside $ FY24–25 (brand named) | SDVOSB resellers already selling it |
+|---|---:|---|
+| Stryker | $31.6M | Trillamed, Four Points, Beacon Point |
+| Philips (monitoring) | $20.1M | Four Points, Alliant, MacLean Group |
+| BD / Pyxis | $11.3M | Four Points, MicroTechnologies, Veterans Healthcare Supply |
+| GE HealthCare | $6.3M | Trillamed |
+| Rauland, Skytron, Hill-Rom/Baxter, Guldmann, Steris | $4.1–4.9M each | 1–4 each |
+
+Most large awards say only "patient monitoring upgrade" and the like, so these
+figures are lower bounds. The VA reaches brand-name equipment on SDVOSB
+set-asides through NMR waivers and brand-name justifications. OEMs clearly
+authorize several SDVOSB resellers each. **Large medical OEMs are therefore
+scored on their own brand dollars** (`sdvosb_brand_dollars_fy24_25`). The
+NMR haircut does not apply to them, and the margin assumption is 7%
+(capital equipment, OEM-set price, ASSUMPTION).
+
+For every **other** product line, the NMR logic below stands, and small US
+manufacturers rank first: they are compliant on every set-aside
 at every dollar value. Large OEMs are scored at 35% of the capture rate, since
 they can be used only on sub-SAT SB set-asides, unrestricted buys, and
 waivered classes.
