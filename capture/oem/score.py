@@ -30,8 +30,13 @@ GM_DEFAULT = 0.10
 # Share of a PSC's annual SDVOSB set-aside dollars ONE manufacturer line can plausibly win
 # for PRG in year 1-2 (new entrant, no past performance). SB set-aside dollars counted at 1/4
 # that rate (bigger field). Small US maker = nonmanufacturer-rule compliant on every set-aside.
-CAPTURE_SDV = 0.010
-CAPTURE_SB = 0.0025
+# A PSC's dollars are split evenly across the manufacturers in this database whose primary PSC
+# it is (crude product-share proxy: a niche maker does not own the whole class), and PRG wins
+# 10% of that slice's SDVOSB dollars and 2.5% of its SB set-aside dollars in years 1-2.
+CAPTURE_SDV = 0.10
+CAPTURE_SB = 0.025
+PEERS = {}
+SLICE_REV_CAP = 500000      # ASSUMPTION: one non-brand-evidenced line tops out at $500K/yr for a new entrant
 LARGE_OEM_FACTOR = 0.35     # large OEM: only sub-SAT SB set-asides (13 CFR 121.406(c)) + unrestricted
 OPEX_PER_LINE = 3000
 BRAND_ENTRANT_SHARE = 0.30  # ASSUMPTION: new reseller vs incumbents of the same brand
@@ -74,12 +79,13 @@ def econ(m, D):
     if not pscs:
         return None
     # A manufacturer competes for a slice of each PSC it makes; primary PSC full weight, others half.
-    sdv = sum(D[p]["sdv"] * (1 if i == 0 else 0.5) for i, p in enumerate(pscs))
-    sb = sum(D[p]["sb"] * (1 if i == 0 else 0.5) for i, p in enumerate(pscs))
+    sh = lambda p: 1 / max(PEERS.get(p, 1), 1)
+    sdv = sum(D[p]["sdv"] * sh(p) * (1 if i == 0 else 0.5) for i, p in enumerate(pscs))
+    sb = sum(D[p]["sb"] * sh(p) * (1 if i == 0 else 0.5) for i, p in enumerate(pscs))
     fac = 1.0 if m.get("sdvosb_brand_dollars_fy24_25") else LARGE_OEM_FACTOR if is_large(m) else (1.0 if is_small(m) else (0.8 if likely_small(m) else 0.6))
     a1 = abilityone(m)
     fac *= 0.3 if a1 in ("HIGH", "CONFIRMED") else (0.7 if a1 == "MEDIUM" else 1.0)
-    rev = (sdv * CAPTURE_SDV + sb * CAPTURE_SB) * fac
+    rev = min((sdv * CAPTURE_SDV + sb * CAPTURE_SB) * fac, SLICE_REV_CAP)
     gm = GM_BY_GROUP.get(pscs[0][:2], GM_DEFAULT)
     bd = m.get("sdvosb_brand_dollars_fy24_25")
     if bd:
@@ -89,7 +95,7 @@ def econ(m, D):
         # capital-equipment reseller margin of 7%.
         n = len(m.get("existing_sdvosb_resellers") or []) or 1
         brand_rev = bd / 2 / (n + 1) * BRAND_ENTRANT_SHARE
-        rev = max(rev, 0) + brand_rev
+        rev = brand_rev   # brand evidence replaces the PSC-slice estimate
         gm = GM_CAPITAL
     wc = rev * PAYMENT_DAYS / 365 * (1 - gm)          # receivables tied up
     net = rev * gm - OPEX_PER_LINE - wc * COST_OF_CAPITAL
@@ -106,7 +112,7 @@ def score(m, D):
     if not e:
         return None, None
     s = {}
-    s["profit"] = clamp(25 * math.log10(max(e["net"], 1) / 1000 + 1) * 1.6)       # ~$100K net -> ~80
+    s["profit"] = clamp(40 * math.log10(max(e["net"], 1) / 1000 + 1))             # $10K->42, $100K->80
     win = 50
     if m.get("sdvosb_brand_dollars_fy24_25"):
         win += 5   # proven SDVOSB channel for this brand; authorization is the gate, scored under ease
@@ -162,6 +168,10 @@ COLUMNS = ["Profitability rank", "Score (0-100)", "Manufacturer", "Industry", "P
 def main():
     D = load_demand()
     M = json.load(open(os.path.join(HERE, "manufacturers.json")))
+    for m in M:
+        ps = [x for x in (m.get("psc_codes") or []) if x in D]
+        if ps:
+            PEERS[ps[0]] = PEERS.get(ps[0], 0) + 1
     O = {}
     p = os.path.join(HERE, "outreach.json")
     if os.path.exists(p):

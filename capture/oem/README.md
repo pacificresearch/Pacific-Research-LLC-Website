@@ -97,8 +97,13 @@ manufacturer answers:
   supply band of 10–20%. Medical 14%, furniture 15%, office/packaging 8%,
   hardware/HVAC/electrical 11–12%. Real dealer discounts are unknown until
   quoted, and **no reseller margin in this database is a quoted figure yet.**
-- **Capture rate:** 1.0% of a PSC's annual SDVOSB set-aside dollars, plus 0.25%
-  of its SB set-aside dollars, per manufacturer line in years 1–2. This assumes
+- **Product share and capture rate:** a PSC's dollars are split evenly across the
+  manufacturers in this database that list it as their primary PSC, because a
+  niche maker does not own the whole class. PRG wins 10% of that slice's SDVOSB
+  set-aside dollars and 2.5% of its SB set-aside dollars in years 1–2. Large
+  medical OEMs with brand-named award evidence use their own brand dollars
+  instead (see the correction above). A line without brand evidence is capped at
+  $500K a year in revenue (ASSUMPTION: a new entrant's capacity in years 1–2). This assumes
   a new entrant with no product past performance. A large OEM line gets 35% of
   that rate. A line of unknown size gets 60%.
 - **Opex per line:** $3,000 a year (quoting time, registrations, samples).
