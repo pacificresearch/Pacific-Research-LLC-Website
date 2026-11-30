@@ -1,0 +1,142 @@
+# research/markets/38300.yaml — Pittsburgh, PA (Allegheny County principal; MSA also Armstrong, Beaver, Butler, Fayette, Washington, Westmoreland). Filled 2026-11-30 from primary sources where marked verified.
+cbsa: "38300"
+name: "Pittsburgh, PA"
+retrieved_at: "2026-11-30"
+cities: ["Pittsburgh", "McKeesport", "Penn Hills"]
+single_employer_dependence: false
+energy_boom_watch: false
+risks:
+  - "court-ordered countywide reassessment (Laun v. Allegheny County, G.D. 25-000924, order 2026-08-17): county must engage a contractor within 6 months, materially begin by 2027-07-01 and implement by 2032-06-30, replacing 2012 base-year values; every bill in the county is repriced at an unknown date inside the hold period — direction depends on how a parcel's 2012 value compares to its neighbors', not on the buyer"
+  - "'newcomer' appeals: the county does not reassess on sale, but taxing bodies (school districts/municipalities) may file annual appeals to BPAAR on recently sold parcels; an appealed value is set at current market value times the Common Level Ratio (49.3% for 2027 appeals), so a buyer whose purchase price far exceeds the 2012-based assessment can see the bill reset upward after closing"
+  - "millage is rising: county 4.73 -> 6.43 mills (2025), City of Pittsburgh 8.06 -> 9.67 mills (2026), Pittsburgh Public Schools 10.25 -> 10.457 (2026); McKeesport taxes land (11.26 mills) and buildings (20.5) separately plus 20.96 school; Penn Hills school millage 32.5965 puts its combined rate near 46 mills on assessed value"
+  - "Pittsburgh residents pay 3% local earned income tax (1% city + 2% school) on top of PA's 3.07%; a 2025 lawsuit by Pittsburgh Public Schools over the 2004 EIT diversion to the city could change the split"
+  - "City of Pittsburgh rental registration has been struck down or restarted three times since 2015 (2021 fee ruling, 2023 Commonwealth Court, 2024 PA Supreme Court mootness); the 2024-25 program's enforcement status is unclear — city bulletin said enforcement from 2025-06-01, PLI page said compliance remains voluntary until further notice"
+  - "pre-1978 housing dominates Pittsburgh's 2-4 unit stock; the 2021 Pittsburgh Lead Safety Law ties lead-safe certification to the rental permit (status of enforcement tied to the registration program above; details from secondary sources only)"
+  - "Act 29 of 2026 (PA HB 858): from 2026-09-18 every new buyer of non-owner-occupied property in Allegheny County must register contact details with the county chief assessor within 30 days of purchase (fine up to $500)"
+  - "eds-and-meds concentration: UPMC and Highmark/AHN are the two largest employers and both ride Medicaid/Medicare policy; several headline catalysts (Mainspring, Eos) are venture-backed cleantech manufacturers with execution risk"
+major_employers:
+  - "UPMC (hospital system; 100,000 systemwide per company facts page, undated; ~53,000 Pittsburgh-region per Pittsburgh Business Times 2020) — https://www.upmc.com/about/facts"
+  - "Highmark Health / Allegheny Health Network (insurer + hospital system; ~24,000 local per Pittsburgh Business Times 2020 via WPXI — not from a primary source) — https://www.wpxi.com/news/business/upmc-leads-pennsylvania-among-employers/OOS7LLS5WZG4PBRZLUBUB67A5Y/"
+  - "University of Pittsburgh (university; 13,643 SW PA per Pittsburgh Business Times 2020 — not primary) — https://www.wpxi.com/news/business/upmc-leads-pennsylvania-among-employers/OOS7LLS5WZG4PBRZLUBUB67A5Y/"
+  - "PNC Financial Services (banking; ~12,500 region, 2020 — not primary) — https://www.wpxi.com/news/business/upmc-leads-pennsylvania-among-employers/OOS7LLS5WZG4PBRZLUBUB67A5Y/"
+  - "Carnegie Mellon University (university; ~5,700 Pittsburgh-area, 2020 — not primary) — https://www.wpxi.com/news/business/upmc-leads-pennsylvania-among-employers/OOS7LLS5WZG4PBRZLUBUB67A5Y/"
+  - "Eos Energy Enterprises (battery manufacturing; 1,000 created + retained by 2025 state release — Turtle Creek / Marshall Twp / North Shore HQ) — https://pa.gov/governor/newsroom/2025-press-releases/gov-shapiro-secures--353m-eos-energy-hq-pittsburgh-create-735-ne"
+state_income_tax: "flat 3.07% (PA DOR: 'levied at the rate of 3.07 percent against taxable income') PLUS City of Pittsburgh resident earned income tax 3% (1% city + 2% school district) withheld from wages; McKeesport and Penn Hills EIT rates UNKNOWN — https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/personal-income-tax ; https://www.pittsburghpa.gov/City-Government/Finances/Taxes"
+cost_of_living: ""
+
+catalysts:
+  - name: "Eos Energy Enterprises headquarters relocation (Nova Place, North Shore) and zinc-battery manufacturing expansion (Turtle Creek + 432,000 sq ft Marshall Township lease)"
+    company: "Eos Energy Enterprises"
+    sector: "battery"
+    investment_usd: 352900000
+    jobs: 735
+    avg_wage: null
+    announced: "2025-10"
+    start: "2024"
+    completion: "2026"
+    status: under_construction
+    source_url: "https://pa.gov/governor/newsroom/2025-press-releases/gov-shapiro-secures--353m-eos-energy-hq-pittsburgh-create-735-ne"
+    verified: true
+  - name: "Mainspring Energy 292,000 sq ft linear-generator manufacturing plant (Northfield Industrial Park, Findlay Township, Allegheny County Airport Authority land)"
+    company: "Mainspring Energy"
+    sector: "energy"
+    investment_usd: 109000000
+    jobs: 597
+    avg_wage: null
+    announced: "2024-10"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://www.pa.gov/governor/newsroom/2024-press-releases/-8-6-million-to-help-recruit-mainspring-energy-to-move-to-pa-cre.html"
+    verified: true
+  - name: "Pitt BioForge biomanufacturing innovation center at Hazelwood Green (anchor tenant ElevateBio, ~170 jobs; R.K. Mellon Foundation $100M gift)"
+    company: "University of Pittsburgh / ElevateBio"
+    sector: "biotech"
+    investment_usd: 255000000
+    jobs: 170
+    avg_wage: null
+    announced: "2021-11"
+    start: "2024"
+    completion: "2027"
+    status: under_construction
+    source_url: "https://www.medschool.pitt.edu/news/university-pittsburgh-secures-additional-15-million-construction-pitt-bioforge-anticipating-win"
+    verified: true
+  - name: "Carnegie Mellon Robotics Innovation Center, 150,000 sq ft at Hazelwood Green (R.K. Mellon Foundation $45M lead grant; total construction cost not stated; $1.5M state Physical AI Accelerator inside)"
+    company: "Carnegie Mellon University"
+    sector: "university"
+    investment_usd: 45000000
+    jobs: 0
+    avg_wage: null
+    announced: "2023"
+    start: "2024-01"
+    completion: "2026-02"
+    status: completed
+    source_url: "https://www.cmu.edu/news/stories/archives/2026/february/cmus-robotics-innovation-center-fuels-pittsburghs-new-economic-renaissance"
+    verified: true
+  - name: "Astrobotic 'space campus' — renovation of 46,000 sq ft building at 1106 Reedsdale St, North Shore"
+    company: "Astrobotic Technology"
+    sector: "aerospace"
+    investment_usd: 20000000
+    jobs: 283
+    avg_wage: null
+    announced: "2023-11"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://www.pa.gov/governor/newsroom/press-releases/shapiro-administration-invests-millions-in-astrobotic-technology.html"
+    verified: true
+
+incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI
+  - program: "Urban Redevelopment Authority of Pittsburgh — Down Payment and Closing Cost Assistance Program (Housing Opportunity Fund). 0% deferred loan, no payments while residency requirements are met; page does not state forgiveness or recapture. Eligible property: up to TWO connected units with one owner-occupied — a duplex qualifies, a 3-4 unit does NOT. (OwnPGH, the former up-to-$90,000 program, is closed to applications.)"
+    dollar_value: 7500
+    cash_or_noncash: cash
+    eligibility: "first-time homebuyer; household income at or below 115% AMI (under 80% AMI: up to $7,500 deferred 5 years; 80-115% AMI: up to $5,000 deferred 10 years); no more than $20,000 liquid assets after closing; no delinquent county/city/school taxes; HUD-certified homebuyer course; 2% of URA loan amount closing fee"
+    minimum_income: "none stated; maximum 115% of Area Median Income (dollar chart is an image on the URA page — not captured)"
+    employment_requirement: "none"
+    home_purchase_requirement: "permanent year-round residential structure within the City of Pittsburgh; up to two connected units, one owner-occupied; lender submits application at least 21 business days before closing"
+    residency_requirement: "primary residence, buyer's name on deed; vacant property must be occupied within 30 days of work completion"
+    minimum_stay: "loan is deferred for 5 years (under 80% AMI) or 10 years (80-115% AMI) while residency requirements are met; explicit minimum stay / recapture not stated"
+    application_deadline: "none listed; rolling through participating lenders (2026 application form posted)"
+    funding_availability: "program page live 2026-11 with 2026 application and flyer; current funding balance not stated"
+    source_url: "https://ura.org/pages/down-payment-and-closing-cost-assistance-program"
+    verified: true
+
+landlord_law:
+  verified: false
+  rent_control: "no — Pennsylvania has no rent-control statute and no local rent control exists in Allegheny County; there is no express state preemption statute to cite, but Pittsburgh's power to regulate landlords as businesses is limited by the Home Rule Charter and Optional Plans Law business exclusion (53 Pa.C.S. 2962(f)) as applied in Apartment Association of Metropolitan Pittsburgh v. City of Pittsburgh, Pa. Cmwlth. No. 1026 C.D. 2021 (2023-03-17)"
+  just_cause_eviction: "no — Landlord and Tenant Act of 1951 has no just-cause requirement; notice to quit under 68 P.S. 250.501(b): 10 days for nonpayment of rent, 15 days to end a lease of one year or less / indeterminate term, 30 days for a lease over one year; notice may be waived or shortened if the lease so provides (250.501(e)); eviction is then filed before a Magisterial District Judge"
+  eviction_timeline_days: 10
+  rental_licensing: "City of Pittsburgh Residential Housing Rental Registration Program (PLI): register every rental unit via OneStopPGH, IPMC inspection within 90 days of application approval; $16 per property initial and annual renewal + $5.50 general inspection fee per rental permit + $14 unit inspection fee per unit (2026 PLI fee schedule). Status UNCLEAR: a 2025-02-14 city bulletin set voluntary registration 2024-12-17 to 2025-06-01 with enforcement after; the PLI page (updated 2025-06-06) said compliance remains voluntary until further notice. Predecessors were struck down in 2021 (fee) and 2023-03-17 (Commonwealth Court, Home Rule business exclusion); the PA Supreme Court dismissed the appeal as moot 2024-06-18 because the city had replaced the ordinance. McKeesport and Penn Hills rental licensing UNKNOWN. Separately, Act 29 of 2026 (PA HB 858, eff. 2026-09-18) requires new buyers of non-owner-occupied property to register contact details with the Allegheny County chief assessor within 30 days of purchase, fine up to $500, no fee listed"
+  rental_license_fee_annual: 16
+  inspection_frequency: "City of Pittsburgh: IPMC inspection on initial registration and on renewal (per-unit $14 inspection fee listed as 'initial and renewal'); renewal cycle length not stated on the sources read; enforcement status unclear (see rental_licensing)"
+  lead_rules: "federal pre-1978 disclosure (EPA/HUD Section 1018) PLUS the Pittsburgh Lead Safety Law passed by City Council 2021-11-30, which per the PA Municipal League lead guide requires landlords of pre-1978 units to provide a lead-safe certification from a certified dust-wipe technician before issuance of a rental permit — primary code text not read (ecode360 blocked); the Apartment Association challenged the lead-inspection provision alongside the rental registry; current enforcement UNKNOWN"
+  certificate_of_occupancy_rules: "no point-of-sale certificate of occupancy or pre-sale inspection requirement found for the City of Pittsburgh; McKeesport and Penn Hills UNKNOWN"
+  security_deposit_limits: "68 P.S. 250.511a: no more than two months' rent in the first year of a lease; one month's rent in the second and later years and on renewal; after five years' possession rent increases require no deposit increase; waiver void. 250.511b: deposits over $100 held more than two years must be escrowed at a regulated institution with interest to tenant (secondary summary). Return/itemization within 30 days of lease end (secondary summary; 250.512 not read)"
+  local_landlord_taxes_fees: "realty transfer tax on purchase: City of Pittsburgh 3% + Pittsburgh School District 1% + Commonwealth 1% = 5% per Allegheny County local-rates page (the City Finance page lists 2% city + 1% school + 1% state = 4% — discrepancy, verify at closing); McKeesport 1.5% + 0.5% school + 1% state; Penn Hills 1.5% + 0.5% school + 1% state. Pittsburgh rental registration $16/property + $5.50 + $14/unit inspection. 2026 real estate millage on assessed value: County 6.43; Pittsburgh 9.67 city + 10.457 school; McKeesport 20.5 building / 11.26 land + 20.96 school; Penn Hills 6.944 + 32.5965 school. Pittsburgh Local Services Tax $52/yr applies to anyone working in the city"
+  utility_obligations: "no statutory allocation in the Landlord and Tenant Act of 1951; landlord obligations arise from the implied warranty of habitability (Pugh v. Holmes, Pa. 1979) and the IPMC as adopted by Pittsburgh (heat, electricity, running water checked at rental inspection); water/sewer (PWSA) is billed to the property owner in Pittsburgh — UNKNOWN whether tenant-name billing is allowed"
+  sources:
+    - "https://codes.findlaw.com/pa/title-68-ps-real-and-personal-property/pa-st-sect-68-250-501.html"
+    - "https://codes.findlaw.com/pa/title-68-ps-real-and-personal-property/pa-st-sect-68-250-511a.html"
+    - "https://www.pittsburghpa.gov/files/assets/city/v/1/pli/documents/fees/2026-fee-schedule-final-2.pdf"
+    - "https://content.govdelivery.com/accounts/PAPITT/bulletins/3d23eda"
+    - "https://pittsburghpa.gov/pli/rental-registration"
+    - "https://www.pacourts.us/assets/opinions/Commonwealth/out/1026CD21_3-17-23.pdf"
+    - "https://www.publicsource.org/pittsburgh-rental-registration-commonwealth-court-decision-landlord-inspection/"
+    - "https://www.pml.org/wp-content/uploads/2023/01/LeadFreePromise-6Steps-for-Municipalities.pdf"
+    - "https://www.alleghenycounty.us/Services/Property-Assessments-and-Real-Estate/Property-Assessments"
+    - "https://www.alleghenycounty.us/Services/Property-Assessments-and-Real-Estate/Realty-Transfer-Taxes/Local-Tax-Rates"
+    - "https://www.pittsburghpa.gov/City-Government/Finances/Taxes"
+    - "https://apps.alleghenycounty.us/website/munipgh.asp"
+    - "https://apps.alleghenycounty.us/website/muniprofile.asp?muni=68"
+    - "https://apps.alleghenycounty.us/website/muniprofile.asp?muni=85"
+    - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
+
+tax_rules:
+  verified: true
+  post_sale_treatment: "Allegheny County does NOT reassess on sale: assessments are a 2012 base year (effective date of value 2012-01-01) and the county's own list of reassessment triggers is omissions, clerical error, physical change (permits, demolition, subdivision), interim assessment and catastrophic loss. Two things move a buyer's bill anyway: (1) taxing bodies may appeal to the Board of Property Assessment Appeals and Review (annual window for tax year 2027 ran 2026-07-01 to 2026-09-01); on appeal BPAAR sets current market value and multiplies by the Common Level Ratio — 49.3% for 2027 appeals (applied from 2026-09) — so a parcel bought well above its 2012 value can be reset to roughly half the purchase price, which may still be far above the seller's assessment (local press documents routine school-district 'newcomer' appeals of recent sales; the county's Act 29 non-owner-occupied registry gives taxing bodies a current contact list); (2) the court-ordered countywide reassessment (Laun v. Allegheny County, order 2026-08-17): contractor engaged within six months, materially commenced by 2027-07-01, implemented by 2032-06-30, with a special master and regular five-year reassessments thereafter per the county release — every parcel is repriced to a new base year at an unknown date inside a typical hold period. Buyer-side: the 2027 CLR of 49.3% also lets an over-assessed buyer appeal downward. 2026 millage on assessed value: County 6.43; City of Pittsburgh 9.67 + Pittsburgh Public Schools 10.457 (total 26.557); McKeesport split-rate 20.5 building / 11.26 land + 20.96 school; Penn Hills 6.944 + 32.5965 school (total 45.97)."
+  risk: "HIGH"
+  assessor_url: "https://www.alleghenycounty.us/Services/Property-Assessments-and-Real-Estate/Property-Assessments"
+  treasurer_url: "https://www.alleghenycounty.us/Government/County-Departments/Treasurer"
+  source_url: "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/August-2026-PR/08-17-2026-Countywide-Reassessment"
+
+listings: {}                     # per RentCast listing id: contractual_rent {monthly_gross, source, verified}, units_verified, legal_units_verified, owner_pays_utilities, vacant_units, immediate_rehab, insurance_quote {annual_premium, source}
