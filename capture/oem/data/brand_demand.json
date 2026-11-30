@@ -15770,5 +15770,2663 @@
    ]
   },
   "status": "ok"
+ },
+ "Arjo": {
+  "keyword": "Arjo",
+  "all": {
+   "total": 9635052,
+   "to_manufacturer": 6056045,
+   "to_others": 3579007,
+   "awards": 31,
+   "resellers": 5,
+   "top_resellers": [
+    "ALLIANT ENTERPRISES, LLC",
+    "VANDAHL ENGINEERING & SALES LTD",
+    "EMERITUS CLINICAL SOLUTIONS INC",
+    "2B ACCESSIBILITY LLC",
+    "VORTEX LLC"
+   ],
+   "examples": [
+    [
+     "ARJO INC",
+     1453396,
+     "200 DAYS/YEAR ARJO ROTO-PRONE BED RENTALS BASE PLUS 4 OPTIONS"
+    ],
+    [
+     "ARJO INC",
+     1261987,
+     "MAINTENANCE FOR ARJO CEILING AND FLOOR LIFTS."
+    ],
+    [
+     "VANDAHL ENGINEERING & SALES LTD",
+     964164,
+     "ARJO PATIENT LIFT MAINTENANCE"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 1110210,
+   "to_manufacturer": 0,
+   "to_others": 1110210,
+   "awards": 9,
+   "resellers": 5,
+   "top_resellers": [
+    "EMERITUS CLINICAL SOLUTIONS INC",
+    "2B ACCESSIBILITY LLC",
+    "VANDAHL ENGINEERING & SALES LTD",
+    "ALLIANT ENTERPRISES, LLC",
+    "VORTEX LLC"
+   ],
+   "examples": [
+    [
+     "EMERITUS CLINICAL SOLUTIONS INC",
+     282076,
+     "FULL SERVICES PREVENTATIVE MAINTENANCE AND REPAIR SERVICES TO GOVERNMENT OWNED HOSPITAL BE"
+    ],
+    [
+     "EMERITUS CLINICAL SOLUTIONS INC",
+     278136,
+     "ARJO PATIENT LIFT PREVENTATIVE MAINTENANCE"
+    ],
+    [
+     "2B ACCESSIBILITY LLC",
+     164325,
+     "PATIENT LIFTS ANNUAL PREVENTIVE MAINTENANCE INSPECTION SERVICES: 167 ARJO MAXI-SKY 600 UNI"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Avanos Medical (formerly Halyard / Kimberly-Clark Health)": {
+  "keyword": "Avanos Medical",
+  "all": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "setaside": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "status": "ok"
+ },
+ "Baxter (infusion)": {
+  "keyword": "Baxter",
+  "all": {
+   "total": 100326660,
+   "to_manufacturer": 421280,
+   "to_others": 99905381,
+   "awards": 14,
+   "resellers": 9,
+   "top_resellers": [
+    "VOITH HYDRO INC",
+    "ENVIRONMENTAL QUALITY MANAGEMENT, INC",
+    "OLGOONIK FEDERAL, LLC",
+    "WESTON SOLUTIONS INC",
+    "ALLSTEEL LLC"
+   ],
+   "examples": [
+    [
+     "VOITH HYDRO INC",
+     55797629,
+     "TURBINE REHABILITATION AND GENERATOR REWIND, NORFORK LAKE, DAM AND POWERHOUSE, WHITE RIVER"
+    ],
+    [
+     "ENVIRONMENTAL QUALITY MANAGEMENT, INC",
+     22658917,
+     "R7 CHEROKEE COUNTY, KANSAS, OU3 BAXTER SPRINGS AND OU8 EPA-LEAD RAIL LINES"
+    ],
+    [
+     "ENVIRONMENTAL QUALITY MANAGEMENT, INC",
+     9512922,
+     "R10 ERRS 68HE0720D0002-NEWTO-JH BAXTER TCRA"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 830356,
+   "to_manufacturer": 21775,
+   "to_others": 808581,
+   "awards": 9,
+   "resellers": 7,
+   "top_resellers": [
+    "HUMAN CAPITAL RESOURCES AND CONCEPTS, INC",
+    "MIKE'S MOVING SOLUTIONS LLC",
+    "PRECISION BIOMEDICAL SERVICES LLC",
+    "GOVERNMENT SALES, LLC",
+    "KEYS MICHAEL"
+   ],
+   "examples": [
+    [
+     "HUMAN CAPITAL RESOURCES AND CONCEPTS, INC",
+     531650,
+     "DESCRIPTION: FY23 BSD/ESB HR SME SUPPORT POP: 1/1/23 - 12/31/23  COR: BRIAN BAXTER"
+    ],
+    [
+     "MIKE'S MOVING SOLUTIONS LLC",
+     102500,
+     "CONTRACTOR TO PROVIDE ALL LABOR, MATERIALS, EXPERTISE AND SUPERVISE FOR THE NPS THOUSAND O"
+    ],
+    [
+     "PRECISION BIOMEDICAL SERVICES LLC",
+     57535,
+     "BIOMEDICAL SERVICES BAXTER MACHINE REPAIRS CWP DISINFECTION U9000 FILTER REPLACEMENT  MONT"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "BD (Becton, Dickinson) \u2014 Pyxis / CareFusion": {
+  "keyword": "BD \u2014",
+  "all": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "setaside": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "status": "ok"
+ },
+ "Beckman Coulter (Danaher)": {
+  "keyword": "Beckman Coulter",
+  "all": {
+   "total": 8242420,
+   "to_manufacturer": 8242420,
+   "to_others": 0,
+   "awards": 2,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": [
+    [
+     "BECKMAN COULTER INC",
+     7226322,
+     "BECKMAN COULTER MONOCYTE DISTRIBUTION WIDTH (MDW) AND PREDICTIVE ANALYTIC ALGORITHMS FOR S"
+    ],
+    [
+     "BECKMAN COULTER, INC",
+     1016098,
+     "BECKMAN COULTER MAINTENANCE AGREEMENT"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 154194,
+   "to_manufacturer": 0,
+   "to_others": 154194,
+   "awards": 6,
+   "resellers": 3,
+   "top_resellers": [
+    "FRANKLIN YOUNG INTERNATIONAL, INCORPORATED",
+    "NEXUS GROUP, LLC",
+    "GOVERNMENT SCIENTIFIC SOURCE INC"
+   ],
+   "examples": [
+    [
+     "NEXUS GROUP, LLC",
+     41856,
+     "PREVENTIVE MAINTENANCE AND SERVICE OF BECKMAN COULTER CENTRIFUGES"
+    ],
+    [
+     "FRANKLIN YOUNG INTERNATIONAL, INCORPORATED",
+     36205,
+     "BECKMAN COULTER CYTOFLEX S UPGRADE USB DONGLE"
+    ],
+    [
+     "FRANKLIN YOUNG INTERNATIONAL, INCORPORATED",
+     33999,
+     "BECKMAN COULTER SW32 TI AND SW55 TI ROTORS"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Butterfly Network": {
+  "keyword": "Butterfly iQ",
+  "all": {
+   "total": 552143,
+   "to_manufacturer": 0,
+   "to_others": 552143,
+   "awards": 23,
+   "resellers": 3,
+   "top_resellers": [
+    "BEACON POINT ASSOCIATES LLC",
+    "BFLY OPERATIONS INC",
+    "TRI-STATE CAMERA EXCH. INC."
+   ],
+   "examples": [
+    [
+     "BEACON POINT ASSOCIATES LLC",
+     101316,
+     "4565851937!BUTTERFLY IQ+ GOVERNMENT PACKAGE, LIGHTN"
+    ],
+    [
+     "BEACON POINT ASSOCIATES LLC",
+     76017,
+     "4565978975!BUTTERFLY IQ+ GOVERNMENT PACKAGE, LIGHTN"
+    ],
+    [
+     "BEACON POINT ASSOCIATES LLC",
+     71654,
+     "4565964396!BUTTERFLY IQ+ GOVERNMENT PACKAGE, LIGHTN"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 72439,
+   "to_manufacturer": 0,
+   "to_others": 72439,
+   "awards": 3,
+   "resellers": 2,
+   "top_resellers": [
+    "BEACON POINT ASSOCIATES LLC",
+    "BFLY OPERATIONS INC"
+   ],
+   "examples": [
+    [
+     "BEACON POINT ASSOCIATES LLC",
+     32648,
+     "BUTTERFLY IQ ULTRASOUND SYSTEM"
+    ],
+    [
+     "BFLY OPERATIONS INC",
+     26732,
+     "PURCHASE ORDER FOR BUTTERFLY IQ PORTABLE ULTRASOUND AND SINGLE USER LICENSE"
+    ],
+    [
+     "BEACON POINT ASSOCIATES LLC",
+     13059,
+     "BUTTERFLY IQ+ GOVERNMENT BUNDLE"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Canon Medical Systems USA": {
+  "keyword": "Canon Medical",
+  "all": {
+   "total": 7558413,
+   "to_manufacturer": 7558413,
+   "to_others": 0,
+   "awards": 5,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": [
+    [
+     "CANON MEDICAL SYSTEMS USA, INC",
+     2271311,
+     "FULL SERVICE SUPPORT CANON MEDICAL EQUIPMENT"
+    ],
+    [
+     "CANON MEDICAL SYSTEMS USA, INC",
+     1562582,
+     "CANON MEDICAL PREVENTATIVE MAINTENANCE SERVICES"
+    ],
+    [
+     "CANON MEDICAL SYSTEMS USA, INC",
+     1395350,
+     "OEM SERVICE AGREEMENT FOR CANON MEDICAL SCANNING EQUIPMENT.  BASE PLUS FOUR (4) OPTIONS TA"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "status": "ok"
+ },
+ "Capsa Healthcare": {
+  "keyword": "Capsa",
+  "all": {
+   "total": 527599,
+   "to_manufacturer": 0,
+   "to_others": 527599,
+   "awards": 13,
+   "resellers": 7,
+   "top_resellers": [
+    "I3 FEDERAL LLC",
+    "AB MARTIN SERVICES INC",
+    "CUNA SUPPLY LLC",
+    "SDV OFFICE SYSTEMS LLC",
+    "GOVSOLUTIONS, INC."
+   ],
+   "examples": [
+    [
+     "I3 FEDERAL LLC",
+     135660,
+     "CAPSA ACSI MEDICAL CART AND ZEBRA FLAT WIRELESS SCANNER DOCKING STATION"
+    ],
+    [
+     "I3 FEDERAL LLC",
+     117560,
+     "CAPSA MEDICAL CARTS"
+    ],
+    [
+     "I3 FEDERAL LLC",
+     92100,
+     "CAPSA WORK STATIONS SEWP"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 390463,
+   "to_manufacturer": 0,
+   "to_others": 390463,
+   "awards": 8,
+   "resellers": 5,
+   "top_resellers": [
+    "I3 FEDERAL LLC",
+    "AB MARTIN SERVICES INC",
+    "CUNA SUPPLY LLC",
+    "SDV OFFICE SYSTEMS LLC",
+    "FLATWATER SOLUTIONS COMPANY"
+   ],
+   "examples": [
+    [
+     "I3 FEDERAL LLC",
+     135660,
+     "CAPSA ACSI MEDICAL CART AND ZEBRA FLAT WIRELESS SCANNER DOCKING STATION"
+    ],
+    [
+     "I3 FEDERAL LLC",
+     92100,
+     "CAPSA WORK STATIONS SEWP"
+    ],
+    [
+     "AB MARTIN SERVICES INC",
+     56034,
+     "CAPSA AVALO MEDICAL CARTS"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Cardinal Health (Kangaroo enteral pumps)": {
+  "keyword": "Cardinal Health",
+  "all": {
+   "total": 2313530,
+   "to_manufacturer": 1411031,
+   "to_others": 902498,
+   "awards": 3,
+   "resellers": 1,
+   "top_resellers": [
+    "WAVEMARK, INC"
+   ],
+   "examples": [
+    [
+     "WAVEMARK, INC",
+     902498,
+     "CARDINAL HEALTH WAVEMARK RFID EQUIPMENT MAINTENANCE SERVICE"
+    ],
+    [
+     "CARDINAL HEALTH 414, LLC",
+     800000,
+     "EXERCISE OPTION 2 FOR FDA APPROVED RADIOACTIVE DRUGS FROM CARDINAL HEALTH FOR THE NIH-CC N"
+    ],
+    [
+     "CARDINAL HEALTH 108, LLC",
+     611031,
+     "CARDINAL HEALTH 108, LLC:1296676 [POTS: 18-006121]"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "status": "ok"
+ },
+ "Cepheid (Danaher)": {
+  "keyword": "Cepheid",
+  "all": {
+   "total": 50775389,
+   "to_manufacturer": 50775389,
+   "to_others": 0,
+   "awards": 47,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": [
+    [
+     "CEPHEID",
+     2788738,
+     "NEW CEPHEID"
+    ],
+    [
+     "CEPHEID",
+     2751225,
+     "ZSU CEPHEID GENEXPERT REQUIRES GROUP B REAGENTS KITS"
+    ],
+    [
+     "CEPHEID",
+     2481457,
+     "CEPHEID REAGENTS"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "status": "ok"
+ },
+ "Draeger Inc.": {
+  "keyword": "Draeger",
+  "all": {
+   "total": 26936224,
+   "to_manufacturer": 22035045,
+   "to_others": 4901179,
+   "awards": 46,
+   "resellers": 4,
+   "top_resellers": [
+    "SIERRA7, INC.",
+    "L1 ENTERPRISES INCORPORATED",
+    "HEARTLAND MEDICAL SALES & SERVICES LLC",
+    "SR-SERVICES GMBH"
+   ],
+   "examples": [
+    [
+     "DRAEGER INC",
+     3035599,
+     "DRAEGER ANESTHESIA EQUIPMENT MAINTENANCE"
+    ],
+    [
+     "DRAEGER INC",
+     2554497,
+     "MAINTENANCE SERVICES FOR THE DRAEGER INNOVIAN ANESTHESIA RECORDING KEEPER (ARK) SYSTEM WIT"
+    ],
+    [
+     "SIERRA7, INC.",
+     2379401,
+     "DRAEGER ARK UPGRADE FOR VISN 19"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 1575145,
+   "to_manufacturer": 0,
+   "to_others": 1575145,
+   "awards": 9,
+   "resellers": 6,
+   "top_resellers": [
+    "SIERRA7, INC.",
+    "THE JANZ CORP",
+    "PACIFIC BIOMEDICAL SERVICES, INC",
+    "L1 ENTERPRISES INCORPORATED",
+    "OHG TRAINING SOLUTIONS, LLC"
+   ],
+   "examples": [
+    [
+     "SIERRA7, INC.",
+     564060,
+     "DRAEGER ANESTHESIA MACHINES FOR THE DAYTON VAMC"
+    ],
+    [
+     "SIERRA7, INC.",
+     338260,
+     "DRAEGER PERSEUS ANESTHESIA MACHINE AND DRAEGER FABIUS MRI"
+    ],
+    [
+     "SIERRA7, INC.",
+     224520,
+     "DRAEGER APOLLO ANESTHESIA MACHINES WITH ACCESSORIES (5)"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Ecolab (Healthcare)": {
+  "keyword": "Ecolab",
+  "all": {
+   "total": 1494475,
+   "to_manufacturer": 942561,
+   "to_others": 551914,
+   "awards": 25,
+   "resellers": 4,
+   "top_resellers": [
+    "GEO-MED, LLC",
+    "SUPPLYCORE LLC",
+    "LC INDUSTRIES INC",
+    "MALL CONSULTANTS LLC"
+   ],
+   "examples": [
+    [
+     "ECOLAB INC",
+     344550,
+     "BIO-DECONTAMINATION SERVICES WITH HYDROGEN PEROXIDE VAPOR FROM ECOLAB-BIOQUELL [24-006022]"
+    ],
+    [
+     "ECOLAB INC",
+     141911,
+     "ECOLAB LAUNDRY DETERGENTS"
+    ],
+    [
+     "GEO-MED, LLC",
+     119502,
+     "4563242769!ECOLAB HUSH SLUSH 2.0, 4L SLUSH BASIN CA"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 21308,
+   "to_manufacturer": 0,
+   "to_others": 21308,
+   "awards": 3,
+   "resellers": 2,
+   "top_resellers": [
+    "MALL CONSULTANTS LLC",
+    "PREMIER & COMPANIES, INC."
+   ],
+   "examples": [
+    [
+     "MALL CONSULTANTS LLC",
+     18509,
+     "UNISON BUY# 1168370_01 MCC-ECOLAB 6200387 FABRIC SOFTNER"
+    ],
+    [
+     "PREMIER & COMPANIES, INC.",
+     2332,
+     "STAIN REMOVER, GENERAL PURPOSE: LIQUID LAUNDRY PRE-SPOTTER FOR REMOVAL OF RUST AND METAL S"
+    ],
+    [
+     "PREMIER & COMPANIES, INC.",
+     466,
+     "STAIN REMOVER, GENERAL PURPOSE: LIQUID LAUNDRY PRE-SPOTTER FOR REMOVAL OF RUST AND METAL S"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Ergotron (healthcare carts)": {
+  "keyword": "Ergotron",
+  "all": {
+   "total": 2177909,
+   "to_manufacturer": 0,
+   "to_others": 2177909,
+   "awards": 11,
+   "resellers": 11,
+   "top_resellers": [
+    "BETTER DIRECT, LLC",
+    "V3GATE, LLC",
+    "WILDFLOWER INTERNATIONAL, LTD.",
+    "ATLANTIC DIVING SUPPLY, INC.",
+    "COMPUTECH INTERNATIONAL, INC."
+   ],
+   "examples": [
+    [
+     "BETTER DIRECT, LLC",
+     1672210,
+     "ERGOTRON WOW CARTS AND PERIPHERALS"
+    ],
+    [
+     "V3GATE, LLC",
+     224984,
+     "ERGOTRON STYLEVIEW MOBILE WORKSTATIONS"
+    ],
+    [
+     "WILDFLOWER INTERNATIONAL, LTD.",
+     78627,
+     "DELLPRO MAX LAPTOPS, DELL MONITORS AND ERGOTRON MOUNTING KIT."
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 2045645,
+   "to_manufacturer": 0,
+   "to_others": 2045645,
+   "awards": 6,
+   "resellers": 6,
+   "top_resellers": [
+    "BETTER DIRECT, LLC",
+    "V3GATE, LLC",
+    "WILDFLOWER INTERNATIONAL, LTD.",
+    "VA-TRAK, LLC",
+    "VCLOUD TECH INC"
+   ],
+   "examples": [
+    [
+     "BETTER DIRECT, LLC",
+     1672210,
+     "ERGOTRON WOW CARTS AND PERIPHERALS"
+    ],
+    [
+     "V3GATE, LLC",
+     224984,
+     "ERGOTRON STYLEVIEW MOBILE WORKSTATIONS"
+    ],
+    [
+     "WILDFLOWER INTERNATIONAL, LTD.",
+     78627,
+     "DELLPRO MAX LAPTOPS, DELL MONITORS AND ERGOTRON MOUNTING KIT."
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Fisher & Paykel Healthcare": {
+  "keyword": "Fisher & Paykel",
+  "all": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "setaside": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "status": "ok"
+ },
+ "Fujifilm Sonosite": {
+  "keyword": "Sonosite",
+  "all": {
+   "total": 7218062,
+   "to_manufacturer": 6727228,
+   "to_others": 490834,
+   "awards": 46,
+   "resellers": 3,
+   "top_resellers": [
+    "DERRAH MORRISON ENTERPRISES LLC",
+    "DGA MEDICAL LLC",
+    "FIDELIS HEALTHCARE LLC"
+   ],
+   "examples": [
+    [
+     "FUJIFILM SONOSITE INC",
+     362840,
+     "4564002972!SONOSITE LX EMED ACUTE CARE CONFIGURATIO"
+    ],
+    [
+     "FUJIFILM SONOSITE INC",
+     277040,
+     "PURCHASE ORDER: 637B39000 MODALITY: XR US LOCATION: VAMC ASHEVILLE, NC REQUIREMENT: SONOSI"
+    ],
+    [
+     "FUJIFILM SONOSITE INC",
+     225340,
+     "4567475510!SONOSITE LX OB/GYN CONFIGURATION"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 1157806,
+   "to_manufacturer": 0,
+   "to_others": 1157806,
+   "awards": 19,
+   "resellers": 5,
+   "top_resellers": [
+    "FIDELIS HEALTHCARE LLC",
+    "DGA MEDICAL LLC",
+    "DERRAH MORRISON ENTERPRISES LLC",
+    "BRAVO, INC.",
+    "ALKO ENTERPRISES INC"
+   ],
+   "examples": [
+    [
+     "DERRAH MORRISON ENTERPRISES LLC",
+     197498,
+     "SONOSITE"
+    ],
+    [
+     "DGA MEDICAL LLC",
+     174696,
+     "SONOSITE PX ULTRASOUND SYSTEM QTY 4EA"
+    ],
+    [
+     "FIDELIS HEALTHCARE LLC",
+     118640,
+     "FUJIFILM SONOSITE ULTRASOUND SYSTEM"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "GE HealthCare": {
+  "keyword": "Carescape",
+  "all": {
+   "total": 10968447,
+   "to_manufacturer": 0,
+   "to_others": 10968447,
+   "awards": 37,
+   "resellers": 5,
+   "top_resellers": [
+    "TRILLAMED LLC",
+    "ALKO ENTERPRISES INC",
+    "DATEX-OHMEDA, INC.",
+    "GE MEDICAL SYSTEMS INFORMATION TECHNOLOGIES, INC.",
+    "994 CONTRACTOR LLC"
+   ],
+   "examples": [
+    [
+     "ALKO ENTERPRISES INC",
+     2382671,
+     "GE CARESCAPE MONITORS"
+    ],
+    [
+     "TRILLAMED LLC",
+     1572594,
+     "CARESCAPE"
+    ],
+    [
+     "TRILLAMED LLC",
+     1320327,
+     "CARESCAPE BEDSIDE MONITORS"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 3574134,
+   "to_manufacturer": 0,
+   "to_others": 3574134,
+   "awards": 5,
+   "resellers": 1,
+   "top_resellers": [
+    "TRILLAMED LLC"
+   ],
+   "examples": [
+    [
+     "TRILLAMED LLC",
+     1572594,
+     "CARESCAPE"
+    ],
+    [
+     "TRILLAMED LLC",
+     1320327,
+     "CARESCAPE BEDSIDE MONITORS"
+    ],
+    [
+     "TRILLAMED LLC",
+     539758,
+     "CARESCAPE CARESTATION ANESTHESIA MACHINES"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Getinge (Getinge USA Sales; Maquet)": {
+  "keyword": "Getinge",
+  "all": {
+   "total": 20869743,
+   "to_manufacturer": 14419884,
+   "to_others": 6449859,
+   "awards": 55,
+   "resellers": 3,
+   "top_resellers": [
+    "TRILLAMED LLC",
+    "AE MEDICAL TECHNOLOGIES INC",
+    "FIDELIS SUSTAINABILITY DISTRIBUTION LLC"
+   ],
+   "examples": [
+    [
+     "TRILLAMED LLC",
+     2594568,
+     "GETINGE GSS-R 6710 AND 6713 STEAM STERILIZERS - INCLUSIVE OF ALL REQUIRED TECHNICAL SPECIF"
+    ],
+    [
+     "AE MEDICAL TECHNOLOGIES INC",
+     1474500,
+     "PREVENTIVE MAINTENANCE OF 10 GETINGE STERILIZERS"
+    ],
+    [
+     "GETINGE USA SALES, LLC",
+     1415356,
+     "PREVENTATIVE MAINTENANCE AND SERVICE CONTRACT FOR 24 AUTOCLAVES (GETINGE, STERIS, BETASTAR"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 1329556,
+   "to_manufacturer": 0,
+   "to_others": 1329556,
+   "awards": 12,
+   "resellers": 3,
+   "top_resellers": [
+    "TRILLAMED LLC",
+    "FIDELIS SUSTAINABILITY DISTRIBUTION LLC",
+    "THERMO SOLUTIONS SERVICES U.S.A., INC."
+   ],
+   "examples": [
+    [
+     "FIDELIS SUSTAINABILITY DISTRIBUTION LLC",
+     337688,
+     "GETINGE BEQ-HLS 7050 USA ADVANCED VENTRICULAR DEVICES"
+    ],
+    [
+     "TRILLAMED LLC",
+     222499,
+     "NIDDK: GETINGE CAGE AND RACK WASHER"
+    ],
+    [
+     "TRILLAMED LLC",
+     215788,
+     "PREVENTATIVE MAINTENANCE ON GETINGE STERILIZATION EQUIPMENT"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Guldmann Inc. (Guldmann A/S, Denmark)": {
+  "keyword": "Guldmann",
+  "all": {
+   "total": 9648978,
+   "to_manufacturer": 1735613,
+   "to_others": 7913366,
+   "awards": 31,
+   "resellers": 7,
+   "top_resellers": [
+    "PREMIER MEDICAL DISTRIBUTORS, LLC",
+    "INTERIOR FUSION LLC",
+    "PERSEVUS LLC",
+    "VETS ACCESS LLC",
+    "J LEE MANAGEMENT, INC."
+   ],
+   "examples": [
+    [
+     "PREMIER MEDICAL DISTRIBUTORS, LLC",
+     3265830,
+     "PROCURE AND INSTALL GULDMANN GH3+ CEILING LIFTS THROUGHOUT TVHS CAMPUSES."
+    ],
+    [
+     "INTERIOR FUSION LLC",
+     1024266,
+     "GULDMANN CEILING LIFT UPGRADE GH2 TO GH3"
+    ],
+    [
+     "PREMIER MEDICAL DISTRIBUTORS, LLC",
+     749950,
+     "GULDMANN - CEILING PATIENT LIFTS"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 7109998,
+   "to_manufacturer": 1067451,
+   "to_others": 6042548,
+   "awards": 19,
+   "resellers": 5,
+   "top_resellers": [
+    "PREMIER MEDICAL DISTRIBUTORS, LLC",
+    "INTERIOR FUSION LLC",
+    "PERSEVUS LLC",
+    "VETS ACCESS LLC",
+    "J LEE MANAGEMENT, INC."
+   ],
+   "examples": [
+    [
+     "PREMIER MEDICAL DISTRIBUTORS, LLC",
+     3265830,
+     "PROCURE AND INSTALL GULDMANN GH3+ CEILING LIFTS THROUGHOUT TVHS CAMPUSES."
+    ],
+    [
+     "GULDMANN, INC.",
+     411131,
+     "GULDMANN GH3+ 275 110 F2 (605) LIFTS, INSTALLATION AND REMOVAL OF LIFTS EXISTING LIFTS, ST"
+    ],
+    [
+     "PREMIER MEDICAL DISTRIBUTORS, LLC",
+     404934,
+     "GULDMANN OVERHEAD LIFTS"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Hamilton Medical": {
+  "keyword": "Hamilton Medical",
+  "all": {
+   "total": 153733,
+   "to_manufacturer": 153733,
+   "to_others": 0,
+   "awards": 3,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": [
+    [
+     "HAMILTON MEDICAL, INC",
+     116675,
+     "HAMILTON MEDICAL, INC.:1314159 [21-010455]HAMILTON-MR1 ONE YEAR SERVICE CONTRACT (ALL PART"
+    ],
+    [
+     "HAMILTON MEDICAL, INC",
+     25000,
+     "KHC BPA - HAMILTON MEDICAL TO ORDER VARIOUS MEDICAL/SURGICAL SUPPLIES ON AN AS NEEDED BASI"
+    ],
+    [
+     "HAMILTON MEDICAL, INC",
+     12058,
+     "HAMILTON MEDICAL, INC.:1314159 [24-002822]"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "status": "ok"
+ },
+ "Hill-Rom / Baxter (beds)": {
+  "keyword": "Hill-Rom",
+  "all": {
+   "total": 17037687,
+   "to_manufacturer": 9747577,
+   "to_others": 7290110,
+   "awards": 15,
+   "resellers": 4,
+   "top_resellers": [
+    "THE JANZ CORP",
+    "DISORB SYSTEMS INC",
+    "FOUR POINTS TECHNOLOGY, L.L.C.",
+    "HOSPITAL EQUIPMENT SALES & SERVICE INC"
+   ],
+   "examples": [
+    [
+     "THE JANZ CORP",
+     3604276,
+     "HILL-ROM CENTRELLA MEDICAL SURGICAL BEDS - 695"
+    ],
+    [
+     "HILL-ROM, INC.",
+     3400935,
+     "HILL-ROM BEDS"
+    ],
+    [
+     "HILL-ROM, INC.",
+     2701687,
+     "HILL-ROM BEDS"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 5710332,
+   "to_manufacturer": 0,
+   "to_others": 5710332,
+   "awards": 7,
+   "resellers": 3,
+   "top_resellers": [
+    "THE JANZ CORP",
+    "DISORB SYSTEMS INC",
+    "EMERITUS CLINICAL SOLUTIONS INC"
+   ],
+   "examples": [
+    [
+     "THE JANZ CORP",
+     3604276,
+     "HILL-ROM CENTRELLA MEDICAL SURGICAL BEDS - 695"
+    ],
+    [
+     "DISORB SYSTEMS INC",
+     1114126,
+     "HILL-ROM BEDS"
+    ],
+    [
+     "DISORB SYSTEMS INC",
+     476800,
+     "HILL-ROM PROGRESSA BED AND MATTRESSES"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Hologic": {
+  "keyword": "Hologic",
+  "all": {
+   "total": 16087970,
+   "to_manufacturer": 10217825,
+   "to_others": 5870145,
+   "awards": 18,
+   "resellers": 3,
+   "top_resellers": [
+    "GRIFOLS DIAGNOSTIC SOLUTIONS INC.",
+    "RED HERITAGE MEDICAL LLC",
+    "IMED BIOMEDICAL INC"
+   ],
+   "examples": [
+    [
+     "GRIFOLS DIAGNOSTIC SOLUTIONS INC.",
+     3714954,
+     "IGF::OT::IGF HOLOGIC - THE BASE PERIOD OF THE CONTRACT WILL SUPPORT DEVELOPMENT OF A BLOOD"
+    ],
+    [
+     "HOLOGIC, INC.",
+     1240965,
+     "HOLOGIC MOLECULAR TEST KITS, REAGENTS, AND SUPPLIES"
+    ],
+    [
+     "RED HERITAGE MEDICAL LLC",
+     1205691,
+     "RED HERITAGE MEDICAL, PIMC MAMMOGRAPHY, HOLOGIC 3 DIMENSIONS, SERVICE AND PREVENTATIVE MAI"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 1915832,
+   "to_manufacturer": 0,
+   "to_others": 1915832,
+   "awards": 10,
+   "resellers": 4,
+   "top_resellers": [
+    "IMED BIOMEDICAL INC",
+    "DGA MEDICAL LLC",
+    "NEXUS GROUP, LLC",
+    "SUSTAINMENT TECHNOLOGIES, LLC"
+   ],
+   "examples": [
+    [
+     "IMED BIOMEDICAL INC",
+     949500,
+     "FIRM FIXED PRICE, BASE PLUS FOUR OPTION YEAR CONTRACT FOR AREAWIDE SERVICE, SUPPORT AND MA"
+    ],
+    [
+     "DGA MEDICAL LLC",
+     198459,
+     "HOLOGIC SECUREVIEW"
+    ],
+    [
+     "DGA MEDICAL LLC",
+     191398,
+     "ACESSA PROVU CONSOLE,HOLOGIC"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "ICU Medical": {
+  "keyword": "ICU Medical",
+  "all": {
+   "total": 548918,
+   "to_manufacturer": 116206,
+   "to_others": 432712,
+   "awards": 10,
+   "resellers": 4,
+   "top_resellers": [
+    "MISSION FIRST SOLUTIONS LLC",
+    "AVMEDICAL LLC",
+    "INFUSYSTEM, INC",
+    "640 ACRES, LLC"
+   ],
+   "examples": [
+    [
+     "MISSION FIRST SOLUTIONS LLC",
+     182000,
+     "ICU MEDICAL MEDNET LICENSE AND EHR"
+    ],
+    [
+     "AVMEDICAL LLC",
+     121550,
+     "ICU MEDICAL MEDNET LICENSE 601+ PUMP"
+    ],
+    [
+     "INFUSYSTEM, INC",
+     100661,
+     "ICU MEDICAL CADD SOLIS PUMP RENTAL (15 PER MONTH FOR 5 YEARS)"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 10101,
+   "to_manufacturer": 0,
+   "to_others": 10101,
+   "awards": 1,
+   "resellers": 1,
+   "top_resellers": [
+    "640 ACRES, LLC"
+   ],
+   "examples": [
+    [
+     "640 ACRES, LLC",
+     10101,
+     "ICU MEDICAL RAPID INFUSER"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Invacare": {
+  "keyword": "Invacare",
+  "all": {
+   "total": 1348729,
+   "to_manufacturer": 1070435,
+   "to_others": 278294,
+   "awards": 12,
+   "resellers": 2,
+   "top_resellers": [
+    "UNITED SEATING AND MOBILITY, L.L.C.",
+    "RC SPECIALTIES INC"
+   ],
+   "examples": [
+    [
+     "INVACARE CORP",
+     274528,
+     "HOME OXYGEN EQUIP (INVACARE)"
+    ],
+    [
+     "INVACARE CORP",
+     221141,
+     "INVACARE BEDS, MATTRESSES, AND RAILS"
+    ],
+    [
+     "INVACARE CORP",
+     150444,
+     "STOCK/INVACARE POSITIONAL BEDS"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 23915,
+   "to_manufacturer": 0,
+   "to_others": 23915,
+   "awards": 1,
+   "resellers": 1,
+   "top_resellers": [
+    "D.V.JAHN, INC."
+   ],
+   "examples": [
+    [
+     "D.V.JAHN, INC.",
+     23915,
+     "INVACARE MOTORIZED PATIENT LIFTS"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Karl Storz Endoscopy-America": {
+  "keyword": "Storz",
+  "all": {
+   "total": 30703501,
+   "to_manufacturer": 19788548,
+   "to_others": 10914953,
+   "awards": 35,
+   "resellers": 2,
+   "top_resellers": [
+    "L1 ENTERPRISES INCORPORATED",
+    "W S DARLEY & CO"
+   ],
+   "examples": [
+    [
+     "KARL STORZ ENDOSCOPY-AMERICA INC",
+     7827502,
+     "KARL STORZ 1 PROGRAM"
+    ],
+    [
+     "KARL STORZ ENDOSCOPY-AMERICA INC",
+     3333299,
+     "(3) KARL STORZ OES WITH PARTS AND EQUIPMENT."
+    ],
+    [
+     "KARL STORZ ENDOSCOPY-AMERICA INC",
+     2550121,
+     "LEASE AND MAINTENANCE OF KARL STORZ SCOPES"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 4835242,
+   "to_manufacturer": 0,
+   "to_others": 4835242,
+   "awards": 14,
+   "resellers": 1,
+   "top_resellers": [
+    "L1 ENTERPRISES INCORPORATED"
+   ],
+   "examples": [
+    [
+     "L1 ENTERPRISES INCORPORATED",
+     1243988,
+     "KARL STORZ ENDOSCOPIC UROLOGY EQUIPMENT LEASE AND SERVICE AGREEMENT"
+    ],
+    [
+     "L1 ENTERPRISES INCORPORATED",
+     1117817,
+     "KARL STORZ ENDOSCOPE"
+    ],
+    [
+     "L1 ENTERPRISES INCORPORATED",
+     927092,
+     "LEASE AND SERVICE OF KARL STORZ SURGICAL EQUIPMENT"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Leica Biosystems (Danaher)": {
+  "keyword": "Leica",
+  "all": {
+   "total": 25422448,
+   "to_manufacturer": 15183561,
+   "to_others": 10238887,
+   "awards": 73,
+   "resellers": 11,
+   "top_resellers": [
+    "GOVERNMENT SCIENTIFIC SOURCE INC",
+    "EQUIPMENT RESOURCE CENTER, INC.",
+    "HEXAGON US FEDERAL, INC",
+    "AEG GROUP INC",
+    "MELLING LLC"
+   ],
+   "examples": [
+    [
+     "LEICA MICROSYSTEMS INC.",
+     1151119,
+     "LEICA IMMUNOSTAINER REAGENTS AND CONSUMABLES"
+    ],
+    [
+     "EQUIPMENT RESOURCE CENTER, INC.",
+     1012444,
+     "TWO (2) LEICA LASER XR TRACKERS AND TWO (2) SETS OF ACCESSORIES AS DESCRIBED IN THE SOW AN"
+    ],
+    [
+     "LEICA MICROSYSTEMS INC.",
+     773981,
+     "PROVIDE MAINTENANCE TO 39 LEICA MICROSCOPES AND LASERS, AND THE SERVICE INCLUDES: -UNLIMIT"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 3326497,
+   "to_manufacturer": 29776,
+   "to_others": 3296721,
+   "awards": 37,
+   "resellers": 18,
+   "top_resellers": [
+    "GOVERNMENT SCIENTIFIC SOURCE INC",
+    "MELLING LLC",
+    "EQUIPMENT RESOURCE CENTER, INC.",
+    "THOMAS SCIENTIFIC, LLC",
+    "PERKINS BIOMEDICAL SERVICES, LLC"
+   ],
+   "examples": [
+    [
+     "GOVERNMENT SCIENTIFIC SOURCE INC",
+     329650,
+     "LEICA APERIO GT 450 DIGITAL PATHOLOGY SLIDE SCANNER IN SUPPORT OF NCI/CCR/MOLECULAR IMAGIN"
+    ],
+    [
+     "GOVERNMENT SCIENTIFIC SOURCE INC",
+     285608,
+     "PIMC, GOVERNMENT SCIIENTIFIC SOURCE, LEICA HISTOCORE, LEICA PEGASUS, EXTENDED WARRANTIES"
+    ],
+    [
+     "EQUIPMENT RESOURCE CENTER, INC.",
+     257102,
+     "N4215840103197  LEICA ABSOLUTE TRACKER"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Liko (Baxter / Hill-Rom)": {
+  "keyword": "Liko",
+  "all": {
+   "total": 2126946,
+   "to_manufacturer": 0,
+   "to_others": 2126946,
+   "awards": 18,
+   "resellers": 6,
+   "top_resellers": [
+    "HILL-ROM, INC.",
+    "ELECTRA-MED CORPORATION",
+    "J LEE MANAGEMENT, INC.",
+    "THE JANZ CORP",
+    "SIMMONS BIOMEDICAL SOLUTIONS LLC"
+   ],
+   "examples": [
+    [
+     "HILL-ROM, INC.",
+     861193,
+     "LIKO CEILING LIFT REPLACEMENT"
+    ],
+    [
+     "ELECTRA-MED CORPORATION",
+     421469,
+     "LIKO PATIENT LIFTS"
+    ],
+    [
+     "HILL-ROM, INC.",
+     287986,
+     "LIKO CEILING LIFT MOTOR REPLACEMENT"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 361036,
+   "to_manufacturer": 0,
+   "to_others": 361036,
+   "awards": 7,
+   "resellers": 3,
+   "top_resellers": [
+    "ELECTRA-MED CORPORATION",
+    "J LEE MANAGEMENT, INC.",
+    "THE JANZ CORP"
+   ],
+   "examples": [
+    [
+     "ELECTRA-MED CORPORATION",
+     188109,
+     "LIKO CEILING MOUNTED PATIENT LIFT MOTORS"
+    ],
+    [
+     "ELECTRA-MED CORPORATION",
+     68041,
+     "LIKO LIFTS AND INSTALLATION"
+    ],
+    [
+     "J LEE MANAGEMENT, INC.",
+     42212,
+     "LIKO CEILING LIFT INSPECTIONS"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Masimo": {
+  "keyword": "Masimo",
+  "all": {
+   "total": 3655175,
+   "to_manufacturer": 1251051,
+   "to_others": 2404124,
+   "awards": 39,
+   "resellers": 9,
+   "top_resellers": [
+    "STRYKER SALES, LLC",
+    "DATEX-OHMEDA, INC.",
+    "TRILLAMED LLC",
+    "L1 ENTERPRISES INCORPORATED",
+    "INTERNATIONAL BIOMEDICAL, LTD."
+   ],
+   "examples": [
+    [
+     "MASIMO AMERICAS, INC.",
+     406754,
+     "MASIMO ROOT PLATFORM SYSTEM"
+    ],
+    [
+     "MASIMO CORPORATION",
+     229830,
+     "20-GIMC-MEDICAL SUPPLY-SUPPLIES VENDOR  MASIMO CORPORATION - PERIOD OF PERFORMANCE  JANUAR"
+    ],
+    [
+     "L1 ENTERPRISES INCORPORATED",
+     200970,
+     "MASIMO MAINTENANCE SERVICE CONTRACT"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 24402,
+   "to_manufacturer": 0,
+   "to_others": 24402,
+   "awards": 1,
+   "resellers": 1,
+   "top_resellers": [
+    "L1 ENTERPRISES INCORPORATED"
+   ],
+   "examples": [
+    [
+     "L1 ENTERPRISES INCORPORATED",
+     24402,
+     "SUPPLY: MASIMO WRIST PULSE OXIMETERS"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Medtronic": {
+  "keyword": "Medtronic",
+  "all": {
+   "total": 9967241,
+   "to_manufacturer": 8112657,
+   "to_others": 1854585,
+   "awards": 26,
+   "resellers": 3,
+   "top_resellers": [
+    "COVIDIEN SALES LLC",
+    "VETERANS HEALTHCARE SUPPLY SOLUTIONS, INC",
+    "MARATHON MEDICAL CORPORATION"
+   ],
+   "examples": [
+    [
+     "MEDTRONIC INC",
+     695298,
+     "MEDTRONIC STEALTHSTATION S8 ANNUAL PREVENTATIVE MAINTENANCE"
+    ],
+    [
+     "MEDTRONIC INC",
+     672562,
+     "MEDTRONIC STEALTHSTATION W/EM O-ARM"
+    ],
+    [
+     "MEDTRONIC INC",
+     657871,
+     "INDY MEDTRONIC O-ARM MAINTENANCE PREVENTATIVE MAINTENANCE SERVICE CONTRACT"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 1171886,
+   "to_manufacturer": 0,
+   "to_others": 1171886,
+   "awards": 13,
+   "resellers": 5,
+   "top_resellers": [
+    "MARATHON MEDICAL CORPORATION",
+    "VETERANS HEALTHCARE SUPPLY SOLUTIONS, INC",
+    "BEACON POINT ASSOCIATES LLC",
+    "L1 ENTERPRISES INCORPORATED",
+    "SAMSTAR LLC"
+   ],
+   "examples": [
+    [
+     "VETERANS HEALTHCARE SUPPLY SOLUTIONS, INC",
+     235766,
+     "THIS FOR THE PURCHASE AND DELIVERY MEDTRONIC ILLUMINSITE NAVIGATION BROCHOSCOPE SYSTEM"
+    ],
+    [
+     "MARATHON MEDICAL CORPORATION",
+     199015,
+     "MEDTRONIC SUPPLIES FOR PURE ABLATION SYSTEM"
+    ],
+    [
+     "BEACON POINT ASSOCIATES LLC",
+     153485,
+     "MEDTRONIC FUSION STEALTH STATION."
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Mindray North America": {
+  "keyword": "Mindray North",
+  "all": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "setaside": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "status": "ok"
+ },
+ "Natus Medical": {
+  "keyword": "Natus",
+  "all": {
+   "total": 3662118,
+   "to_manufacturer": 3390694,
+   "to_others": 271424,
+   "awards": 35,
+   "resellers": 1,
+   "top_resellers": [
+    "RHYFEL, INC"
+   ],
+   "examples": [
+    [
+     "NATUS MEDICAL INCORPORATED",
+     326943,
+     "NATUS EEG AND EMG MONITORING EQUIPMENT AND INTERFACE TO CERNER EHR"
+    ],
+    [
+     "NATUS MEDICAL INCORPORATED",
+     317088,
+     "ULTRAPRO S100 NATUS MED INC"
+    ],
+    [
+     "NATUS MEDICAL INCORPORATED",
+     253143,
+     "NATUS SLEEP LAB"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 379805,
+   "to_manufacturer": 95930,
+   "to_others": 283875,
+   "awards": 8,
+   "resellers": 1,
+   "top_resellers": [
+    "RHYFEL, INC"
+   ],
+   "examples": [
+    [
+     "RHYFEL, INC",
+     84865,
+     "(NATUS MEDICAL INCORPORATED) NERVE CONDUCTION STUDIES (NCS) / ELECTROMYOGRAPH (EMG) NEUROD"
+    ],
+    [
+     "NATUS MEDICAL INCORPORATED",
+     77925,
+     "NATUS QUANTUM PHASE II AMPLIFIER 256 CHANNELS AND HEADCAPS"
+    ],
+    [
+     "RHYFEL, INC",
+     59248,
+     "NATUS NICOLET EDX EMG SYSTEM"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Nihon Kohden America": {
+  "keyword": "Nihon Kohden",
+  "all": {
+   "total": 1800776,
+   "to_manufacturer": 1393390,
+   "to_others": 407386,
+   "awards": 21,
+   "resellers": 2,
+   "top_resellers": [
+    "AFTER ACTION MEDICAL AND DENTAL SUPPLY, LLC",
+    "NATIONAL ENVIRONMENTAL INC"
+   ],
+   "examples": [
+    [
+     "NIHON KOHDEN AMERICA, LLC",
+     644688,
+     "NIHON KOHDEN PATIENT MONITORS AND INSTALLATION SERVICES FOR ED EXPANSION PROJECT - GIMC BI"
+    ],
+    [
+     "AFTER ACTION MEDICAL AND DENTAL SUPPLY, LLC",
+     245414,
+     "NIHON KOHDEN NKV 330 VENTILATORS, NURSE CALL CABLES, AND TRAINING."
+    ],
+    [
+     "NIHON KOHDEN AMERICA, LLC",
+     195677,
+     "NIHON KOHDEN SYSTEM"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "status": "ok"
+ },
+ "Olympus America": {
+  "keyword": "Olympus America",
+  "all": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "setaside": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "status": "ok"
+ },
+ "Omnicell": {
+  "keyword": "Omnicell",
+  "all": {
+   "total": 125458391,
+   "to_manufacturer": 104338108,
+   "to_others": 21120283,
+   "awards": 76,
+   "resellers": 1,
+   "top_resellers": [
+    "TRILLAMED LLC"
+   ],
+   "examples": [
+    [
+     "OMNICELL, INC.",
+     6378420,
+     "NEW MEXICO VA HEALTH CARE SYSTEM (NMVAHCS) OMNICELL LEASING, SERVICE, AND SUPPORT FOR AUTO"
+    ],
+    [
+     "OMNICELL, INC.",
+     6247274,
+     "OMNICELL REFRESH SUPPLY AND PHARMACY RX"
+    ],
+    [
+     "OMNICELL, INC.",
+     4503467,
+     "OMNICELL PROJECT INTEGRATION TO CERNER FOR PUGET SOUND VAMC"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 4222190,
+   "to_manufacturer": 0,
+   "to_others": 4222190,
+   "awards": 18,
+   "resellers": 4,
+   "top_resellers": [
+    "TRILLAMED LLC",
+    "MINBURN TECHNOLOGY GROUP, LLC",
+    "BLUE TECH INC.",
+    "NETSYNC NETWORK SOLUTIONS, INC."
+   ],
+   "examples": [
+    [
+     "TRILLAMED LLC",
+     2567626,
+     "REPLACE AND INSTALL AGING OMNICELL CABINET CONSOLES THAT ARE NEAR END OF SUPPORT IN RESPEC"
+    ],
+    [
+     "TRILLAMED LLC",
+     460552,
+     "OMNICELL LOCKING CABINETS"
+    ],
+    [
+     "TRILLAMED LLC",
+     340698,
+     "TRILLAMED, OMNICELL SAFES XT MEDICAL DISPENSING SYSTEM, SERVICE AGREEMENT, ELKO SU, PSSU, "
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Philips Healthcare (Philips North America)": {
+  "keyword": "Philips",
+  "all": {
+   "total": 144891536,
+   "to_manufacturer": 89048910,
+   "to_others": 55842626,
+   "awards": 27,
+   "resellers": 3,
+   "top_resellers": [
+    "FOUR POINTS TECHNOLOGY, L.L.C.",
+    "IOEI-EQM JV",
+    "APTIM FEDERAL SERVICES, LLC"
+   ],
+   "examples": [
+    [
+     "FOUR POINTS TECHNOLOGY, L.L.C.",
+     10921192,
+     "VISN WIDE RADIOLOGY PHILIPS PICTURE ARCHING COMMUNICATION SYSTEM UPGRADE AND MAINTENANCE S"
+    ],
+    [
+     "FOUR POINTS TECHNOLOGY, L.L.C.",
+     10670860,
+     "BRAND NAME PHILIPS MANAGED SERVICES SUPPORT."
+    ],
+    [
+     "PHILIPS NORTH AMERICA LLC",
+     10427529,
+     "MAINTENANCE AND SUPPORT OF PHILIPS MEDICAL IMAGING EQUIPMENT"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 46907745,
+   "to_manufacturer": 0,
+   "to_others": 46907745,
+   "awards": 74,
+   "resellers": 20,
+   "top_resellers": [
+    "FOUR POINTS TECHNOLOGY, L.L.C.",
+    "ALLIANT ENTERPRISES, LLC",
+    "THE MACLEAN GROUP LLC",
+    "PHILLIPS CORPORATION",
+    "GLOMAX, INC."
+   ],
+   "examples": [
+    [
+     "FOUR POINTS TECHNOLOGY, L.L.C.",
+     10921192,
+     "VISN WIDE RADIOLOGY PHILIPS PICTURE ARCHING COMMUNICATION SYSTEM UPGRADE AND MAINTENANCE S"
+    ],
+    [
+     "FOUR POINTS TECHNOLOGY, L.L.C.",
+     4371139,
+     "PHILIPS VUE PACS ANNUAL SMA"
+    ],
+    [
+     "FOUR POINTS TECHNOLOGY, L.L.C.",
+     4213643,
+     "PHILIPS MONITORS"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Rauland (Rauland-Borg Corp.)": {
+  "keyword": "Rauland",
+  "all": {
+   "total": 18118358,
+   "to_manufacturer": 196488,
+   "to_others": 17921869,
+   "awards": 35,
+   "resellers": 19,
+   "top_resellers": [
+    "SOUND COM CORPORATION",
+    "STANDARD COMMUNICATIONS INC",
+    "GOVERNMENT MARKETING AND PROCUREMENT, LLC",
+    "SOUTH WESTERN COMMUNICATIONS INC",
+    "EVCO SOUND & ELECTRONICS, INC"
+   ],
+   "examples": [
+    [
+     "SOUND COM CORPORATION",
+     7131106,
+     "THIS UNUSUAL AND COMPELLING UPGRADE REQUIRES THE INSTALLATION OF A RAULAND RESPONDER V VIA"
+    ],
+    [
+     "STANDARD COMMUNICATIONS INC",
+     4883446,
+     "NURSE CALL HARDWARE, SOFTWARE, INSTALLATION (RAULAND RESPONDER 5)"
+    ],
+    [
+     "GOVERNMENT MARKETING AND PROCUREMENT, LLC",
+     2053399,
+     "REQUIREMENT FOR 1,000 BRAND NAME VOCERA COMMUNICATION BADGES, ONE (1) SOFTWARE LICENSE AND"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 7491219,
+   "to_manufacturer": 0,
+   "to_others": 7491219,
+   "awards": 7,
+   "resellers": 6,
+   "top_resellers": [
+    "STANDARD COMMUNICATIONS INC",
+    "GOVERNMENT MARKETING AND PROCUREMENT, LLC",
+    "NATIONS ADVANCED COMMUNICATION & CABLING, INC.",
+    "LONE STAR COMMUNICATIONS INC",
+    "MARSHALL INDUSTRIES INC"
+   ],
+   "examples": [
+    [
+     "STANDARD COMMUNICATIONS INC",
+     4883446,
+     "NURSE CALL HARDWARE, SOFTWARE, INSTALLATION (RAULAND RESPONDER 5)"
+    ],
+    [
+     "GOVERNMENT MARKETING AND PROCUREMENT, LLC",
+     2053399,
+     "REQUIREMENT FOR 1,000 BRAND NAME VOCERA COMMUNICATION BADGES, ONE (1) SOFTWARE LICENSE AND"
+    ],
+    [
+     "NATIONS ADVANCED COMMUNICATION & CABLING, INC.",
+     240562,
+     "RAULAND RESPONDER 5 NURSE CALL SYSTEM SOFTWARE MAINTENANCE AGREEMENT TO SERVICE THE FOLLOW"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "ResMed": {
+  "keyword": "ResMed",
+  "all": {
+   "total": 2563790,
+   "to_manufacturer": 0,
+   "to_others": 2563790,
+   "awards": 81,
+   "resellers": 7,
+   "top_resellers": [
+    "FIRST NATION GROUP LLC",
+    "VETERANS MEDICAL SUPPLY INC",
+    "MEDICAL PLACE INC",
+    "CARDINAL HEALTH 200, LLC",
+    "WILLIAM L. MILLER"
+   ],
+   "examples": [
+    [
+     "FIRST NATION GROUP LLC",
+     650524,
+     "RESMED CPAP AIRSENSE 11 AUTOSET USA TRI"
+    ],
+    [
+     "FIRST NATION GROUP LLC",
+     642250,
+     "RESMED AIRSENSE 11 CONTINUOUS POSITIVE AIRWAY PRESSURE (CPAP)"
+    ],
+    [
+     "VETERANS MEDICAL SUPPLY INC",
+     630000,
+     "RESMED CPAP 39001"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 2429107,
+   "to_manufacturer": 0,
+   "to_others": 2429107,
+   "awards": 9,
+   "resellers": 3,
+   "top_resellers": [
+    "FIRST NATION GROUP LLC",
+    "VETERANS MEDICAL SUPPLY INC",
+    "MEDICAL PLACE INC"
+   ],
+   "examples": [
+    [
+     "FIRST NATION GROUP LLC",
+     650524,
+     "RESMED CPAP AIRSENSE 11 AUTOSET USA TRI"
+    ],
+    [
+     "FIRST NATION GROUP LLC",
+     642250,
+     "RESMED AIRSENSE 11 CONTINUOUS POSITIVE AIRWAY PRESSURE (CPAP)"
+    ],
+    [
+     "VETERANS MEDICAL SUPPLY INC",
+     630000,
+     "RESMED CPAP 39001"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Siemens Healthineers": {
+  "keyword": "Siemens Healthineers",
+  "all": {
+   "total": 8732,
+   "to_manufacturer": 0,
+   "to_others": 8732,
+   "awards": 2,
+   "resellers": 1,
+   "top_resellers": [
+    "GOVERNMENT SCIENTIFIC SOURCE INC"
+   ],
+   "examples": [
+    [
+     "GOVERNMENT SCIENTIFIC SOURCE INC",
+     5251,
+     "4568575832!SIEMENS HEALTHINEERS DCA VANTAGE ANALYZE"
+    ],
+    [
+     "GOVERNMENT SCIENTIFIC SOURCE INC",
+     3481,
+     "4563627397!SIEMENS HEALTHINEERS CHEK STIX"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "status": "ok"
+ },
+ "Skytron LLC": {
+  "keyword": "Skytron",
+  "all": {
+   "total": 7026246,
+   "to_manufacturer": 411426,
+   "to_others": 6614819,
+   "awards": 36,
+   "resellers": 5,
+   "top_resellers": [
+    "ALLIANT ENTERPRISES, LLC",
+    "JOHNSON'S MEDICAL INC",
+    "ARGO MEDICAL SERVICES, LLC",
+    "REOS SALES & SERVICE LLC",
+    "CARDINAL HEALTH 200, LLC"
+   ],
+   "examples": [
+    [
+     "ALLIANT ENTERPRISES, LLC",
+     2259892,
+     "OR VIDEO INTEGRATION (SKYTRON SKYVISION ASCEND)"
+    ],
+    [
+     "ALLIANT ENTERPRISES, LLC",
+     1554553,
+     "(16) SKYTRON FREEDOM BOOMS AND INSTALL"
+    ],
+    [
+     "ALLIANT ENTERPRISES, LLC",
+     605912,
+     "SKYTRON BOOMS"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 4252259,
+   "to_manufacturer": 0,
+   "to_others": 4252259,
+   "awards": 5,
+   "resellers": 1,
+   "top_resellers": [
+    "ALLIANT ENTERPRISES, LLC"
+   ],
+   "examples": [
+    [
+     "ALLIANT ENTERPRISES, LLC",
+     2259892,
+     "OR VIDEO INTEGRATION (SKYTRON SKYVISION ASCEND)"
+    ],
+    [
+     "ALLIANT ENTERPRISES, LLC",
+     1554553,
+     "(16) SKYTRON FREEDOM BOOMS AND INSTALL"
+    ],
+    [
+     "ALLIANT ENTERPRISES, LLC",
+     398825,
+     "SKYTRON SURGICAL TABLES X8"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Spacelabs Healthcare (OSI Systems)": {
+  "keyword": "Spacelabs",
+  "all": {
+   "total": 2054597,
+   "to_manufacturer": 1653897,
+   "to_others": 400701,
+   "awards": 14,
+   "resellers": 3,
+   "top_resellers": [
+    "THE JANZ CORP",
+    "AVMEDICAL LLC",
+    "OWENS & MINOR DISTRIBUTION INC"
+   ],
+   "examples": [
+    [
+     "SPACELABS HEALTHCARE LLC",
+     534975,
+     "EO14042 - SPACELABS SOFTWARE MAINTENANCE"
+    ],
+    [
+     "SPACELABS HEALTHCARE LLC",
+     317028,
+     "IGF::OT::IGF- SOFTWARE MAINTENANCE SERVICES FOR THE SPACELABS BEDSIDE MONITORS"
+    ],
+    [
+     "SPACELABS HEALTHCARE LLC",
+     276561,
+     "SPACELABS PT QUBE MONITORS"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 158550,
+   "to_manufacturer": 0,
+   "to_others": 158550,
+   "awards": 1,
+   "resellers": 1,
+   "top_resellers": [
+    "THE JANZ CORP"
+   ],
+   "examples": [
+    [
+     "THE JANZ CORP",
+     158550,
+     "SOFTWARE SUPPORT - SPACELABS HEALTHCARE"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Sterilucent, Inc.": {
+  "keyword": "Sterilucent",
+  "all": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "setaside": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "status": "ok"
+ },
+ "STERIS Corporation": {
+  "keyword": "Steris",
+  "all": {
+   "total": 32584757,
+   "to_manufacturer": 19479928,
+   "to_others": 13104828,
+   "awards": 15,
+   "resellers": 4,
+   "top_resellers": [
+    "SUSTAINMENT TECHNOLOGIES, LLC",
+    "SES ELECTRICAL LLC",
+    "DERRAH MORRISON ENTERPRISES LLC",
+    "GETINGE USA SALES, LLC"
+   ],
+   "examples": [
+    [
+     "STERIS CORPORATION",
+     6185334,
+     "SPS STERIS TRAILER LEASE, KC"
+    ],
+    [
+     "STERIS CORPORATION",
+     3164307,
+     "QTY2 SPS MOBILE UNIT TRAILER RENTALS STERIS"
+    ],
+    [
+     "SES ELECTRICAL LLC",
+     2650208,
+     "STERIS TRAILERS 1 MONTH"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 12296636,
+   "to_manufacturer": 0,
+   "to_others": 12296636,
+   "awards": 18,
+   "resellers": 6,
+   "top_resellers": [
+    "SUSTAINMENT TECHNOLOGIES, LLC",
+    "1ST AMERICAN MEDICAL DISTRIBUTORS, INC.",
+    "DERRAH MORRISON ENTERPRISES LLC",
+    "A&B TECHNICAL LLC",
+    "VETERANS HEALTHCARE SUPPLY SOLUTIONS, INC"
+   ],
+   "examples": [
+    [
+     "SUSTAINMENT TECHNOLOGIES, LLC",
+     2540480,
+     "STERIS SERVICE"
+    ],
+    [
+     "SUSTAINMENT TECHNOLOGIES, LLC",
+     1071631,
+     "STERIS MAINTENANCE"
+    ],
+    [
+     "A&B TECHNICAL LLC",
+     1004155,
+     "STERIS EQUIPMENT PM SERVICE AND SUPPORT"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Stryker Corporation": {
+  "keyword": "Stryker",
+  "all": {
+   "total": 5523188944,
+   "to_manufacturer": 15816787,
+   "to_others": 5507372157,
+   "awards": 91,
+   "resellers": 19,
+   "top_resellers": [
+    "GENERAL DYNAMICS LAND SYSTEMS INC.",
+    "CANADIAN COMMERCIAL CORPORATION",
+    "OSHKOSH DEFENSE LLC",
+    "KONGSBERG DEFENCE & AEROSPACE AS",
+    "TELEDYNE FLIR DEFENSE, INC."
+   ],
+   "examples": [
+    [
+     "GENERAL DYNAMICS LAND SYSTEMS INC.",
+     713398490,
+     "300 STRYKER DVH NEW AND EXCHANGE VEHICLES IN SUPPORT OF STRYKER BRIGADE COMBAT TEAM (SBCT)"
+    ],
+    [
+     "CANADIAN COMMERCIAL CORPORATION",
+     678235814,
+     "THE PROCUREMENT OF 150 FLAT-BOTTOM-HULL STRYKER VEHICLES UNDER FMS CASE FOR REPUBLIC OF BU"
+    ],
+    [
+     "GENERAL DYNAMICS LAND SYSTEMS INC.",
+     654759359,
+     "THIS CONTRACT IS FOR THE PRODUCTION OF DVH A1 ECP STRYKER VEHICLES. THE PURPOSE OF THIS AW"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 44112341,
+   "to_manufacturer": 0,
+   "to_others": 44112341,
+   "awards": 91,
+   "resellers": 12,
+   "top_resellers": [
+    "TRILLAMED LLC",
+    "BEACON POINT ASSOCIATES LLC",
+    "FOUR POINTS TECHNOLOGY, L.L.C.",
+    "MEDFINITY LLC",
+    "EMERITUS CLINICAL SOLUTIONS INC"
+   ],
+   "examples": [
+    [
+     "BEACON POINT ASSOCIATES LLC",
+     6505316,
+     "STRYKER ENDOSCOPE AND EQUIPMENT LEASE"
+    ],
+    [
+     "TRILLAMED LLC",
+     5085916,
+     "OPERATING ROOM RENOVATION PROJECT - STRYKER"
+    ],
+    [
+     "TRILLAMED LLC",
+     3795488,
+     "OR INTEGRATION EQUIPMENT (STRYKER)"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Sysmex America": {
+  "keyword": "Sysmex",
+  "all": {
+   "total": 9897215,
+   "to_manufacturer": 8266152,
+   "to_others": 1631062,
+   "awards": 14,
+   "resellers": 3,
+   "top_resellers": [
+    "MEDPHARM INC.",
+    "2A LLC",
+    "SIEMENS HEALTHCARE DIAGNOSTICS INC."
+   ],
+   "examples": [
+    [
+     "SYSMEX AMERICA, INC",
+     976502,
+     "LEASE OF SYSMEX HEMATOLOGY ANALYZERS AND REAGENTS IN SUPPORT OF THE DEPARTMENT OF PATHOLOG"
+    ],
+    [
+     "SYSMEX AMERICA, INC",
+     906315,
+     "INCORPORATE UPDATED PRICING FOR CAPE GIRARDEAU TO THE BPA FOR SYSMEX HEMATOLOGY TESTING RE"
+    ],
+    [
+     "SYSMEX AMERICA, INC",
+     903401,
+     "SYSMEX AMERICA, INC:1153873 [20-005171]"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 42652,
+   "to_manufacturer": 42652,
+   "to_others": 0,
+   "awards": 1,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": [
+    [
+     "SYSMEX AMERICA, INC",
+     42652,
+     "SYSMEX PAYMENT"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "TacMed Solutions": {
+  "keyword": "TacMed Solutions",
+  "all": {
+   "total": 30815,
+   "to_manufacturer": 30815,
+   "to_others": 0,
+   "awards": 1,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": [
+    [
+     "TACMED SOLUTIONS, LLC",
+     30815,
+     "REQUEST PURCHASE ORDER TO TACMED SOLUTIONS IN THE AMOUNT OF $30,815.38"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "status": "ok"
+ },
+ "Teleflex (BONUS \u2014 not on task list; model of open federal partner page)": {
+  "keyword": "Teleflex",
+  "all": {
+   "total": 528044,
+   "to_manufacturer": 344344,
+   "to_others": 183699,
+   "awards": 11,
+   "resellers": 4,
+   "top_resellers": [
+    "ARROW INTERNATIONAL, INC.",
+    "MOODY MARINE SERVICE LLC",
+    "MARATHON MEDICAL CORPORATION",
+    "SEA-TECH PRODUCTS, INC."
+   ],
+   "examples": [
+    [
+     "ARROW INTERNATIONAL, INC.",
+     86625,
+     "TELEFLEX AC3 OPTIMUS BALLOON PUMP SERVICE/ARROW INTERNATIONAL/VISN2/MANHATTAN VAMC/FY21"
+    ],
+    [
+     "TELEFLEX LLC",
+     69084,
+     "FY22 - GIMC BPA-TELEFLEX BASE PLUS OPTION YEAR ONE - MEDICAL SUPPLIES BASE YEAR"
+    ],
+    [
+     "TELEFLEX MEDICAL INCORPORATED",
+     67958,
+     "BALLOON PUMP MAINTENANCE TELEFLEX"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 11581,
+   "to_manufacturer": 0,
+   "to_others": 11581,
+   "awards": 1,
+   "resellers": 1,
+   "top_resellers": [
+    "SEA-TECH PRODUCTS, INC."
+   ],
+   "examples": [
+    [
+     "SEA-TECH PRODUCTS, INC.",
+     11581,
+     "REMOTE ACTUATOR STATION, USE FOR TELEFLEX RVVO SYSTEM MFR: TRIUMPH CONTROLS LLC DBA TRIUMP"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Tru-D SmartUVC": {
+  "keyword": "Tru-D",
+  "all": {
+   "total": 2051915,
+   "to_manufacturer": 736280,
+   "to_others": 1315635,
+   "awards": 19,
+   "resellers": 3,
+   "top_resellers": [
+    "L1 ENTERPRISES INCORPORATED",
+    "ACE MAINTENANCE & SERVICE INC",
+    "ATLANTIC DIVING SUPPLY, INC."
+   ],
+   "examples": [
+    [
+     "L1 ENTERPRISES INCORPORATED",
+     393000,
+     "TRU-D SMARTUVC IQ SYSTEM DISINFECTION DEVICE-TOWER & SCOUT"
+    ],
+    [
+     "L1 ENTERPRISES INCORPORATED",
+     225000,
+     "TRU-D SMARTUVC PM SERVICE AGREEMENT"
+    ],
+    [
+     "L1 ENTERPRISES INCORPORATED",
+     164600,
+     "TRU-D SMARTUVC IQ TOWER DISINFECTION DEVICES"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 51504,
+   "to_manufacturer": 0,
+   "to_others": 51504,
+   "awards": 2,
+   "resellers": 1,
+   "top_resellers": [
+    "L1 ENTERPRISES INCORPORATED"
+   ],
+   "examples": [
+    [
+     "L1 ENTERPRISES INCORPORATED",
+     36624,
+     "TRU-D SCOUT DISINFCTION SYSTEM"
+    ],
+    [
+     "L1 ENTERPRISES INCORPORATED",
+     14880,
+     "TRU-D SCOUT MAINTENANCE"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Ultra Clean Systems, Inc.": {
+  "keyword": "Ultra Clean",
+  "all": {
+   "total": 125402,
+   "to_manufacturer": 0,
+   "to_others": 125402,
+   "awards": 2,
+   "resellers": 2,
+   "top_resellers": [
+    "GETINGE USA SALES, LLC",
+    "EVOQUA WATER TECHNOLOGIES LLC"
+   ],
+   "examples": [
+    [
+     "GETINGE USA SALES, LLC",
+     112334,
+     "TRITON ULTRA CLEAN PM"
+    ],
+    [
+     "EVOQUA WATER TECHNOLOGIES LLC",
+     13068,
+     "1 YEAR SERVICE AND MAINTENANCE TO SUPPORT EVOQUA/XYLEM ULTRA CLEAN WATER SYSTEM USED BY NR"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 0,
+   "to_manufacturer": 0,
+   "to_others": 0,
+   "awards": 0,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": []
+  },
+  "status": "ok"
+ },
+ "Vocera (Stryker)": {
+  "keyword": "Vocera",
+  "all": {
+   "total": 179427815,
+   "to_manufacturer": 0,
+   "to_others": 179427815,
+   "awards": 100,
+   "resellers": 3,
+   "top_resellers": [
+    "ALVAREZ LLC",
+    "GOVERNMENT MARKETING AND PROCUREMENT, LLC",
+    "FOUR POINTS TECHNOLOGY, L.L.C."
+   ],
+   "examples": [
+    [
+     "ALVAREZ LLC",
+     10978537,
+     "VOCERA MAINT. - SDD"
+    ],
+    [
+     "ALVAREZ LLC",
+     7963424,
+     "VOCERA SERVICE AND MAINTENANCE"
+    ],
+    [
+     "GOVERNMENT MARKETING AND PROCUREMENT, LLC",
+     7531525,
+     "VOCERA MESSAGING SYSTEM"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 95144782,
+   "to_manufacturer": 0,
+   "to_others": 95144782,
+   "awards": 100,
+   "resellers": 3,
+   "top_resellers": [
+    "GOVERNMENT MARKETING AND PROCUREMENT, LLC",
+    "ALVAREZ LLC",
+    "FOUR POINTS TECHNOLOGY, L.L.C."
+   ],
+   "examples": [
+    [
+     "GOVERNMENT MARKETING AND PROCUREMENT, LLC",
+     7531525,
+     "VOCERA MESSAGING SYSTEM"
+    ],
+    [
+     "GOVERNMENT MARKETING AND PROCUREMENT, LLC",
+     5925336,
+     "VOCERA COMMUNICATION SYSTEM TO INCLUDE EQUIPMENT AND SERVICE SUPPORT FOR PORTLAND VAMC"
+    ],
+    [
+     "ALVAREZ LLC",
+     4741200,
+     "VOCERA COMMUNICATION SYSTEM"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Welch Allyn (Baxter / Hill-Rom)": {
+  "keyword": "Welch Allyn",
+  "all": {
+   "total": 8859888,
+   "to_manufacturer": 6586218,
+   "to_others": 2273670,
+   "awards": 23,
+   "resellers": 3,
+   "top_resellers": [
+    "ELECTRA-MED CORPORATION",
+    "ALKO ENTERPRISES INC",
+    "LAKOTA ENTERPRISES INC"
+   ],
+   "examples": [
+    [
+     "WELCH ALLYN, INC.",
+     2222751,
+     "WELCH ALLYN CONNEX VSM PREVENTIVE MAINTENANCE"
+    ],
+    [
+     "WELCH ALLYN, INC.",
+     2126674,
+     "WELCH ALLYN INTEGRATED WALL SYSTEM"
+    ],
+    [
+     "ALKO ENTERPRISES INC",
+     806327,
+     "WELCH ALLYN CONNEX VITAL SIGNS MACHINES, SOFTWARE AND ACCESSORIES"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 719385,
+   "to_manufacturer": 0,
+   "to_others": 719385,
+   "awards": 8,
+   "resellers": 3,
+   "top_resellers": [
+    "ELECTRA-MED CORPORATION",
+    "ENGAGED HEALTHCARE SOLUTIONS LLC",
+    "VETERANS HEALTHCARE SUPPLY SOLUTIONS, INC"
+   ],
+   "examples": [
+    [
+     "ELECTRA-MED CORPORATION",
+     332644,
+     "WELCH ALLYN GREEN SERIES 777 WALL TRANSF"
+    ],
+    [
+     "ELECTRA-MED CORPORATION",
+     257518,
+     "WELCH ALLYN 777 SERIES INTEGRATED WALL UNITS"
+    ],
+    [
+     "ELECTRA-MED CORPORATION",
+     32584,
+     "WELCH ALLYN EXAM EQUIPMENT"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "Xenex Disinfection Services": {
+  "keyword": "Xenex",
+  "all": {
+   "total": 6699814,
+   "to_manufacturer": 6699814,
+   "to_others": 0,
+   "awards": 31,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": [
+    [
+     "XENEX DISINFECTION SERVICES INC.",
+     710580,
+     "BLANKET PURCHASE AGREEMENT ORDER FOR XENEX UV DISINFECTION SYSTEM ANNUAL SERVICE MAINTENAN"
+    ],
+    [
+     "XENEX DISINFECTION SERVICES INC.",
+     695962,
+     "CTX XENEX UV ROBOTS MAINTENANCE & REPAIR SVCS"
+    ],
+    [
+     "XENEX DISINFECTION SERVICES INC.",
+     499995,
+     "XENEX DISINFECTION UNITS"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 93199,
+   "to_manufacturer": 93199,
+   "to_others": 0,
+   "awards": 1,
+   "resellers": 0,
+   "top_resellers": [],
+   "examples": [
+    [
+     "XENEX DISINFECTION SERVICES INC.",
+     93199,
+     "WARRENY XENEX ROBOTS"
+    ]
+   ]
+  },
+  "status": "ok"
+ },
+ "ZOLL Medical (Asahi Kasei)": {
+  "keyword": "Zoll",
+  "all": {
+   "total": 2496682,
+   "to_manufacturer": 615615,
+   "to_others": 1881067,
+   "awards": 6,
+   "resellers": 3,
+   "top_resellers": [
+    "RESCUE ONE TRAINING FOR LIFE INC",
+    "AFTER ACTION MEDICAL AND DENTAL SUPPLY, LLC",
+    "NATIONWIDE PHARMACEUTICAL LLC"
+   ],
+   "examples": [
+    [
+     "RESCUE ONE TRAINING FOR LIFE INC",
+     715630,
+     "ZOLL AED, BATTERIES PACK, 2 SETS OF PADS EACH, 1 CARRY CASE EACH RESCUE MASK  TO REPLACE L"
+    ],
+    [
+     "AFTER ACTION MEDICAL AND DENTAL SUPPLY, LLC",
+     621969,
+     "ZOLL DEFIBRILLATORS"
+    ],
+    [
+     "ZOLL MEDICAL CORPORATION",
+     327756,
+     "4568287929!ZOLL AED PLUS, PS SERIES, LCD, NO VOICE"
+    ]
+   ]
+  },
+  "setaside": {
+   "total": 2379413,
+   "to_manufacturer": 0,
+   "to_others": 2379413,
+   "awards": 37,
+   "resellers": 17,
+   "top_resellers": [
+    "AFTER ACTION MEDICAL AND DENTAL SUPPLY, LLC",
+    "NATIONWIDE PHARMACEUTICAL LLC",
+    "RESCUE ONE TRAINING FOR LIFE INC",
+    "AVMEDICAL LLC",
+    "MONO MACHINES LLC"
+   ],
+   "examples": [
+    [
+     "AFTER ACTION MEDICAL AND DENTAL SUPPLY, LLC",
+     621969,
+     "ZOLL DEFIBRILLATORS"
+    ],
+    [
+     "NATIONWIDE PHARMACEUTICAL LLC",
+     252009,
+     "ZOLL AED DEVICE PACKAGES (CLINICAL & TRAINING)"
+    ],
+    [
+     "RESCUE ONE TRAINING FOR LIFE INC",
+     165773,
+     "PURCHASE OF 70 ZOLL AUTOMATED DEFIBRILLATORS WITH PROGRAM MAINTENANCE AND LICENSES"
+    ]
+   ]
+  },
+  "status": "ok"
  }
 }

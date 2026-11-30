@@ -99,6 +99,7 @@ def econ(m, D):
     a1 = abilityone(m)
     fac *= 0.3 if a1 in ("HIGH", "CONFIRMED") else (0.7 if a1 == "MEDIUM" else 1.0)
     rev = min((sdv * CAPTURE_SDV + sb * CAPTURE_SB) * fac, SLICE_REV_CAP)
+    gm_override = None
     ev = BRAND.get(m["manufacturer"])
     basis = "PSC slice (no brand-named award found — UNEVIDENCED)"
     if ev and ev.get("accepted") and ev.get("all"):
@@ -109,9 +110,11 @@ def econ(m, D):
         rev = resold / (a["resellers"] + 1) * BRAND_ENTRANT_SHARE
         rev = min(rev, SLICE_REV_CAP * 4)
         basis = f"brand-named awards: ${a['to_others']:,} resold FY24-25 by {a['resellers']} resellers (VERIFIED), x{UNNAMED_MULT} unnamed (ASSUMPTION)"
+        if is_large(m):
+            gm_override = GM_CAPITAL
     elif not m.get("sdvosb_brand_dollars_fy24_25"):
         rev *= NO_EVIDENCE_HAIRCUT
-    gm = GM_BY_GROUP.get(pscs[0][:2], GM_DEFAULT)
+    gm = gm_override or GM_BY_GROUP.get(pscs[0][:2], GM_DEFAULT)
     bd = m.get("sdvosb_brand_dollars_fy24_25")
     if bd:
         # VERIFIED: this brand's own SDVOSB set-aside dollars (USAspending award descriptions,

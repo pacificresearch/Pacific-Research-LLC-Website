@@ -59,7 +59,23 @@
    "https://www.a-dec.com",
    "https://www.a-dec.com/find-a-rep/schools-and-government"
   ],
-  "slice": "A_medical"
+  "slice": "A_medical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "fedgov@a-dec.com printed at https://www.a-dec.com/find-a-rep/schools-and-government"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "A.R.K. Ramos Foundry & Mfg.",
@@ -120,7 +136,6 @@
    "https://www.aadcomed.com/find-a-rep/",
    "https://highergov.com/awardee/aadco-medical-inc-10054168"
   ],
-  "slice": "B_hospital_lab",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -136,7 +151,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "B_hospital_lab"
  },
  {
   "manufacturer": "Abatement Technologies, Inc.",
@@ -197,7 +213,6 @@
    "https://www.abbottrubber.com/about-us",
    "https://www.abbottrubber.com/contact"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -213,7 +228,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Accent Signage Systems (a Rowmark brand)",
@@ -301,7 +317,6 @@
    "https://www.accuratelockandhardware.com/about-us",
    "https://www.accuratelockandhardware.com/find-a-distributor/"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -317,7 +332,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Adrian Steel",
@@ -376,7 +392,6 @@
    "https://www.advancelifts.com/",
    "https://www.advancelifts.com/contact-us/"
   ],
-  "slice": "H_comms_vehicle",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -392,7 +407,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "H_comms_vehicle"
  },
  {
   "manufacturer": "Advance Tabco",
@@ -865,7 +881,6 @@
   "sources": [
    "https://www.amigomobility.com/"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -881,7 +896,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "Ampac USA",
@@ -1113,6 +1129,52 @@
   "slice": "H_comms_vehicle"
  },
  {
+  "manufacturer": "Arjo",
+  "website": "https://www.arjo.com/en-us/",
+  "hq_city_state": "Addison, IL (US)",
+  "industry": "Patient handling, hygiene, surfaces",
+  "product_categories": "Maxi Sky ceiling lifts, Sara Plus, Carendo, surfaces",
+  "psc_codes": [
+   "6530",
+   "6515",
+   "J065"
+  ],
+  "naics": "339113",
+  "size_signal": "large (Arjo AB)",
+  "us_made": "unknown",
+  "dealer_program": "restricted — 2019: exclusive agreements with two SDVOSBs",
+  "partner_url": "https://qbank.arjo.com/productdocumentation/Arjo_Government_Catalog.01.4.US.EN.pdf",
+  "federal_partner_program": "Government corporate accounts team; Government catalog (Oct 2025)",
+  "contact_name": "Nicholas Rodich",
+  "contact_title": "Senior Manager of Government Corporate Accounts (2019 press)",
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [
+   "Nicholas Rodich — Senior Manager of Government Corporate Accounts (2019)"
+  ],
+  "federal_presence": "VA SAC NX BPA (Carendo); FSS V797D50430, 36F79725D0231; ceiling lift BPA 2026–2031",
+  "contract_vehicles": [
+   "FSS V797D50430",
+   "FSS 36F79725D0231",
+   "Ceiling lift BPA 36C24126A0034"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Exclusive SDVOSB agreements; gray-market prohibited; OEM/authorized reseller only",
+  "existing_sdvosb_resellers": [
+   "Alliant Enterprises, LLC (exclusive, 2019)",
+   "Veteran Healthcare Supply Solutions (exclusive, 2019)"
+  ],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW",
+  "notes": null,
+  "sources": [
+   "https://prnewswire.com/news-releases/arjo-specialized-team-focuses-on-veterans-care-government-customers-300839196.html"
+  ],
+  "outreach_hold": "exclusive SDVOSB agreements with Alliant and Veteran Healthcare Supply Solutions (2019)",
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Armor Protective Packaging",
   "website": "https://www.armorvci.com",
   "hq_city_state": "Howell, MI (517 area code)",
@@ -1144,8 +1206,8 @@
    "https://www.armorvci.com/products/vci-paper/armor-wrap-military/",
    "https://www.armorvci.com/applications/armor-consumer-partnerships/"
   ],
-  "slice": "D_office_pack",
-  "outreach_hold": "veteran-owned GSA holder — competitor/teaming candidate, not a supplier"
+  "outreach_hold": "veteran-owned GSA holder — competitor/teaming candidate, not a supplier",
+  "slice": "D_office_pack"
  },
  {
   "manufacturer": "Armstrong Medical Industries",
@@ -1232,7 +1294,6 @@
    "https://www.artcobell.com/",
    "https://www.artcobell.com/dealer-locator"
   ],
-  "slice": "C_furniture",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -1248,7 +1309,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "C_furniture"
  },
  {
   "manufacturer": "Atlas Container Corporation",
@@ -1341,6 +1403,44 @@
   "slice": "F_hvac_electrical"
  },
  {
+  "manufacturer": "Avanos Medical (formerly Halyard / Kimberly-Clark Health)",
+  "website": "https://www.avanos.com",
+  "hq_city_state": "Alpharetta, GA",
+  "industry": "Pain management, enteral access",
+  "product_categories": "CORTRAK 2, Coolief RF ablation, enteral feeding",
+  "psc_codes": [
+   "6515"
+  ],
+  "naics": "339112",
+  "size_signal": "large (being acquired by American Industrial Partners per 2026 release title)",
+  "us_made": "partly",
+  "dealer_program": "unknown",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "VA FSS 36F79721D0147 (expiry 5/14/2026 — status unconfirmed); NX RF ablation 36C10G22D0042",
+  "contract_vehicles": [
+   "FSS 36F79721D0147",
+   "NX 36C10G22D0042"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "unknown",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "MEDIUM (unverified) — ownership change may reopen channel",
+  "notes": "Kimberly-Clark healthcare = Avanos/Halyard; treated as one record.",
+  "sources": [
+   "https://www.highergov.com/idv/36F79721D0147",
+   "https://www.vendorportal.ecms.va.gov/NAC/Search/Details/36F79721D0147"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "AXEON Water Technologies",
   "website": "https://www.axeonwater.com",
   "hq_city_state": "Temecula, CA",
@@ -1398,7 +1498,6 @@
    "https://bigbooth.com/gsa/",
    "https://bigbooth.com/contact-us/"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -1414,7 +1513,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Bailey Manufacturing Company",
@@ -1442,7 +1542,6 @@
   "sources": [
    "https://www.baileymfg.com"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -1458,7 +1557,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "Ballymore",
@@ -1518,7 +1618,6 @@
    "https://www.bardhvac.com/find-a-rep/",
    "https://www.bardhvac.com/about-bard/"
   ],
-  "slice": "F_hvac_electrical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -1534,7 +1633,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "F_hvac_electrical"
  },
  {
   "manufacturer": "Baudville",
@@ -1564,6 +1664,83 @@
    "https://www.baudville.com/pages/contact"
   ],
   "slice": "D_office_pack"
+ },
+ {
+  "manufacturer": "Baxter (infusion)",
+  "website": "https://www.baxter.com",
+  "hq_city_state": "Deerfield, IL",
+  "industry": "Infusion, renal",
+  "product_categories": "Novum IQ / Spectrum IQ pumps, sets",
+  "psc_codes": [
+   "6515"
+  ],
+  "naics": "339112",
+  "size_signal": "large (NYSE-listed)",
+  "us_made": "partly",
+  "dealer_program": "unknown",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "VA VISN infusion IDC awards (2025, multi-award 36C24125D0034 family)",
+  "contract_vehicles": [
+   "36C24125D0034 (multi-award, awardee list not confirmed)"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Pump fleets direct",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW",
+  "notes": "Baxter infusion-specific federal page not found.",
+  "sources": [
+   "https://www.highergov.com/contract/36C24125D0034-36C25925N0624"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
+  "manufacturer": "BD (Becton, Dickinson) — Pyxis / CareFusion",
+  "website": "https://www.bd.com",
+  "hq_city_state": "Franklin Lakes, NJ",
+  "industry": "Medication management, infusion, diagnostics",
+  "product_categories": "Pyxis MedStation ES, CII Safe, Alaris pumps, Veritor, FACS",
+  "psc_codes": [
+   "6515",
+   "6640",
+   "6550"
+  ],
+  "naics": "334510 / 339112",
+  "size_signal": "large (NYSE-listed)",
+  "us_made": "partly",
+  "dealer_program": "unknown — no published federal reseller program",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "DHA Pyxis ES contract up to $100M (2017); VA FSS 65 II A (e.g., 36F79719D0251/0253), 66 III cost-per-test; VISN-wide sole-source Pyxis upgrades",
+  "contract_vehicles": [
+   "FSS 36F79719D0251",
+   "FSS 36F79719D0253",
+   "GSA GS07F195DA"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Pyxis profile upgrades sole-sourced VISN-wide; proprietary software/service",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": 11300000,
+  "openness_to_new_sdvosb": "LOW-MEDIUM — demonstrated SDVOSB channel dollars but no published partner path",
+  "notes": "Identify current SDVOSB Pyxis resellers from FPDS before approaching.",
+  "sources": [
+   "https://news.bd.com/2017-03-01-Pyxis-TM-ES-System-to-Help-U-S-Department-of-Defense-Advance-Medication-Safety-and-Patient-Care",
+   "https://www.highergov.com/contract-opportunity/bd-pyxis-medication-and-supply-management-36c24426q0790-r-5bcc7/"
+  ],
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "Beam Global",
@@ -1621,6 +1798,44 @@
    "https://www.beckerorthopedic.com"
   ],
   "slice": "A_medical"
+ },
+ {
+  "manufacturer": "Beckman Coulter (Danaher)",
+  "website": "https://www.beckmancoulter.com",
+  "hq_city_state": "Brea, CA",
+  "industry": "Clinical lab diagnostics",
+  "product_categories": "Chemistry, hematology, urinalysis, immunoassay",
+  "psc_codes": [
+   "6640",
+   "6550"
+  ],
+  "naics": "334516 / 325413",
+  "size_signal": "large (Danaher)",
+  "us_made": "partly",
+  "dealer_program": "no — direct; GSS lists Beckman (relationship unverified)",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "FSS V797D70260; many VISN chemistry BPAs",
+  "contract_vehicles": [
+   "FSS V797D70260"
+  ],
+  "gov_pricing_or_dropship": "CPRR BPAs",
+  "authorization_constraints": "sole-source service",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW",
+  "notes": null,
+  "sources": [
+   "https://www.highergov.com/idv/V797D70260/",
+   "https://www.govsci.com/searching/supplier/Beckman--Coulter/"
+  ],
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "Behlman Electronics, Inc.",
@@ -1704,7 +1919,6 @@
   "sources": [
    "https://www.belson.com/"
   ],
-  "slice": "C_furniture",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -1720,7 +1934,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "C_furniture"
  },
  {
   "manufacturer": "Berkeley Nucleonics Corporation",
@@ -1872,7 +2087,6 @@
   "sources": [
    "https://www.birdcronin.com"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -1888,7 +2102,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "Bird Technologies",
@@ -1947,7 +2162,6 @@
    "https://www.bktechnologies.com/about-us/",
    "https://www.bktechnologies.com/about-us/"
   ],
-  "slice": "H_comms_vehicle",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -1963,7 +2177,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "H_comms_vehicle"
  },
  {
   "manufacturer": "Blickman",
@@ -2169,7 +2384,6 @@
    "https://www.bommer.com/about-us/",
    "https://www.bommer.com/contact-us/"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -2185,7 +2399,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Bondhus Corporation",
@@ -2301,7 +2516,23 @@
    "https://www.bretford.com/",
    "https://www.bretford.com/contact"
   ],
-  "slice": "C_furniture"
+  "slice": "C_furniture",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "contact@bretford.com printed at https://www.bretford.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Buckeye Fire Equipment",
@@ -2418,7 +2649,6 @@
    "https://www.busseinc.com",
    "https://busseinc.com/government-sales/"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -2434,7 +2664,44 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
+ },
+ {
+  "manufacturer": "Butterfly Network",
+  "website": "https://www.butterflynetwork.com",
+  "hq_city_state": "Burlington, MA",
+  "industry": "Handheld ultrasound",
+  "product_categories": "Butterfly iQ3 (TAA-compliant government bundle)",
+  "psc_codes": [
+   "6525",
+   "6515"
+  ],
+  "naics": "334517",
+  "size_signal": "large (per task; NYSE-listed, ~small headcount — verify)",
+  "us_made": "unknown — 'TAA compliant probe' stated",
+  "dealer_program": "unknown — government page has no partner list",
+  "partner_url": "https://english.butterflynetwork.com/government",
+  "federal_partner_program": "Director of Federal Sales role covers ECAT, SEWP, FSS/GSA, DLA TLS",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "Building out; GovRAMP certified (Feb 2026)",
+  "contract_vehicles": [],
+  "gov_pricing_or_dropship": "Government bundle, no recurring fees",
+  "authorization_constraints": "unknown",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "MEDIUM — early federal channel, no SDVOSB incumbent found",
+  "notes": null,
+  "sources": [
+   "https://english.butterflynetwork.com/government",
+   "https://www.monster.com/job-openings/director-federal-sales-chicago-il--43326d8f-7412-40f8-be09-143eff7c52c5"
+  ],
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "C-Line Products, Inc.",
@@ -2495,6 +2762,134 @@
    "https://www.cambro.com/contact-us"
   ],
   "slice": "C_furniture"
+ },
+ {
+  "manufacturer": "Canon Medical Systems USA",
+  "website": "https://us.medical.canon",
+  "hq_city_state": "Tustin, CA",
+  "industry": "Imaging",
+  "product_categories": "CT, X-ray, cath lab, ultrasound, MR",
+  "psc_codes": [
+   "6525"
+  ],
+  "naics": "334517",
+  "size_signal": "large",
+  "us_made": "no/partly",
+  "dealer_program": "no — direct",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "DLA/VA Radiology SPE2D117D0022 (~$775M federal, VA largest)",
+  "contract_vehicles": [
+   "SPE2D117D0022"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "OEM install/service",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW",
+  "notes": null,
+  "sources": [
+   "https://www.highergov.com/contract/SPE2D117D0022-36A79726F0039/"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
+  "manufacturer": "Capsa Healthcare",
+  "website": "https://capsahealthcare.com",
+  "hq_city_state": "Portland, OR (per company; not verified this run)",
+  "industry": "Medication carts, pharmacy automation, workstation carts",
+  "product_categories": "Trio/M38e/ACMI med carts, T7 tech cart, V6 wall station, Avalo carts, Kirby Lester KL1/KL1Plus/KL-SR counters and robots",
+  "psc_codes": [
+   "6530",
+   "6515",
+   "6640"
+  ],
+  "naics": "337127 / 339112",
+  "size_signal": "large (per task list; headcount not verified — Capsa may fall under manufacturing size standard, verify via SAM)",
+  "us_made": "unknown",
+  "dealer_program": "yes — government page names SDVOSB contract holders and per-vehicle partners",
+  "partner_url": "https://capsahealthcare.com/markets/government",
+  "federal_partner_program": "Government page routes VA buyers to i3 Federal (national contract), AB Martin (SDVOSB holder for VHA-wide and 65IIA), 7 SDVOSB VHA furniture IDIQ holders, Hokte (IHS)",
+  "contact_name": "Mike Raney",
+  "contact_title": "Director Corporate Sales (all other Capsa product inquiries)",
+  "contact_email": "mraney@capsahealthcare.com",
+  "contact_email_source_url": "https://capsahealthcare.com/markets/government",
+  "phone": "800.437.6633 (site header); 331-212-1594 (Mike Turone)",
+  "named_federal_leaders": [
+   "Mike Raney — Director Corporate Sales (mraney@capsahealthcare.com)",
+   "Mike Turone — Director Corporate Sales, Kirby Lester (mturone@capsahealthcare.com, 331-212-1594)",
+   "Kevin Bowler — i3 Federal (kevin@i3federal.com)",
+   "Shane Ahaus — AB Martin, SDVOSB contract holder (Sahaus@ABmartinServices.com, 479-212-0745)",
+   "Jerry Martin — AB Martin (Jmartin@ABmartinServices.com, 479-248-1122)"
+  ],
+  "federal_presence": "VA national contract 36C10G25D0003 (via i3 Federal); VHA-wide single award 36C10G21D0025 (KL1); 65IIA 36F79724D0069; VHA IDIQ Healthcare Furniture via 7 SDVOSB holders",
+  "contract_vehicles": [
+   "36C10G25D0003",
+   "36C10G21D0025",
+   "FSS 36F79724D0069",
+   "V797P-2073D (older FSS)",
+   "VHA IDIQ Healthcare Furniture"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Brand-name VA buys (e.g., Bronx ACMi carts, SDVOSB set-aside) accept only Capsa OEM product; national contract routed through i3 Federal",
+  "existing_sdvosb_resellers": [
+   "AB Martin",
+   "The Russell Group United",
+   "Cuna Supply",
+   "JohnsonDanforth, Inc.",
+   "JPL & Associates, LLC",
+   "SDV Office Systems, LLC",
+   "GovSolutions Inc.",
+   "Veteran Office Design LLC"
+  ],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "MEDIUM-HIGH — many SDVOSB holders already listed; named corporate sales directors with published emails",
+  "notes": "Emails on page are Cloudflare-protected; decoded verbatim from the page source.",
+  "sources": [
+   "https://capsahealthcare.com/markets/government",
+   "https://capsahealthcare.com/?p=21635"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
+  "manufacturer": "Cardinal Health (Kangaroo enteral pumps)",
+  "website": "https://www.cardinalhealth.com",
+  "hq_city_state": "Dublin, OH",
+  "industry": "Enteral feeding pumps",
+  "product_categories": "Kangaroo OMNI, ePump/Joey (end of life)",
+  "psc_codes": [
+   "6515"
+  ],
+  "naics": "339112",
+  "size_signal": "large (NYSE-listed)",
+  "us_made": "unknown",
+  "dealer_program": "unknown",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "VA-wide single requirements contract planned for enteral pumps (VA-24-00028489)",
+  "contract_vehicles": [],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Cardinal is itself a distributor; channel conflict likely",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW",
+  "notes": null,
+  "sources": [
+   "https://sam.gov/opp/7267712d88a7449b9a19184f71cb7d40/view"
+  ],
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "Carling Technologies",
@@ -2633,6 +3028,46 @@
    "https://www.centrixdental.com"
   ],
   "slice": "A_medical"
+ },
+ {
+  "manufacturer": "Cepheid (Danaher)",
+  "website": "https://www.cepheid.com",
+  "hq_city_state": "Sunnyvale, CA",
+  "industry": "Molecular diagnostics",
+  "product_categories": "GeneXpert instruments, Xpert cartridges",
+  "psc_codes": [
+   "6550",
+   "6640"
+  ],
+  "naics": "325413 / 334516",
+  "size_signal": "large (Danaher)",
+  "us_made": "partly",
+  "dealer_program": "no — direct; 'Government Partner Hub' is a customer page, not a reseller program",
+  "partner_url": "https://www.cepheid.com/en-US/about/government-molecular-solutions-partnership.html",
+  "federal_partner_program": "Government Partner Hub (customer-facing)",
+  "contact_name": null,
+  "contact_title": "Ordering Information",
+  "contact_email": "order.management@cepheid.com",
+  "contact_email_source_url": "https://www.cepheid.com/en-US/about/government-molecular-solutions-partnership.html",
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "GSA MAS GS-07F-0597T; DoD ECAT; VA VISN BPAs; MSPV; 92% of VA labs have GeneXpert",
+  "contract_vehicles": [
+   "GSA GS-07F-0597T",
+   "ECAT",
+   "VA VISN BPAs",
+   "MSPV"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Cartridge supply direct",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW",
+  "notes": "Email is an order-management address, not a channel address.",
+  "sources": [
+   "https://www.cepheid.com/en-US/about/government-molecular-solutions-partnership.html"
+  ],
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "Challenger Lifts",
@@ -3018,7 +3453,6 @@
    "https://www.sur-seal.com/",
    "https://www.sur-seal.com/about/"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -3034,7 +3468,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Coldspring",
@@ -3069,7 +3504,23 @@
    "https://coldspringusa.com/about-us/partner-with-us/our-people/",
    "https://coldspringusa.com/about-us/partner-with-us/our-quarries/"
   ],
-  "slice": "D_office_pack"
+  "slice": "D_office_pack",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@coldspringusa.com printed at https://coldspringusa.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Command Access Technologies",
@@ -3099,7 +3550,6 @@
    "https://www.commandaccess.com/distributors/",
    "https://www.commandaccess.com/contact/"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -3115,7 +3565,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "ComplianceSigns.com",
@@ -3404,7 +3855,6 @@
    "https://www.cortechusa.com/",
    "https://www.cortechusa.com/dealers"
   ],
-  "slice": "B_hospital_lab",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -3420,7 +3870,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "B_hospital_lab"
  },
  {
   "manufacturer": "Cotterman Company",
@@ -3594,7 +4045,6 @@
    "https://www.darran.com/",
    "https://www.darran.com/contact-us"
   ],
-  "slice": "C_furniture",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -3610,7 +4060,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "C_furniture"
  },
  {
   "manufacturer": "Datrex Inc.",
@@ -3966,6 +4417,46 @@
    "https://www.doorking.com/contact-us/"
   ],
   "slice": "E_hardware"
+ },
+ {
+  "manufacturer": "Draeger Inc.",
+  "website": "https://www.draeger.com/en-us_us",
+  "hq_city_state": "Telford, PA",
+  "industry": "Anesthesia, ventilation, monitoring, OR lights/booms",
+  "product_categories": "Anesthesia machines, ventilators, monitors, surgical lights, booms",
+  "psc_codes": [
+   "6515",
+   "6530"
+  ],
+  "naics": "334510 / 339112",
+  "size_signal": "large (Drägerwerk)",
+  "us_made": "partly",
+  "dealer_program": "unknown — none published",
+  "partner_url": "https://www.draeger.com/en-us_us/Hospital/Federal-Government",
+  "federal_partner_program": "Federal Government page exists (403 to direct fetch)",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "VA NX contract 36C10G24D0105 (surgical lights/booms, single award); DLA capital equipment IDIQ SPE2D124D0009; FSS 65 II A 36F79726D0078; ~$23M FY25",
+  "contract_vehicles": [
+   "NX 36C10G24D0105",
+   "DLA SPE2D124D0009",
+   "FSS 36F79726D0078"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "unknown",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW-MEDIUM",
+  "notes": null,
+  "sources": [
+   "https://www.draeger.com/en-us_us/Hospital/Workplace-Design/NX-Contract",
+   "https://govtribe.com/vendors/draeger-inc-dot-6l622"
+  ],
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "Dragonfly Energy (Battle Born Batteries)",
@@ -4348,6 +4839,46 @@
   "slice": "B_hospital_lab"
  },
  {
+  "manufacturer": "Ecolab (Healthcare)",
+  "website": "https://www.ecolab.com",
+  "hq_city_state": "St. Paul, MN",
+  "industry": "Infection prevention chemistry and equipment",
+  "product_categories": "Disinfectants, hand hygiene, Bioquell HPV, dish/warewash leasing",
+  "psc_codes": [
+   "6840",
+   "6515",
+   "7930"
+  ],
+  "naics": "325612",
+  "size_signal": "large (NYSE-listed)",
+  "us_made": "partly",
+  "dealer_program": "unknown",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "GSA GS07F0278K, 47QSWA20D003Y; VA PM agreements",
+  "contract_vehicles": [
+   "GSA GS07F0278K",
+   "GSA 47QSWA20D003Y"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "unknown",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW — mostly consumables (pure resale = kill under PRG gate)",
+  "notes": null,
+  "sources": [
+   "https://www.highergov.com/idv/GS07F0278K",
+   "https://govtribe.com/vendors/bioquell-inc-dot-3ybr1"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "ECS Composites",
   "website": "https://ecscomposites.com",
   "hq_city_state": "Grants Pass, OR (541 area code)",
@@ -4376,7 +4907,23 @@
    "https://ecscomposites.com/blogs/news/ecs-partners-with-jfl-to-advance-next-generation-cybersecurity-capabilities",
    "https://ecscomposites.com/blogs/news/ecs-composites-and-iti-engineering-partnership-protect-and-drive-f-35-performance"
   ],
-  "slice": "D_office_pack"
+  "slice": "D_office_pack",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "protect@ecscomposites.com printed at https://ecscomposites.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Eder Flag Manufacturing Co.",
@@ -4470,7 +5017,6 @@
    "https://www.electroswitch.com/service-support/find-a-sales-representative",
    "https://www.electroswitch.com/about-us"
   ],
-  "slice": "F_hvac_electrical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -4486,7 +5032,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "F_hvac_electrical"
  },
  {
   "manufacturer": "Elzetta Design, LLC",
@@ -4694,6 +5241,43 @@
   "slice": "C_furniture"
  },
  {
+  "manufacturer": "Ergotron (healthcare carts)",
+  "website": "https://www.ergotron.com",
+  "hq_city_state": "Eagan (St. Paul), MN",
+  "industry": "Medical carts and mounts",
+  "product_categories": "CareFit/StyleView carts, wall mounts, RhythmConnect cart software",
+  "psc_codes": [
+   "6530",
+   "7110"
+  ],
+  "naics": "337127 / 332510",
+  "size_signal": "large (per task; headcount not verified)",
+  "us_made": "unknown — TAA-compliant SKU list published",
+  "dealer_program": "yes — open 'Become an Authorized Partner' program (deal registration, seed units, training); government buyers routed to reseller partners",
+  "partner_url": "https://www.ergotron.com/for-partners",
+  "federal_partner_program": "Government page: buyers contact Ergotron and are connected to a reseller who provides GSA and state contract pricing; TAA-compliant product list",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "Sells via GSA reseller partners (e.g., CDW)",
+  "contract_vehicles": [],
+  "gov_pricing_or_dropship": "GSA/state contract pricing via reseller partners",
+  "authorization_constraints": "none published beyond partner enrollment",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "HIGH — open self-enroll partner program, reseller-only federal model",
+  "notes": "Ergotron pages 403 to direct fetch; content from search results of ergotron.com pages.",
+  "sources": [
+   "https://www.ergotron.com/en-us/markets/government",
+   "https://www.ergotron.com/for-partners",
+   "https://www.ergotron.com/en-us/markets/government/taa-compliant-products"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Ericson Manufacturing Co.",
   "website": "https://www.ericson.com",
   "hq_city_state": "Willoughby, OH",
@@ -4722,7 +5306,6 @@
    "https://www.ericson.com/en/content/contact-us",
    "https://www.ericson.com/en/catalog/node/products-jobsite-power-protection-power-distribution-units"
   ],
-  "slice": "F_hvac_electrical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -4738,7 +5321,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "F_hvac_electrical"
  },
  {
   "manufacturer": "Estwing Manufacturing",
@@ -4825,7 +5409,6 @@
    "https://www.exergen.com",
    "https://www.exergen.com/contact-us/"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -4841,7 +5424,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "EZ-ACCESS (Homecare Products, Inc.)",
@@ -4872,7 +5456,6 @@
    "https://www.ezaccess.com/pages/become-a-dealer",
    "https://www.ezaccess.com/pages/contact"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -4888,7 +5471,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "Falcon Electric, Inc.",
@@ -5187,6 +5771,45 @@
   "slice": "C_furniture"
  },
  {
+  "manufacturer": "Fisher & Paykel Healthcare",
+  "website": "https://www.fphcare.com",
+  "hq_city_state": "Irvine, CA (US)",
+  "industry": "Respiratory humidification, high-flow",
+  "product_categories": "Airvo 3, Optiflow, humidifiers, masks",
+  "psc_codes": [
+   "6515"
+  ],
+  "naics": "339112",
+  "size_signal": "large (NZX-listed)",
+  "us_made": "no — NZ/Mexico",
+  "dealer_program": "unknown — resellers (e.g., CME Corp) list F&P for government",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "VA FSS 36F79718D0447 (to 5/31/28)",
+  "contract_vehicles": [
+   "FSS 36F79718D0447"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "unknown",
+  "existing_sdvosb_resellers": [
+   "CME Corp (reseller claim; SDVOSB status not verified)"
+  ],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "MEDIUM (unverified)",
+  "notes": null,
+  "sources": [
+   "https://www.highergov.com/idv/36F79718D0447",
+   "https://www.cmecorp.com/brand/fisher-paykel-health/"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Fisher Space Pen Co.",
   "website": "https://www.spacepen.com",
   "hq_city_state": "Boulder City, NV",
@@ -5299,7 +5922,6 @@
    "https://www.fleetwoodfurniture.com/",
    "https://www.fleetwoodfurniture.com/become-a-dealer"
   ],
-  "slice": "C_furniture",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -5315,7 +5937,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "C_furniture"
  },
  {
   "manufacturer": "Flow Sciences, Inc.",
@@ -5558,6 +6181,43 @@
   "slice": "H_comms_vehicle"
  },
  {
+  "manufacturer": "Fujifilm Sonosite",
+  "website": "https://www.sonosite.com",
+  "hq_city_state": "Bothell, WA",
+  "industry": "Point-of-care ultrasound",
+  "product_categories": "Sonosite PX, ST, Edge II, iViz",
+  "psc_codes": [
+   "6525",
+   "6515"
+  ],
+  "naics": "334517",
+  "size_signal": "large (Fujifilm)",
+  "us_made": "partly (Bothell)",
+  "dealer_program": "unknown — none published",
+  "partner_url": null,
+  "federal_partner_program": "Federal handled by Fujifilm Healthcare Americas government account managers",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "DLA ultrasound IDIQ (~$800M, 2016); DoD sole-sources",
+  "contract_vehicles": [
+   "DLA ultrasound IDIQ (2016)"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "unknown",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW-MEDIUM",
+  "notes": null,
+  "sources": [
+   "https://www.govconwire.com/articles/dla-issues-800m-medical-ultrasound-equipment-idiq-to-fujifilm-sonosite"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Galaxy Control Systems",
   "website": "https://www.galaxysys.com",
   "hq_city_state": "Walkersville, MD",
@@ -5672,6 +6332,54 @@
    "https://www.gcx.com/about/"
   ],
   "slice": "B_hospital_lab"
+ },
+ {
+  "manufacturer": "GE HealthCare",
+  "website": "https://www.gehealthcare.com",
+  "hq_city_state": "Chicago, IL",
+  "industry": "Imaging, patient monitoring, anesthesia, ultrasound",
+  "product_categories": "CARESCAPE monitors, MUSE ECG, anesthesia (Datex-Ohmeda), CT/MR/X-ray",
+  "psc_codes": [
+   "6515",
+   "6525"
+  ],
+  "naics": "334510 / 334517",
+  "size_signal": "large (NASDAQ-listed)",
+  "us_made": "partly",
+  "dealer_program": "no open program — Trillamed is GE's sole authorized SDVOSB distributor per VA notices",
+  "partner_url": "https://www.gehealthcare.com/en-us/specialties/federal-health-solutions",
+  "federal_partner_program": "Federal Health Solutions page lists regional Government Account Executives; no reseller program",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [
+   "Fritz L'Esperance — Government Account Executive, Northeast",
+   "Ray Smith — GAE, South Central",
+   "Laura Torres — GAE, West",
+   "Robert Bravo — GAE, Heartland",
+   "Josh Odem — GAE, East"
+  ],
+  "federal_presence": "VA FSS 36F79725D0214; DLA ECAT used; patient monitoring federal contracts",
+  "contract_vehicles": [
+   "FSS 36F79725D0214"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "VA notices: Trillamed is 'GE Healthcare's Sole Authorized OEM SDVOSB distributor' (letter signed by GE Director of Government Contracts); Carescape upgrades proprietary, Trillamed sole authorized reseller/installer",
+  "existing_sdvosb_resellers": [
+   "Trillamed LLC (sole authorized SDVOSB)"
+  ],
+  "sdvosb_brand_dollars_fy24_25": 6300000,
+  "openness_to_new_sdvosb": "LOW — exclusive SDVOSB distributor in place",
+  "notes": "Only realistic path is subcontracting to Trillamed.",
+  "sources": [
+   "https://www.gehealthcare.com/en-us/specialties/federal-health-solutions",
+   "https://sam.gov/opp/83cabe3f8f7746bf9709c8f4b47c4ac4/view",
+   "https://sdvmpg.govets.com/sdvmpg-trillamed-llc.html"
+  ],
+  "outreach_hold": "Trillamed is GE's sole authorized SDVOSB distributor (GE letter cited in VA notices)",
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "Gemini, Inc.",
@@ -5816,6 +6524,47 @@
    "https://gersonco.com/contact-us/"
   ],
   "slice": "G_safety"
+ },
+ {
+  "manufacturer": "Getinge (Getinge USA Sales; Maquet)",
+  "website": "https://www.getinge.com/us",
+  "hq_city_state": "Wayne, NJ",
+  "industry": "OR, critical care, sterile processing",
+  "product_categories": "Servo ventilators, Maquet tables/lights/ceiling supply units, sterilizers, washers, ultrasonic cleaners",
+  "psc_codes": [
+   "6515",
+   "6530"
+  ],
+  "naics": "339112",
+  "size_signal": "large (Getinge AB)",
+  "us_made": "partly",
+  "dealer_program": "unknown — none published",
+  "partner_url": null,
+  "federal_partner_program": "None found; older press names a 'Director Corporate Accounts Government'",
+  "contact_name": "Greg Deaver",
+  "contact_title": "Director Corporate Accounts Government (older press item; currency unverified)",
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [
+   "Greg Deaver — Director Corporate Accounts Government (unverified current)"
+  ],
+  "federal_presence": "VA FSS 36F79721D0237 (~$57.1M obligated), V797P4452B; DHA sole-sources",
+  "contract_vehicles": [
+   "FSS 36F79721D0237",
+   "V797P4452B"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Proprietary software service OEM-only (DHA notice)",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW-MEDIUM",
+  "notes": "Getinge listed twice in task list; one record.",
+  "sources": [
+   "https://www.highergov.com/idv/36F79721D0237",
+   "https://sam.gov/opp/76e48b3d9ce4435db0b2bd5bc6d830bf/view"
+  ],
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "Ghent Manufacturing",
@@ -6141,6 +6890,86 @@
   "slice": "A_medical"
  },
  {
+  "manufacturer": "Guldmann Inc. (Guldmann A/S, Denmark)",
+  "website": "https://www.guldmann.com/us/",
+  "hq_city_state": "Tampa, FL (US sub)",
+  "industry": "Safe patient handling",
+  "product_categories": "GH3/GH3+ ceiling lifts, track systems, slings, install and PM service",
+  "psc_codes": [
+   "6530",
+   "6515",
+   "J065"
+  ],
+  "naics": "339113",
+  "size_signal": "large (per task; foreign-owned subsidiary, headcount not verified)",
+  "us_made": "unknown — VA waiver notes no domestic equivalent with Guldmann capabilities",
+  "dealer_program": "unknown — no published program; multiple SDVOSB distributors/service providers named in VA notices",
+  "partner_url": null,
+  "federal_partner_program": "None published",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "Direct VA awards (slings, inspections); frequent VA brand-name-or-equal and SDVOSB set-aside buys",
+  "contract_vehicles": [],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "VA RFQs require proof of authorization to resell; ceiling-lift install/PM requires Guldmann-certified service",
+  "existing_sdvosb_resellers": [
+   "Premier Medical Distributors, LLC (sole authorized SDVOSB service provider, Bedford)",
+   "Interior Fusion (2021)",
+   "Vets Access (2021)"
+  ],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "MEDIUM — demand is heavily SDVOSB set-aside and Guldmann already authorizes several SDVOSBs regionally; install/service certification is the gate",
+  "notes": "Strong fit for PRG biomed/HTM credential (install + PM). Nonavailability waiver exists for brand.",
+  "sources": [
+   "https://sam.gov/opp/bcffcf4ed5824c399ca365f4b6a8aa4e/view",
+   "https://www.madeinamerica.gov/waivers/nonavailability/667955887c791e5e29f7f803",
+   "https://www.highergov.com/awardee/guldmann-inc-10009184"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
+  "manufacturer": "Hamilton Medical",
+  "website": "https://www.hamilton-medical.com",
+  "hq_city_state": "Reno, NV (US)",
+  "industry": "Ventilation",
+  "product_categories": "C6, G5, T1 / T1 Military ventilators",
+  "psc_codes": [
+   "6515"
+  ],
+  "naics": "339112",
+  "size_signal": "large (per task; Swiss parent)",
+  "us_made": "no — Swiss",
+  "dealer_program": "unknown — direct",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "VA FSS 36F79722D0020; DLA PMCE SPE2D119D0021; SNS ventilators",
+  "contract_vehicles": [
+   "FSS 36F79722D0020",
+   "DLA SPE2D119D0021"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "VA national C6 requirement asked respondents to state manufacturer vs distributor",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW-MEDIUM",
+  "notes": null,
+  "sources": [
+   "https://sam.gov/opp/c05cda46dabc40ca8cd986d225ef42d2/view",
+   "https://highergov.com/contract/36F79722D0020-36C24624N1180"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Hamilton Products Group",
   "website": "https://www.hamiltonproductsgroup.com",
   "hq_city_state": "Hamilton/Fairfield, OH area",
@@ -6371,7 +7200,6 @@
    "https://www.hartwellmedical.com/us-sales/",
    "https://www.hartwellmedical.com/dealer-marketing-area/"
   ],
-  "slice": "G_safety",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -6387,7 +7215,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "G_safety"
  },
  {
   "manufacturer": "Hatco Corporation",
@@ -6533,7 +7362,6 @@
   "sources": [
    "https://www.hmark.com"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -6549,7 +7377,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "Helmer Scientific",
@@ -6636,6 +7465,49 @@
   "slice": "B_hospital_lab"
  },
  {
+  "manufacturer": "Hill-Rom / Baxter (beds)",
+  "website": "https://www.hillrom.com",
+  "hq_city_state": "Chicago (Baxter) / Batesville, IN",
+  "industry": "Hospital beds, surfaces, care communications",
+  "product_categories": "Progressa+, Centrella, Compella beds; SmartCare; Voalte",
+  "psc_codes": [
+   "6530",
+   "J065"
+  ],
+  "naics": "337127 / 339113",
+  "size_signal": "large (Baxter International)",
+  "us_made": "partly (Batesville, IN)",
+  "dealer_program": "unknown — no published federal program; SDVOSB distributors named in VA notices for Liko/Welch Allyn lines",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "FSS 65 II A 36F79721D0160 BPA (ceiling $623M; ordering to 01/31/27); VISN BPA calls",
+  "contract_vehicles": [
+   "FSS 36F79721D0160",
+   "V797P4434B"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Bed service often OEM-only (proprietary)",
+  "existing_sdvosb_resellers": [
+   "Electra-Med Corporation",
+   "Geo-Med, LLC",
+   "The Janz Corporation"
+  ],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "MEDIUM — Baxter/Hill-Rom already authorizes 3 SDVOSBs (Liko line); beds mostly direct via BPA",
+  "notes": "Resellers named are from Liko Golvo notice 36C25024Q0817.",
+  "sources": [
+   "https://www.highergov.com/idv/36F79721D0160/",
+   "https://sam.gov/opp/b62de955f7a24b9f95cf9eb865bc70ba/view"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Hillyard Industries",
   "website": "https://www.hillyard.com",
   "hq_city_state": "St. Joseph, MO",
@@ -6665,8 +7537,8 @@
    "https://www.hillyard.com/About-Us",
    "https://www.hillyard.com/resources-equipment-service-repair"
   ],
-  "slice": "D_office_pack",
-  "outreach_hold": "confirmed AbilityOne partner (co-brands SKILCRAFT) — mandatory-source overlap"
+  "outreach_hold": "confirmed AbilityOne partner (co-brands SKILCRAFT) — mandatory-source overlap",
+  "slice": "D_office_pack"
  },
  {
   "manufacturer": "HM Electronics (HME)",
@@ -6697,6 +7569,43 @@
    "https://hme.com/about/"
   ],
   "slice": "H_comms_vehicle"
+ },
+ {
+  "manufacturer": "Hologic",
+  "website": "https://www.hologic.com",
+  "hq_city_state": "Marlborough, MA",
+  "industry": "Women's health imaging, diagnostics",
+  "product_categories": "Mammography, biopsy, ThinPrep, Panther",
+  "psc_codes": [
+   "6525",
+   "6550"
+  ],
+  "naics": "334517 / 325413",
+  "size_signal": "large (NASDAQ-listed)",
+  "us_made": "partly",
+  "dealer_program": "unknown — none published",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "DLA imaging SPE2D117D0027; VA mammography PM awards",
+  "contract_vehicles": [
+   "DLA SPE2D117D0027"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "MQSA service by OEM",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW",
+  "notes": null,
+  "sources": [
+   "https://www.highergov.com/contract/SPE2D117D0027-36C24726F0003"
+  ],
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "Hoover Fence Co.",
@@ -6814,7 +7723,6 @@
    "https://www.hosemaster.com/",
    "https://www.hosemaster.com/about-us/who-we-are"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -6830,7 +7738,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Hougen Manufacturing",
@@ -6891,7 +7800,6 @@
    "https://www.hudsonlock.com/about-us/",
    "https://www.hudsonlock.com/distributors/"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -6907,7 +7815,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Humphrys Flag Company",
@@ -7026,6 +7935,42 @@
    "https://www.iacindustries.com/"
   ],
   "slice": "B_hospital_lab"
+ },
+ {
+  "manufacturer": "ICU Medical",
+  "website": "https://www.icumed.com",
+  "hq_city_state": "San Clemente, CA",
+  "industry": "Infusion",
+  "product_categories": "Plum 360, CADD-Solis ambulatory pumps, sets",
+  "psc_codes": [
+   "6515"
+  ],
+  "naics": "339112",
+  "size_signal": "large (NASDAQ-listed)",
+  "us_made": "partly",
+  "dealer_program": "unknown",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "VA nationwide infusion pump IDC 36C24125D0035 (ceiling $63M)",
+  "contract_vehicles": [
+   "36C24125D0035"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Pump fleets direct",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW",
+  "notes": null,
+  "sources": [
+   "https://www.highergov.com/idv/36C24125D0035"
+  ],
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "Ideal Power Inc.",
@@ -7286,6 +8231,45 @@
    "https://internationalplastics.com/"
   ],
   "slice": "D_office_pack"
+ },
+ {
+  "manufacturer": "Invacare",
+  "website": "https://invacare.com/us",
+  "hq_city_state": "Elyria, OH",
+  "industry": "Home medical equipment",
+  "product_categories": "Home beds, wheelchairs, oxygen concentrators",
+  "psc_codes": [
+   "6530",
+   "6515"
+  ],
+  "naics": "339113",
+  "size_signal": "large (per task; post-restructuring headcount not verified)",
+  "us_made": "partly",
+  "dealer_program": "yes (HME provider network) — no federal-specific program",
+  "partner_url": "https://invacare.com/us",
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "VA sole-source IDC 36C10G25D0051 (by statute); VA vendor portal V797D-70085 to 4/14/2027",
+  "contract_vehicles": [
+   "36C10G25D0051",
+   "V797D-70085"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "unknown",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "MEDIUM — dealer-based model",
+  "notes": null,
+  "sources": [
+   "https://www.highergov.com/idv/36C10G25D0051",
+   "https://www.vendorportal.ecms.va.gov/NAC/Search/Details/V797D-70085"
+  ],
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "Iron Duck",
@@ -7586,7 +8570,6 @@
    "https://www.junkinsafety.com/contact",
    "https://www.junkinsafety.com/about"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -7602,7 +8585,49 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
+ },
+ {
+  "manufacturer": "Karl Storz Endoscopy-America",
+  "website": "https://www.karlstorz.com",
+  "hq_city_state": "El Segundo, CA",
+  "industry": "Endoscopy, OR integration",
+  "product_categories": "Endoscopes, video towers, OR1 integration, scope service",
+  "psc_codes": [
+   "6515",
+   "6525",
+   "J065"
+  ],
+  "naics": "339112",
+  "size_signal": "large (Large Business per DLA IDIQ SPE2D120D0015 size determination)",
+  "us_made": "partly",
+  "dealer_program": "unknown — none published",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "DLA PMCE IDIQ SPE2D120D0015; VA FSS V797D30255 and 36F79723D0185; DLA OR integration ($371.8M)",
+  "contract_vehicles": [
+   "DLA SPE2D120D0015",
+   "FSS V797D30255",
+   "FSS 36F79723D0185"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Scope maintenance offers SDVOSB 10% price credit / subcontracting consideration (VA notice)",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW-MEDIUM — SDVOSB sole-source instrument buys exist but no published path",
+  "notes": null,
+  "sources": [
+   "https://www.businesswire.com/news/home/20200928005698/en",
+   "https://www.highergov.com/idv/SPE2D120D0015/"
+  ],
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "Kason Industries",
@@ -7631,7 +8656,6 @@
    "https://www.kasonind.com/",
    "https://www.kasonind.com/index.php/about"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -7647,7 +8671,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Kay Park Recreation",
@@ -7877,7 +8902,6 @@
    "https://www.knapeandvogt.com/pages/about-us",
    "https://www.knapeandvogt.com/pages/contact"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -7893,7 +8917,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Knapheide Manufacturing",
@@ -8045,7 +9070,6 @@
    "https://www.kwalu.com/contact-a-rep/",
    "https://www.kwalu.com/"
   ],
-  "slice": "B_hospital_lab",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -8061,7 +9085,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "B_hospital_lab"
  },
  {
   "manufacturer": "KwiKool (Kwikool International)",
@@ -8267,6 +9292,46 @@
   "slice": "F_hvac_electrical"
  },
  {
+  "manufacturer": "Leica Biosystems (Danaher)",
+  "website": "https://www.leicabiosystems.com",
+  "hq_city_state": "Deer Park, IL (US)",
+  "industry": "Anatomic pathology",
+  "product_categories": "BOND IHC stainers, reagents, microtomes, consumables",
+  "psc_codes": [
+   "6640",
+   "6550"
+  ],
+  "naics": "334516 / 325413",
+  "size_signal": "large (Danaher)",
+  "us_made": "partly — VA notes some products not US-made",
+  "dealer_program": "partial — Government Scientific Source (GSS) is small-business federal distributor",
+  "partner_url": null,
+  "federal_partner_program": "None published",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "Via GSS GSA GS-07F-5934R and ECAT SPE2DE19D0004; VA sole-source BPAs",
+  "contract_vehicles": [
+   "GSS GSA GS-07F-5934R",
+   "GSS ECAT SPE2DE19D0004"
+  ],
+  "gov_pricing_or_dropship": "VA notes GSS GSA/ECAT pricing higher than Leica open market (MOQ discounts)",
+  "authorization_constraints": "unknown",
+  "existing_sdvosb_resellers": [
+   "Government Scientific Source (small business; SDVOSB status not stated)"
+  ],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW-MEDIUM",
+  "notes": null,
+  "sources": [
+   "https://sam.gov/opp/47ff25d0f83a4e7f99bbc76377ebf7a1/view"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Lex Products",
   "website": "https://lexproducts.com",
   "hq_city_state": "Shelton, CT",
@@ -8416,6 +9481,49 @@
    "https://www.lightninglabels.com/wholesale-custom-label-reseller-program.html/"
   ],
   "slice": "D_office_pack"
+ },
+ {
+  "manufacturer": "Liko (Baxter / Hill-Rom)",
+  "website": "https://www.hillrom.com",
+  "hq_city_state": "Batesville, IN (Hill-Rom)",
+  "industry": "Patient lifts",
+  "product_categories": "Golvo/Viking floor lifts, LikoGuard ceiling lifts, slings",
+  "psc_codes": [
+   "6530",
+   "6515",
+   "J065"
+  ],
+  "naics": "339113",
+  "size_signal": "large (Baxter International)",
+  "us_made": "unknown",
+  "dealer_program": "partial — VA notice names OEM + three SDVOSB authorized distributors",
+  "partner_url": null,
+  "federal_partner_program": "None published",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "Via Hill-Rom FSS",
+  "contract_vehicles": [
+   "FSS 36F79721D0160 (Hill-Rom)"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Install services sole-sourced to Hill-Rom for warranty integrity (Black Hills notice); NMR forced unrestricted solicitation in Brockton notice",
+  "existing_sdvosb_resellers": [
+   "Electra-Med Corporation (Flint, MI)",
+   "Geo-Med, LLC (Lake Mary, FL)",
+   "The Janz Corporation (Columbus, OH)"
+  ],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "MEDIUM — multi-SDVOSB model",
+  "notes": "NMR explicitly cited by VA as limiting SDVOSB set-aside for Liko lifts.",
+  "sources": [
+   "https://sam.gov/opp/b62de955f7a24b9f95cf9eb865bc70ba/view",
+   "https://console.sweetspotgov.com/federal-contracts/1d666c85-c69e-5595-8014-7d8f7de703dd"
+  ],
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "LiquiTech, Inc.",
@@ -9030,6 +10138,47 @@
   "slice": "F_hvac_electrical"
  },
  {
+  "manufacturer": "Masimo",
+  "website": "https://www.masimo.com",
+  "hq_city_state": "Irvine, CA",
+  "industry": "Patient monitoring",
+  "product_categories": "Pulse oximetry, Root, capnography",
+  "psc_codes": [
+   "6515"
+  ],
+  "naics": "334510",
+  "size_signal": "large (NASDAQ-listed)",
+  "us_made": "partly",
+  "dealer_program": "unknown — none published",
+  "partner_url": "https://engineering.masimo.com/care-areas/other-care-areas/Government-and-military/",
+  "federal_partner_program": "Government page lists vehicles (403 to direct fetch); Government Accounts Manager role",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "FSS (36F79722D0142), VA SAC MSPV BPA, DLA DAPA, DLA VIPA, DLA PMCE ECAT (per search of masimo government page)",
+  "contract_vehicles": [
+   "FSS 36F79722D0142",
+   "MSPV BPA",
+   "DAPA",
+   "VIPA",
+   "PMCE ECAT"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "unknown",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW-MEDIUM",
+  "notes": null,
+  "sources": [
+   "https://masimo.fr/solutions/alternate/Government-and-military",
+   "https://highergov.com/idv/36F79722D0142"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Matthews International (Memorialization segment)",
   "website": "https://www.matw.com",
   "hq_city_state": "Pittsburgh, PA",
@@ -9060,8 +10209,8 @@
    "https://www.matw.com/about/management-team",
    "https://www.matw.com/about/board-of-directors"
   ],
-  "slice": "D_office_pack",
-  "outreach_hold": "competitor: holds VA cemetery bronze marker work; large (~4,700 staff)"
+  "outreach_hold": "competitor: holds VA cemetery bronze marker work; large (~4,700 staff)",
+  "slice": "D_office_pack"
  },
  {
   "manufacturer": "Mayhew Steel Products",
@@ -9241,6 +10390,41 @@
   "slice": "B_hospital_lab"
  },
  {
+  "manufacturer": "Medtronic",
+  "website": "https://www.medtronic.com",
+  "hq_city_state": "Minneapolis, MN (US ops)",
+  "industry": "Diversified medtech",
+  "product_categories": "Monitoring (Nellcor), capnography, surgical, GI Genius, neuromodulation",
+  "psc_codes": [
+   "6515"
+  ],
+  "naics": "339112 / 334510",
+  "size_signal": "large (NYSE-listed)",
+  "us_made": "partly — $441M 2017 TAA settlement with VA/DoD",
+  "dealer_program": "unknown — none published",
+  "partner_url": "https://www.medtronic.com/en-us/healthcare-professionals/specialties/federal-healthcare-solutions.html",
+  "federal_partner_program": "Federal healthcare page; ACM Government Strategic Programs team (job postings)",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "FSS and VA national contracts (GI Genius 2022, SCS 2024)",
+  "contract_vehicles": [],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "TAA compliance history",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW",
+  "notes": null,
+  "sources": [
+   "https://www.medtronic.com/en-us/healthcare-professionals/specialties/federal-healthcare-solutions.html",
+   "https://www.justice.gov/archives/opa/pr/medtronic-pay-441-million-resolve-allegations-it-unlawfully-sold-medical-devices-manufactured"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "MegaPhase, LLC",
   "website": "https://megaphase.com",
   "hq_city_state": "Stroudsburg, PA",
@@ -9323,7 +10507,6 @@
   "sources": [
    "https://www.mercurymed.com"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -9339,7 +10522,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "Mettler Electronics Corp.",
@@ -9423,7 +10607,6 @@
   "sources": [
    "https://www.microlinesurgical.com"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -9439,33 +10622,64 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "Midmark Corporation",
   "website": "https://www.midmark.com",
-  "hq_city_state": "Dayton/Versailles, OH",
-  "industry": "Hospital furniture/equipment",
-  "product_categories": "Exam/procedure tables and chairs, clinical casework, sterilizers, vitals",
+  "hq_city_state": "Dayton (Kettering), OH",
+  "industry": "Exam room equipment",
+  "product_categories": "Powered exam/procedure chairs and tables, exam lights, casework, vital signs, sterilizers",
   "psc_codes": [
    "6530",
-   "6515"
+   "6515",
+   "7110"
   ],
-  "naics": "339113",
-  "size_signal": "large (well-known national OEM; >size standard - usable on unrestricted/waivered buys only)",
-  "us_made": "unknown",
-  "dealer_program": "yes - authorized dealer network",
-  "partner_url": "https://www.midmark.com/",
+  "naics": "339112 / 337127",
+  "size_signal": "large (private; headcount not verified — check SBA size before relying on NMR)",
+  "us_made": "partly — major plants in Versailles OH (not stated on federal page)",
+  "dealer_program": "yes — publishes 'Authorized Government Distributors' and 'Furniture IDIQ Authorized Midmark Partners' on a dedicated federal page (launched May 2024)",
+  "partner_url": "https://midmark.com/medical/medical-solutions/us-federal-government",
+  "federal_partner_program": "Federal page lists 8 authorized government distributors + 7 VHA furniture IDIQ partners; multi-reseller, non-exclusive model",
   "contact_name": null,
   "contact_title": null,
   "contact_email": null,
   "contact_email_source_url": null,
-  "phone": "844-856-1235",
-  "federal_presence": "unknown",
-  "gov_pricing_or_dropship": "unknown",
-  "notes": "PRIORITY 2 - large OEM; record for unrestricted buys.",
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "FSS + GSA 36F79721D0152; NX EQ powered procedure exam chair 36C10G24D0070; NX EQ exam lights 36C10G25D0032 (holder Beacon Point Associates); DAPA SP0200-97-H-8000",
+  "contract_vehicles": [
+   "FSS/GSA 36F79721D0152",
+   "NX 36C10G24D0070",
+   "NX 36C10G25D0032 (Beacon Point)",
+   "DAPA SP0200-97-H-8000"
+  ],
+  "gov_pricing_or_dropship": "Request-a-quote form on federal page; no MOQ stated",
+  "authorization_constraints": "VA/DoD RFQs require OEM authorization letter (authorized dealer/distributor/reseller) for warranty",
+  "existing_sdvosb_resellers": [
+   "Beacon Point Associates (SDVOSB)",
+   "SDV Office Systems",
+   "Veteran Office Design LLC",
+   "1st American Medical Distributors",
+   "Alko Enterprises",
+   "CME Corp",
+   "EKLA Corporation",
+   "Mercy Medical",
+   "Sustainment Technologies LLC",
+   "Tagg Industries",
+   "A. Pomerantz Acquisition Corp",
+   "Cuna Supply LLC",
+   "GovSolutions",
+   "JPL & Associates",
+   "The Russell Group United LLC"
+  ],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "HIGH — published, multi-member government distributor roster that has grown; contact via page form",
+  "notes": "Distributor list includes several SDVOSB/VOSB furniture IDIQ holders; SDVOSB status of each listed distributor not verified here.",
   "sources": [
-   "https://www.midmark.com/"
+   "https://midmark.com/medical/medical-solutions/us-federal-government",
+   "https://midmark.com/newsroom/news-releases/2024/05/09/midmark-introduces-new-web-page-for-us-federal-government-customers"
   ],
   "slice": "B_hospital_lab"
  },
@@ -9495,7 +10709,61 @@
   "sources": [
    "https://www.midwestfolding.com/"
   ],
-  "slice": "C_furniture"
+  "slice": "C_furniture",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@midwestfolding.com printed at https://www.midwestfolding.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
+ },
+ {
+  "manufacturer": "Mindray North America",
+  "website": "https://www.mindray.com/na/",
+  "hq_city_state": "Mahwah, NJ",
+  "industry": "Monitoring, anesthesia, ultrasound",
+  "product_categories": "Patient monitors, Accutorr, ultrasound (TE7), anesthesia",
+  "psc_codes": [
+   "6515",
+   "6525"
+  ],
+  "naics": "334510",
+  "size_signal": "large (Shenzhen Mindray subsidiary)",
+  "us_made": "no — China-made (TAA risk; verify country of origin per SKU)",
+  "dealer_program": "partial — Alliant Enterprises named 'Authorized Government Distributor' in VA notice",
+  "partner_url": null,
+  "federal_partner_program": "None published",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "Limited; IHS and Army MEDCOM direct awards; VA via Alliant",
+  "contract_vehicles": [],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "China origin: TAA/Buy American and DoD Section 889-type scrutiny possible",
+  "existing_sdvosb_resellers": [
+   "Alliant Enterprises"
+  ],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW — sole government distributor named; country-of-origin risk",
+  "notes": null,
+  "sources": [
+   "https://samdaily.us/archive/2021/07-July/03-Jul-2021/FBO-06048869.htm"
+  ],
+  "outreach_hold": "Alliant named government distributor; products China-made (TAA/BAA risk)",
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "Minuteman UPS (Para Systems, Inc.)",
@@ -9526,7 +10794,6 @@
    "https://minutemanups.com/power-partner-program/",
    "https://minutemanups.com/contact/"
   ],
-  "slice": "F_hvac_electrical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -9542,7 +10809,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "F_hvac_electrical"
  },
  {
   "manufacturer": "Mission Solar Energy",
@@ -9599,7 +10867,23 @@
    "https://mitylite.com/about",
    "https://www.mitylite.com/contact"
   ],
-  "slice": "C_furniture"
+  "slice": "C_furniture",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "FLAG",
+     "detail": "info@mityinc.com printed at https://mitylite.com/about — email domain mityinc.com != site mitylite.com"
+    }
+   ],
+   "result": "FLAG"
+  }
  },
  {
   "manufacturer": "ML Kishigo",
@@ -9887,7 +11171,6 @@
   "sources": [
    "https://www.muellersportsmed.com"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -9903,7 +11186,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "Murdock Manufacturing",
@@ -9991,7 +11275,6 @@
    "https://nesbearings.com/",
    "https://nesbearings.com/contact-us/"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -10007,7 +11290,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "National Foam",
@@ -10064,7 +11348,6 @@
    "https://www.ngp.com/",
    "https://www.ngp.com/ngp/contact-us"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -10080,7 +11363,45 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
+ },
+ {
+  "manufacturer": "Natus Medical",
+  "website": "https://natus.com",
+  "hq_city_state": "Middleton, WI",
+  "industry": "Neurology, sleep, hearing",
+  "product_categories": "EEG, EMG, PSG, Otometrics audiology/vestibular",
+  "psc_codes": [
+   "6515"
+  ],
+  "naics": "334510",
+  "size_signal": "large (per task; private, ArchiMed)",
+  "us_made": "partly",
+  "dealer_program": "limited — 'few select distributors for Hearing and Balance products'; Natus sole provider otherwise",
+  "partner_url": null,
+  "federal_partner_program": "None published",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "FSS 36F79718D0330; ECAT (older release); VA SDVOSB set-aside EEG buys",
+  "contract_vehicles": [
+   "FSS 36F79718D0330"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Authorized Distributor Letter signed within 90 days",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW-MEDIUM",
+  "notes": null,
+  "sources": [
+   "https://www.highergov.com/idv/36F79718D0330",
+   "https://samsearch.co/gov-explore/federal/6515-natus-eeg-acquisition-systems/36C24126Q0694"
+  ],
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "NELCO Worldwide",
@@ -10200,6 +11521,41 @@
   "slice": "F_hvac_electrical"
  },
  {
+  "manufacturer": "Nihon Kohden America",
+  "website": "https://us.nihonkohden.com",
+  "hq_city_state": "Irvine, CA",
+  "industry": "Monitoring, neurology, sleep, ventilation",
+  "product_categories": "Monitors, EEG, PSG, ventilators",
+  "psc_codes": [
+   "6515"
+  ],
+  "naics": "334510",
+  "size_signal": "large (Nihon Kohden Corp.)",
+  "us_made": "partly",
+  "dealer_program": "unknown — none published",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "Direct VA/DoD/HHS awards; $35M DoD contract (older)",
+  "contract_vehicles": [],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "OEM authorization letter required in VA notices",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "MEDIUM (unverified) — no SDVOSB incumbent found",
+  "notes": null,
+  "sources": [
+   "https://www.ocbj.com/news/weekly-news/irvine-nihon-unit-lands-35-million-defense-contrac/",
+   "https://www.highergov.com/awardee/nihon-kohden-america-inc-198126798"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Nonin Medical, Inc.",
   "website": "https://www.nonin.com",
   "hq_city_state": "Plymouth, MN",
@@ -10256,7 +11612,23 @@
    "https://www.norix.com/",
    "https://www.norix.com/about-us"
   ],
-  "slice": "B_hospital_lab"
+  "slice": "B_hospital_lab",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "furniture@norix.com printed at https://www.norix.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Northern Technologies International Corp. (ZERUST)",
@@ -10432,7 +11804,6 @@
    "https://www.nustep.com/contact-us/",
    "https://www.nustep.com/find-your-representative/"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -10448,7 +11819,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "Nyco Products Company",
@@ -10536,7 +11908,6 @@
    "https://www.ofs.com/",
    "https://www.ofs.com/contact-us"
   ],
-  "slice": "C_furniture",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -10552,7 +11923,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "C_furniture"
  },
  {
   "manufacturer": "Ohio Medical",
@@ -10582,7 +11954,6 @@
    "https://www.ohiomedical.com/about-us/",
    "https://www.ohiomedical.com/contact-us/"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -10598,7 +11969,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "Olsun Electrics Corporation",
@@ -10628,6 +12000,90 @@
    "https://www.olsun.com/about-us/"
   ],
   "slice": "F_hvac_electrical"
+ },
+ {
+  "manufacturer": "Olympus America",
+  "website": "https://www.olympusamerica.com",
+  "hq_city_state": "Center Valley, PA",
+  "industry": "Endoscopy, surgical",
+  "product_categories": "GI/urology/respiratory/surgical scopes, capital and single-use",
+  "psc_codes": [
+   "6515",
+   "6525"
+  ],
+  "naics": "339112",
+  "size_signal": "large (Olympus Corp.)",
+  "us_made": "partly",
+  "dealer_program": "partial — 3-year SDVOSB reseller agreement with First Nation Group effective May 1, 2026 (exclusivity not stated)",
+  "partner_url": "https://content.olympusamerica.com/node/3689",
+  "federal_partner_program": "Run by VP Government, Third Party Intermediaries, and Tender Management",
+  "contact_name": "Chad Phillips",
+  "contact_title": "VP Government, Third Party Intermediaries, and Tender Management",
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [
+   "Chad Phillips — VP Government, Third Party Intermediaries, and Tender Management"
+  ],
+  "federal_presence": "VA FSS 36F79721D0168 (scope leases, VISN orders); First Nation Group reseller",
+  "contract_vehicles": [
+   "FSS 36F79721D0168"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "CIA history with HHS-OIG (kickback settlement) — compliance-heavy",
+  "existing_sdvosb_resellers": [
+   "First Nation Group",
+   "Alliant Enterprises (Alliant profile lists Olympus)"
+  ],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW-MEDIUM — just signed a 3-year SDVOSB deal",
+  "notes": "Only published email is PR (publicrelations.americas@olympus.com) — not a channel address.",
+  "sources": [
+   "https://content.olympusamerica.com/node/3689"
+  ],
+  "outreach_hold": "3-year federal distribution deal with First Nation Group signed May 2026",
+  "slice": "I_medical_oem_clean"
+ },
+ {
+  "manufacturer": "Omnicell",
+  "website": "https://www.omnicell.com",
+  "hq_city_state": "Fort Worth, TX",
+  "industry": "Medication management automation",
+  "product_categories": "XT automated dispensing cabinets, IV compounding, central pharmacy",
+  "psc_codes": [
+   "6515",
+   "6530",
+   "7G21"
+  ],
+  "naics": "334118 / 333318",
+  "size_signal": "large (NASDAQ-listed)",
+  "us_made": "partly",
+  "dealer_program": "unknown — none published",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "VA FSS 65 II A 36F79723D0073; Army MEDCOM ~$48.8M; FY25 ~$36.9M obligations (GovTribe)",
+  "contract_vehicles": [
+   "FSS 36F79723D0073"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Proprietary install/software",
+  "existing_sdvosb_resellers": [
+   "Trillamed LLC (per GovETS profile listing Omnicell among its OEMs)"
+  ],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW-MEDIUM",
+  "notes": null,
+  "sources": [
+   "https://www.highergov.com/idv/36F79723D0073/",
+   "https://sdvmpg.govets.com/sdvmpg-trillamed-llc.html"
+  ],
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "Orion Energy Systems, Inc.",
@@ -10687,7 +12143,6 @@
    "https://www.ottoexcellence.com/contact-us",
    "https://www.ottoexcellence.com/about-us"
   ],
-  "slice": "F_hvac_electrical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -10703,7 +12158,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "F_hvac_electrical"
  },
  {
   "manufacturer": "Palmer Hamilton",
@@ -10763,7 +12219,6 @@
    "https://www.panelbuilt.com/gsa-codes/",
    "https://www.panelbuilt.com/corporate-contact-information/become-a-dealer/"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -10779,7 +12234,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Par-Kut International",
@@ -10809,7 +12265,6 @@
    "https://www.parkut.com/about-us/",
    "https://www.parkut.com/about-us/faqs/"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -10825,7 +12280,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Paragon Films, Inc.",
@@ -10971,7 +12427,6 @@
    "https://www.parkerlabs.com/",
    "https://www.parkerlabs.com/contact-us/"
   ],
-  "slice": "B_hospital_lab",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -10987,7 +12442,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "B_hospital_lab"
  },
  {
   "manufacturer": "PBC Linear",
@@ -11017,7 +12473,6 @@
    "https://www.pbclinear.com/pages/about",
    "https://www.pbclinear.com/pages/sales-support"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -11033,7 +12488,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Peak Beam Systems, Inc.",
@@ -11147,7 +12603,6 @@
    "https://www.penflex.com/",
    "https://www.penflex.com/contact-us/"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -11163,7 +12618,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Perlick Corporation",
@@ -11251,6 +12707,77 @@
   "slice": "E_hardware"
  },
  {
+  "manufacturer": "Philips Healthcare (Philips North America)",
+  "website": "https://www.usa.philips.com/healthcare",
+  "hq_city_state": "Cambridge, MA (US HQ)",
+  "industry": "Patient monitoring, imaging, AEDs, sleep/respiratory",
+  "product_categories": "IntelliVue monitoring, imaging, HeartStart AEDs, tele-ICU, sleep",
+  "psc_codes": [
+   "6515",
+   "6525",
+   "7G21"
+  ],
+  "naics": "334510 / 334517",
+  "size_signal": "large (Royal Philips multinational)",
+  "us_made": "partly — unknown per product",
+  "dealer_program": "yes — federal page says Philips maintains a prime VA FSS contract 'as well as relationships with several distributors'; SDVOSB-designated SEWP/CIO-CS groups",
+  "partner_url": "https://www.usa.philips.com/healthcare/government/contract-vehicles",
+  "federal_partner_program": "No public application; federal BD leads published by agency (VA / DoD / OGA)",
+  "contact_name": "Christina Nichols",
+  "contact_title": "Business Development — VA",
+  "contact_email": "Christina.Nichols@Philips.com",
+  "contact_email_source_url": "https://www.usa.philips.com/healthcare/government/contract-vehicles",
+  "phone": null,
+  "named_federal_leaders": [
+   "Christina Nichols — Business Development, VA (Christina.Nichols@Philips.com)",
+   "Christopher Stice — Business Development, DoD (Christopher.Stice@Philips.com)",
+   "Heidi Bernardo — Business Development, OGA (Heidi.Bernardo@Philips.com)",
+   "Dr. Adrian G. Scioli — Contracting (Adrian.Scioli@Philips.com)",
+   "Tracee Houston — Contracting (Tracee.Houston@Philips.com)"
+  ],
+  "federal_presence": "VA FSS 65 II A 36F79720D0042 (to 01/01/2030); DLA/VA Radiology & Imaging SPE2D117D0014 / ECAT SPE2D11D7001 / VA797H17D0022; DIN-PACS IV SPE2D119D0036; DLA PMCE SPE2D119D0014 / ECAT SPE2D119D7006; VA tele-critical care $100M",
+  "contract_vehicles": [
+   "FSS 36F79720D0042",
+   "SPE2D117D0014",
+   "ECAT SPE2D11D7001",
+   "SPE2D119D0036",
+   "PMCE SPE2D119D0014",
+   "ECAT SPE2D119D7006"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "VA notices require Authorized Distributor Letter from OEM signed within last 90 days; monitor software/upgrades often sole-sourced to authorized SDVOSB",
+  "existing_sdvosb_resellers": [
+   "Four Points Technology",
+   "Alliant Enterprises (Alliant Healthcare Products)",
+   "The MacLean Group LLC"
+  ],
+  "sdvosb_brand_dollars_fy24_25": 20100000,
+  "openness_to_new_sdvosb": "MEDIUM-HIGH — already runs 3+ SDVOSB resellers non-exclusively; named VA/DoD BD leads with emails",
+  "notes": "Emails are Cloudflare-protected on page; decoded verbatim from page source.",
+  "sources": [
+   "https://www.usa.philips.com/healthcare/government/contract-vehicles",
+   "https://www.usa.philips.com/healthcare/government/contract-vehicles/gsa-schedules",
+   "https://sam.gov/opp/4fc61d0893f44b98a0cdf8cd875abcb1/view"
+  ],
+  "slice": "I_medical_oem_clean",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "Christina.Nichols@Philips.com printed at https://www.usa.philips.com/healthcare/government/contract-vehicles"
+    }
+   ],
+   "result": "CLEAR"
+  }
+ },
+ {
   "manufacturer": "Phillips Safety Products",
   "website": "https://phillips-safety.com",
   "hq_city_state": "Middlesex, NJ",
@@ -11335,7 +12862,23 @@
    "https://www.pioneerpowersolutions.com/contact/",
    "https://www.pioneerpowersolutions.com/277-pioneer-power-secures-significant-distributed-power-order-in-mission-critical-resiliency-market/"
   ],
-  "slice": "F_hvac_electrical"
+  "slice": "F_hvac_electrical",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "e-blocsales1@pioneerpowersolutions.com printed at https://www.pioneerpowersolutions.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Piper Products",
@@ -11394,7 +12937,6 @@
    "https://plastomatic.com/distributors/",
    "https://plastomatic.com/contact/"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -11410,7 +12952,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Polar King International, Inc.",
@@ -11499,7 +13042,6 @@
    "https://polarproducts.com",
    "https://polarproducts.com/pages/gsa-contract"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -11515,7 +13057,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "Polymer Packaging, Inc.",
@@ -11604,7 +13147,6 @@
    "https://www.portafab.com/find-dealer.html",
    "https://www.portafab.com/distributor-center.html"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -11620,7 +13162,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Portland Bolt & Manufacturing",
@@ -11967,8 +13510,8 @@
    "https://www.protectivepackaging.net/contact/press-enquiries/",
    "https://www.protectivepackaging.net/about-us"
   ],
-  "slice": "D_office_pack",
-  "outreach_hold": "veteran-owned GSA holder — competitor/teaming candidate, not a supplier"
+  "outreach_hold": "veteran-owned GSA holder — competitor/teaming candidate, not a supplier",
+  "slice": "D_office_pack"
  },
  {
   "manufacturer": "Pryor Products",
@@ -11997,7 +13540,6 @@
    "https://pryorproducts.com/",
    "https://pryorproducts.com/contact/"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -12013,7 +13555,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "Pulpdent Corporation",
@@ -12100,7 +13643,23 @@
    "https://www.quabbin.com/contact-us",
    "https://www.quabbin.com/about"
   ],
-  "slice": "H_comms_vehicle"
+  "slice": "H_comms_vehicle",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@quabbin.com printed at https://www.quabbin.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Quantum Storage Systems",
@@ -12223,6 +13782,46 @@
   "slice": "B_hospital_lab"
  },
  {
+  "manufacturer": "Rauland (Rauland-Borg Corp.)",
+  "website": "https://www.rauland.com",
+  "hq_city_state": "Mount Prospect, IL",
+  "industry": "Nurse call / clinical communications",
+  "product_categories": "Responder 5 nurse call servers, software, hardware; integration",
+  "psc_codes": [
+   "6350",
+   "6515",
+   "7G21",
+   "DA10"
+  ],
+  "naics": "334290 / 334220",
+  "size_signal": "large (AMETEK subsidiary; per task)",
+  "us_made": "unknown",
+  "dealer_program": "yes (regional) — sells via territory-exclusive authorized dealers/distributors; Vendor Integration Partner (VIP) program for tech partners",
+  "partner_url": null,
+  "federal_partner_program": "No federal program found; VA buys through local authorized dealers",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "VA standard nurse call (Responder 5 on VA TRM); VA sole-sources to authorized local providers",
+  "contract_vehicles": [],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Territory-exclusive dealers (e.g., 'sole authorized distributor for that state'); VA requires OEM authorization letter; licensed low-voltage install and Rauland-certified techs",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW — territorial dealer exclusivity",
+  "notes": "Path = teaming/sub to the territory dealer.",
+  "sources": [
+   "https://cecinfo.com/about-cec/news-and-events/cec-news/press-releases/rauland-healthcare-and-cec-sign-iowa-partnership-update2/",
+   "https://www.oit.va.gov/Services/TRM/ToolPage.aspx?tid=15823",
+   "https://sam.gov/opp/a5034411a63f4f3e99d906e039dc723d/view"
+  ],
+  "outreach_hold": "dealers hold exclusive territories",
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Ray-Bar Engineering Corp.",
   "website": "https://www.raybar.com",
   "hq_city_state": "Glendora, CA",
@@ -12340,6 +13939,41 @@
   "slice": "G_safety"
  },
  {
+  "manufacturer": "ResMed",
+  "website": "https://www.resmed.com",
+  "hq_city_state": "San Diego, CA",
+  "industry": "Sleep and respiratory",
+  "product_categories": "AirSense 11 PAP, Astral ventilators, masks",
+  "psc_codes": [
+   "6515"
+  ],
+  "naics": "339112",
+  "size_signal": "large (NYSE-listed)",
+  "us_made": "partly (Singapore/Australia major)",
+  "dealer_program": "yes (HME) — distributor inquiries via Contact Us; terms bar resale except to patients unless authorized in writing",
+  "partner_url": "https://www.resmed.com/en-us/supplier",
+  "federal_partner_program": "None federal-specific found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "VA buys large PAP stock orders and Astral ventilators; GSA price list 36F79719D0027 references ResMed (via third party)",
+  "contract_vehicles": [],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Written ResMed authorization required to resell (General Terms of Sale)",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "MEDIUM — established HME distributor onboarding path",
+  "notes": null,
+  "sources": [
+   "https://www.resmed.com/en-us/supplier",
+   "https://sam.gov/opp/1de94e1704914c808d06a4bbecba255e/view"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Revere Survival Inc.",
   "website": "https://reveresurvival.com",
   "hq_city_state": "Jacksonville, FL",
@@ -12397,7 +14031,23 @@
    "https://rfindustries.com/about-us/",
    "https://rfindustries.com/distributors/"
   ],
-  "slice": "H_comms_vehicle"
+  "slice": "H_comms_vehicle",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "rfi@rfindustries.com printed at https://rfindustries.com/contact/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Richards Industries",
@@ -12426,7 +14076,6 @@
    "https://www.richardsind.com/about/",
    "https://www.richardsind.com/contact-us/"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -12442,7 +14091,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Rifton Equipment",
@@ -12470,7 +14120,6 @@
   "sources": [
    "https://www.rifton.com"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -12486,7 +14135,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "Rigid Lifelines",
@@ -12548,7 +14198,6 @@
    "https://www.ritron.com/about/",
    "https://www.ritron.com/find-a-dealer/"
   ],
-  "slice": "H_comms_vehicle",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -12564,7 +14213,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "H_comms_vehicle"
  },
  {
   "manufacturer": "RKI Instruments",
@@ -13267,7 +14917,6 @@
   "sources": [
    "https://www.scottspecialties.com"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -13283,7 +14932,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "Seating Inc.",
@@ -13341,7 +14991,6 @@
    "https://www.sdcsecurity.com/about-sdc",
    "https://www.sdcsecurity.com/contact"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -13357,7 +15006,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Sellars Absorbent Materials",
@@ -13623,6 +15273,45 @@
   "slice": "B_hospital_lab"
  },
  {
+  "manufacturer": "Siemens Healthineers",
+  "website": "https://www.siemens-healthineers.com/en-us",
+  "hq_city_state": "Malvern, PA",
+  "industry": "Imaging, diagnostics",
+  "product_categories": "CT, MR, X-ray, lab diagnostics",
+  "psc_codes": [
+   "6525",
+   "6640"
+  ],
+  "naics": "334517",
+  "size_signal": "large",
+  "us_made": "partly",
+  "dealer_program": "no — direct federal team",
+  "partner_url": "https://www.siemens-healthineers.com/en-us/about-us/federal-accounts",
+  "federal_partner_program": "Federal Accounts page (no reseller program)",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "DLA/VA Radiology SPE2D1-17-D-0023; VA FSS V797D-30175; GSA MAS 47QSMS25D0017",
+  "contract_vehicles": [
+   "SPE2D1-17-D-0023",
+   "FSS V797D-30175",
+   "GSA 47QSMS25D0017"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Imaging install/service OEM",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW",
+  "notes": null,
+  "sources": [
+   "https://www.siemens-healthineers.com/en-us/about-us/federal-accounts"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Sigtronics Corporation",
   "website": "https://www.sigtronics.com",
   "hq_city_state": "San Dimas, CA",
@@ -13799,7 +15488,6 @@
    "https://www.skil-care.com",
    "https://skil-care.com/pages/become-a-dealer"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -13815,36 +15503,45 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
-  "manufacturer": "Skytron, LLC",
+  "manufacturer": "Skytron LLC",
   "website": "https://www.skytron.com",
   "hq_city_state": "Grand Rapids, MI",
-  "industry": "Surgical/OR & sterile processing equipment",
-  "product_categories": "Surgical lights, tables, booms, warming cabinets, sterilizers, washer-disinfectors, stainless",
+  "industry": "Surgical tables, lights, booms, UV disinfection",
+  "product_categories": "Surgical tables, surgical lights, equipment booms, sterilizers, UV-C",
   "psc_codes": [
    "6530",
    "6515"
   ],
-  "naics": "unknown",
-  "size_signal": "unknown (likely large/mid — not verified)",
-  "us_made": "unknown — no Made in USA statement on homepage",
-  "dealer_program": "yes — authorized representative network ('Join our team of Skytron authorized representatives')",
-  "partner_url": "https://www.skytron.com/about/#join",
+  "naics": "339113 / 337127",
+  "size_signal": "large per task — BUT one directory (fed360) lists Skytron as a small business with no certifications; verify SBA size (if small, NMR-compliant source)",
+  "us_made": "unknown",
+  "dealer_program": "unknown — no published program found",
+  "partner_url": null,
+  "federal_partner_program": "None found",
   "contact_name": null,
   "contact_title": null,
   "contact_email": null,
   "contact_email_source_url": null,
   "phone": null,
-  "federal_presence": "VA-active: press release names Maness Veteran Medical as its 'Exclusive SDVOSB Partner for the Federal Market'",
-  "gov_pricing_or_dropship": "none stated",
-  "notes": "EXCLUSIVE SDVOSB partner already in place — likely closed to PRG for federal. Record only.",
+  "named_federal_leaders": [],
+  "federal_presence": "Direct VA awards across VISNs (~$6.6M FY23–27 per GovTribe)",
+  "contract_vehicles": [],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "unknown",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "MEDIUM (unverified) — if small manufacturer, it is high-value for NMR-compliant set-aside supply",
+  "notes": "Verify size: a small US OEM would be priority under the brief.",
   "sources": [
-   "https://www.skytron.com"
+   "https://govtribe.com/vendors/skytron-llc-8j631",
+   "https://fed360.agency/contractors/skytron-llc-CUFAYM193W16"
   ],
-  "slice": "A_medical",
-  "outreach_hold": "has an exclusive SDVOSB federal partner (Maness Veteran Medical) — closed to PRG"
+  "outreach_hold": "has an exclusive SDVOSB federal partner (Maness Veteran Medical) — closed to PRG",
+  "slice": "A_medical"
  },
  {
   "manufacturer": "SloanLED (P&P Industries)",
@@ -14083,6 +15780,43 @@
   "slice": "G_safety"
  },
  {
+  "manufacturer": "Spacelabs Healthcare (OSI Systems)",
+  "website": "https://www.spacelabshealthcare.com",
+  "hq_city_state": "Snoqualmie, WA",
+  "industry": "Patient monitoring",
+  "product_categories": "Xprezzon, AriaTele telemetry, Intesys, ECG",
+  "psc_codes": [
+   "6515"
+  ],
+  "naics": "334510",
+  "size_signal": "large (OSI Systems)",
+  "us_made": "partly",
+  "dealer_program": "unknown — VA RFQs target 'OEM Authorized SDVOSB Distributors' for Spacelabs",
+  "partner_url": null,
+  "federal_partner_program": "None published",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "DLA prime vendor patient monitoring (up to $450M, 2018); VA SDVOSB set-aside brand-name buys",
+  "contract_vehicles": [
+   "DLA PMCE (2018 IDIQ)"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "OEM authorization letter required",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "MEDIUM — VA explicitly solicits authorized SDVOSB distributors; none named",
+  "notes": null,
+  "sources": [
+   "https://spacelabshealthcare.com/2018/12/17/osi-systems-receives-indefinite-delivery-indefinite-quantity-idiq-contract-valued-at-up-to-450-million-for-patient-monitoring-solutions/",
+   "https://sam.gov/opp/231ced0ae41c4e9792ea5540e883a6e8/view"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Spacesaver Corporation",
   "website": "https://www.spacesaver.com",
   "hq_city_state": "Fort Atkinson, WI",
@@ -14231,7 +15965,6 @@
    "https://www.staffordmfg.com/about-stafford/",
    "https://www.staffordmfg.com/distributor-locator/"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -14247,7 +15980,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "Stander, Inc.",
@@ -14276,7 +16010,6 @@
    "https://www.stander.com",
    "https://stander.com/pages/reseller"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -14292,7 +16025,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "Star Safety Technologies (Star Headlight & Lantern)",
@@ -14350,7 +16084,6 @@
    "https://www.starrco.com/",
    "https://www.starrco.com/us/dealership-opportunities/"
   ],
-  "slice": "E_hardware",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -14366,7 +16099,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "E_hardware"
  },
  {
   "manufacturer": "START PAC",
@@ -14396,7 +16130,6 @@
    "https://startpac.com/about/",
    "https://startpac.com/become-a-dealer/"
   ],
-  "slice": "H_comms_vehicle",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -14412,7 +16145,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "H_comms_vehicle"
  },
  {
   "manufacturer": "StatPacks",
@@ -14441,6 +16175,103 @@
    "https://statpacks.com/"
   ],
   "slice": "G_safety"
+ },
+ {
+  "manufacturer": "Sterilucent, Inc.",
+  "website": "https://www.sterilucent.com",
+  "hq_city_state": "Minneapolis, MN",
+  "industry": "Low-temperature sterilization",
+  "product_categories": "HC 80TT hydrogen peroxide sterilizer",
+  "psc_codes": [
+   "6530",
+   "6515"
+  ],
+  "naics": "339112",
+  "size_signal": "large per task — likely small (private Minneapolis firm); headcount not verified",
+  "us_made": "unknown",
+  "dealer_program": "unknown",
+  "partner_url": null,
+  "federal_partner_program": "None found; no VA awards found by name",
+  "contact_name": null,
+  "contact_title": "Customer Service",
+  "contact_email": "CustomerService@Sterilucent.com",
+  "contact_email_source_url": "https://accessgudid.nlm.nih.gov/devices/00850012210009",
+  "phone": "(877) 721-8405",
+  "named_federal_leaders": [],
+  "federal_presence": "none found",
+  "contract_vehicles": [],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "unknown",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "HIGH (unverified) — no federal presence found; competes with STERIS/ASP in VA low-temp sterilizer buys",
+  "notes": "Email from FDA GUDID record (official doc), phone on sterilucent.com. Possible small US OEM — verify size and country of manufacture.",
+  "sources": [
+   "https://accessgudid.nlm.nih.gov/devices/00850012210009",
+   "https://www.sterilucent.com/contact"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
+  "manufacturer": "STERIS Corporation",
+  "website": "https://www.steris.com",
+  "hq_city_state": "Mentor, OH (US ops)",
+  "industry": "Sterile processing, OR equipment, infection prevention",
+  "product_categories": "Sterilizers, washer-disinfectors, surgical tables/lights/booms, OR integration, sonic irrigators, consumables, service",
+  "psc_codes": [
+   "6530",
+   "6515",
+   "J065"
+  ],
+  "naics": "339112 / 333249",
+  "size_signal": "large (NYSE-listed multinational)",
+  "us_made": "partly — unknown per product line",
+  "dealer_program": "yes — published government small-business teaming/alliance program incl. SDVOSB 'authorized small business companies'",
+  "partner_url": "https://steris.com/about/business/gsa",
+  "federal_partner_program": "Capabilities statement: 'STERIS supports achieving annual small business goals ... through strong partnerships and collaboration with authorized small business companies including alliances with Service-Disabled Veteran-Owned Small Businesses ...' — inquiries to the Government Enterprise Team.",
+  "contact_name": null,
+  "contact_title": "Government Enterprise Team",
+  "contact_email": "GET_GovernmentEnterpriseTeam@steris.com",
+  "contact_email_source_url": "https://www.steris.com/-/media/documents/pdfs/government-contracts/m13897en_government-enterprise-team-capabilities-statement.pdf",
+  "phone": "800-548-4873 (capabilities statement); 1.440.354.2600 (GSA page)",
+  "named_federal_leaders": [],
+  "federal_presence": "Holds FSS V797D-60613 (65 II A), GSA GS-30F-022GA and 36F79720D0152, ECAT SPE2DH24D0011 (gsa page lists SPM2DH19D0011), DAPA SP0200-96-H-5045, DLA PMCE/OR integration SPE2D1-20-D-0008, MSPV; $225M DLA IDIQ",
+  "contract_vehicles": [
+   "FSS V797D-60613",
+   "GSA GS-30F-022GA",
+   "GSA 36F79720D0152",
+   "ECAT SPE2DH24D0011",
+   "DAPA SP0200-96-H-5045",
+   "DLA SPE2D1-20-D-0008",
+   "MSPV 36C24C20A0..."
+  ],
+  "gov_pricing_or_dropship": "Resellers typically quote off STERIS FSS/ECAT pricing (letter of supply) or open market; not stated on page",
+  "authorization_constraints": "VA RFQs (e.g., Innowave sonic irrigators) state 'only authorized resellers of Steris equipment may submit quotes'; SDVOSB must be SBA VetCert verified at proposal; installation/service typically by STERIS-certified techs",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "HIGH — only OEM in this set publishing a standing SDVOSB alliance program and a dedicated channel mailbox",
+  "notes": "Best first call. Large OEM: usable on unrestricted buys, NMR waiver classes, or where SBA class waiver applies; SDVOSB set-aside supply >$25K faces nonmanufacturer rule unless waiver.",
+  "sources": [
+   "https://www.steris.com/-/media/documents/pdfs/government-contracts/m13897en_government-enterprise-team-capabilities-statement.pdf",
+   "https://steris.com/about/business/gsa"
+  ],
+  "slice": "I_medical_oem_clean",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "GET_GovernmentEnterpriseTeam@steris.com printed at https://www.steris.com/-/media/documents/pdfs/government-contracts/m13897en_government-enterprise-team-capabilities-statement.pdf"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Sterling Rope",
@@ -14589,6 +16420,51 @@
   "slice": "F_hvac_electrical"
  },
  {
+  "manufacturer": "Stryker Corporation",
+  "website": "https://www.stryker.com",
+  "hq_city_state": "Kalamazoo/Portage, MI",
+  "industry": "MedSurg, beds/stretchers, endoscopy, power tools, emergency care",
+  "product_categories": "Beds, stretchers, power tools, endoscopy towers, LUCAS, Smart Care, Vocera",
+  "psc_codes": [
+   "6530",
+   "6515"
+  ],
+  "naics": "339112 / 337127",
+  "size_signal": "large (NYSE-listed)",
+  "us_made": "partly — unknown per product",
+  "dealer_program": "unknown — no published federal reseller program found; uses multiple SDVOSB resellers in practice",
+  "partner_url": null,
+  "federal_partner_program": "None published. Federal sales via National Sales Manager (VA/DoD), DoD Smart Care account managers, Government Sales Manager (Emergency Care) per job postings",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "Stryker Sales LLC: VA FSS 36F79721D0021 (to 11/30/26), 36F79724D0118 (to 6/30/29), 36F79726D0117 (Apr 2026); bed BPA 36F79721D0021-36C24525A0024",
+  "contract_vehicles": [
+   "FSS 36F79721D0021",
+   "FSS 36F79724D0118",
+   "FSS 36F79726D0117"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "VA RFQs: 'all quoters shall be authorized distributors for Stryker Sales, LLC / DBA Stryker Endoscopy'",
+  "existing_sdvosb_resellers": [
+   "Trillamed LLC",
+   "Four Points Technology",
+   "Beacon Point Associates"
+  ],
+  "sdvosb_brand_dollars_fy24_25": 31600000,
+  "openness_to_new_sdvosb": "MEDIUM — largest SDVOSB-channel brand and already multi-reseller, but no published channel contact; approach via division federal sales",
+  "notes": "Largest SDVOSB-reseller dollar pool. Need division-level authorization (Medical vs Endoscopy vs Instruments).",
+  "sources": [
+   "https://careers.stryker.com/sales-account-manager-u-s-department-of-defense-smart-care/job/2B008ED93301434369907A8ADD59AA59",
+   "https://www.highergov.com/idv/36F79726D0117/",
+   "https://mtec-sc.org/life-sciences/beacon-point-associates"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Super Anchor Safety",
   "website": "https://superanchor.com",
   "hq_city_state": "Monroe, WA",
@@ -14643,7 +16519,6 @@
    "https://supertechx-ray.com/",
    "https://www.supertechx-ray.com/aboutus.php"
   ],
-  "slice": "B_hospital_lab",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -14659,7 +16534,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "B_hospital_lab"
  },
  {
   "manufacturer": "SureFire, LLC",
@@ -14722,6 +16598,44 @@
   "slice": "G_safety"
  },
  {
+  "manufacturer": "Sysmex America",
+  "website": "https://www.sysmex.com/us",
+  "hq_city_state": "Lincolnshire, IL",
+  "industry": "Hematology, urinalysis diagnostics",
+  "product_categories": "XN-Series analyzers, reagents (CPRR)",
+  "psc_codes": [
+   "6640",
+   "6550"
+  ],
+  "naics": "334516",
+  "size_signal": "large",
+  "us_made": "partly (reagents Lincolnshire)",
+  "dealer_program": "no — direct CPRR",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "FSS V797D40235; VISN CPRR BPAs (16 of 21 VISNs, 2013)",
+  "contract_vehicles": [
+   "FSS V797D40235"
+  ],
+  "gov_pricing_or_dropship": "cost-per-reportable-result",
+  "authorization_constraints": "Reagent-rental CPRR direct",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW",
+  "notes": null,
+  "sources": [
+   "https://www.sysmex.com/us/en/Company/News/Pages/Sysmex-America-Signs-Two-Contracts-with-U-S--Department-of-Veterans-Affairs.aspx",
+   "https://www.highergov.com/idv/V797D40235-36C24825A0041"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "TAB Products Co.",
   "website": "https://www.tab.com",
   "hq_city_state": "Mayville, WI",
@@ -14749,6 +16663,34 @@
    "https://www.tab.com/contact"
   ],
   "slice": "C_furniture"
+ },
+ {
+  "manufacturer": "TacMed Solutions",
+  "website": "https://tacmedsolutions.com",
+  "hq_city_state": "Anderson, SC",
+  "industry": "Tactical medical & simulation",
+  "product_categories": "SOF tourniquet, OLAES bandages, IFAKs, Stop the Bleed kits, trauma simulation trainers",
+  "psc_codes": [
+   "6515",
+   "6545"
+  ],
+  "naics": "unknown",
+  "size_signal": "unknown",
+  "us_made": "unknown",
+  "dealer_program": "unknown — partnerships page; Sourcewell listing",
+  "partner_url": "https://tacmedsolutions.com/pages/partnerships",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": "888-822-6331",
+  "federal_presence": "Sourcewell cooperative contract; military product category",
+  "gov_pricing_or_dropship": "none stated",
+  "notes": "",
+  "sources": [
+   "https://www.tacmedsolutions.com"
+  ],
+  "slice": "A_medical"
  },
  {
   "manufacturer": "Tactical Medical Solutions (TacMed)",
@@ -14900,6 +16842,46 @@
   "slice": "B_hospital_lab"
  },
  {
+  "manufacturer": "Teleflex (BONUS — not on task list; model of open federal partner page)",
+  "website": "https://teleflex.com/usa/en/",
+  "hq_city_state": "Wayne, PA",
+  "industry": "Vascular, airway, emergency (EZ-IO)",
+  "product_categories": "EZ-IO, airway, vascular access",
+  "psc_codes": [
+   "6515"
+  ],
+  "naics": "339112",
+  "size_signal": "large (NYSE-listed)",
+  "us_made": "partly",
+  "dealer_program": "yes — 'Federal Business Partners' page names military distributors and one SDVOSB GSA provider",
+  "partner_url": "https://teleflex.com/usa/en/product-areas/military-federal/federal-business-partners/",
+  "federal_partner_program": "Published federal partner roster",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": "Marathon Medical 303-339-4305 (partner)",
+  "named_federal_leaders": [],
+  "federal_presence": "Via Marathon Medical FSS 36F79718D0321, DAPA SP0200-13-H-0003, ECAT SPE2DH-20-D-0031",
+  "contract_vehicles": [
+   "(Marathon) FSS 36F79718D0321",
+   "DAPA SP0200-13-H-0003",
+   "ECAT SPE2DH-20-D-0031"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Single SDVOSB GSA provider listed",
+  "existing_sdvosb_resellers": [
+   "Marathon Medical Corp. (SDVOSB)"
+  ],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW-MEDIUM",
+  "notes": "Included as reference pattern.",
+  "sources": [
+   "https://teleflex.com/usa/en/product-areas/military-federal/federal-business-partners/"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Telewave.io (Telewave, Inc.)",
   "website": "https://www.telewave.com",
   "hq_city_state": "Fremont, CA (per about page)",
@@ -14922,7 +16904,7 @@
   "phone": "(408) 929-4400",
   "federal_presence": "products on GSA Advantage via partner Technical Communities",
   "gov_pricing_or_dropship": "none stated",
-  "notes": "Address shown is a reseller's (TestMart), not Telewave's own. Existing GSA reseller (Technical Communities) - PRG would compete on open-market/set-aside buys. | Email removed 11/30: salesteam@testmart.com belongs to reseller TestMart, not the manufacturer.",
+  "notes": "Address shown is a reseller's (TestMart), not Telewave's own. Existing GSA reseller (Technical Communities) - PRG would compete on open-market/set-aside buys. | Email removed 11/30: the testmart.com address belongs to reseller TestMart, not the maker.",
   "sources": [
    "https://www.telewave.com/",
    "https://www.telewave.com/contact-us/",
@@ -15020,7 +17002,6 @@
    "https://www.brewercompany.com",
    "https://brewercompany.com/contact/"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -15036,7 +17017,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "The Libman Company",
@@ -15185,7 +17167,6 @@
    "https://www.wordencompany.com/",
    "https://www.wordencompany.com/dealers"
   ],
-  "slice": "C_furniture",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -15201,7 +17182,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "C_furniture"
  },
  {
   "manufacturer": "Therma-Stor LLC",
@@ -15318,7 +17300,6 @@
   "sources": [
    "https://www.tidiproducts.com"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -15334,7 +17315,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "TNT Rescue Systems",
@@ -15393,7 +17375,6 @@
    "https://www.tommygate.com/",
    "https://www.tommygate.com/company"
   ],
-  "slice": "H_comms_vehicle",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -15409,7 +17390,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "H_comms_vehicle"
  },
  {
   "manufacturer": "TOPS Products (incl. former Cardinal Brands)",
@@ -15588,6 +17570,45 @@
   "slice": "H_comms_vehicle"
  },
  {
+  "manufacturer": "Tru-D SmartUVC",
+  "website": "https://tru-d.com",
+  "hq_city_state": "Memphis, TN",
+  "industry": "UV-C disinfection",
+  "product_categories": "Tru-D UV-C disinfection robots, service",
+  "psc_codes": [
+   "6530",
+   "6515",
+   "3510"
+  ],
+  "naics": "335139 / 333310",
+  "size_signal": "large per task — likely small (private, Memphis); headcount not verified — verify SBA size",
+  "us_made": "unknown — SAM lists 'Manufacturer of Goods'",
+  "dealer_program": "unknown — sold to VA directly and as sub to ADS",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "GSA contract (press); VA multiple VISNs, DHA, IHS, NIH; subcontractor to Atlantic Diving Supply",
+  "contract_vehicles": [
+   "GSA (number not confirmed)"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "VA requires OEM/authorized dealer with Tru-D certification",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "MEDIUM-HIGH (unverified) — if small, NMR-compliant; sells through ADS so open to channel",
+  "notes": "Potential small US OEM — high value under brief priority if verified.",
+  "sources": [
+   "https://govtribe.com/vendors/tru-d-smartuvc-llc-1wd10",
+   "https://infectioncontroltoday.com/view/tru-d-awarded-general-services-administration-contract-expand-government"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Trystar (incl. Controlled Power Company)",
   "website": "https://www.trystar.com",
   "hq_city_state": "Faribault, MN",
@@ -15616,7 +17637,6 @@
    "https://www.trystar.com/industry/government/",
    "https://www.trystar.com/products/portable-power-distribution/"
   ],
-  "slice": "F_hvac_electrical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -15632,7 +17652,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "F_hvac_electrical"
  },
  {
   "manufacturer": "Tymetal Corp.",
@@ -15693,6 +17714,42 @@
    "https://usbattery.com/about-us-battery/"
   ],
   "slice": "F_hvac_electrical"
+ },
+ {
+  "manufacturer": "Ultra Clean Systems, Inc.",
+  "website": null,
+  "hq_city_state": "Oldsmar, FL (directory listing)",
+  "industry": "Ultrasonic instrument cleaning",
+  "product_categories": "Ultrasonic cleaning systems for hospitals/ASCs",
+  "psc_codes": [
+   "6530",
+   "6515"
+  ],
+  "naics": "333318 / 339112",
+  "size_signal": "large per task — likely small (directory lists as manufacturer); not verified",
+  "us_made": "unknown",
+  "dealer_program": "unknown",
+  "partner_url": null,
+  "federal_partner_program": "None found",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "none found (VA ultrasonic cleaner buys are often SDVOSB set-aside, brand-name-or-equal)",
+  "contract_vehicles": [],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "VA requires OEM authorization letter",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "HIGH (unverified) — no federal channel found; website not confirmed",
+  "notes": "Company website not confirmed in this run; treat as lead only.",
+  "sources": [
+   "https://www.globalspec.com/local/3897/C_US/FL/OLDSMAR",
+   "https://samsearch.co/gov-explore/federal/6515-solicitation-tabletop-ultrasonic-cleaner/36C24426Q0632"
+  ],
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "UMF Medical",
@@ -15963,7 +18020,6 @@
    "https://vestil.com/",
    "https://vestil.com/"
   ],
-  "slice": "H_comms_vehicle",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -15979,7 +18035,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "H_comms_vehicle"
  },
  {
   "manufacturer": "Via Seating",
@@ -16222,6 +18279,48 @@
   "slice": "D_office_pack"
  },
  {
+  "manufacturer": "Vocera (Stryker)",
+  "website": "https://www.stryker.com",
+  "hq_city_state": "San Jose, CA (Vocera) / Stryker",
+  "industry": "Clinical communications",
+  "product_categories": "Vocera Smart Badges, Engage, software support",
+  "psc_codes": [
+   "6530",
+   "6515",
+   "5895",
+   "7G21"
+  ],
+  "naics": "334220",
+  "size_signal": "large (Stryker)",
+  "us_made": "unknown",
+  "dealer_program": "restricted — VA notices: GMP is 'sole SDVOSB distributor for Vocera on GSA'; Alvarez only authorized SDVOSB on NASA SEWP",
+  "partner_url": null,
+  "federal_partner_program": "Reseller model per Stryker Vocera MPA (RMA via reseller)",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "Via GSA (GMP) and SEWP (Alvarez); DoD approved for AF/Navy (2018)",
+  "contract_vehicles": [],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Single SDVOSB per vehicle; proprietary badges",
+  "existing_sdvosb_resellers": [
+   "Government Marketing and Procurement (GMP)",
+   "Alvarez LLC"
+  ],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW",
+  "notes": null,
+  "sources": [
+   "https://samdaily.us/archive/2021/01-January/29-Jan-2021/FBO-05901012.htm",
+   "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/2657317562/abstract"
+  ],
+  "outreach_hold": "single SDVOSB distributor per vehicle (GMP on GSA, Alvarez on SEWP)",
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "W.A. Baum Co., Inc.",
   "website": "https://wabaum.com",
   "hq_city_state": "Copiague, NY",
@@ -16247,7 +18346,6 @@
    "https://www.wabaum.com",
    "https://wabaum.com/united-states-dealerinquiry/"
   ],
-  "slice": "A_medical",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -16263,7 +18361,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "A_medical"
  },
  {
   "manufacturer": "W.S. Darley & Co.",
@@ -16295,7 +18394,6 @@
    "https://www.darley.com/how-we-do-it/government-contracts/",
    "https://www.darley.com/who-we-serve/oems-dealers/"
   ],
-  "slice": "G_safety",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -16311,7 +18409,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "G_safety"
  },
  {
   "manufacturer": "Wabash Valley",
@@ -16430,6 +18529,48 @@
   "slice": "C_furniture"
  },
  {
+  "manufacturer": "Welch Allyn (Baxter / Hill-Rom)",
+  "website": "https://www.hillrom.com",
+  "hq_city_state": "Skaneateles Falls, NY",
+  "industry": "Vital signs, diagnostics",
+  "product_categories": "Connex vital signs monitors, Spot, diagnostic sets, ECG",
+  "psc_codes": [
+   "6530",
+   "J065",
+   "6515"
+  ],
+  "naics": "339112 / 334510",
+  "size_signal": "large (Baxter International)",
+  "us_made": "partly (Skaneateles NY)",
+  "dealer_program": "restricted — 2021 Hill-Rom letter named The Janz Corporation 'Sole Source Authorized Distributor of Welch Allyn Connex ... into the Federal Government'",
+  "partner_url": null,
+  "federal_partner_program": "None published",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": null,
+  "contact_email_source_url": null,
+  "phone": null,
+  "named_federal_leaders": [],
+  "federal_presence": "VA NX EQ national requirements contract for Connex (brand name or equal); Baxter dba Welch Allyn sole provider of connectivity software",
+  "contract_vehicles": [
+   "VA NX EQ Physiologic Vital Signs (national)"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Authorized Distributor Letter required; software/licensing OEM-only",
+  "existing_sdvosb_resellers": [
+   "The Janz Corporation"
+  ],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW — sole federal distributor (as of 2021)",
+  "notes": "Re-check whether Janz exclusivity persists post-Baxter.",
+  "sources": [
+   "https://sam.gov/opp/d4b0724e7c71414ba882f857ffcd94c4/view",
+   "https://samdaily.us/archive/2021/07-July/11-Jul-2021/FBO-06056230.htm"
+  ],
+  "outreach_hold": "Janz named sole federal distributor (2021)",
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Wesco Industrial Products",
   "website": "https://www.wescomfg.com",
   "hq_city_state": "Pennsylvania (215 area code)",
@@ -16487,7 +18628,6 @@
    "https://westernenterprises.com/about/",
    "https://westernenterprises.com/distributors/"
   ],
-  "slice": "B_hospital_lab",
   "tier1": {
    "date": "2026-11-30",
    "checks": [
@@ -16503,7 +18643,8 @@
     }
    ],
    "result": "CLEAR"
-  }
+  },
+  "slice": "B_hospital_lab"
  },
  {
   "manufacturer": "Whelen Engineering",
@@ -16563,7 +18704,23 @@
    "https://wielandhealthcare.com/about-us/contracts",
    "https://wielandhealthcare.com/"
   ],
-  "slice": "B_hospital_lab"
+  "slice": "B_hospital_lab",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@wielandhealthcare.com printed at https://wielandhealthcare.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Wilbert Funeral Services",
@@ -16682,7 +18839,23 @@
    "https://winsted.com/",
    "https://winsted.com/contact-us/"
   ],
-  "slice": "C_furniture"
+  "slice": "C_furniture",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@winsted.com printed at https://winsted.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "WireCrafters",
@@ -16802,6 +18975,49 @@
   "slice": "E_hardware"
  },
  {
+  "manufacturer": "Xenex Disinfection Services",
+  "website": "https://xenex.com",
+  "hq_city_state": "San Antonio, TX",
+  "industry": "UV disinfection",
+  "product_categories": "LightStrike pulsed-xenon UV robots",
+  "psc_codes": [
+   "6530",
+   "6515"
+  ],
+  "naics": "335139 / 333310",
+  "size_signal": "large per task — likely small private firm; verify SBA size",
+  "us_made": "unknown",
+  "dealer_program": "partial — government page carries SDVOSB partner block (Geo-Med)",
+  "partner_url": "https://xenex.com/environmental-protection-for-government-facilities",
+  "federal_partner_program": "Government page lists Xenex vehicles plus SDVOSB partner contact block (geomedsdvo.com)",
+  "contact_name": null,
+  "contact_title": null,
+  "contact_email": "info@xenex.com",
+  "contact_email_source_url": "https://xenex.com/environmental-protection-for-government-facilities",
+  "phone": "1-800-553-0069",
+  "named_federal_leaders": [],
+  "federal_presence": "GSA GS-07F-0587Y; GSA MAS 47QSWA18D001U; eCat SPE2D1-23-D-0004; DAPA SP0200-14-H-0004",
+  "contract_vehicles": [
+   "GSA GS-07F-0587Y",
+   "MAS 47QSWA18D001U",
+   "ECAT SPE2D1-23-D-0004",
+   "DAPA SP0200-14-H-0004"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "VA requires current OEM-certified distributor letter",
+  "existing_sdvosb_resellers": [
+   "Geo-Med, LLC"
+  ],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "LOW-MEDIUM — single SDVOSB partner featured",
+  "notes": "info@ is generic.",
+  "sources": [
+   "https://xenex.com/environmental-protection-for-government-facilities",
+   "https://www.businesswire.com/news/home/20220728005796/en"
+  ],
+  "slice": "I_medical_oem_clean"
+ },
+ {
   "manufacturer": "Xybix Systems",
   "website": "https://www.xybix.com",
   "hq_city_state": "Littleton, CO",
@@ -16828,7 +19044,23 @@
    "https://www.xybix.com/",
    "https://www.xybix.com/contact-us"
   ],
-  "slice": "C_furniture"
+  "slice": "C_furniture",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "info@xybix.com printed at https://www.xybix.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Zero Manufacturing (Zero Cases)",
@@ -16860,7 +19092,23 @@
    "https://zerocases.com/about-zero/",
    "https://zerocases.com/sales-locator/"
   ],
-  "slice": "D_office_pack"
+  "slice": "D_office_pack",
+  "tier1": {
+   "date": "2026-11-30",
+   "checks": [
+    {
+     "check": "SAM exclusions (sam.gov public search)",
+     "result": "CLEAR",
+     "detail": "no active exclusion matching the firm name"
+    },
+    {
+     "check": "published address",
+     "result": "CLEAR",
+     "detail": "sales@zerocases.com printed at https://zerocases.com/"
+    }
+   ],
+   "result": "CLEAR"
+  }
  },
  {
   "manufacturer": "Zero-Max, Inc.",
@@ -16946,6 +19194,54 @@
    "https://www.zirc.com"
   ],
   "slice": "A_medical"
+ },
+ {
+  "manufacturer": "ZOLL Medical (Asahi Kasei)",
+  "website": "https://www.zoll.com",
+  "hq_city_state": "Chelmsford, MA",
+  "industry": "Resuscitation, defibrillation, temperature management, ventilation",
+  "product_categories": "R Series/X Series/AED Plus/AED 3 defibrillators, Propaq, AutoPulse, IVTM, ventilators",
+  "psc_codes": [
+   "6515"
+  ],
+  "naics": "334510",
+  "size_signal": "large (Asahi Kasei subsidiary)",
+  "us_made": "partly — unknown",
+  "dealer_program": "yes — 'Distributor Portal' on government sales team page; dedicated Government/Military Vendor Manager role",
+  "partner_url": "https://www.zoll.com/en-us/solutions/military/government-sales-team",
+  "federal_partner_program": "Government sales team page with a named Government/Military Vendor Manager (channel role) and distributor portal login",
+  "contact_name": "Mike Semp",
+  "contact_title": "Government/Military Vendor Manager",
+  "contact_email": "msemp@zoll.com",
+  "contact_email_source_url": "https://www.zoll.com/en-us/solutions/military/government-sales-team",
+  "phone": null,
+  "named_federal_leaders": [
+   "Christopher Nau — Global VP, Government and Military Sales (cnau@zoll.com)",
+   "Eric Abbott — VP Government/Military Business, Americas (eabbott@zoll.com)",
+   "Dane Davis — Director, Government/Military Sales (ddavis@zoll.com)",
+   "Mike Semp — Government/Military Vendor Manager (msemp@zoll.com)",
+   "Katie Quick — Strategic Account Manager, Veterans Affairs and MTFs (kquick@zoll.com)",
+   "Mike Wagner — Government/Military Sales Manager (mwagner@zoll.com)",
+   "George McCallman — Government/Military Sales Specialist, Americas (gmccallman@zoll.com)",
+   "Cleve Wiltz — VP Government and Military Sales, International (cwiltz@zoll.com)",
+   "Bill Smirles — Sr. Director, Global Strategic Initiatives (wsmirles@zoll.com)"
+  ],
+  "federal_presence": "VA FSS 36F79725D0033 (Dec 2024); DLA PMCE IDIQ SPE2D119D0011 ($400M, 2019)",
+  "contract_vehicles": [
+   "FSS 36F79725D0033",
+   "DLA SPE2D119D0011"
+  ],
+  "gov_pricing_or_dropship": "not stated",
+  "authorization_constraints": "Not published",
+  "existing_sdvosb_resellers": [],
+  "sdvosb_brand_dollars_fy24_25": null,
+  "openness_to_new_sdvosb": "MEDIUM-HIGH — explicit vendor-manager channel role and distributor portal; full team published with emails",
+  "notes": "Emails Cloudflare-protected on page; decoded verbatim from page source.",
+  "sources": [
+   "https://www.zoll.com/en-us/solutions/military/government-sales-team",
+   "https://highergov.com/idv/36F79725D0033"
+  ],
+  "slice": "I_medical_oem_clean"
  },
  {
   "manufacturer": "ZUMRO Inc.",
