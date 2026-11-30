@@ -186,6 +186,16 @@ h1,h2,h3,h4,p{margin:0}
 .veh h4{margin:12px 0 6px;font-size:16px;font-weight:700}
 .veh p{font-size:13.5px;color:var(--fg-2);line-height:1.5}
 
+/* ---- certifications & federal contracting ---- */
+.cert-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.cert{padding:24px;border:1px solid var(--border-1);border-radius:var(--radius-md);background:#fff;display:flex;flex-direction:column}
+.cert svg{width:26px;height:26px;color:var(--blue-600)}
+.cert h4{margin:12px 0 6px;font-size:16px;font-weight:700}
+.cert p{font-size:13.5px;color:var(--fg-2);line-height:1.5}
+.cert-meta{margin-top:auto;padding-top:14px;font-family:var(--font-mono);font-size:12px;color:var(--fg-3)}
+.cert-link{margin-top:auto;padding-top:14px;display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;color:var(--blue-600)}
+.cert-link svg{width:15px;height:15px}
+
 /* ============================================================ CONTACT */
 .contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
 .contact-info .serif-h2{font-size:36px}
@@ -250,7 +260,7 @@ textarea.field{resize:vertical;min-height:96px}
   .hero-emblem{display:none}
   .hero{padding-top:120px}
   .hero h1{font-size:44px}
-  .cap-grid,.veh-grid,.hero-stats-grid{grid-template-columns:1fr 1fr}
+  .cap-grid,.veh-grid,.cert-grid,.hero-stats-grid{grid-template-columns:1fr 1fr}
   .footer-top{grid-template-columns:1fr 1fr}
   .nav,.header-cta .btn{display:none}
   .menu-toggle{display:flex}
@@ -261,7 +271,7 @@ textarea.field{resize:vertical;min-height:96px}
 }
 @media (max-width:560px){
   .wrap,.header-inner,.hero-inner,.hero-stats{padding-left:20px;padding-right:20px}
-  .cap-grid,.veh-grid,.hero-stats-grid,.fgrid,.footer-top,.ident-panel{grid-template-columns:1fr}
+  .cap-grid,.veh-grid,.cert-grid,.hero-stats-grid,.fgrid,.footer-top,.ident-panel{grid-template-columns:1fr}
   .hero h1{font-size:38px}
   .stat .n{font-size:38px}
 }
