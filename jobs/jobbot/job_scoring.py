@@ -204,6 +204,9 @@ def score(job: dict, elig: dict, cfg: dict, terms: dict, tiers: dict, evidence_l
     sub = {"fit": round(fit), "interview": round(interview), "comp": round(comp), "advancement": round(advancement),
            "employer": employer, "geo": geo}
     total = sum(WEIGHTS[k] * v for k, v in sub.items())
+    # Andrew 11/30: lean on the MA in International Studies — boost roles with real international scope
+    if intl or len(INTL_SCOPE.findall((job["title"] + " " + (job.get("description") or "")[:8000]).lower())) >= 2:
+        total += 6
     if elig["eligibility"] == "fail":
         total = 0.0
     return {"category": category, "family": family_for(job, category), "score": round(total, 1),

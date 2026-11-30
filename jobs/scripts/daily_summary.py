@@ -20,7 +20,7 @@ import re  # noqa: E402
 # Andrew 11/20 lanes (25/day). Lane is derived from employer + title here; the DB 'category' is the older scheme.
 LANES = {"A": "A · Clinical research", "B": "B · CRO/sponsor clinical PM", "C": "C · eClinical / health-tech",
          "D": "D · Health program / ops", "E": "E · International scope"}
-TARGET = {"A": 9, "B": 6, "C": 4, "D": 3, "E": 3}
+TARGET = {"A": 9, "B": 6, "C": 2, "D": 2, "E": 6}  # Andrew 11/30: lean on MA International Studies
 _E = re.compile(r"international|global health|\bPATH\b|FHI ?360|jhpiego|clinton health|\bCHAI\b|\bRTI\b|rescue committee|"
                 r"usaid|\bUN(DP|ICEF|OPS|HCR)?\b|world health|WHO\b|hoover institution", re.I)
 _C = re.compile(r"veeva|eclinical|suvoda|florence|science 37|medable|medidata|signant|yprime|clario|oracle health sciences|"

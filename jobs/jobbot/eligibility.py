@@ -57,6 +57,17 @@ def screen(job: dict, facts: dict) -> dict:
         add("animal_research", "fail", "role involves animal research (Andrew 11/11: excluded)",
             next((s for s in sents if re.search(r"animal|vivarium|in vivo|rodent|mice|murine|primate|iacuc|veterinar", s, re.I)), ""))
 
+    # 0b. Andrew 11/30: pay floor — skip roles whose ADVERTISED top of range is under $90K ----
+    floor = float(facts.get("min_posted_pay_max", 90000))
+    smax = job.get("salary_max")
+    if smax is None and (job.get("salary_currency") in (None, "USD")):
+        from .job_normalization import parse_salary
+        p = parse_salary(job.get("description"))
+        if p.get("salary_currency") == "USD":
+            smax = p["salary_max"]
+    if smax and (job.get("salary_currency") or "USD") == "USD" and float(smax) < floor:
+        add("pay_floor", "fail", f"posted pay tops out at ${float(smax):,.0f} (< ${floor:,.0f} floor, Andrew 11/30)")
+
     # 1. security clearance --------------------------------------------------------
     if re.search(r"\bts/sci\b|\bts w/|\btop secret\b|polygraph|\bsci\b", title.lower()) and clearance in ("none", "", "unknown"):
         add("clearance", "fail", "title requires TS/SCI or polygraph; no active clearance", title)

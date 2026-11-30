@@ -78,7 +78,7 @@ def classify_location(loc: str | None, country_hint: str | None = None) -> tuple
     return "", remote
 
 
-_MONEY = r"(?:US\$|USD\s*|\$|€|£|EUR\s*|GBP\s*|CHF\s*)\s?(\d{1,3}(?:[,.]\d{3})+|\d+(?:\.\d+)?)\s*([kK])?"
+_MONEY = r"(?:US\$|USD\s*|\$|€|£|EUR\s*|GBP\s*|CHF\s*)\s?(\d{1,3}(?:[,.]\d{3})+|\d+(?:\.\d+)?)(?:\.\d{2}(?!\d))?\s*([kK])?"
 
 
 def parse_salary(text: str | None) -> dict:
