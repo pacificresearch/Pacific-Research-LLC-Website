@@ -257,6 +257,11 @@ class Guards(unittest.TestCase):
         self.assertEqual(classify("Have you managed sponsor-initiated clinical trials?*")[0], "unknown")
         self.assertEqual(classify("Will you require visa sponsorship?")[1], "requires_sponsorship")
         self.assertEqual(classify("Full name ✱")[1], "full_name")
+        # Medtronic 12/1: an AI-screening notice mentioning "opt-out" is a consent, not an OPT visa question
+        self.assertEqual(classify("AI-Assisted Recruitment Notice You have the right to opt-out of this AI review. "
+                                  "Do you permit the use of AI tools to assist in reviewing your application?")[1],
+                         "consent_choice")
+        self.assertEqual(classify("Are you currently on OPT or a STEM extension?")[1], "visa_status_na")
         self.assertEqual(classify("Start date month*")[1], "education_dates")
         self.assertEqual(classify("Do you consent to receiving text messages?")[1], "sms_consent")
         self.assertEqual(classify("I certify the information is true and correct")[1], "truth_certification")
