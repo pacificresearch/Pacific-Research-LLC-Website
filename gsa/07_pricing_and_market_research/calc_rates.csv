@@ -1,0 +1,14 @@
+labor_category,keyword,sin_filter,n,p25,median,p75,small_biz_median,typical_min_experience_yrs,typical_education,note
+Program Manager,program manager,541611,500,113.93,134.23,148.34,134.81,7.0,Bachelors,
+Project Manager,project manager,541611,498,95.45,110.3,120.59,110.26,5.0,Bachelors,
+Senior Management Consultant / Subject Matter Expert,subject matter expert,541611,500,117.27,140.13,153.99,140.9,7.0,Bachelors,
+Management Analyst,management analyst,541611,500,84.46,102.33,123.94,102.52,4.0,Bachelors,
+Clinical Research Coordinator,clinical research,,66,79.98,98.57,146.97,135.82,5.0,Bachelors,
+Clinical Research Program Manager,clinical research manager,,0,,,,,,,too few matches
+Data Analyst,data analyst,,500,62.5,73.82,82.53,74.18,2.0,Bachelors,
+Statistician / Biostatistician,statistician,,498,109.28,143.58,183.24,141.4,5.0,Bachelors,
+Technical Writer,technical writer,,500,49.92,54.19,57.76,53.92,2.0,Bachelors,
+Biomedical Equipment Technician,biomedical,,64,78.98,123.52,186.66,107.11,4.0,Bachelors,
+Training Specialist / Instructor,instructor,611430,276,83.9,101.7,132.58,101.46,5.0,Bachelors,
+Healthcare Operations Consultant,healthcare consultant,,15,131.68,153.84,420.26,165.41,5,Bachelors,
+Administrative Support Specialist,administrative assistant,541611,430,53.15,64.8,77.61,64.16,3.0,High School,
