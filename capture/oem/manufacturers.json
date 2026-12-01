@@ -223,7 +223,7 @@
   "phone": "(800) 852-1855",
   "federal_presence": "unknown",
   "gov_pricing_or_dropship": "Online web store (websales@abbottrubber.com)",
-  "notes": "May be a fabricator/distributor; check manufacturer status for NMR.",
+  "notes": "May be a fabricator/distributor; check manufacturer status for NMR. | 11/30 email rejected as spam (550 5.7.350, Barracuda). Address retired per outreach rule 15; reach by phone only.",
   "sources": [
    "https://www.abbottrubber.com/",
    "https://www.abbottrubber.com/about-us",
@@ -245,7 +245,8 @@
    ],
    "result": "CLEAR"
   },
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "do_not_contact": true
  },
  {
   "manufacturer": "Accent Signage Systems (a Rowmark brand)",
@@ -15078,7 +15079,7 @@
   "phone": "610-367-2260",
   "federal_presence": "unknown",
   "gov_pricing_or_dropship": "none stated",
-  "notes": "120+ years.",
+  "notes": "120+ years. | 11/30 email rejected as spam (550 5.7.350, Barracuda). Address retired per outreach rule 15; reach by phone only.",
   "sources": [
    "https://www.penflex.com/",
    "https://www.penflex.com/contact-us/"
@@ -15099,7 +15100,8 @@
    ],
    "result": "CLEAR"
   },
-  "slice": "E_hardware"
+  "slice": "E_hardware",
+  "do_not_contact": true
  },
  {
   "manufacturer": "Perlick Corporation",
