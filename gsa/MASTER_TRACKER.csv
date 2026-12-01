@@ -1,0 +1,27 @@
+Area,Requirement,Status,Document,Outstanding action,Responsible
+Eligibility,SAM registration active,DONE (verified 12/1: active to 2027-06-15),01/entity_verification.md,Renew before 2027-06-15,Andrew
+Eligibility,UEI and CAGE,DONE (J585TLDV1CH1 / 1Z9B6),01/entity_verification.md,-,-
+Eligibility,SDVOSB/VOSB certification,DONE (active to 2029-05-26),01/entity_verification.md,Add public email to SBA profile,Andrew
+Eligibility,"Corporate experience 2 yrs, or Startup Springboard",BLOCKED: PRG started 2026-03-31; Springboard needs FASt Lane,01/pathway_decision.md,"Get an agency FASt Lane sponsor letter, or wait until ~Apr 2028",Andrew + Claude
+Eligibility,FASt Lane agency request letter,NOT STARTED,01/fastlane_sponsor_plan.md,Identify CO with a MAS requirement; ask after a conversation,Andrew (CO contact)
+Eligibility,GSA clarification: FASt Lane initiative without a letter?,DRAFTED,01/fastlane_sponsor_plan.md,Send the drafted question to GSA,Andrew (or approve Claude sending)
+Eligibility,No duplicate registration or offer,DONE (no awards or IDVs on USAspending),01/entity_verification.md,-,-
+Training,"Pathways to Success (employee Authorized Negotiator, within 12 months)",NOT STARTED (time it to the filing date),03/README.md,Take the training,Andrew
+Training,Readiness Assessment (within 12 months),NOT STARTED,03/README.md,Take the assessment,Andrew
+Registration,FAS ID + MFA for eOffer,NOT STARTED,03/README.md,Request a FAS ID at eoffer.gsa.gov,Andrew
+Registration,Second Authorized Negotiator (recommended),DECISION NEEDED,03/README.md,Decide: none or a consultant (Agent Authorization Letter),Andrew
+Solicitation,"Refresh 34 solicitation, checklist, mod guide, FASt Lane docs",DONE (saved),02/,Watch for Refresh 35,Claude (daily run)
+Technical,Factor One: Corporate Experience (Springboard),DRAFTED,06/factor1_corporate_experience_DRAFT.md,Fill employer names and dates,Andrew
+Technical,Factor Three: Quality Control,DRAFTED,06/factor3_quality_control_DRAFT.md,Review,Andrew
+Technical,Factor Four: 1 relevant project per services SIN (within 2 yrs),WORKSHEET,06/factor4_..._WORKSHEET.md,"Supply project dates, SOW/PWS copies, reference contacts",Andrew
+Past performance,3 references + 3 PPQs (within 3 yrs; key-personnel work allowed),NOT STARTED,06/factor4_..._WORKSHEET.md,Name 3 references; send them GSA's PPQ,Andrew
+Financial,Financial responsibility documentation (Springboard),NOT STARTED,05/README.md,Interim balance sheet + income statement; bank reference letter,Andrew
+SINs,SIN screen (277 SINs) and recommended initial set,DONE (sales filled for 20 SINs only),09/,Export SSQ+ sales by SIN to complete,Andrew (signed-in)
+Pricing,Services price proposal (10 labor categories),DRAFT (CALC+-based),07/services_price_proposal_DRAFT.csv,Validate against PRG cost build-up; approve rates,Andrew
+Pricing,FCP Services Plus file + Pricing Terms template,NOT STARTED,07/,Populate once rates are approved (template URLs in 01/MAS_Refresh34_requirements_research.md s.12),Claude
+Pricing,Uncompensated overtime policy; SCLS wage matrix,NOT STARTED,07/,Draft after SINs are final,Claude
+Products,Letters of Supply / dealer authorizations,IN PROGRESS (outreach running),08/participating_dealer_plan.md,Ask in reply to each manufacturer response,Claude
+Products,Participating-dealer agreements on manufacturers' MAS contracts,IN PROGRESS,08/participating_dealer_plan.md,Approve any dealer agreement before signing,Andrew (signature)
+Submission,eOffer: populate modules and upload,NOT STARTED (gated on sponsor letter + FAS ID),10/,Claude cannot log in to eOffer (FAS ID is Andrew's identity),Andrew + Claude
+Submission,"Certifications, signature, final submit",NOT STARTED,10/,"Andrew only, after review",Andrew
+Post-award,Obligations + 90-day revenue plan,DONE,12/obligations_and_revenue_plan.md,-,-
