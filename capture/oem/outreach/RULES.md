@@ -33,3 +33,36 @@ send without asking for approval of the list. These rules govern every manufactu
 Named government or channel contacts first (deliverability and relevance), then by estimated net
 profit. The day's batch is in `outreach/DAY_<date>.json`; each entry is sent by a scheduled
 check-in, one per check-in, 4 minutes apart.
+
+## Microsoft 365 outbound spam protection (checked 2026-12-01)
+
+Source: https://learn.microsoft.com/en-us/defender-office-365/outbound-spam-protection-about and the
+Exchange Online sending limits it links to.
+
+**Diagnosis of the 11/30 bounces.** Read from the NDR headers for sales@penflex.com:
+- Our authentication is fine: SPF pass, DKIM pass, DMARC pass. Microsoft's own outbound filter scored
+  the message SCL 1, not spam. Microsoft did not block or restrict the account.
+- The rejection came from the recipient's filter (Barracuda, `cudaops.com`), which returned 550
+  5.7.350. That is a judgement on the content and sender, not a fault in our mail setup.
+- Likely causes: the old wave-1 format (HTML, an em dash in the subject, a dollar figure, an opt-out
+  line, the same subject sent 46 times in one afternoon), and the header `x-ai-generated: mcp-office365`
+  that the connector stamps on every message it sends.
+
+DNS checked: SPF `v=spf1 include:secureserver.net include:spf.protection.outlook.com -all`; DKIM
+selector1 and selector2 CNAMEs present; DMARC `p=none` reporting to andrew@.
+
+**Rules added from Microsoft's guidance:**
+13. Stay far below Exchange Online limits: 30 messages per minute and 10,000 recipients per day.
+    Microsoft calls bulk mail from Microsoft 365 "best effort" only. Our 10 a day, 4 minutes apart,
+    is well inside.
+14. One recipient per message. Never Bcc lists, never multiple companies on one email.
+15. List hygiene: an address that bounces for any reason is removed and never retried
+    (`do_not_contact`), as Microsoft directs.
+16. If any send returns **550 5.1.8** (sender restricted by Microsoft), stop all sending immediately.
+    Tell Andrew: the account must be unblocked at security.microsoft.com/restrictedentities after a
+    password reset, per Microsoft.
+17. Never send from a primary-domain address in bulk. Ten personal one-to-one emails a day is not bulk.
+    Any future volume above that goes through a dedicated subdomain or a third-party provider, as
+    Microsoft recommends.
+18. The `x-ai-generated` header can only be avoided by creating **drafts** that Andrew sends himself
+    (rule 12). If spam bounces continue, switch the daily batch to drafts.
