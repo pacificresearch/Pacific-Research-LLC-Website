@@ -5,8 +5,9 @@
   "subject": "Kwalu patient seating for federal hospitals",
   "body": "Hello Mr. McCarthy,\n\nI noticed Kwalu has its own government sales team, and your patient chairs and casegoods are the kind of furniture VA hospitals and community living centers buy.\n\nI run Pacific Research Group, a veteran-owned small business that supplies federal agencies. Some VA furniture requests are set aside for small businesses, and I would like to quote Kwalu on them.\n\nDo you work with dealers on government orders, and who should I talk to?\n\nAndrew O'Donnell\nPacific Research Group LLC\n(650) 213-2381",
   "words": 76,
-  "status": "SCHEDULED",
-  "note": "carried from 12/01: send triggers fired during a worker restart and did not send"
+  "status": "SENT",
+  "note": "carried from 12/01: send triggers fired during a worker restart and did not send",
+  "sent_utc": "2026-12-02T18:44Z"
  },
  {
   "manufacturer": "Tronair, Inc. (incl. Columbus Jack)",

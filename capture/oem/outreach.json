@@ -661,5 +661,18 @@
   "follow_up": "2026-12-10",
   "next_action": "Await reply; on reply ask for distributor terms and dealer status",
   "evidence": "outlook_send_mail OK 2026-12-01"
+ },
+ {
+  "date": "2026-12-02",
+  "manufacturer": "Kwalu",
+  "website": "https://www.kwalu.com",
+  "to": "CMcCarthy@kwalu.com",
+  "subject": "Kwalu patient seating for federal hospitals",
+  "wave": 2,
+  "status": "Contacted",
+  "response": "",
+  "follow_up": "2026-12-11",
+  "next_action": "Await reply",
+  "evidence": "outlook_send_mail OK"
  }
 ]
