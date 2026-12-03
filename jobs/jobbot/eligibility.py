@@ -197,12 +197,26 @@ def screen(job: dict, facts: dict) -> dict:
             break
 
     # 6. years of experience ------------------------------------------------------------------
+    # Degree-tiered requirements ("Doctorate + 2 yrs OR Master's + 4 OR Bachelor's + 6 ... OR HS + 12", Amgen-style)
+    # are ONE requirement: use the tier for the highest degree held (12/03 bug: the HS/GED tier "12 years" was taken
+    # as the requirement and rejected every Amgen role).
+    TIER = r"(doctorate|ph\.?d|master[’']?s|bachelor[’']?s|associate[’']?s|high school|ged)[^.;]{0,25}?(?:degree)?[^.;]{0,15}?" \
+           r"(?:and|with|\+|plus)\s*(\d{1,2})\+?\s*(?:years?|yrs)"
+    tiers = {m.group(1).lower()[:4]: int(m.group(2)) for m in re.finditer(TIER, low, re.I)}
+    tier_need = None
+    if len(tiers) >= 2:
+        held = [k for k, d in (("doct", {"phd", "md"}), ("ph.d", {"phd"}), ("phd", {"phd"}),
+                               ("mast", {"ma", "ms", "mba", "mph", "msc", "master", "masters"}),
+                               ("bach", {"ba", "bs", "bachelor", "bachelors"})) if degrees & d and k in tiers]
+        tier_need = min((tiers[k] for k in held), default=None)
     best_req = None
     for s in sents:
         l = s.lower()
         nums = [int(n) for n in re.findall(r"(\d{1,2})\s*\+?\s*(?:-\s*\d{1,2}\s*)?(?:years?|yrs)", l)]
         if not nums or "experience" not in l:
             continue
+        if tier_need is not None and re.search(TIER, l, re.I):
+            nums = [tier_need]
         ctx = _req_context(s)
         if ctx == "preferred":
             continue

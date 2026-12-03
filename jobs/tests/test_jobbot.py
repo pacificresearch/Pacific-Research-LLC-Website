@@ -252,6 +252,17 @@ class ApprovalAndEmail(unittest.TestCase):
 
 
 class Guards(unittest.TestCase):
+    def test_degree_tiered_experience(self):
+        from jobbot import eligibility
+        job = {"title": "Senior Global Program Manager", "employer": "Amgen", "location": "Remote", "country": "united states",
+               "description": "Basic Qualifications: Doctorate degree and 2 years of Relevant experience OR Master's degree and 4 years "
+                              "of Relevant experience OR Bachelor's degree and 6 years of Relevant experience OR Associate's degree "
+                              "and 10 years of Relevant experience OR High school diploma / GED and 12 years of Relevant experience"}
+        facts = {"citizenships": ["united states"], "degrees": ["ma", "ba"], "years_professional": 8, "languages": {"english": "native"}}
+        el = eligibility.screen(job, facts)
+        exp = [r for r in el["eligibility_reasons"] if r["check"] == "experience"]
+        self.assertTrue(exp and exp[0]["outcome"] == "pass" and exp[0]["detail"].startswith("4 years"), exp)
+
     def test_classification_edge_cases(self):
         from jobbot.application_executor.guards import classify, match_option
         self.assertEqual(classify("Have you managed sponsor-initiated clinical trials?*")[0], "unknown")
