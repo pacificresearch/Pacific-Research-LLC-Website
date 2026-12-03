@@ -68,6 +68,7 @@ TITLE_FOCUS = [
     (r"study project manager|clinical trial manager|\bctm\b|clinical project manager|study manager", "clinical study management from start-up to close-out"),
     (r"data specialist|data manager|data coordinator", "clinical research data quality and management"),
     (r"specialist,? clinical research|clinical research specialist|clinical development specialist", "clinical study execution and documentation"),
+    (r"policy analyst", "health program analysis and reporting"),
     (r"research program analyst|program analyst", "research program coordination and data-driven operations"),
     (r"clinical research (program )?manager|research program manager|clinical research supervisor|supervisor clinical research",
      "running clinical research programs and the coordinator teams behind them"),
