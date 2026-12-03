@@ -164,6 +164,24 @@ def shortlist(quotas: dict | None = None) -> dict[str, list]:
     return out
 
 
+def _require_semantic(aid: int, job: dict) -> bool:
+    """Run the mandatory-requirement review for one job; False (and REJECTED) if a required item is not met."""
+    cfg = load_config()
+    pr = profile()
+    el = eligibility.screen(job, pr["facts"])
+    sc = job_scoring.score(job, el, cfg, load_yaml("search.yaml", {}), _tiers(), lexicon(pr))
+    sem = semantic.assess(job, evidence_lines(pr), cfg["semantic"]["timeout_seconds"]) if semantic.available() else None
+    if sem:
+        sc, el = semantic.blend(sc, sem, el)
+        sc["semantic"] = sem
+    db.save_assessment(job["id"], {**sc, **el, "semantic": sc.get("semantic")})
+    if el["eligibility"] == "fail":
+        fails = "; ".join(r["detail"] for r in el["eligibility_reasons"] if r["outcome"] == "fail")
+        db.transition(aid, "REJECTED", f"screen: {fails}"[:500])
+        return False
+    return True
+
+
 def prepare(app_ids: list[int], polish: bool = False, regenerate: bool = False) -> dict:
     """Phase 3: build tailored resume (+ cover letter when warranted) -> MATERIALS_READY -> AWAITING_APPROVAL."""
     stats = {"prepared": 0, "errors": {}}
@@ -174,6 +192,13 @@ def prepare(app_ids: list[int], polish: bool = False, regenerate: bool = False) 
             continue  # never swap materials under an approval you already gave
         job = dict(db.job(a["job_id"]))
         s = db.connect().execute("SELECT * FROM assessments WHERE job_id=?", (job["id"],)).fetchone()
+        if s is None or not s["semantic"]:
+            # Andrew 12/03: never build materials without the line-by-line mandatory-requirement review (a hand-imported
+            # batch skipped it and a role needing 5-10 yrs pediatric-neurology research went out as a packet).
+            if not _require_semantic(aid, job):
+                stats["errors"][aid] = "mandatory requirement not met (semantic review)"
+                continue
+            s = db.connect().execute("SELECT * FROM assessments WHERE job_id=?", (job["id"],)).fetchone()
         from .job_scoring import family_for
         fam = family_for(job, a["category"])
         sem = json.loads(s["semantic"]) if s["semantic"] else {}
