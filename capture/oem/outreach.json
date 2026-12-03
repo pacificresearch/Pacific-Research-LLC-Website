@@ -674,5 +674,18 @@
   "follow_up": "2026-12-11",
   "next_action": "Await reply",
   "evidence": "outlook_send_mail OK"
+ },
+ {
+  "date": "2026-12-02",
+  "manufacturer": "Vestil Manufacturing",
+  "website": "https://www.vestil.com",
+  "to": "lisa@vestil.com",
+  "subject": "RE: Federal Government Distribution Partnership",
+  "wave": 1,
+  "status": "REPLIED - distributor application in progress",
+  "response": "Vestil (Lisa Cary) sent New Distributor form; PRG returned it 12/02 (resale certificate to follow)",
+  "follow_up": "",
+  "next_action": "Send resale certificate; then request dealer pricing and drop-ship terms",
+  "evidence": "Outlook Sent Items 2026-12-02T21:46Z"
  }
 ]
