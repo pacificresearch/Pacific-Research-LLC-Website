@@ -57,7 +57,29 @@ def needed(job: dict, category: str, score: float) -> tuple[bool, str]:
     return False, "not needed"
 
 
+# The TITLE decides the focus first (12/03: description-wide matching produced "laboratory project delivery" for a
+# clinical program manager because the posting mentioned a lab, and "federal health programs" for Amgen).
+TITLE_FOCUS = [
+    (r"clinical systems engineering|clinical engineering|biomedical|healthcare technology", "clinical systems and medical technology management"),
+    (r"emergency prep|preparedness", "emergency preparedness and safety management"),
+    (r"quality|patient safety|accreditation|performance improvement", "quality, accreditation and patient safety programs"),
+    (r"global health|international", "global health program operations"),
+    (r"study project manager|clinical trial manager|clinical project manager|study manager", "clinical study management from start-up to close-out"),
+    (r"clinical research (program )?manager|research program manager|clinical research supervisor|supervisor clinical research",
+     "running clinical research programs and the coordinator teams behind them"),
+    (r"study coordinator|research coordinator", "multi-study clinical research coordination"),
+    (r"director of operations|operations manager|business manager|strategic planning", "research operations and program administration"),
+    (r"clinical program manager|program manager", "clinical program operations"),
+    (r"associate director", "research program leadership and administration"),
+    (r"\bprogram\b", "clinical program operations"),
+]
+
+
 def _focus(job: dict) -> str:
+    title = job["title"].lower()
+    for rx, phrase in TITLE_FOCUS:
+        if re.search(rx, title):
+            return phrase
     t = f"{job['title']} {job.get('description', '')[:4000]}".lower()
     for rx, phrase in FOCUS:
         if re.search(rx, t):
@@ -69,7 +91,9 @@ def _mission_sentence(job: dict) -> str | None:
     """A sentence the employer wrote about itself — referenced, not paraphrased into a claim about Andrew."""
     for s in re.split(r"(?<=[.!?])\s+", job.get("description") or ""):
         s = s.strip()
-        if 60 < len(s) < 220 and re.search(r"\b(our mission|we are|we're|is dedicated|our goal|we help|we work)\b", s, re.I):
+        if 60 < len(s) < 220 and re.search(r"\b(our mission|we are|we're|is dedicated|our goal|we help|we work)\b", s, re.I) \
+                and not re.search(r"divers|equal opportunit|identities|wellbeing of our|submit interest|benefits|we are looking for", s, re.I) \
+                and not re.search(r"[\u201c\u201d\n]|what we expect", s):
             return s
     return None
 
