@@ -9,6 +9,9 @@ Q=data/submit_queue.txt
 CHUNK=${1:-5}
 LOCK=data/runqueue.lock
 exec 9>"$LOCK"; flock -n 9 || { echo "runqueue already running"; exit 0; }
+# 12/04: a container swap wiped the Python Playwright package; reinstall it if missing (the browser binary
+# itself ships with the container under /opt/pw-browsers; jobbot falls back to it).
+python3 -c "import playwright" 2>/dev/null || pip install -q playwright >/dev/null 2>&1
 python3 -m jobbot recover >/dev/null 2>&1
 rm -f data/waiting_for_code.txt  # a crashed run can leave a stale marker
 n=0
