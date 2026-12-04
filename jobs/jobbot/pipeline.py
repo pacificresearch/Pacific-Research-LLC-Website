@@ -164,6 +164,26 @@ def shortlist(quotas: dict | None = None) -> dict[str, list]:
     return out
 
 
+def _norm_emp(e: str) -> str:
+    e = re.sub(r"\b(plc|inc|llc|ltd|corp(oration)?|health|healthcare|medical center|the)\b", " ", (e or "").lower())
+    return re.sub(r"[^a-z0-9]+", "", e)
+
+
+def _already_applied(job: dict) -> int | None:
+    """Another application to the same employer + normalized title that was submitted, answered or packeted."""
+    from .job_normalization import norm_title
+    emp, title = _norm_emp(job["employer"]), norm_title(job["title"])
+    rows = db.connect().execute(
+        "SELECT a.id, j.employer, j.title FROM applications a JOIN jobs j ON j.id=a.job_id WHERE j.id!=? AND a.status IN "
+        "('SUBMITTED','CONFIRMATION_PENDING','REJECTED','INTERVIEW','OFFER','NEEDS_HUMAN_ACTION','SUBMITTING')", (job["id"],))
+    for r in rows:
+        if _norm_emp(r["employer"]) == emp and norm_title(r["title"]) == title:
+            if "screen:" in (db.app(r["id"])["status_reason"] or "") and db.app(r["id"])["submitted_at"] is None:
+                continue  # rejected by our own screen, never actually applied
+            return r["id"]
+    return None
+
+
 def _require_semantic(aid: int, job: dict) -> bool:
     """Run the mandatory-requirement review for one job; False (and REJECTED) if a required item is not met."""
     cfg = load_config()
@@ -191,6 +211,12 @@ def prepare(app_ids: list[int], polish: bool = False, regenerate: bool = False) 
         if a["status"] not in ok or (regenerate and a["approved_at"]):
             continue  # never swap materials under an approval you already gave
         job = dict(db.job(a["job_id"]))
+        prior = _already_applied(job)
+        if prior:
+            # 12/04: the DB was rebuilt from Gmail (no URLs/locations), so also match on employer + title
+            db.transition(aid, "REJECTED", f"duplicate: already applied to the same employer/title (app {prior})")
+            stats["errors"][aid] = f"duplicate of app {prior}"
+            continue
         s = db.connect().execute("SELECT * FROM assessments WHERE job_id=?", (job["id"],)).fetchone()
         if s is None or not s["semantic"]:
             # Andrew 12/03: never build materials without the line-by-line mandatory-requirement review (a hand-imported
