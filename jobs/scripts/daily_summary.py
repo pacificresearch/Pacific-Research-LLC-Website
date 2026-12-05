@@ -17,6 +17,12 @@ from jobbot.config import home  # noqa: E402
 PT = timezone(timedelta(hours=-8))
 import re  # noqa: E402
 
+
+def _aware(ts: str) -> datetime:
+    """Rows rebuilt from email history (12/04) carry naive timestamps; treat them as UTC."""
+    d = datetime.fromisoformat(ts)
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
 # Andrew 11/20 lanes (25/day). Lane is derived from employer + title here; the DB 'category' is the older scheme.
 LANES = {"A": "A · Clinical research", "B": "B · CRO/sponsor clinical PM", "C": "C · eClinical / health-tech",
          "D": "D · Health program / ops", "E": "E · International scope"}
@@ -91,7 +97,7 @@ def main(day: str) -> str:
     ivw = [r for r in sub if r["status"] in ("INTERVIEW", "OFFER")]
     rej = [r for r in sub if r["status"] == "REJECTED"]
     aged = [r for r in sub if r["submitted_at"] and
-            (datetime.now(timezone.utc) - datetime.fromisoformat(r["submitted_at"])).days >= 14]
+            (datetime.now(timezone.utc) - _aware(r["submitted_at"])).days >= 14]
     lines += ["", "## Outcomes (hit rate)", "",
               f"All-time: {len(sub)} applications · {len(ivw)} interview(s) · {len(rej)} rejection(s) · "
               f"{len(sub) - len(ivw) - len(rej)} no answer yet",
