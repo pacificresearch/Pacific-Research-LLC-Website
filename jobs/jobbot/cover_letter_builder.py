@@ -60,6 +60,8 @@ def needed(job: dict, category: str, score: float) -> tuple[bool, str]:
 # The TITLE decides the focus first (12/03: description-wide matching produced "laboratory project delivery" for a
 # clinical program manager because the posting mentioned a lab, and "federal health programs" for Amgen).
 TITLE_FOCUS = [
+    (r"scientific communication|publication|medical writing|medical communication", "scientific publications and evidence communication"),
+    (r"evidence generation|real.?world evidence|\brwe\b|heor", "evidence-generation study operations"),
     (r"clinical systems engineering|clinical engineering|biomedical|healthcare technology", "clinical systems and medical technology management"),
     (r"emergency prep|preparedness", "emergency preparedness and safety management"),
     (r"quality|patient safety|accreditation|performance improvement", "quality, accreditation and patient safety programs"),
@@ -130,7 +132,16 @@ def compose(job: dict, family: str, emphasize: list[str] | None = None) -> str:
     opening = (f"I am applying for the {title} position at {employer}. The role's emphasis on {focus} matches the work "
                f"I have done across Stanford University's Department of Medicine, the U.S. Air Force Reserve, and a "
                f"federal humanitarian medical operation.")
-    body1 = " ".join(p["text"] for p in chosen + extra[:1])
+    # 12/05: the pubs line opens "That work…", so it must follow the ACTIV-6 sentence it refers to (it was landing after
+    # the PRG/USAF sentence and crediting the JAMA papers to the wrong job).
+    seq = []
+    for p in chosen:
+        seq.append(p)
+        if p["id"] == "cp.activ6" and extra and extra[0]["id"] == "cp.pubs":
+            seq.append(extra[0])
+    if extra and extra[0]["id"] != "cp.pubs":
+        seq.append(extra[0])
+    body1 = " ".join(p["text"] for p in seq)
     mission = _mission_sentence(job)
     p3 = (f"Your posting describes the organization this way: “{mission}” I would bring the same operational "
           f"discipline to that work: clear tracking, practical fixes when handoffs break, and steady coordination "
