@@ -1,0 +1,56 @@
+[
+ {
+  "order": 1,
+  "item": "California seller's permit",
+  "blocks": "Resale certificate for Vestil (asked 12-01 and 12-03) and most distributor accounts",
+  "who": "Andrew",
+  "cost": "Free, online at CDTFA",
+  "status": "Open",
+  "source": "https://cdtfa.ca.gov/taxes-and-fees/faqseller.htm"
+ },
+ {
+  "order": 2,
+  "item": "Supply NAICS codes added to SAM",
+  "blocks": "Size and eligibility on supply set-asides (SAM lists services codes only)",
+  "who": "Andrew",
+  "cost": "About 20 minutes in SAM",
+  "status": "Open",
+  "source": "capture/library/company_profile.md"
+ },
+ {
+  "order": 3,
+  "item": "EIN and signed W-9",
+  "blocks": "Every dealer and credit application",
+  "who": "Andrew",
+  "cost": "5 minutes",
+  "status": "Open",
+  "source": "capture/oem/applications/README.md"
+ },
+ {
+  "order": 4,
+  "item": "Address used on applications",
+  "blocks": "Applications must match SAM (Orange, CA)",
+  "who": "Andrew",
+  "cost": "Decision",
+  "status": "Open since 11-18",
+  "source": "capture/library/company_profile.md"
+ },
+ {
+  "order": 5,
+  "item": "Send 10 inquiry drafts in Outlook",
+  "blocks": "This week's manufacturer outreach",
+  "who": "Andrew",
+  "cost": "10 clicks, Mon 12-07",
+  "status": "Waiting",
+  "source": "capture/oem/outreach/DAY_2026-12-07.json"
+ },
+ {
+  "order": 6,
+  "item": "Renew SAM.gov API key",
+  "blocks": "Automated RFQ matching after 12-17",
+  "who": "Andrew",
+  "cost": "About 1 minute",
+  "status": "Due 12-17",
+  "source": "capture/SAM_KEY.md"
+ }
+]

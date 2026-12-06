@@ -1,0 +1,236 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.sp{display:grid;gap:var(--cds-gap-xl);font-family:var(--font-anthropic-sans)}
+.sp h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0;line-height:1.1}
+.sp h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-sm)}
+.sp-lede{margin:var(--cds-gap-sm) 0 0;max-width:70ch;color:var(--color-fg)}
+.sp-sub{margin:0 0 var(--cds-gap-md);color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);max-width:80ch}
+.sp-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:var(--cds-gap-md)}
+.sp-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0}
+.sp-card .v{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;line-height:1.1;display:block}
+.sp-card .l{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.sp-zero .v{color:var(--color-fg-muted)}
+.sp-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:var(--cds-gap-xl)}
+.sp-bars{display:grid;gap:6px;min-height:120px}
+.sp-bar{display:grid;grid-template-columns:minmax(8em,15em) 1fr 4.5em;gap:var(--cds-gap-sm);align-items:center;font-size:var(--cds-font-size-caption)}
+.sp-bar .t{height:14px;background:var(--cds-chart-grid);border-radius:3px;position:relative;overflow:hidden}
+.sp-bar .f{position:absolute;inset:0 auto 0 0;border-radius:3px}
+.sp-bar .f2{position:absolute;inset:0 auto 0 0;opacity:.45;border-radius:3px}
+.sp-bar .n{text-align:right;font-variant-numeric:tabular-nums}
+.sp-legend{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:var(--cds-gap-sm)}
+.sp-legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 4px 0 10px;vertical-align:middle}
+.sp-wrap{overflow-x:auto}
+.sp table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption)}
+.sp th{text-align:left;font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);border-bottom:1px solid var(--color-border-line);padding:6px 8px;white-space:nowrap}
+.sp td{border-bottom:1px solid var(--color-border-line);padding:6px 8px;vertical-align:top}
+.sp td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sp-tools{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);align-items:center;margin-bottom:var(--cds-gap-sm)}
+.sp-err{color:var(--color-bad);font-size:var(--cds-font-size-caption)}
+</style>
+
+<div class="sp">
+  <header id="top">
+    <h1>PRG Supply Pipeline</h1>
+    <p class="sp-lede"><b data-draw="k-partners" data-source="kpis" data-field="partners" data-row="0" class="dash-skeleton">—</b> partner programs researched across nine lanes. <b data-draw="k-contacted" data-source="kpis" data-field="contacted" data-row="0" class="dash-skeleton">—</b> have been written to, <b data-draw="k-drafted" data-source="kpis" data-field="drafted" data-row="0" class="dash-skeleton">—</b> inquiries wait in Outlook Drafts, and <b data-draw="k-approved" data-source="kpis" data-field="approved" data-row="0" class="dash-skeleton">—</b> distributor (Vestil) has approved PRG but needs a resale certificate. No supply quote has gone to a buyer yet.</p>
+  </header>
+
+  <section id="kpis" class="sp-kpis">
+    <div class="sp-card"><span class="v dash-skeleton" data-draw="c-partners" data-source="kpis" data-field="partners" data-row="0">—</span><span class="l">Partner programs in the database</span></div>
+    <div class="sp-card"><span class="v dash-skeleton" data-draw="c-app" data-source="kpis" data-field="with_application" data-row="0">—</span><span class="l">With an application or program page</span></div>
+    <div class="sp-card"><span class="v dash-skeleton" data-draw="c-email" data-source="kpis" data-field="verified_email" data-row="0">—</span><span class="l">With an email printed on their own site</span></div>
+    <div class="sp-card"><span class="v dash-skeleton" data-draw="c-drop" data-source="kpis" data-field="drop_ship" data-row="0">—</span><span class="l">State drop-ship to the end customer</span></div>
+    <div class="sp-card"><span class="v dash-skeleton" data-draw="c-contacted" data-source="kpis" data-field="contacted" data-row="0">—</span><span class="l">Contacted since 11-30</span></div>
+    <div class="sp-card"><span class="v dash-skeleton" data-draw="c-drafted" data-source="kpis" data-field="drafted" data-row="0">—</span><span class="l">Inquiries in Drafts, to send Mon 12-07</span></div>
+  </section>
+
+  <section id="revenue-status">
+    <h2>Revenue so far</h2>
+    <p class="sp-sub">Approvals are not the goal. These count only what turns into money.</p>
+    <div class="sp-kpis" data-draw="metrics" data-source="metrics"></div>
+  </section>
+
+  <section id="blocked">
+    <h2>Waiting on Andrew</h2>
+    <p class="sp-sub">Items 1 to 3 block nearly every distributor account, Vestil included.</p>
+    <div class="sp-wrap"><table data-source="unlocks" data-row-key="item">
+      <thead><tr><th data-field="order">#</th><th data-field="item">Item</th><th data-field="blocks">What it blocks</th><th data-field="cost">Effort</th><th data-field="status">Status</th></tr></thead>
+      <tbody data-draw="unlocks"></tbody>
+    </table></div>
+  </section>
+
+  <section class="sp-two">
+    <div id="stages">
+      <h2>Where partners stand</h2>
+      <div class="sp-bars" data-draw="stages" data-source="stages"></div>
+    </div>
+    <div id="lanes">
+      <h2>Partners by lane</h2>
+      <div class="sp-bars" data-draw="lanes" data-source="lanes"></div>
+      <div class="sp-legend"><i data-draw="lg1"></i>Programs <i data-draw="lg2"></i>of which state drop-ship</div>
+    </div>
+  </section>
+
+  <section id="leads">
+    <h2>Buys matched to partners</h2>
+    <p class="sp-sub">From SAM.gov and USAspending, checked 12-05. A quote is never sent without Andrew.</p>
+    <div class="sp-wrap"><table data-source="revenue" data-row-key="notice">
+      <thead><tr><th data-field="notice">Notice</th><th data-field="title">What</th><th data-field="due">Due</th><th data-field="decision">Decision</th><th data-field="partner_needed">Partner needed</th><th data-field="next">Next</th></tr></thead>
+      <tbody data-draw="revenue"></tbody>
+    </table></div>
+  </section>
+
+  <section id="ranked">
+    <h2>Highest-ranked partners</h2>
+    <p class="sp-sub">Scored on Andrew's weights: profit 25, demand 20, low capital 15, direct fulfilment 15, approval odds 10, SDVOSB fit 10, recurring 5. New lanes have no award data yet, so their profit and demand scores are neutral.</p>
+    <div class="sp-tools">
+      <select class="dash-select" id="lane-pick" aria-label="Lane">
+        <option value="">All lanes</option>
+        <option>Federal supply (medical, furniture, lab, facilities)</option>
+        <option>Industrial and MRO</option>
+        <option>Electrical and energy</option>
+        <option>Safety and emergency</option>
+        <option>Facilities consumables</option>
+        <option>Medical, lab and specialty</option>
+        <option>IT, telecom and AV</option>
+        <option>Software, cyber and cloud</option>
+        <option>Services, primes and channels</option>
+      </select>
+      <select class="dash-select" id="stage-pick" aria-label="Stage">
+        <option value="">Any stage</option>
+        <option value="1 Researched">Not contacted</option>
+        <option value="2 Drafted">In Drafts</option>
+        <option value="3 Contacted">Contacted</option>
+      </select>
+    </div>
+    <div class="sp-wrap"><table data-source="partners" data-row-key="company">
+      <thead><tr><th data-field="rank">Rank</th><th data-field="score">Score</th><th data-field="company">Company</th><th data-field="partnership_type">Program</th><th data-field="drop_ship">Drop-ship</th><th data-field="stage">Stage</th><th data-field="contact_email">Email</th><th data-field="application_url">Apply</th></tr></thead>
+      <tbody data-draw="top"></tbody>
+    </table></div>
+  </section>
+</div>
+
+<script>
+const cnt = (rows, f) => rows.filter(f).length;
+dash.calc('kpis', {
+  title: 'Pipeline totals',
+  description: 'Counts of partner rows by what their record shows.',
+  inputs: ['partners'],
+  fn: (partners) => [{
+    partners: partners.length,
+    with_application: cnt(partners, (r) => r.has_application === 'yes'),
+    verified_email: cnt(partners, (r) => r.has_email === 'yes'),
+    drop_ship: cnt(partners, (r) => r.drop_ship === 'yes'),
+    contacted: cnt(partners, (r) => /^[345x]/.test(r.stage)),
+    drafted: cnt(partners, (r) => r.stage === '2 Drafted'),
+    approved: cnt(partners, (r) => r.stage.startsWith('5'))
+  }]
+});
+dash.calc('stages', {
+  title: 'Partners by stage',
+  description: 'Partner rows grouped by outreach stage.',
+  inputs: ['partners'],
+  fn: (partners) => Array.from(d3.rollup(partners, (v) => v.length, (r) => r.stage), ([stage, n]) => ({stage, n})).sort((a, b) => d3.ascending(a.stage, b.stage))
+});
+dash.calc('lanes', {
+  title: 'Partners by lane',
+  description: 'Partner rows per research lane, and how many state drop-ship.',
+  inputs: ['partners'],
+  fn: (partners) => Array.from(d3.group(partners, (r) => r.lane), ([lane, v]) => ({lane, n: v.length, drop_ship: v.filter((r) => r.drop_ship === 'yes').length})).sort((a, b) => b.n - a.n)
+});
+</script>
+
+<script>
+const fmt = d3.format(',');
+const kpi = (name, field) => dash.draw(name, (el) => {
+  const k = dash.data('kpis');
+  if (k.status !== 'ok' || !k.data || !k.data[0]) { el.textContent = '—'; if (k.status !== 'loading') el.classList.remove('dash-skeleton'); return; }
+  el.textContent = fmt(k.data[0][field]);
+  el.classList.remove('dash-skeleton');
+});
+[['k-partners','partners'],['k-contacted','contacted'],['k-drafted','drafted'],['k-approved','approved'],
+ ['c-partners','partners'],['c-app','with_application'],['c-email','verified_email'],['c-drop','drop_ship'],['c-contacted','contacted'],['c-drafted','drafted']].forEach(([n,f]) => kpi(n,f));
+
+dash.draw('metrics', (el) => {
+  const m = dash.data('metrics');
+  el.replaceChildren();
+  if (m.status !== 'ok') { if (m.status === 'error') { const p = document.createElement('p'); p.className = 'sp-err'; p.textContent = 'Could not load the revenue counts.'; el.append(p); } return; }
+  m.data.forEach((r, i) => {
+    const c = document.createElement('div'); c.className = 'sp-card' + (+r.value === 0 ? ' sp-zero' : '');
+    const v = document.createElement('span'); v.className = 'v'; v.textContent = r.metric.includes('$') ? d3.format('$,')(+r.value) : fmt(+r.value);
+    v.dataset.source = 'metrics'; v.dataset.field = 'value'; v.dataset.row = String(i);
+    const l = document.createElement('span'); l.className = 'l'; l.textContent = r.metric.replace(' ($)', '') + (r.note ? '. ' + r.note : '');
+    c.append(v, l); el.append(c);
+  });
+});
+
+dash.draw('unlocks', (tb) => {
+  const u = dash.data('unlocks');
+  tb.replaceChildren();
+  if (u.status !== 'ok') { if (u.status === 'error') tb.innerHTML = '<tr><td colspan="5" class="sp-err">Could not load this list.</td></tr>'; return; }
+  u.data.slice().sort((a, b) => a.order - b.order).forEach((r) => {
+    const tr = tb.insertRow();
+    [['order', 'num'], ['item'], ['blocks'], ['cost'], ['status']].forEach(([k, cls]) => { const td = tr.insertCell(); td.textContent = r[k]; if (cls) td.className = cls; });
+  });
+});
+
+const bars = (el, rows, label, val, val2) => {
+  el.replaceChildren();
+  const max = d3.max(rows, (r) => +r[val]) || 1;
+  rows.forEach((r) => {
+    const row = document.createElement('div'); row.className = 'sp-bar';
+    const a = document.createElement('span'); a.textContent = label(r);
+    const t = document.createElement('div'); t.className = 't';
+    const f = document.createElement('div'); f.className = 'f'; f.style.width = (100 * r[val] / max) + '%'; f.style.background = dash.colors[0];
+    t.append(f);
+    if (val2) { const g = document.createElement('div'); g.className = 'f2'; g.style.width = (100 * r[val2] / max) + '%'; g.style.background = dash.colors[1]; g.style.opacity = '1'; t.append(g); }
+    const n = document.createElement('span'); n.className = 'n'; n.textContent = val2 ? fmt(r[val]) + ' / ' + fmt(r[val2]) : fmt(r[val]);
+    row.append(a, t, n); el.append(row);
+  });
+};
+const stageName = {'1 Researched': 'Researched, not contacted', '2 Drafted': 'Inquiry in Drafts', '3 Contacted': 'Contacted, no reply', '4 Replied': 'Replied', '5 Approved, pending resale certificate': 'Approved, needs resale certificate', 'x Bounced': 'Bounced as spam'};
+dash.draw('stages', (el) => { const s = dash.data('stages'); if (s.status !== 'ok' || !s.data) { el.replaceChildren(); return; } bars(el, s.data, (r) => stageName[r.stage] || r.stage, 'n'); });
+dash.draw('lanes', (el) => { const s = dash.data('lanes'); if (s.status !== 'ok' || !s.data) { el.replaceChildren(); return; } bars(el, s.data, (r) => r.lane, 'n', 'drop_ship'); });
+dash.draw('lg1', (el) => { el.style.background = dash.colors[0]; });
+dash.draw('lg2', (el) => { el.style.background = dash.colors[1]; });
+
+dash.draw('revenue', (tb) => {
+  const u = dash.data('revenue');
+  tb.replaceChildren();
+  if (u.status !== 'ok') { if (u.status === 'error') tb.innerHTML = '<tr><td colspan="6" class="sp-err">Could not load the leads.</td></tr>'; return; }
+  u.data.forEach((r) => {
+    const tr = tb.insertRow();
+    const td0 = tr.insertCell();
+    if (/^https?:\/\//.test(r.url)) { const a = document.createElement('a'); a.href = r.url; a.textContent = r.notice; a.target = '_blank'; a.rel = 'noopener'; td0.append(a); } else td0.textContent = r.notice;
+    ['title', 'due', 'decision', 'partner_needed', 'next'].forEach((k) => { tr.insertCell().textContent = r[k]; });
+  });
+});
+
+let lane = '', stage = '';
+dash.draw('top', {
+  mount: (tb) => {
+    const lp = document.getElementById('lane-pick'), sp = document.getElementById('stage-pick');
+    if (lp) lp.onchange = () => { lane = lp.value; dash.draw('top'); };
+    if (sp) sp.onchange = () => { stage = sp.value; dash.draw('top'); };
+    return {};
+  },
+  update: (tb) => {
+    const p = dash.data('partners');
+    tb.replaceChildren();
+    if (p.status !== 'ok') { if (p.status === 'error') tb.innerHTML = '<tr><td colspan="8" class="sp-err">Could not load the partner list.</td></tr>'; return; }
+    p.data.filter((r) => (!lane || r.lane === lane) && (!stage || r.stage === stage))
+      .sort((a, b) => +b.score - +a.score).slice(0, 40).forEach((r) => {
+        const tr = tb.insertRow();
+        tr.insertCell().textContent = r.rank; tr.cells[0].className = 'num';
+        tr.insertCell().textContent = (+r.score).toFixed(1); tr.cells[1].className = 'num';
+        tr.insertCell().textContent = r.company;
+        tr.insertCell().textContent = r.partnership_type;
+        tr.insertCell().textContent = r.drop_ship;
+        tr.insertCell().textContent = stageName[r.stage] || r.stage;
+        tr.insertCell().textContent = r.contact_email || '';
+        const td = tr.insertCell();
+        if (/^https?:\/\//.test(r.application_url || '')) { const a = document.createElement('a'); a.href = r.application_url; a.textContent = 'Program page'; a.target = '_blank'; a.rel = 'noopener'; td.append(a); }
+      });
+  }
+});
+</script>

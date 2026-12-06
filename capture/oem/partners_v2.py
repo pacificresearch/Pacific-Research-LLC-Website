@@ -102,6 +102,16 @@ def load_existing():
     return out
 
 
+def drafts():
+    """Rows waiting in Outlook Drafts (outreach/DAY_*.json with status DRAFT...)."""
+    out = {}
+    for f in sorted(glob.glob(os.path.join(HERE, "outreach", "DAY_*.json"))):
+        for e in json.load(open(f)):
+            if str(e.get("status", "")).startswith("DRAFT"):
+                out[(e.get("manufacturer") or "").lower()] = e
+    return out
+
+
 def load_research():
     out = []
     for f in sorted(glob.glob(os.path.join(HERE, "research", "*.json"))):
@@ -172,8 +182,12 @@ def score(r):
 
 
 def main():
-    rows, seen = [], {}
+    rows, seen, dr = [], {}, drafts()
     for r in load_existing() + load_research():
+        e = dr.get(r["company"].lower())
+        if e and not str(r.get("application_status", "")).startswith("Contacted"):
+            r["application_status"] = "Inquiry drafted, in Outlook Drafts"
+            r["next_action"] = "Andrew sends the draft (" + e["subject"] + ")"
         d = dom(r.get("website")) or r["company"].lower()
         if d in seen:
             continue
