@@ -1,0 +1,50 @@
+[
+ {
+  "notice": "FA448427Q0006",
+  "title": "8 air-powered dock levelers with install and training",
+  "buyer": "Air Force, JB McGuire-Dix-Lakehurst NJ",
+  "setaside": "Small business",
+  "due": "2027-01-05",
+  "decision": "Prime with teaming partner (pending Andrew)",
+  "partner_needed": "Leveler maker (Blue Giant, Beacon) plus NJ installer",
+  "est_value": "UNKNOWN",
+  "next": "Andrew: pursue or pass; site-visit names by 12-10",
+  "url": "https://sam.gov/workspace/contract/opp/cacccb209ca74d14865c4a87a355e727/view"
+ },
+ {
+  "notice": "Vestil catalog",
+  "title": "Vestil-named federal orders FY24 to date: 41 awards, $174,485",
+  "buyer": "GSA Advantage resellers, DoD, VA",
+  "setaside": "Mixed",
+  "due": "Ongoing",
+  "decision": "Open the account first",
+  "partner_needed": "Vestil (approved, resale certificate pending)",
+  "est_value": "About $60K a year by name (USAspending, lower bound)",
+  "next": "Seller's permit, then price file and part numbers",
+  "url": "https://www.usaspending.gov/search"
+ },
+ {
+  "notice": "W911S227U0238",
+  "title": "Scissor lift, Fort Bragg",
+  "buyer": "Army",
+  "setaside": "Small business",
+  "due": "2026-12-10",
+  "decision": "Pass: closes within 7 days; not a Vestil product",
+  "partner_needed": "",
+  "est_value": "UNKNOWN",
+  "next": "None",
+  "url": "https://sam.gov/workspace/contract/opp/b996134e4cdd4dc9ab9352111515351a/view"
+ },
+ {
+  "notice": "N0010426QBJ41 and N0010427QBC70",
+  "title": "2-ton and 5-ton chain hoists",
+  "buyer": "NAVSUP",
+  "setaside": "Small business",
+  "due": "2026-12-16 / 12-18",
+  "decision": "Pass: qualified products list, source inspection, controlled drawings",
+  "partner_needed": "",
+  "est_value": "UNKNOWN",
+  "next": "None",
+  "url": "https://sam.gov/workspace/contract/opp/49fff837ad1c4b87b96e64679cb00652/view"
+ }
+]

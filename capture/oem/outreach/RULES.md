@@ -64,5 +64,10 @@ selector1 and selector2 CNAMEs present; DMARC `p=none` reporting to andrew@.
 17. Never send from a primary-domain address in bulk. Ten personal one-to-one emails a day is not bulk.
     Any future volume above that goes through a dedicated subdomain or a third-party provider, as
     Microsoft recommends.
-18. The `x-ai-generated` header can only be avoided by creating **drafts** that Andrew sends himself
-    (rule 12). If spam bounces continue, switch the daily batch to drafts.
+18. CORRECTED 2026-12-05: drafts do NOT avoid the `X-AI-Generated` header. The connector's own
+    description says a draft is stamped with it too. Drafts are used because unattended sends stall
+    on approval (every scheduled send 12-01 to 12-04 stalled or never ran), not for deliverability.
+    The only ways around the header are Andrew writing in Outlook himself or a separate sending
+    domain/provider (rule 17).
+19. Never write that PRG "supplies" or "sells to" federal agencies. It has no supply sales yet.
+    Say it "bids on federal supply orders" (Andrew 12-05: do not misrepresent sales history).

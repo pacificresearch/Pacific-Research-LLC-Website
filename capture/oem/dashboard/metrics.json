@@ -1,0 +1,27 @@
+[
+ {
+  "metric": "Distributor catalogs obtained",
+  "value": 0,
+  "note": "Vestil price file waits on the resale certificate"
+ },
+ {
+  "metric": "Quotes submitted",
+  "value": 0,
+  "note": "No supply quote has gone to a buyer"
+ },
+ {
+  "metric": "Contracts awarded",
+  "value": 0,
+  "note": ""
+ },
+ {
+  "metric": "Actual supply revenue ($)",
+  "value": 0,
+  "note": ""
+ },
+ {
+  "metric": "Quoted supplier margins on file",
+  "value": 0,
+  "note": "Every margin in the database is an assumption until a supplier quotes"
+ }
+]
