@@ -1,6 +1,6 @@
-# PRG Property Acquisition Screener — 2026-12-07-436198
+# PRG Property Acquisition Screener — 2026-12-07-6f95e4
 
-_Generated 2026-12-07T13:40:39.291950+00:00_. Cadence: weekly. Strategy: 2–4 unit pure cash flow, ≤ $400,000, conventional investor financing, VA entitlement preserved (never modelled).
+_Generated 2026-12-07T13:51:58.003500+00:00_. Cadence: weekly. Strategy: 2–4 unit pure cash flow, ≤ $400,000, conventional investor financing, VA entitlement preserved (never modelled).
 
 ## 0. Self-test and data sources
 
@@ -33,14 +33,14 @@ _Generated 2026-12-07T13:40:39.291950+00:00_. Cadence: weekly. Strategy: 2–4 u
 
 | Rank | Market | Score | ZHVI | ZORI | Rent/Value | Pop 20→24 | Dom. mig/1000 | Unemp. | HPI 3y | Permits/1000 | Catalyst | Seed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Abilene, TX | 78.3 | $222,349 | $1,956 | 10.5% | 4.2% | 5.33 | 3.5 | 6.2% | 6.29 | 64.4 |  |
-| 2 | Greenville, NC | 77.5 | $240,934 | $1,515 | 7.5% | 4.1% | 4.55 | 3.5 | 4.3% | 7.11 | 52.5 |  |
+| 1 | Abilene, TX | 78.3 | $222,349 | $1,956 | 10.5% | 4.2% | 5.33 | 3.5 | 6.2% | 6.29 | 64.9 |  |
+| 2 | Greenville, NC | 77.5 | $240,934 | $1,515 | 7.5% | 4.1% | 4.55 | 3.5 | 4.3% | 7.11 | 54.9 |  |
 | 3 | Columbia, SC | 77.0 | $252,399 | $1,560 | 7.4% | 4.8% | 8.41 | 3.6 | 4.9% | 6.98 | 80.6 |  |
-| 4 | Warner Robins, GA | 76.8 | $253,069 | $1,506 | 7.1% | 6.1% | 10.11 | 3.5 | 4.5% | 6.65 | 60.2 |  |
+| 4 | Warner Robins, GA | 76.8 | $253,069 | $1,506 | 7.1% | 6.1% | 10.11 | 3.5 | 4.5% | 6.65 | 59.4 |  |
 | 5 | Hickory-Lenoir-Morganton, NC | 76.2 | $264,389 | $1,590 | 7.2% | 2.2% | 9.04 | 3.0 | 4.9% | 8.41 | 54.9 |  |
-| 6 | Bangor, ME | 75.6 | $274,203 | $1,530 | 6.7% | 3.1% | 8.71 | 3.4 | 4.7% | 3.1 | 46.4 |  |
+| 6 | Bangor, ME | 75.6 | $274,203 | $1,530 | 6.7% | 3.1% | 8.71 | 3.4 | 4.7% | 3.1 | 48.6 |  |
 | 7 | Jackson, TN | 74.6 | $200,556 | $1,388 | 8.3% | 1.7% | 5.83 | 3.7 | 5.7% | 2.57 | 48.3 |  |
-| 8 | Iowa City, IA | 74.5 | $298,537 | $1,873 | 7.5% | 4.0% | -2.75 | 2.8 | 3.9% | 6.93 | 26.9 |  |
+| 8 | Iowa City, IA | 74.5 | $298,537 | $1,873 | 7.5% | 4.0% | -2.75 | 2.8 | 3.9% | 6.93 | 26.3 |  |
 | 9 | Gulfport-Biloxi, MS | 73.1 | $221,697 | $1,420 | 7.7% | 2.4% | 4.32 | 3.1 | 3.1% | 7.76 | 29.6 |  |
 | 10 | Winston-Salem, NC | 73.1 | $275,635 | $1,495 | 6.5% | 4.2% | 8.69 | 3.2 | 4.4% | 6.66 | 49.3 |  |
 | 11 | Augusta-Richmond County, GA-SC | 72.5 | $247,989 | $1,469 | 7.1% | 4.0% | 7.44 | 4.0 | 4.4% | 6.5 | 72.9 |  |
@@ -76,12 +76,12 @@ Listings pulled: 0 · candidates after early filter: 0 · underwritten: 0 · ski
 
 | Market | Underwritten | Median price | Median gross rent | Median tax | Median econ cap | Median CF | Median CoC | Pop trend | Emp. trend | Wage | HPI 5y | Permits/1000 | Catalysts | Risks | Incentive | Confidence |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Abilene, TX | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 4.2% | 0.1% | UNKNOWN | 7.9% | 6.29 | Dyess AFB B-21 Raider beddown (third Main Operating Base): 2 | Dyess AFB mission dependence: B-21 beddo | NOT RESEARCHED | 94.0 |
+| Abilene, TX | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 4.2% | 0.1% | UNKNOWN | 7.9% | 6.29 | Dyess AFB B-21 Raider beddown (third Main Operating Base): m | Dyess AFB mission dependence: B-21 beddo | NOT RESEARCHED | 94.0 |
 | Greenville, NC | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 4.1% | -1.3% | UNKNOWN | 7.7% | 7.11 | Boviet Solar — first North American PV module/cell plant, Gr | public/health-sector concentration: ECU  | City of Greenville HOME Down P | 94.0 |
-| Columbia, SC | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 4.8% | 3.2% | UNKNOWN | 8.7% | 6.98 | Scout Motors production center (Blythewood) (under_construct | SC taxes non-owner-occupied residential  | Richland County Homeownership  | 94.0 |
+| Columbia, SC | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 4.8% | 3.2% | UNKNOWN | 8.7% | 6.98 | Scout Motors production center (Blythewood) — 2026-12-07 che | SC taxes non-owner-occupied residential  | Richland County Homeownership  | 94.0 |
 | Warner Robins, GA | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 6.1% | -0.0% | UNKNOWN | 9.4% | 6.65 | Audi AG first US manufacturing plant (Middle Georgia Megasit | single-employer (Robins AFB) concentrati | Georgia Dream Homeownership Pr | 94.0 |
 | Hickory-Lenoir-Morganton, NC | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 2.2% | -1.9% | UNKNOWN | 9.0% | 8.41 | Prysmian — $1B+ expansion of Claremont fiber-optic/glass pla | sector concentration in fiber-optic/data | Unifour Consortium Down-Paymen | 94.0 |
-| Bangor, ME | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 3.1% | -1.9% | UNKNOWN | 9.2% | 3.1 | University of Maine Morse Arena — 2,660-seat basketball aren | Healthcare concentration: Northern Light | City of Bangor Down Payment As | 94.0 |
+| Bangor, ME | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 3.1% | -1.9% | UNKNOWN | 9.2% | 3.1 | University of Maine Morse Arena — 2,660-seat, 75,000 gsf bas | Healthcare concentration: Northern Light | City of Bangor Homeownership P | 94.0 |
 | Jackson, TN | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 1.7% | -1.1% | UNKNOWN | 9.4% | 2.57 | Prysmian Jackson cable/fiber plant expansion (doubles facili | BlueOval City (Stanton, Haywood County — | THDA Great Choice Plus down pa | 94.0 |
 | Iowa City, IA | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 4.0% | -2.3% | UNKNOWN | 6.0% | 6.93 | Procter & Gamble Iowa City plant expansion — new production  | single-employer (University of Iowa + UI | City of Iowa City Down Payment | 94.0 |
 | Gulfport-Biloxi, MS | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 2.4% | -2.2% | UNKNOWN | 7.3% | 7.76 | Gulf Ship shipyard modernization (Gulfport) (announced); HII | Windstorm/coastal insurance is the domin | NOT RESEARCHED | 94.0 |
