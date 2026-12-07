@@ -1,7 +1,7 @@
-# research/markets/27180.yaml — Jackson, TN (Madison County). Filled 2026-11-23 from primary sources where marked verified.
+# research/markets/27180.yaml — Jackson, TN (Madison County). Filled 2026-11-23 from primary sources where marked verified; refreshed 2026-12-07 (THDA DPA page read; TN SB2496 bill text read; MAT Industries phase-2 added; Municode/THDA lender notice/pc1051 PDF still blocked).
 cbsa: "27180"
 name: "Jackson, TN"
-retrieved_at: "2026-11-23"
+retrieved_at: "2026-12-07"
 cities: ["Jackson"]
 single_employer_dependence: false
 energy_boom_watch: false
@@ -82,6 +82,18 @@ catalysts:
     status: announced
     source_url: "https://www.tn.gov/ecd/news/2025/6/3/governor-lee--commissioner-mcwhorter-announce-mat-industries--llc-to-expand-in-madison-county.html"
     verified: true
+  - name: "MAT Industries phase-2 expansion (Jackson) — another new production line, 85 additional jobs, 'building on the company's 2025 expansion' (TNECD 2026-10-29); investment amount not stated in the release"
+    company: "MAT Industries, LLC (MAT Holdings)"
+    sector: "manufacturing"
+    investment_usd: 0
+    jobs: 85
+    avg_wage: null
+    announced: "2026-10"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://tnecd.com/news/mat-industries-to-further-expand-manufacturing-presence-in-madison-county/"
+    verified: true    # TNECD release read 2026-12-07: 85 jobs, new production line; no dollar figure, no timeline
   - name: "Ford Tennessee Truck Plant (formerly BlueOval City / Tennessee Electric Vehicle Center), Stanton, Haywood County — ADJACENT county, ~35 mi west; $5.6B / 5,800 jobs are the 2021 Ford+SK commitment (TN Governor release). Electric truck CANCELLED 2025-12-15; gas-powered trucks from 2029 (Ford release); battery plant now SK On Tennessee, production 2028 (local press). Plant structure is built; retooling for new product"
     company: "Ford Motor Company (assembly) / SK On Tennessee (battery)"
     sector: "manufacturing"
@@ -96,30 +108,30 @@ catalysts:
     verified: true
 
 incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI
-  - program: "THDA Great Choice Plus down payment assistance (STATEWIDE, Tennessee Housing Development Agency) — second mortgage paired with a THDA Great Choice 30-yr fixed first mortgage (FHA/USDA/VA/conventional). DOLLAR AMOUNT NOT VERIFIED: THDA's homebuyer page read 2026-11-23 states no amount; the 2026 lender notice (Plus-No Payment tier, pilot) returned HTTP 403. 2-4 unit eligibility NOT verified from a THDA page (THDA program matrix lists a 105% CLTV line for 2-4 units, not read directly). No Jackson/Madison County-specific homebuyer or relocation program found"
-    dollar_value: 0
+  - program: "THDA Great Choice Plus down payment assistance (STATEWIDE, Tennessee Housing Development Agency) — second mortgage paired with a THDA Great Choice 30-yr fixed first mortgage (FHA/USDA/VA/conventional). THDA DPA page read 2026-12-07: Deferred option 'up to $6,000 or up to $10,000 in the form of a forgivable second mortgage loan', 0% interest, no monthly payments, 'forgiven at the end of 10-year term', due in full if sold/refinanced before 10 years; Amortizing option up to 5% of sales price capped at $15,000, 30-yr, rate matches first mortgage; newly built/proposed construction up to $25,000, 15-yr, 0%. dollar_value below = the $6,000 deferred base tier (the $10,000 tier's qualifying conditions are in Lender Notice 2026-16, still HTTP 403; program matrix PDF 404). 2-4 unit eligibility STILL NOT read on a THDA page (UNKNOWN). No Jackson/Madison County-specific homebuyer or relocation program found"
+    dollar_value: 6000
     cash_or_noncash: cash
-    eligibility: "Primarily first-time homebuyers (no ownership in 3 years); repeat buyers eligible in 43 targeted counties / designated areas or if qualified military/veteran (Homeownership for Heroes); all borrowers 640+ credit; county income and purchase-price limits apply (chart not read)"
+    eligibility: "Primarily first-time homebuyers (no ownership in 3 years); repeat buyers eligible in 43 targeted counties / designated areas or if qualified military/veteran (Homeownership for Heroes); all borrowers 640+ credit; county income and purchase-price limits apply (chart not read); 2-4 unit eligibility UNKNOWN"
     minimum_income: "none stated; maximum household income by county applies"
     employment_requirement: "none"
-    home_purchase_requirement: "must use a THDA Great Choice first mortgage through a THDA-approved lender; property type rules per THDA Originating Agents Guide (not read)"
+    home_purchase_requirement: "must use a THDA Great Choice first mortgage through a THDA-approved lender; property type rules per THDA Originating Agents Guide (now hosted on AllRegs, not read)"
     residency_requirement: "primary residence (THDA program; occupancy terms not read)"
-    minimum_stay: "UNKNOWN"
+    minimum_stay: "10 years for the deferred/forgivable option (loan forgiven at end of 10-year term; due in full if sold or refinanced earlier) — THDA DPA page"
     application_deadline: "none; continuous through approved lenders"
-    funding_availability: "program open as of 2026-11 per THDA site"
-    source_url: "https://thda.org/homebuyers/first-time"
-    verified: false
+    funding_availability: "program open as of 2026-12 per THDA site"
+    source_url: "https://thda.org/homebuyers/down-payment-assistance"
+    verified: true   # thda.org/homebuyers/down-payment-assistance read 2026-12-07 (amounts, terms); eligibility lines from thda.org/homebuyers/first-time read 2026-11-23; 2-4 unit rule and $10,000-tier conditions remain unread (lender notice 403)
 
 landlord_law:
-  verified: false                # statute text read from a code-publisher compilation (CAATN URLTA 2025 PDF; FindLaw for 66-35-102), not capitol.tn.gov; local items from city pages. Jackson code (Municode) could not be opened.
-  rent_control: "no — state preemption, Tenn. Code Ann. 66-35-102(a): a local governmental unit shall not enact, maintain or enforce an ordinance or resolution controlling the amount of rent for private residential or commercial property; subsection (b) (added 2024, Pub. Ch. 1051, eff. 2024-07-01) also bars mandatory below-market / inclusionary requirements; voluntary incentive programs allowed"
+  verified: false                # 2026-12-07 retry: base statute text still from a code-publisher compilation (CAATN URLTA 2025 PDF; FindLaw for 66-35-102), not the official Lexis-hosted TN Code; the 2024 amending act (SB2496 / Pub. Ch. 1051) WAS read as the official bill PDF on capitol.tn.gov (publications.tnsosfiles.com pc1051.pdf returned 403). Jackson Code of Ordinances still unreadable: library.municode.com 403 (also via the MTAS 'View Code' link, which only points back to Municode); city codes page lists adopted ICC codes only. Local rental registration / CO-on-sale remain UNKNOWN.
+  rent_control: "no — state preemption, Tenn. Code Ann. 66-35-102(a): a local governmental unit shall not enact, maintain or enforce an ordinance or resolution controlling the amount of rent for private residential or commercial property; subsection (b) (pre-existing law) also bars mandatory below-market / inclusionary requirements while allowing purely voluntary incentive programs. 2024 Pub. Ch. 1051 (SB2496, read as the capitol.tn.gov bill PDF; eff. 2024-07-01) amended 66-35-102(b)(2) by adding subdivision (B): the prohibition 'does not preempt a voluntary attainable housing incentive program created under § 13-3-601 or § 13-4-401' offering zoning/land-use incentives for attainable or below-market housing — no change to the rent-control bar itself"
   just_cause_eviction: "no — Tennessee URLTA (66-28, applies in Madison County: counties >75,000 pop. per 2010 census, 66-28-102) has no just-cause requirement. Month-to-month terminable by either party on 30 days' written notice (66-28-512(b)); week-to-week 10 days. Nonpayment/curable breach: 14-day notice to cure or terminate (66-28-505(a)(2)), 7 days on repeat within 6 months; non-curable breach 14 days (505(a)(3)); 3-day termination for violence, drug activity or hazardous conditions (66-28-517). 2025 bills HB1345/SB1088 to cut 14 days to 7 FAILED (HB1345 failed in subcommittee 2025-03-12; SB1088 sent to general subcommittee 2025-03-18). Court (detainer warrant, General Sessions) timeline after notice: UNKNOWN"
   eviction_timeline_days: null
-  rental_licensing: "no — no City of Jackson rental registration, license or rental-inspection program found (city codes page lists 2018 IPMC enforcement from 2022-01-01 by Building & Codes; no rental program). State landlord-registration statute 66-28-107 ($10/yr fee, $50/week fine) applies ONLY to metropolitan governments >500,000 (66-28-107(c)) — i.e. Nashville, not Jackson. Jackson Code of Ordinances (Municode) could not be opened to confirm — treat as UNKNOWN pending a code check"
+  rental_licensing: "no — no City of Jackson rental registration, license or rental-inspection program found (city codes page lists 2018 IPMC enforcement from 2022-01-01 by Building & Codes; no rental program). State landlord-registration statute 66-28-107 ($10/yr fee, $50/week fine) applies ONLY to metropolitan governments >500,000 (66-28-107(c)) — i.e. Nashville, not Jackson. State law (13-21-308) lets a municipality inspect rentals only inside a designated residential rental inspection district of deteriorating units, never city-wide. Jackson Code of Ordinances (Municode) could not be opened 2026-11-23 or 2026-12-07 (403); search-index table of contents shows Title 12 Building codes and Title 13 Property Maintenance with no rental-registration chapter surfacing — treat as UNKNOWN pending a code check"
   rental_license_fee_annual: null
   inspection_frequency: "no routine rental inspection cycle found; City of Jackson Building & Codes enforces the 2018 International Property Maintenance Code (adopted, enforced since 2022-01-01) on complaint/nuisance basis"
   lead_rules: "federal only (pre-1978 housing: EPA/HUD Section 1018 — EPA pamphlet, disclosure of known lead-based paint/hazards and records, Lead Warning Statement in lease, records kept 3 years); no City of Jackson or Madison County lead ordinance found"
-  certificate_of_occupancy_rules: "no point-of-sale certificate of occupancy or rental inspection on sale found for Jackson, TN (city codes page silent; municipal code not opened) — UNKNOWN"
+  certificate_of_occupancy_rules: "no point-of-sale certificate of occupancy or rental inspection on sale found for Jackson, TN (city codes page silent; municipal code not opened on either pass — Municode 403) — UNKNOWN"
   security_deposit_limits: "no statutory cap. Deposits must be held in a dedicated account at a TN/federally regulated institution and the tenant told the account location at signing (66-28-301(a),(h)); tenant has right to a move-out inspection and itemized damage list; landlord forfeits right to retain any deposit if not held in the required account or no damage list (301(c)); refund notice to last known address, unclaimed after 60 days reverts to landlord (301(f)); later-discovered damage recoverable only if found within 30 days of vacancy or 7 days after a new tenant (301(g))"
   local_landlord_taxes_fees: "none Jackson-specific found. Statewide: 66-28-302 (as amended by the 2024 'Landlord Transparency Act', SB1694/HB1814, eff. 2025-01-01 — chaptered text not read, legiscan blocked) requires written disclosure at/before tenancy of the managing agent, an owner/agent for service of process, and a maintenance phone/email or online portal; binds successor owners. Property tax: Madison County + City of Jackson rates not read (UNKNOWN)"
   utility_obligations: "URLTA 66-28-304(a): landlord must comply with building/housing codes affecting health and safety, keep premises fit and habitable, keep common areas clean and safe, and in complexes of 4+ units provide waste receptacles; no statutory requirement that landlord pay utilities — allocation is by lease. Jackson Energy Authority (JEA) is the municipal electric/gas/water/wastewater provider (tariffs not read)"
@@ -127,6 +139,8 @@ landlord_law:
     - "https://codes.findlaw.com/tn/title-66-property/tn-code-sect-66-35-102/"
     - "https://assets-002.noviams.com/novi-file-uploads/caatn/URLTA_2025.pdf"
     - "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB1088&GA=114"
+    - "https://www.capitol.tn.gov/Bills/113/Bill/SB2496.pdf"
+    - "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB2496&GA=113"
     - "https://cityofjacksontn.hosted.civiclive.com/government/codes_ordinances"
     - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
     - "https://library.municode.com/tn/jackson/codes/code_of_ordinances"
