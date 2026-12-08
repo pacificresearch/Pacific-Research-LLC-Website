@@ -14,3 +14,4 @@
 | 2026-11-16 | sbir weekly digest | ⚠️ partial — see digest | ✅ 18 passed | 1 | sbir/reports/PRG_SBIR_digest_2026-11-16.md | scheduled run |
 | 2026-11-24 | sbir weekly digest | ⚠️ partial — see digest | ✅ 18 passed | 1 | sbir/reports/PRG_SBIR_digest_2026-11-24.md | scheduled run |
 | 2026-12-01 | sbir weekly digest | ⚠️ partial — see digest | ✅ 18 passed | 1 | sbir/reports/PRG_SBIR_digest_2026-12-01.md | scheduled run |
+| 2026-12-08 | sbir weekly digest | ⚠️ partial — see digest | ✅ 18 passed | 2 | sbir/reports/PRG_SBIR_digest_2026-12-08.md | scheduled run |
