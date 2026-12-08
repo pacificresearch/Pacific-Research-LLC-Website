@@ -1036,6 +1036,28 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                         continue
                 elif f["type"] == "multiselect":
                     pick, opts = _choose_multiselect(page, loc, str(val))
+                    if not pick and (f["id"] in ("school", "schoolName") or key == "school"):
+                        # tenant school lists word names differently ("California State University-Long Beach",
+                        # "CSU Long Beach"): search a distinctive word, accept only an option naming the same school
+                        core = [w for w in re.findall(r"[A-Za-z]+", str(val))
+                                if w.lower() not in ("university", "california", "state", "of", "the", "college")]
+                        for term in ([" ".join(core)] if core else []) + core:
+                            try:
+                                page.keyboard.press("Escape")
+                                page.wait_for_timeout(400)
+                                inp = loc.locator("input").first
+                                inp.click(timeout=5000)
+                                inp.fill(term)
+                                inp.press("Enter")
+                                page.wait_for_timeout(1500)
+                                texts = _open_options(page)
+                                hit = next((t for t in texts if all(w.lower() in t.lower() for w in core)), None)
+                                if hit:
+                                    pick, opts = _choose_multiselect(page, loc, hit)
+                                if pick:
+                                    break
+                            except Exception:
+                                pick = None
                     if pick and is_fos and not FOS_OK.search(pick):
                         _unselect(page, loc, pick)
                         pick = None
