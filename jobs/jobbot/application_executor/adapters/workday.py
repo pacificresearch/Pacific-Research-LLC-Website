@@ -955,6 +955,13 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                                     and re.search(r"(do not|don't|will not|won't)\s+(and will not\s+)?(need|require)", o, re.I)), None)
                         if alt and str((pr.get("approved_answers") or {}).get("us_citizen", "")).lower().startswith("yes"):
                             pick, opts = _choose_listbox(page, loc, alt)
+                    if not pick and opts and re.search(r"citizenship", label, re.I) \
+                            and str((pr.get("approved_answers") or {}).get("other_citizenships", "")).lower() == "none" \
+                            and not any(re.search(r"united states|^usa?$", o, re.I) for o in opts):
+                        # list of sanctioned/other countries only: Andrew holds US citizenship only (approved 11/6)
+                        alt = next((o for o in opts if re.fullmatch(r"\s*none of the above\s*|\s*none\s*|\s*not applicable\s*", o, re.I)), None)
+                        if alt:
+                            pick, opts = _choose_listbox(page, loc, alt)
                     if not pick and opts and key == "salary_expectation":
                         from ..guards import money_band
                         band = money_band(str(val), opts)
