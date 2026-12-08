@@ -73,7 +73,8 @@ SENSITIVE = [
     ("willing_to_relocate", r"relocat"),
     ("willing_onsite", r"willing to (be|work) (on-?site|in (the )?office)|not a remote position|commute to|"
                        r"willing to work (in|at|from) (that|the|this|these|those) (specific )?locations?"),
-    ("years_clinical_research", r"years of (\w+ )?experience .*(clinical (research|trials?)|crc\b)"),
+    ("years_phlebotomy", r"years of phlebotomy|phlebotomy experience"),
+    ("years_clinical_research", r"years of (\w+ )?experience .*(clinical (research|trials?)|crc\b)|years of experience do you have in the clinical trials"),
     ("salary_expectation", r"salary|compensation|pay (expectation|requirement)|desired (annual |yearly )?(pay|salary|compensation)|expected (annual )?pay"),
     ("education_dates", r"(start|end) date (month|year)|graduation (date|year)|dates? attended"),
     ("start_date", r"start date|available to start|availability|notice period|when can you start"),
@@ -98,7 +99,7 @@ ROUTINE = [
     ("referred_by_employee", r"referred by|referral from an? (current )?employee"),
     ("email", r"e-?mail"),
     ("phone", r"phone|mobile|telephone"),
-    ("location", r"^\s*(current )?location\b|where are you (located|based)"),
+    ("location", r"^\s*(current )?location\b|where are you (located|based)|confirm (your )?current location"),
     ("addr_county", r"^\s*county\s*$|county of residence|^\s*county/parish"),
     ("addr_zip", r"zip|postal"),
     ("addr_state", r"\bstate\b|province|territory"),

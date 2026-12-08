@@ -66,8 +66,9 @@ def screen(job: dict, facts: dict) -> dict:
         if p.get("salary_currency") == "USD":
             smax = p["salary_max"]
     # Andrew 12/08: CRC II and clinical-trial-assistant-adjacent roles are wanted at any posted pay
-    crc_lane = bool(re.search(r"(research|study|trial)s? coordinator|clinical (research|trial)s? (assistant|associate)|"
-                              r"\bcta\b|\bcrc\b|research (associate|specialist)", title, re.I))
+    # Andrew 12/08 ("every CRC 2 role and every clinical trial assistant adjacent role"): the $120K floor now
+    # applies only to manager/director-level titles; coordinator / assistant / specialist roles at any posted pay
+    crc_lane = not re.search(r"\b(manager|director|head|chief|vice president|vp|officer|administrator)\b", title, re.I)
     if smax and not crc_lane and (job.get("salary_currency") or "USD") == "USD" and float(smax) < floor:
         add("pay_floor", "fail", f"posted pay tops out at ${float(smax):,.0f} (< ${floor:,.0f} floor, Andrew 11/30)")
 

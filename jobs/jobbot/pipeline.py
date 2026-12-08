@@ -176,10 +176,17 @@ def _already_applied(job: dict) -> int | None:
     from .job_normalization import norm_title
     emp, title = _norm_emp(job["employer"]), norm_title(job["title"])
     rows = db.connect().execute(
-        "SELECT a.id, j.employer, j.title FROM applications a JOIN jobs j ON j.id=a.job_id WHERE j.id!=? AND a.status IN "
+        "SELECT a.id, j.employer, j.title, j.job_url, a.created_at, a.submitted_at FROM applications a JOIN jobs j ON j.id=a.job_id "
+        "WHERE j.id!=? AND a.status IN "
         "('SUBMITTED','CONFIRMATION_PENDING','REJECTED','INTERVIEW','OFFER','NEEDS_HUMAN_ACTION','SUBMITTING')", (job["id"],))
     for r in rows:
         if _norm_emp(r["employer"]) == emp and norm_title(r["title"]) == title:
+            # Andrew 12/08 ("every CRC 2 role"): big centers post many separate requisitions under one generic title.
+            # A different posting URL is a different job; a URL-less (Gmail-rebuilt) prior blocks only if recent.
+            if job.get("job_url") and r["job_url"] and r["job_url"] != job["job_url"]:
+                continue
+            if not r["job_url"] and job.get("job_url") and job.get("ats") in ("workday", "greenhouse", "ashby"):
+                continue  # the ATS itself refuses a true repeat of the same requisition
             if "screen:" in (db.app(r["id"])["status_reason"] or "") and db.app(r["id"])["submitted_at"] is None:
                 continue  # rejected by our own screen, never actually applied
             return r["id"]
