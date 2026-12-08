@@ -1031,7 +1031,7 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                         continue  # optional field of study: leave blank rather than block the application
                     if not pick:
                         full = loc.inner_text()[:1500].replace("\n", " ")
-                        blockers.append(f"'{val}' matches no option for '{label[:80]}': {opts[:6]}"
+                        blockers.append(f"'{val}' matches no option for '{label[:80]}': {opts[:40]}"
                                         + (f" || FULL QUESTION: {full}" if all(len(o) <= 2 for o in opts if o != 'Select One') else ""))
                         continue
                 elif f["type"] == "multiselect":
