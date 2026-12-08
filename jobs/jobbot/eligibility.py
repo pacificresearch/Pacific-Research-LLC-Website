@@ -167,7 +167,7 @@ def screen(job: dict, facts: dict) -> dict:
     # 4. licensure / credentials ----------------------------------------------------------
     lic_rx = {
         "rn": r"\b(rn|registered nurse)\b.*(license|licensure|required)|(license|licensure).*\b(rn|registered nurse)\b",
-        "md": r"\b(md|do|m\.d\.)\b.*(required|degree)|medical degree required|licensed physician",
+        "md": r"(\bmd\b(?!\s+anderson)|\bd\.o\.|\bm\.d\.)(?!\s*anderson).*(required|degree)|medical degree required|licensed physician",
         "pharmd": r"pharmd|licensed pharmacist",
         "pe": r"professional engineer|\bpe license",
         "ccrp_ccra": r"\b(ccra|ccrp|socra)\b.*(required|must)",
