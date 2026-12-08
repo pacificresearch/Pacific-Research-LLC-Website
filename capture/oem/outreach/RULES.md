@@ -14,7 +14,9 @@ send without asking for approval of the list. These rules govern every manufactu
    error code. If 2 or more come back as spam (550 5.7.350 or similar), stop sending for the day.
 
 ## Writing
-6. Under 90 words, plain text only (bodyType text). No HTML, links, images, attachments or tables.
+6. Aim for 40 to 60 words; never over 90. Write like a person, not a template: short sentences,
+   contractions are fine, no stacked clauses (Andrew 12-08: "succinct and not so robot like").
+   Under 90 words, plain text only (bodyType text). No HTML, links, images, attachments or tables.
 7. No em dashes or special characters anywhere, subject included. Plain hyphens and commas.
 8. No dollar figures or statistics in the first email.
 9. None of: "partnership opportunity", "long-term commercial partnership", "expand sales for both
