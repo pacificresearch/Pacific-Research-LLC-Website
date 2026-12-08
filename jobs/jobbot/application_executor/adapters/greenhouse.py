@@ -19,8 +19,16 @@ def form_url(url: str, job: dict | None = None) -> str:
 
 
 def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
-    page.goto(form_url(url, job), wait_until="domcontentloaded", timeout=45000)
+    target = form_url(url, job)
+    page.goto(target, wait_until="domcontentloaded", timeout=45000)
     page.wait_for_timeout(2500)
+    # 12/08 (Tarsus): some boards redirect the hosted job page to the company's own careers page, where the form
+    # lives in a cross-origin iframe; the embed form renders the same application directly.
+    m = re.search(r"greenhouse\.io/([\w-]+)/jobs/(\d+)", target)
+    if m and "greenhouse.io" not in page.url:
+        page.goto(f"https://job-boards.greenhouse.io/embed/job_app?for={m.group(1)}&token={m.group(2)}",
+                  wait_until="domcontentloaded", timeout=45000)
+        page.wait_for_timeout(2500)
     # A closed Greenhouse job redirects to the company board with ?error=true
     from .. import Blocked
     if re.search(r"[?&]error=true", page.url) and not page.locator("input[type=file]").count():
