@@ -376,6 +376,7 @@ def _choose_multiselect(page, field, text, exact=False):
             pass
     page.wait_for_timeout(1200)
     texts = _open_options(page)  # options shown for THIS field only (scoped to the active popup)
+    texts = [t for t in texts if not re.fullmatch(r"\s*no items\.?\s*", t, re.I)]  # empty search-first prompt
     if exact:  # e.g. "Other": never let it match "Mgmt & Business Admin - Other"
         return _choose_exact(page, inp, text)
     pick = match_option(text, texts) or (texts[0] if len(texts) == 1 else None)
@@ -383,7 +384,15 @@ def _choose_multiselect(page, field, text, exact=False):
         inp.fill(text)
         inp.press("Enter")
         page.wait_for_timeout(1500)
+        chips = [c.strip() for c in field.locator("[data-automation-id='selectedItem']").all_inner_texts()]
+        auto = next((c for c in chips if text.lower() in c.lower() or c.lower() in text.lower()), None)
+        if auto:  # a single exact search hit is auto-selected on Enter (no list shown)
+            _dbg(f"MULTI typed={text!r} auto-selected {auto!r}")
+            page.keyboard.press("Escape")
+            return auto, [auto]
         more = _open_options(page)
+        _dbg(f"MULTI typed={text!r} -> {more[:12]}")
+        more = [t for t in more if not re.fullmatch(r"\s*no items\.?\s*", t, re.I)]
         if more:
             texts = more
             pick = match_option(text, texts) or next((t for t in texts if text.lower() in t.lower()), None) \
@@ -708,6 +717,7 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
             kind, key = classify(label)
             key = scope_work_auth(key, label, job)
             req = f["required"]
+            _dbg(f"FIELD id={f['id']} type={f['type']} label={label[:60]!r} value={str(f['value'])[:40]!r} key={key}")
             loc = page.locator(f"[data-jobbot-wd='{f['i']}']")
             is_fos = f["id"] in ("fieldOfStudy", "fieldsOfStudy") or key == "discipline"
             if is_fos and f["type"] == "multiselect" and f["value"] not in ("", "0 items selected"):
@@ -758,6 +768,11 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                     if not pick and re.search(r"veteran", label, re.I) and pr.get("veteran_fallback"):
                         # required, no decline option: answer truthfully (service-disabled veteran -> protected veteran)
                         pick = next((o for o in opts if re.search(r"identify as (a |one or more )?.*protected veteran|^i am a protected veteran", o, re.I)), None)
+                        if not pick and re.search(r"(are|were) you a (u\.?s\.? )?(military )?veteran", label, re.I):
+                            # plain 'Are you a US Military Veteran?' Yes/No, no decline: he is one (USAF) -> Yes
+                            pick = next((o for o in opts if o.strip().lower() == "yes"), None)
+                        if not pick:  # category list with no 'protected veteran' wording: service-disabled -> 'Disabled Veteran'
+                            pick = next((o for o in opts if re.fullmatch(r"\s*(service[- ])?disabled veteran\s*", o, re.I)), None)
                     if not pick and re.search(r"hispanic|latino", label, re.I) and \
                             (pr.get("approved_answers") or {}).get("hispanic_forced"):
                         # Andrew 11/11: only when the form forces Yes/No with no decline option
@@ -1043,27 +1058,36 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                         continue
                 elif f["type"] == "multiselect":
                     pick, opts = _choose_multiselect(page, loc, str(val))
+                    _dbg(f"MS-RESULT label={label[:40]!r} val={str(val)[:40]!r} pick={pick!r} opts={(opts or [])[:10]}")
                     if not pick and (f["id"] in ("school", "schoolName") or key == "school"):
-                        # tenant school lists word names differently ("California State University-Long Beach",
-                        # "CSU Long Beach"): search a distinctive word, accept only an option naming the same school
+                        # tenant school lists word names differently or lack the school: search a distinctive word and
+                        # accept only an option naming the same school; else the tenant's own 'Other - Not Found'
                         core = [w for w in re.findall(r"[A-Za-z]+", str(val))
                                 if w.lower() not in ("university", "california", "state", "of", "the", "college")]
-                        for term in ([" ".join(core)] if core else []) + core:
+                        for term in core + ["Other"]:
                             try:
                                 page.keyboard.press("Escape")
-                                page.wait_for_timeout(400)
-                                inp = loc.locator("input").first
-                                inp.click(timeout=5000)
-                                inp.fill(term)
-                                inp.press("Enter")
-                                page.wait_for_timeout(1500)
-                                texts = _open_options(page)
-                                hit = next((t for t in texts if all(w.lower() in t.lower() for w in core)), None)
-                                if hit:
-                                    pick, opts = _choose_multiselect(page, loc, hit)
-                                if pick:
+                                page.wait_for_timeout(500)
+                                cand, texts = _choose_multiselect(page, loc, term)
+                                texts = texts or []
+                                _dbg(f"SCHOOL term={term!r} cand={cand!r} -> {texts[:10]}")
+                                ok = (lambda t: bool(re.search(r"other.{0,5}not (found|listed)|not (found|listed)", t, re.I))) \
+                                    if term == "Other" else (lambda t: all(w.lower() in t.lower() for w in core))
+                                if cand and ok(cand):
+                                    pick, opts = cand, texts
                                     break
-                            except Exception:
+                                if cand:
+                                    _unselect(page, loc, cand)
+                                hit = next((t for t in texts if ok(t)), None)
+                                if hit:
+                                    page.keyboard.press("Escape")
+                                    page.wait_for_timeout(400)
+                                    pick, opts = _choose_multiselect(page, loc, hit)
+                                    if pick and ok(pick):
+                                        break
+                                    pick = None
+                            except Exception as ex:
+                                _dbg(f"SCHOOL term={term!r} error {ex}")
                                 pick = None
                     if pick and is_fos and not FOS_OK.search(pick):
                         _unselect(page, loc, pick)
@@ -1325,6 +1349,14 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
         if not errs and "errors found" in page.inner_text("body").lower():
             errs = ["Workday reported 'Errors Found' on this step (see screenshot)"]
         if errs and _step(page) == step:
+            try:  # evidence for debugging: the invalid fields' surrounding section + a screenshot
+                _dbg("INVALID SECTIONS: " + " || ".join(page.evaluate("""() => [...document.querySelectorAll('[aria-invalid="true"]')]
+                    .map(el => { let n = el; for (let i = 0; i < 6 && n; i++) n = n.parentElement;
+                                 return ((n && n.innerText) || '').replace(/\\s+/g, ' ').slice(0, 400); })""") or []))
+                if os.environ.get("JOBBOT_WD_DEBUG"):
+                    page.screenshot(path=os.environ["JOBBOT_WD_DEBUG"] + ".png", full_page=True)
+            except Exception:
+                pass
             raise Blocked([f"[{step}] Workday validation: {e[:160]}" for e in errs[:6]])
     raise Blocked(["Workday flow did not reach Review within 10 steps"])
 
