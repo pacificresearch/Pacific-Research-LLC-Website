@@ -19,7 +19,7 @@ SENSITIVE = [
     # Andrew 12/08 answers; listed early because these long questions also mention employers/services
     ("noncompete", r"non[- ]?compet|non[- ]?solicit|restrictive covenant|restrict\w* your ability to (work|be employed|provide)|"
                    r"(agreement|document).{0,120}restrict\w*.{0,40}(work|employ|compet)"),
-    ("state_retirement_system", r"retirement system \((SERS|PSERS)\)|state employee.{0,3}s retirement system|public school employees.{0,3} retirement"),
+    ("state_retirement_system", r"retirement system \((SERS|PSERS)\)|\bKPERS\b|\b(CalPERS|PERS|TRS|STRS)\b employer|retired from the state of|state employee.{0,3}s retirement system|public school employees.{0,3} retirement"),
     ("employer_affiliation", r"(affiliation|working relationship) with .{0,60}(other than|in any capacity)"),
     ("child_protection_history", r"protect the rights of children|children and youth|child protective|child abuse|child welfare"),
     ("licenses_active_by_start", r"licenses? (and/or|or|and) certifications? .{0,120}(active|good standing).{0,60}(prior to|before|by) .{0,30}(first day|start)"),
