@@ -65,7 +65,9 @@ include_title_patterns:
 exclude_title_patterns:
   # Andrew 11/19: "I'm CRC 2 or above" — no CRC Associate / level-I / assistant / temporary roles
   - '^(?!.*(\bii\b|\biii\b|\b2\b|\b3\b|senior|\bsr\b|lead|manager)).*\b(coordinator|associate|assistant|specialist)\s*(i|1)\b'
-  - 'coordinator associate|research assistant|\btemporary\b|\bper diem\b'
+  # Andrew 12/08: "apply to every CRC 2 role and every clinical trial assistant adjacent role" -> clinical research /
+  # clinical trial assistants are IN; non-clinical (lab) research assistants and temp/per-diem stay out
+  - '^(?!.*clinical).*research assistant|\btemporary\b|\bper diem\b'
   - 'construction|facilit(y|ies) project|capital project|residential|real estate|architect'   # Andrew 11/13: not his lane
   - '\bintern(ship)?\b|\bstudent\b|\bfellowship\b|\bpostdoc'
   - 'software engineer|\bdeveloper\b|\bsre\b|machine learning engineer|data engineer|devops'
@@ -78,6 +80,11 @@ exclude_title_patterns:
   - 'medical writer|regulatory writer|biostatistician|statistical programmer'
 
 workday_queries:   # Andrew 11/20 lanes; generic 'project/operations manager' dropped (0 interviews, most requests)
+  - clinical research coordinator
+  - clinical trial assistant
+  - clinical trial associate
+  - clinical research assistant
+  - study coordinator
   - clinical research project manager
   - clinical research manager
   - clinical project manager

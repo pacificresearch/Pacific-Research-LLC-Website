@@ -65,7 +65,10 @@ def screen(job: dict, facts: dict) -> dict:
         p = parse_salary(job.get("description"))
         if p.get("salary_currency") == "USD":
             smax = p["salary_max"]
-    if smax and (job.get("salary_currency") or "USD") == "USD" and float(smax) < floor:
+    # Andrew 12/08: CRC II and clinical-trial-assistant-adjacent roles are wanted at any posted pay
+    crc_lane = bool(re.search(r"(research|study|trial)s? coordinator|clinical (research|trial)s? (assistant|associate)|"
+                              r"\bcta\b|\bcrc\b|research (associate|specialist)", title, re.I))
+    if smax and not crc_lane and (job.get("salary_currency") or "USD") == "USD" and float(smax) < floor:
         add("pay_floor", "fail", f"posted pay tops out at ${float(smax):,.0f} (< ${floor:,.0f} floor, Andrew 11/30)")
 
     # 1. security clearance --------------------------------------------------------

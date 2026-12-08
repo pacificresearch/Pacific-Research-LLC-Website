@@ -33,6 +33,8 @@ def below_floor(job: dict, cfg: dict) -> bool:
     borderline. An un-levelled coordinator title passes only with posted pay reaching $85K at a hospital/AMC
     (or $100K elsewhere); mobile-unit / contract coordinator roles never pass."""
     t = job.get("title") or ""
+    if COORD_RX.search(t):  # Andrew 12/08 supersedes 11/20: every CRC II / coordinator role, any posted pay
+        return False
     if not COORD_RX.search(t) or LEVELED_RX.search(t):
         return False
     if FLOOR_EXCLUDE_RX.search(t):

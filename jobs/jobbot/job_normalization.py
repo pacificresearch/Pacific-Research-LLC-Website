@@ -29,7 +29,7 @@ COUNTRIES = [
     "serbia", "croatia", "slovakia", "lithuania", "latvia", "estonia", "haiti", "dominican republic",
     "sierra leone", "liberia", "drc", "democratic republic of the congo", "south sudan", "sudan", "somalia",
     "yemen", "syria", "myanmar", "cambodia", "laos", "sri lanka", "united arab emirates", "saudi arabia",
-    "qatar", "geneva", "hong kong", "puerto rico"]
+    "qatar", "geneva", "hong kong"]  # Puerto Rico removed 12/08: US territory, no work permit needed
 ALIASES = {"uk": "united kingdom", "gbr": "united kingdom", "deu": "germany", "che": "switzerland",
            "bra": "brazil", "ind": "india", "chn": "china", "jpn": "japan", "can": "canada", "mex": "mexico",
            "usa": "united states", "us": "united states", "geneva": "switzerland", "hong kong": "china"}
