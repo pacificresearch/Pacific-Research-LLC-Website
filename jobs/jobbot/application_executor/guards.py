@@ -20,6 +20,8 @@ SENSITIVE = [
     ("noncompete", r"non[- ]?compet|non[- ]?solicit|restrictive covenant|restrict\w* your ability to (work|be employed|provide)|"
                    r"(agreement|document).{0,120}restrict\w*.{0,40}(work|employ|compet)"),
     ("employer_affiliation", r"(affiliation|working relationship) with .{0,60}(other than|in any capacity)"),
+    ("child_protection_history", r"protect the rights of children|children and youth|child protective|child abuse|child welfare"),
+    ("licenses_active_by_start", r"licenses? (and/or|or|and) certifications? .{0,120}(active|good standing).{0,60}(prior to|before|by) .{0,30}(first day|start)"),
     ("third_party_engagements", r"engagements? with third[- ]party organi[sz]ations"),
     ("advisory_board_member", r"institutional review board|\birb\b|ethics committee|advisory board"),
     ("temporary_work_auth", r"temporary (work )?authori[sz]ation|temporary work (permit|visa|status)"),
