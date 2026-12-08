@@ -16,6 +16,11 @@ SENSITIVE = [
     # follow-up shown only for an "Other" choice we did not make (e.g. "If you selected 'Other,' specify the visa")
     ("conditional_other", r"^if (you (selected|chose|answered|picked) .{0,3}other|other)\b"),
     ("essential_functions", r"essential functions"),
+    # Andrew 12/08 answers; listed early because these long questions also mention employers/services
+    ("noncompete", r"non[- ]?compet|non[- ]?solicit|restrictive covenant|restrict\w* your ability to (work|be employed|provide)|"
+                   r"(agreement|document).{0,120}restrict\w*.{0,40}(work|employ|compet)"),
+    ("employer_affiliation", r"(affiliation|working relationship) with .{0,60}(other than|in any capacity)"),
+    ("third_party_engagements", r"engagements? with third[- ]party organi[sz]ations"),
     ("advisory_board_member", r"institutional review board|\birb\b|ethics committee|advisory board"),
     ("temporary_work_auth", r"temporary (work )?authori[sz]ation|temporary work (permit|visa|status)"),
     ("consent_choice", r"by selecting .{0,3}yes.{0,3},? you (consent|agree)|consent to the use of (ai|artificial intelligence)|"
