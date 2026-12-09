@@ -525,8 +525,13 @@ def _value_for(key, label, f, job, pr):
         return salary_answer(ans.get("salary_expectation_rule"), job)
     if key == "age_under_18" and str(ans.get("age_18_or_over", "")).lower().startswith("yes"):
         # "If you are under 18, can you provide a work permit?" -- applicant is 18+; same rule as the Oracle adapter
-        na = next((o for o in f.get("options", []) or [] if re.match(r"n/?a\b|not applicable", o, re.I)), None)
-        return na or "No"
+        opts = f.get("options", []) or []
+        na = next((o for o in opts if re.search(r"^n/?a\b|not applicable|18 (years )?(of age )?or older|over (the age of )?18|not under 18|i am 18", o, re.I)), None)
+        if na:
+            return na
+        if any(re.search(r"under 18", o, re.I) for o in opts):
+            return None  # every option claims he is under 18 -> never pick one; leave it for a human
+        return "No"
     if key == "licensed_hcp" and f["type"] == "select" and re.search(r"\(\s*[ABC]\s*\)", label):
         hcp = pr.get("hcp_option_letter")  # employer-coded A/B/C answer sets, mapped once from the question text
         if hcp:

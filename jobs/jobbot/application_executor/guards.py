@@ -77,9 +77,9 @@ SENSITIVE = [
                        r"willing to work (in|at|from) (that|the|this|these|those) (specific )?locations?"),
     ("years_phlebotomy", r"years of phlebotomy|phlebotomy experience"),
     ("years_clinical_research", r"years of (\w+ )?experience .*(clinical (research|trials?)|crc\b)|years of experience do you have in the clinical trials"),
-    ("salary_expectation", r"salary|compensation|pay (expectation|requirement)|desired (annual |yearly )?(pay|salary|compensation)|expected (annual )?pay"),
+    ("salary_expectation", r"salary|compensation|pay (expectation|requirement)|desired (annual |yearly )?(pay|salary|compensation)|expected (annual )?pay|minimum pay|pay desired"),
     ("education_dates", r"(start|end) date (month|year)|graduation (date|year)|dates? attended"),
-    ("start_date", r"start date|available to start|availability|notice period|when can you start|soonest .{0,40}\bstart|how soon .{0,40}\bstart"),
+    ("start_date", r"start date|available to start|availability|notice period|when can you start|soonest .{0,40}\bstart|how soon .{0,40}\bstart|available to begin work|when can you begin"),
     ("previously_interviewed_here", r"(ever|previously) interviewed (with|at|for)"),
     ("former_affiliate", r"are you (an active|currently an?) employee (that is |who is )?currently being paid|are you currently enrolled at|former (student|employee),? (student |employee )?(or|and|,) ?(employee,? )?(or )?affiliate|(current|previous) (or (current|previous) )?affiliation\s+with|have you (ever )?(previously )?worked (with|for) [\w&.,' -]{1,40} as an? (employee|contractor)|in the (past|last) \d+ years,? have you been employed by"),
     ("previously_employed_here", r"(been|were) (an? )?(contingent worker|contractor|consultant|temp\w*) (at|for|with)|previously (been )?(an? )?(employee|employed|worked|contingent)|former (employee|worker|contractor)|worked (for|at) .* (before|previously)|ever been employed|(are|were) you (currently or )?(previously )?(an? )?(employee|contingent worker) (of|for|at)|have you (ever )?worked (for|at)|(previously|ever) (been )?affiliated with"),
@@ -158,6 +158,8 @@ def _classify(l: str) -> tuple[str, str]:
     if re.match(r"(under penalty of perjury,? )?i (hereby )?certify (that )?(all|the) (of )?(the )?(responses|answers|information|statements)", l) \
             and re.search(dict(SENSITIVE)["truth_certification"], l):
         return "sensitive", "truth_certification"  # the closing 'all my answers are true' sign-off, whatever follows it
+    if re.search(dict(SENSITIVE)["age_under_18"], l):
+        return "sensitive", "age_under_18"  # 12/09: "if you are under 18, can you provide proof of eligibility to work" is the age question, not work authorization
     for key, rx in SENSITIVE:
         if re.search(rx, l):
             return "sensitive", key
