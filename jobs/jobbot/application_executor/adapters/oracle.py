@@ -412,6 +412,19 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
             raise Blocked(blocked)
         if page.locator("button:visible:has-text('Submit')").count():
             errs = page.locator(".input-row--invalid:visible")
+            for k in range(errs.count() - 1, -1, -1):
+                # an optional field left invalid (e.g. "Length of Willing to Relocate" holding text): clear it
+                e = errs.nth(k)
+                lab = e.locator("label.input-row__label, legend").first
+                if lab.count() and "--required" not in (lab.get_attribute("class") or ""):
+                    box = e.locator("input:not([type=checkbox]):not([type=radio]), textarea")
+                    if box.count():
+                        log.append({"field": lab.inner_text()[:120], "value": f"cleared '{box.first.input_value()[:40]}'",
+                                    "source": "optional field invalid"})
+                        box.first.fill("")
+                        box.first.press("Tab")
+                        page.wait_for_timeout(600)
+            errs = page.locator(".input-row--invalid:visible")
             if errs.count():
                 raise Blocked([f"[Oracle] field still invalid before submit: "
                                f"{errs.first.inner_text()[:200]}"])
