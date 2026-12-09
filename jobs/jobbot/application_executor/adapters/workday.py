@@ -534,6 +534,9 @@ def _value_for(key, label, f, job, pr):
     if key == "previously_employed_here" or re.search(r"previously (worked|been employed)|worked for .* before", label, re.I):
         prior = [p.lower() for p in pr.get("prior_employers", [])]
         return "Yes" if any(p in job["employer"].lower() for p in prior) else ans.get("previously_employed_here")
+    if key == "former_affiliate" and re.search(r"\bcurrently\b|as of today|active employee", label, re.I) \
+            and not re.search(r"former|previous|ever", label, re.I):
+        return "No"  # currently employed by / enrolled at the employer: his only current employer is his own LLC
     if key == "former_affiliate":  # 'former student, employee or affiliate of X?' -> his employers + schools
         mine = [p.lower() for p in pr.get("prior_employers", [])] + \
                [str(e.get("school", "")).lower() for e in (pr.get("education_structured") or []) if isinstance(e, dict)] + ["ucla"]
