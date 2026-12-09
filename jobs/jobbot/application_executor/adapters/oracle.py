@@ -312,6 +312,9 @@ def _do_section(page, job, pr, log) -> list[str]:
             continue
         if f["type"] == "pills":
             pick = match_option(str(val), opts) or next((o for o in opts if o.lower().startswith(str(val).lower())), None)
+            if pick is None and re.search(r"hear about|learn about|referral source|how did you find", label, re.I):
+                pick = next((o for o in opts if re.search(r"careers? (web)?site|company website", o, re.I)), None) or \
+                    next((o for o in opts if re.search(r"job (posting|board)|website|online|internet", o, re.I)), None)
             if pick is None:
                 blocked.append(f"[Oracle] answer '{val}' not among options for '{label[:150]}' {opts[:6]}")
                 continue
