@@ -36,7 +36,7 @@ SENSITIVE = [
     ("government_employment", r"(employed|worked) (by|for) (a|any) (government|governmental|federal|state|public)|"
                               r"government (employee|employment|official)|public official|government agency or entity"),
     ("offer_factors", r"factors .{0,40}should consider|anything (else )?we should (know|consider) (about|regarding) (an )?offer"),
-    ("debarment", r"debarred|debarment|excluded.*federal|ineligible to participate in federal|oig exclusion|"
+    ("debarment", r"debarred|debarment|unable to participate in medicare|excluded.*federal|ineligible to participate in federal|oig exclusion|"
                   r"sanctioned by (the )?(fda|oig|hhs)|list of excluded|\boig\b|disqualified or restricted by the (fda|hhs)|"
                   r"receiving investigational (drugs|products)"),
     ("contact_method", r"preferred (method|mode|way) of (communication|contact)|how (should|would you like) (we|us to) contact"),
