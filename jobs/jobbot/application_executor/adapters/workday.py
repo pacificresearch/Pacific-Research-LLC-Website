@@ -526,7 +526,7 @@ def _value_for(key, label, f, job, pr):
         return addr.get("county") or ("Orange" if (addr.get("city") or "").lower() == "orange" else None)
     if key == "citizenship_country" and str(ans.get("us_citizen", "")).lower().startswith("yes"):
         opts = [o.lower() for o in f.get("options", []) or []]
-        if "yes" in opts and re.search(r"u\.?s\.? citizen", label, re.I):
+        if ("yes" in opts or not opts) and re.search(r"are you (one of the following|any of the following)\b.{0,20}u\.?s\.? citizen", label, re.I):
             return "Yes"  # 'Are you one of the following: 1. US Citizen 2. LPR ...?' -> Yes/No
         return "United States of America"
     if key == "salary_expectation":
