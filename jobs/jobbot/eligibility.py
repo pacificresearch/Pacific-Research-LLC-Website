@@ -73,7 +73,7 @@ def screen(job: dict, facts: dict) -> dict:
         add("pay_floor", "fail", f"posted pay tops out at ${float(smax):,.0f} (< ${floor:,.0f} floor, Andrew 11/30)")
 
     # 1. security clearance --------------------------------------------------------
-    if re.search(r"\bts/sci\b|\bts w/|\btop secret\b|polygraph|\bsci\b", title.lower()) and clearance in ("none", "", "unknown"):
+    if re.search(r"\bts/sci\b|\bts w/|\btop secret\b|polygraph|\bsci\b(?!\s+clinical)(?!.*spinal)", title.lower()) and clearance in ("none", "", "unknown"):
         add("clearance", "fail", "title requires TS/SCI or polygraph; no active clearance", title)
     for s in sents:
         l = s.lower()
