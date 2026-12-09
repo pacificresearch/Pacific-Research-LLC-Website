@@ -77,7 +77,7 @@ SENSITIVE = [
     ("years_clinical_research", r"years of (\w+ )?experience .*(clinical (research|trials?)|crc\b)|years of experience do you have in the clinical trials"),
     ("salary_expectation", r"salary|compensation|pay (expectation|requirement)|desired (annual |yearly )?(pay|salary|compensation)|expected (annual )?pay"),
     ("education_dates", r"(start|end) date (month|year)|graduation (date|year)|dates? attended"),
-    ("start_date", r"start date|available to start|availability|notice period|when can you start"),
+    ("start_date", r"start date|available to start|availability|notice period|when can you start|soonest .{0,40}\bstart|how soon .{0,40}\bstart"),
     ("previously_interviewed_here", r"(ever|previously) interviewed (with|at|for)"),
     ("previously_employed_here", r"(been|were) (an? )?(contingent worker|contractor|consultant|temp\w*) (at|for|with)|previously (been )?(an? )?(employee|employed|worked|contingent)|former (employee|worker|contractor)|worked (for|at) .* (before|previously)|ever been employed|(are|were) you (currently or )?(previously )?(an? )?(employee|contingent worker) (of|for|at)|have you (ever )?worked (for|at)|(previously|ever) (been )?affiliated with"),
     ("can_travel_percent", r"\btravel\b"),

@@ -185,6 +185,29 @@ def _answer(label: str, options: list[str], job: dict, pr: dict, kind: str):
     return None, f"no approved answer ({key or 'unclassified'})"
 
 
+def _postal(page, inp, value: str, log):
+    """UCSF-style postal code: a type-ahead input whose suggestions render in a detached listbox."""
+    try:
+        html = inp.evaluate("e => (e.closest('.input-row')||e.parentElement.parentElement).outerHTML.slice(0, 3000)")
+        log.append({"field": "postal_dbg", "value": html})
+    except Exception:
+        pass
+    inp.click(timeout=8000)
+    inp.fill("")
+    inp.press_sequentially(value, delay=90)
+    page.wait_for_timeout(3000)
+    opts = page.locator("[role=option]:visible, [role=gridcell]:visible, li.oj-listbox-result:visible")
+    texts = [t.strip() for t in opts.all_inner_texts()]
+    log.append({"field": "postal_options", "value": texts[:8]})
+    pick = next((i for i, t in enumerate(texts) if t.startswith(value)), None)
+    if pick is not None:
+        opts.nth(pick).click()
+        page.wait_for_timeout(1500)
+    else:
+        page.keyboard.press("Tab")
+        page.wait_for_timeout(1500)
+
+
 def _fill_contact(page, pr, job, alias, log):
     c, addr = pr["contact"], pr.get("address") or {}
     first, last = c["name"].split()[0], c["name"].split()[-1]
@@ -201,8 +224,7 @@ def _fill_contact(page, pr, job, alias, log):
         log.append({"field": "phone", "value": "(on file)"})
     z = page.locator("input[name=postalCode]:visible")
     if z.count() and not z.first.input_value() and addr.get("postal_code"):
-        row = z.first.locator("xpath=ancestor::div[contains(@class,'input-row')][1]")
-        _combo_pick(page, row, addr["postal_code"])
+        _postal(page, z.first, addr["postal_code"], log)
     for name, v in (("city", addr.get("city")), ("region2", addr.get("state")), ("region1", addr.get("county"))):
         box = page.locator(f"input[name={name}]:visible")
         if box.count() and v and not box.first.input_value():
@@ -326,6 +348,11 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
     blocked: list[str] = []
     for step in range(8):
         _dismiss_cookies(page)
+        try:
+            page.screenshot(path=str(evid / f"step{step}.png"), full_page=True)
+            (evid / f"step{step}.txt").write_text(page.url + "\n" + page.inner_text("body")[:6000])
+        except Exception:
+            pass
         if step == 0 or page.locator("input[name=postalCode]:visible").count():
             _fill_contact(page, pr, job, alias, log)
             for nm in ("city", "region2", "postalCode", "addressLine1", "lastName", "firstName"):

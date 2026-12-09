@@ -26,7 +26,7 @@ from .guards import CONFIRM_RX, VALIDATION_RX
 
 log = logging.getLogger("jobbot.executor")
 
-AUTOMATABLE = {"greenhouse", "ashby", "workday"}  # lever: 0 confirmed in 10 tries (invisible hCaptcha) — packets  # oracle: adapter WIP (pre-submit section check needed)
+AUTOMATABLE = {"greenhouse", "ashby", "workday"} | ({"oracle"} if __import__("os").environ.get("JOBBOT_ORACLE") else set())  # lever: 0 confirmed in 10 tries (invisible hCaptcha) — packets  # oracle: adapter WIP (pre-submit section check needed)
 MANUAL_REASONS = {
     "lever": "Lever forms run an invisible human-verification check at submit — apply with the prepared packet",
     "usajobs": "USAJOBS applications are filed through Login.gov/USAJOBS — use the prepared federal packet",
