@@ -26,6 +26,7 @@ SENSITIVE = [
     ("third_party_engagements", r"engagements? with third[- ]party organi[sz]ations"),
     ("advisory_board_member", r"institutional review board|\birb\b|ethics committee|advisory board"),
     ("temporary_work_auth", r"temporary (work )?authori[sz]ation|temporary work (permit|visa|status)"),
+    ("located_in_eea", r"(currently )?(located|living|reside) (with)?in (one of the countries in )?the european (economic area|union)"),
     ("ai_opt_out", r"(would you like|do you wish|do you want) to opt[- ]out of (this|the) (ai )?(feature|tool|screening)"),
     ("consent_choice", r"by selecting .{0,3}yes.{0,3},? you (consent|agree)|consent to the use of (ai|artificial intelligence)|"
                        r"(do you )?consent to (us )?(using|use of) (ai|artificial intelligence|automated)|"
