@@ -153,6 +153,9 @@ def classify(label: str) -> tuple[str, str]:
 
 def _classify(l: str) -> tuple[str, str]:
     l = re.sub(r"[\s*✱:]+$", "", l)  # required-field markers
+    if re.match(r"(under penalty of perjury,? )?i (hereby )?certify (that )?(all|the) (of )?(the )?(responses|answers|information|statements)", l) \
+            and re.search(dict(SENSITIVE)["truth_certification"], l):
+        return "sensitive", "truth_certification"  # the closing 'all my answers are true' sign-off, whatever follows it
     for key, rx in SENSITIVE:
         if re.search(rx, l):
             return "sensitive", key
