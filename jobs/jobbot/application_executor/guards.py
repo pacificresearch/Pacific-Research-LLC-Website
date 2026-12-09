@@ -79,6 +79,7 @@ SENSITIVE = [
     ("education_dates", r"(start|end) date (month|year)|graduation (date|year)|dates? attended"),
     ("start_date", r"start date|available to start|availability|notice period|when can you start|soonest .{0,40}\bstart|how soon .{0,40}\bstart"),
     ("previously_interviewed_here", r"(ever|previously) interviewed (with|at|for)"),
+    ("former_affiliate", r"former (student|employee),? (student |employee )?(or|and|,) ?(employee,? )?(or )?affiliate|(current|previous) (or (current|previous) )?affiliation\s+with"),
     ("previously_employed_here", r"(been|were) (an? )?(contingent worker|contractor|consultant|temp\w*) (at|for|with)|previously (been )?(an? )?(employee|employed|worked|contingent)|former (employee|worker|contractor)|worked (for|at) .* (before|previously)|ever been employed|(are|were) you (currently or )?(previously )?(an? )?(employee|contingent worker) (of|for|at)|have you (ever )?worked (for|at)|(previously|ever) (been )?affiliated with"),
     ("can_travel_percent", r"\btravel\b"),
     ("drivers_license", r"driv(er[’']?s?[’']?|ing) licen[cs]e|licen[cs]ed driver"),
