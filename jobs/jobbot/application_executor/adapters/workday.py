@@ -888,6 +888,10 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                                     break
                             if not pick:
                                 raise RuntimeError("no affirmative option")
+                        elif loc.locator("[data-automation-id='dateSectionMonth-input']").count():
+                            import datetime as _dt  # 'By entering today's date below, I acknowledge...' (CHOP)
+                            if not _fill_full_date(page, loc, _dt.date.today()):
+                                raise RuntimeError("date acknowledgement not set")
                         elif f["type"] in ("text", "textarea"):  # 'By entering your name below...' (CHOP)
                             loc.locator("input, textarea").first.fill(pr["contact"]["name"])
                         elif loc.locator("input[type=radio]").count():  # consent as a Yes / I agree radio group
