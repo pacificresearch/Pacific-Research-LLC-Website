@@ -261,6 +261,19 @@ def _upload(page, app_row, log):
                     page.wait_for_timeout(4000)
                     log.append({"field": f"upload {lab}", "value": path.split("/")[-1]})
                 break
+        else:
+            # no labelled input (UCSF: cover letter is a drop zone with an "Upload Cover Letter" link)
+            link = page.locator(f"text=/Upload {lab}/i").first
+            if lab == "cover letter" and link.count() and \
+                    not page.locator("button:has-text('REMOVE COVER LETTER')").count():
+                try:
+                    with page.expect_file_chooser(timeout=8000) as fc:
+                        link.click()
+                    fc.value.set_files(path)
+                    page.wait_for_timeout(4000)
+                    log.append({"field": "upload cover letter", "value": path.split("/")[-1], "source": "drop zone"})
+                except Exception as ex:
+                    log.append({"field": "upload cover letter", "value": f"FAILED: {ex}"[:150]})
 
 
 def _drop_unnamed_licenses(page, log, evid=None):
@@ -327,8 +340,8 @@ def _do_section(page, job, pr, log) -> list[str]:
                 _row(page, f).locator("input").first.fill(pr["contact"]["name"])
                 log.append({"field": label, "value": pr["contact"]["name"], "source": "e-signature"})
             continue
-        if f["value"] and f["type"] != "checkbox":
-            continue
+        if f["value"] and f["type"] != "checkbox" and not (f["type"] == "combo" and f["value"].strip() == "Indeed"):
+            continue  # (an "Indeed" job source left by an earlier test run is re-answered truthfully)
         _, key = classify(label)
         if not f["required"] and (key in DECLINE_KEYS or f["type"] == "checkbox" or
                                   re.search(r"ethnic|race|legal sex|gender|veteran|disab|link \d|website", label, re.I)):
@@ -350,7 +363,7 @@ def _do_section(page, job, pr, log) -> list[str]:
         if val is None and f["type"] == "combo" and opts and \
                 any(re.search(r"diversity link|linkedin|indeed|glassdoor|ache|circa", o, re.I) for o in opts):
             # long, virtualised job-source list: type to filter instead of reading every option
-            for cand in ("Careers", "Website", "LinkedIn", "Indeed"):
+            for cand in ("UCSF", "Careers", "Company Website", "LinkedIn"):
                 if _combo_pick(page, row, cand):
                     log.append({"field": label[:200], "value": cand, "source": "how_did_you_hear (closest listed source)"})
                     break
