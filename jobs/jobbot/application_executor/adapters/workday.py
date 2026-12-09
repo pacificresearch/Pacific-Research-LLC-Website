@@ -967,6 +967,9 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                     elif f["id"] in ("fieldOfStudy", "fieldsOfStudy") or key == "discipline":
                         # closest truthful entries for an MA in International Studies; "Other" is always true
                         cands = [str(val), "International Relations", "International Affairs", "Global Studies", "Other"]
+                    if key == "work_auth_type" and re.search(r"citizen", str(val), re.I):
+                        cands += ["US Citizen", "U.S. Citizen", "United States Citizen", "Citizen", "USC",
+                                  "US Citizen/National", "N/A - U.S. Citizen"]
                     pick = opts = None
                     for cand in cands:
                         pick, opts = _choose_listbox(page, loc, cand)
