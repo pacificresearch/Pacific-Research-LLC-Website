@@ -768,6 +768,14 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                 if not got:
                     blockers.append(f"custom question needs your answer: '{label}' (no held credential in the list)")
                 continue
+            if f["type"] == "date" and req and re.search(r"today.?s date", label, re.I) \
+                    and (pr.get("answer_policy") or {}).get("accept_consents") and is_plain_consent(label):
+                import datetime as _dt  # 'enter today's date to acknowledge your acceptance' (Cleveland Clinic)
+                ok = _fill_full_date(page, loc, _dt.date.today())
+                log.append({"label": label, "key": "consent_date", "value": "today", "ok": ok})
+                if not ok:
+                    blockers.append(f"could not enter today's date for '{label[:80]}'")
+                continue
             _opts = f.get("options") or []
             if not _opts and f["type"] == "select" and req and (pr.get("answer_policy") or {}).get("accept_consents") \
                     and re.search(r"notice|provision|release|policy|acknowledg|statement|authori[sz]ation", label[:200], re.I):
@@ -833,10 +841,10 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                     opts = _all_listbox_texts(page)
                     page.keyboard.press("Escape")
                     pick = next((o for o in opts if DECLINE_RX.search(o)), None)
-                    if not pick and re.search(r"veteran", label, re.I) and pr.get("veteran_fallback"):
+                    if not pick and re.search(r"veteran|armed forces", label, re.I) and pr.get("veteran_fallback"):
                         # required, no decline option: answer truthfully (service-disabled veteran -> protected veteran)
                         pick = next((o for o in opts if re.search(r"identify as (a |one or more )?.*protected veteran|^i am a protected veteran", o, re.I)), None)
-                        if not pick and re.search(r"(are|were) you a (u\.?s\.? )?(military )?veteran", label, re.I):
+                        if not pick and re.search(r"(are|were) you a (u\.?s\.? )?(military )?veteran|(were|are)(/(are|were))? you (ever )?a member of the (u\.?s\.? )?armed forces", label, re.I):
                             # plain 'Are you a US Military Veteran?' Yes/No, no decline: he is one (USAF) -> Yes
                             pick = next((o for o in opts if o.strip().lower() == "yes"), None)
                         if not pick:  # category list with no 'protected veteran' wording: service-disabled -> 'Disabled Veteran'

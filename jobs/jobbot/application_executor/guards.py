@@ -36,7 +36,7 @@ SENSITIVE = [
     ("government_employment", r"(employed|worked) (by|for) (a|any) (government|governmental|federal|state|public)|"
                               r"government (employee|employment|official)|public official|government agency or entity"),
     ("offer_factors", r"factors .{0,40}should consider|anything (else )?we should (know|consider) (about|regarding) (an )?offer"),
-    ("debarment", r"debarred|debarment|unable to participate in medicare|ineligible to participate in a federal health ?care program|excluded.*federal|ineligible to participate in federal|oig exclusion|"
+    ("debarment", r"debarred|debarment|disqualified from or denied participation in any (federal|state)|unable to participate in medicare|ineligible to participate in a federal health ?care program|excluded.*federal|ineligible to participate in federal|oig exclusion|"
                   r"sanctioned by (the )?(fda|oig|hhs)|list of excluded|\boig\b|disqualified or restricted by the (fda|hhs)|"
                   r"receiving investigational (drugs|products)"),
     ("contact_method", r"preferred (method|mode|way) of (communication|contact)|how (should|would you like) (we|us to) contact"),
@@ -83,6 +83,8 @@ SENSITIVE = [
     ("previously_employed_here", r"(been|were) (an? )?(contingent worker|contractor|consultant|temp\w*) (at|for|with)|previously (been )?(an? )?(employee|employed|worked|contingent)|former (employee|worker|contractor)|worked (for|at) .* (before|previously)|ever been employed|(are|were) you (currently or )?(previously )?(an? )?(employee|contingent worker) (of|for|at)|have you (ever )?worked (for|at)|(previously|ever) (been )?affiliated with"),
     ("can_travel_percent", r"\btravel\b"),
     ("drivers_license", r"driv(er[’']?s?[’']?|ing) licen[cs]e|licen[cs]ed driver"),
+    ("other_names", r"other (legal )?names?|names? (previously )?used|another name|maiden name|alias"),
+    ("holds_pertinent_cert", r"do you have any (professional )?licen[cs]es or certifications (that|which) pertain"),
     ("license", r"licen[cs]e|licensure|certified in"),
     ("attestation", r"attest|certify|i (hereby )?(confirm|acknowledge|agree|consent|understand|authori[sz]e)|terms|privacy (policy|notice)|"
                     r"signature|e-?sign|declar|accurate and complete|true and correct"),
