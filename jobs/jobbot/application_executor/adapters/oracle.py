@@ -465,11 +465,22 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
                 if box.count() and not box.first.input_value().strip():
                     raise Blocked([f"[Oracle] contact field '{nm}' did not fill — not submitting"])
         _upload(page, app_row, log)
+        if page.locator("input[name=postalCode]:visible").count():
+            # uploading the résumé re-imports the profile and can blank the address (UCSF 914, 12/09): refill
+            page.wait_for_timeout(2000)
+            _fill_contact(page, pr, job, alias, log)
         blocked += _do_section(page, job, pr, log)
         if blocked:
             raise Blocked(blocked)
         if page.locator("button:visible:has-text('Submit')").count():
             _drop_unnamed_licenses(page, log, evid)
+            for nm in ("addressLine1", "postalCode", "city", "lastName", "firstName"):
+                box = page.locator(f"input[name={nm}]:visible")
+                if box.count() and not box.first.input_value().strip():
+                    _fill_contact(page, pr, job, alias, log)
+                    page.wait_for_timeout(1500)
+                    if not box.first.input_value().strip():
+                        raise Blocked([f"[Oracle] contact field '{nm}' is empty at submit — not submitting"])
             if page.get_by_text(re.compile(r"Fields to fix", re.I)).count():
                 page.screenshot(path=str(evid / "fields_to_fix.png"), full_page=True)
                 (evid / "fields_to_fix.txt").write_text(page.inner_text("body"))
