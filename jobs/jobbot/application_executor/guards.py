@@ -160,7 +160,7 @@ def _classify(l: str) -> tuple[str, str]:
 
 WORK_AUTH_KEYS = ("legally_authorized_us", "requires_sponsorship", "us_citizen", "visa_status_na", "work_auth_type",
                   "temporary_work_auth")
-US_RX = re.compile(r"(?i:\bunited states\b|\bamerica\b)|\bU\.S\.(A\.)?|\bUSA\b|\bUS\b(?!\s+(if|to|know|at|a|an|the|with|for|about))")
+US_RX = re.compile(r"(?i:\bunited states\b|\bamerica\b)|\bU\.S\b\.?(A\.)?|\bUSA\b|\bUS\b(?!\s+(if|to|know|at|a|an|the|with|for|about))")
 COUNTRY_RX = re.compile(r"\b(canada|mexico|brazil|argentina|chile|peru|colombia|united kingdom|\buk\b|england|ireland|"
                         r"germany|france|spain|italy|netherlands|belgium|switzerland|poland|india|china|japan|"
                         r"singapore|australia|new zealand|philippines|south africa|israel|eu\b|european union|"
