@@ -523,6 +523,10 @@ def _value_for(key, label, f, job, pr):
         return "United States of America"
     if key == "salary_expectation":
         return salary_answer(ans.get("salary_expectation_rule"), job)
+    if key == "age_under_18" and str(ans.get("age_18_or_over", "")).lower().startswith("yes"):
+        # "If you are under 18, can you provide a work permit?" -- applicant is 18+; same rule as the Oracle adapter
+        na = next((o for o in f.get("options", []) or [] if re.match(r"n/?a\b|not applicable", o, re.I)), None)
+        return na or "No"
     if key == "licensed_hcp" and f["type"] == "select" and re.search(r"\(\s*[ABC]\s*\)", label):
         hcp = pr.get("hcp_option_letter")  # employer-coded A/B/C answer sets, mapped once from the question text
         if hcp:

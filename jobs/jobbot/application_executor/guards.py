@@ -57,7 +57,7 @@ SENSITIVE = [
     ("sms_consent", r"consent to (receiv|be contacted)|text messag|\bsms\b"),
     ("requires_sponsorship", r"sponsorship|\bvisa\b|h-?1b|immigration status|sponsor (you|your|an? (employment|work))"),
     ("legally_authorized_us", r"(legally )?(authori[sz]ed|eligible|permitted) to work|work authori[sz]ation|right to work|"
-                              r"(legal )?(authori[sz]ation|eligibility|permission) to (work|be employed)"),
+                              r"(legal )?(authori[sz]ation|eligibility|permission) to (work|be employed)|(legally )?eligible for employment in the (u\.?s|united states)"),
     ("us_citizen", r"\bcitizen(ship)?\b|\bnationality\b"),
     ("ever_held_clearance", r"(ever|previously|have you) (held|had|been granted).*clearance|clearance.*(ever|previous|history)"),
     ("security_clearance", r"clearance"),
