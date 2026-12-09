@@ -146,6 +146,9 @@ def _all_listbox_texts(page) -> list[str]:
     return seen
 
 
+MINOR_RX = re.compile(r"\bi am (under|younger than) (the age of )?18|\bi am a minor\b", re.I)
+
+
 def _choose_listbox(page, field, option_text, _retry=True):
     page.keyboard.press("Escape")  # close any listbox left open by the previous field
     page.wait_for_timeout(200)
@@ -158,6 +161,8 @@ def _choose_listbox(page, field, option_text, _retry=True):
         page.wait_for_timeout(500)
         return _choose_listbox(page, field, option_text, _retry=False)
     pick = option_text if option_text in texts else match_option(option_text, texts)
+    if pick and MINOR_RX.search(pick) and not MINOR_RX.search(option_text):
+        pick = None  # 12/09 backstop: a fuzzy 'Yes'/'No' must never land on an option that says the applicant is a minor
     if pick:  # bring it into view in the virtualized list before clicking
         lb = page.locator("[role='listbox']:visible").last
         for _ in range(25):
@@ -785,8 +790,10 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                     blockers.append(f"could not enter today's date for '{label[:80]}'")
                 continue
             _opts = f.get("options") or []
-            if not _opts and f["type"] == "select" and req and (pr.get("answer_policy") or {}).get("accept_consents") \
-                    and re.search(r"notice|provision|release|policy|acknowledg|statement|authori[sz]ation", label[:200], re.I):
+            if not _opts and f["type"] == "select" and req and (
+                    ((pr.get("answer_policy") or {}).get("accept_consents")
+                     and re.search(r"notice|provision|release|policy|acknowledg|statement|authori[sz]ation", label[:200], re.I))
+                    or re.search(r"under (the age of )?18|younger than 18", label, re.I)):
                 try:
                     loc.locator("button[aria-haspopup='listbox']").click(timeout=5000)
                     page.wait_for_timeout(600)
@@ -794,6 +801,8 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                     page.keyboard.press("Escape")
                 except Exception:
                     _opts = []
+                if _opts and not f.get("options"):
+                    f["options"] = _opts  # lazily loaded choices feed _value_for too
             _yes = next((o for o in _opts if re.match(r"\s*(i agree|i have read|i acknowledge|i accept|i consent)\b", o, re.I)), None)
             if f["type"] == "select" and _yes and any(re.match(r"\s*i do not (agree|acknowledge|accept|consent)", o, re.I) for o in _opts) \
                     and (pr.get("answer_policy") or {}).get("accept_consents") and not FACT_CLAIM_RX.search(label[:250]):
