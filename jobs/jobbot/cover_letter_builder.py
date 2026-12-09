@@ -213,10 +213,10 @@ def build(app_id: int, job: dict, family: str, emphasize: list[str] | None = Non
     used = "template"
     if polish:
         cand = polish_with_claude(body, job)
-        if cand and not fact_guard(cand, job.get("description", "")) and 200 <= words(cand) <= 350 \
+        if cand and not fact_guard(cand, f'{job.get("title", "")}\n{job.get("description", "")}') and 200 <= words(cand) <= 350 \
                 and job["employer"] in cand:
             body, used = cand, "claude-polished"
-    problems = fact_guard(body, job.get("description", ""))
+    problems = fact_guard(body, f'{job.get("title", "")}\n{job.get("description", "")}')
     if problems:
         raise ValueError(f"fact guard rejected cover letter: {problems}")
     n = words(body)
