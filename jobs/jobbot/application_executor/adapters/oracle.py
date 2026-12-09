@@ -263,21 +263,30 @@ def _upload(page, app_row, log):
                 break
 
 
-def _drop_unnamed_licenses(page, log):
+def _drop_unnamed_licenses(page, log, evid=None):
     """Oracle's résumé parser adds empty "Unnamed License" tiles that block Submit; remove them (UCSF 12/09)."""
-    for _ in range(40):
-        tile = page.locator("li, div").filter(has_text=re.compile(r"^\s*Unnamed License\s*Fields to fix", re.I)).last
-        if not tile.count():
+    for n in range(40):
+        lab = page.get_by_text(re.compile(r"^\s*Unnamed License\s*$", re.I))
+        if not lab.count():
             return
+        tile = lab.first.locator("xpath=ancestor::*[.//button][1]")
+        if evid is not None and n == 0:
+            try:
+                (evid / "license_tile.html").write_text(tile.evaluate("e => e.outerHTML")[:6000])
+            except Exception:
+                pass
         btn = tile.locator("button").last
         if not btn.count():
             return
+        before = lab.count()
         btn.click(timeout=5000)
-        page.wait_for_timeout(800)
-        yes = page.locator("button:visible").filter(has_text=re.compile(r"^\s*(yes|delete|remove|ok)\s*$", re.I))
+        page.wait_for_timeout(900)
+        yes = page.locator("button:visible").filter(has_text=re.compile(r"^\s*(yes|delete|remove|ok|confirm)\s*$", re.I))
         if yes.count():
             yes.first.click()
-            page.wait_for_timeout(800)
+            page.wait_for_timeout(900)
+        if page.get_by_text(re.compile(r"^\s*Unnamed License\s*$", re.I)).count() >= before:
+            return  # the click did not remove it; stop rather than loop
         log.append({"field": "licenses", "value": "removed an empty 'Unnamed License' tile from résumé parsing"})
 
 
@@ -436,7 +445,7 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
         if blocked:
             raise Blocked(blocked)
         if page.locator("button:visible:has-text('Submit')").count():
-            _drop_unnamed_licenses(page, log)
+            _drop_unnamed_licenses(page, log, evid)
             if page.get_by_text(re.compile(r"Fields to fix", re.I)).count():
                 page.screenshot(path=str(evid / "fields_to_fix.png"), full_page=True)
                 (evid / "fields_to_fix.txt").write_text(page.inner_text("body"))
