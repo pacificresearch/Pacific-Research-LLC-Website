@@ -24,8 +24,8 @@ asking him, then report at the end of the day. Follow capture/oem/outreach/RULES
    do_not_contact, no address or domain in Sent Items or Drafts in the last 30 days, named
    government or channel contacts first, then by estimated net profit). Write each new email per
    rules 6-11: plain text, under 90 words, a unique 4-8 word subject naming the product, one
-   specific detail from the firm's record, one question about dealers or distributors on
-   government orders and who to talk to, signature "Andrew O'Donnell / Pacific Research Group LLC /
+   specific detail from the firm's record, closing with the two sentences in rule 10 ("Do you work with
+   distributors or dealers on government orders? If so, who would be the best person to speak with?"), signature "Andrew O'Donnell / Pacific Research Group LLC /
    (650) 213-2381", ASCII only, no dollar figures, no banned phrases. Save as DAY_<today>.json.
 4. Send them with outlook_send_mail (bodyType text), one at a time, at least 4 minutes apart, inside
    8 AM-5 PM Eastern. Check Sent Items for the address and domain right before each send. Mark each
