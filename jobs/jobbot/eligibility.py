@@ -77,6 +77,9 @@ def screen(job: dict, facts: dict) -> dict:
         add("clearance", "fail", "title requires TS/SCI or polygraph; no active clearance", title)
     for s in sents:
         l = s.lower()
+        if re.search(r"(health|medical|tb|occupational|drug|background|immuni[sz]ation|employee health) clearance", l) \
+                and not re.search(r"secret|ts/sci|public trust|security clearance", l):
+            continue  # post-offer health/background screening, not a security clearance (Hoag 12/09)
         if re.search(r"(secret|ts/sci|top secret|public trust|security clearance|\bclearance\b)", l):
             active = re.search(r"\b(active|current|existing|must (possess|hold|have)|required)\b", l)
             obtain = re.search(r"(ability|able|eligib\w*) to (obtain|receive|acquire|maintain)|obtain and maintain", l)
