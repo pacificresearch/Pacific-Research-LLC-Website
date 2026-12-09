@@ -728,6 +728,15 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
             _dbg(f"FIELD id={f['id']} type={f['type']} label={label[:60]!r} value={str(f['value'])[:40]!r} key={key}")
             loc = page.locator(f"[data-jobbot-wd='{f['i']}']")
             _opts = f.get("options") or []
+            if not _opts and f["type"] == "select" and req and (pr.get("answer_policy") or {}).get("accept_consents") \
+                    and re.search(r"notice|provision|release|policy|acknowledg|statement|authori[sz]ation", label[:200], re.I):
+                try:
+                    loc.locator("button[aria-haspopup='listbox']").click(timeout=5000)
+                    page.wait_for_timeout(600)
+                    _opts = _all_listbox_texts(page)
+                    page.keyboard.press("Escape")
+                except Exception:
+                    _opts = []
             _yes = next((o for o in _opts if re.match(r"\s*(i agree|i have read|i acknowledge|i accept|i consent)\b", o, re.I)), None)
             if f["type"] == "select" and _yes and any(re.match(r"\s*i do not (agree|acknowledge|accept|consent)", o, re.I) for o in _opts) \
                     and (pr.get("answer_policy") or {}).get("accept_consents") and not FACT_CLAIM_RX.search(label[:250]):
