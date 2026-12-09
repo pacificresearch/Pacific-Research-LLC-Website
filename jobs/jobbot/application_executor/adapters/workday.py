@@ -19,7 +19,7 @@ import re
 from datetime import date
 
 from ... import credentials
-from ..guards import years_option, job_in_us, attestation_id, classify, is_plain_consent, match_option, salary_answer, scope_work_auth
+from ..guards import FACT_CLAIM_RX, years_option, job_in_us, attestation_id, classify, is_plain_consent, match_option, salary_answer, scope_work_auth
 from .base import CORE_FIELDS, DECLINE_KEYS, DECLINE_RX, captcha_visible
 
 A = lambda aid: f"[data-automation-id='{aid}']"  # noqa: E731
@@ -727,6 +727,16 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
             req = f["required"]
             _dbg(f"FIELD id={f['id']} type={f['type']} label={label[:60]!r} value={str(f['value'])[:40]!r} key={key}")
             loc = page.locator(f"[data-jobbot-wd='{f['i']}']")
+            _opts = f.get("options") or []
+            _yes = next((o for o in _opts if re.match(r"\s*(i agree|i have read|i acknowledge|i accept|i consent)\b", o, re.I)), None)
+            if f["type"] == "select" and _yes and any(re.match(r"\s*i do not (agree|acknowledge|accept|consent)", o, re.I) for o in _opts) \
+                    and (pr.get("answer_policy") or {}).get("accept_consents") and not FACT_CLAIM_RX.search(label[:250]):
+                # notice / release acknowledged via an 'I agree' vs 'I do not agree' dropdown (Andrew 11/6: always consent)
+                p2, _o = _choose_listbox(page, loc, _yes)
+                log.append({"label": label, "key": "consent", "value": p2 or _yes, "ok": bool(p2)})
+                if not p2:
+                    blockers.append(f"could not select '{_yes}' for '{label[:80]}'")
+                continue
             is_fos = f["id"] in ("fieldOfStudy", "fieldsOfStudy") or key == "discipline"
             if is_fos and f["type"] == "multiselect" and f["value"] not in ("", "0 items selected"):
                 chips = loc.locator("[data-automation-id='selectedItem']")

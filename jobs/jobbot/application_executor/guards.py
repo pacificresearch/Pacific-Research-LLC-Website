@@ -108,6 +108,7 @@ ROUTINE = [
     ("home_address", r"(home|street|mailing|full|current|permanent) address|^address( line 1)?$|address 1|^\s*address\s*$"),
     ("linkedin", r"linkedin"),
     ("website", r"website|portfolio|personal site|github"),
+    ("contact_current_employer", r"(may|can) we contact (your )?(current|present) employer"),
     ("current_employer", r"current (company|employer)|^company$|most recent employer"),
     ("current_title", r"current (job )?title|most recent title"),
     ("how_did_you_hear", r"how did you (hear|learn|find)|\bsource\b(?!\s*(documents?|documentation|data|verification|code|files?|records?|materials?))|referr?al source|where did you (hear|find|learn)"),
