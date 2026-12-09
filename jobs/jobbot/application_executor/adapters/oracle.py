@@ -438,6 +438,8 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
         if page.locator("button:visible:has-text('Submit')").count():
             _drop_unnamed_licenses(page, log)
             if page.get_by_text(re.compile(r"Fields to fix", re.I)).count():
+                page.screenshot(path=str(evid / "fields_to_fix.png"), full_page=True)
+                (evid / "fields_to_fix.txt").write_text(page.inner_text("body"))
                 raise Blocked(["[Oracle] a profile block (license/experience/education) still has fields to fix"])
             errs = page.locator(".input-row--invalid:visible")
             for k in range(errs.count() - 1, -1, -1):
