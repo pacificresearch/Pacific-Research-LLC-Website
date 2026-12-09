@@ -227,7 +227,14 @@ def _fill_contact(page, pr, job, alias, log):
         _postal(page, z.first, addr["postal_code"], log)
     for name, v in (("city", addr.get("city")), ("region2", addr.get("state")), ("region1", addr.get("county"))):
         box = page.locator(f"input[name={name}]:visible")
-        if box.count() and v and not box.first.input_value():
+        cur = box.first.input_value().strip() if box.count() else ""
+        if box.count() and v and cur and name in ("city", "region1") and cur.lower() != v.lower() \
+                and box.first.get_attribute("role") != "combobox" and box.first.is_editable():
+            # a ZIP lookup or résumé parse can leave the wrong city (UCSF 12/09: 92867 -> "Los Angeles")
+            box.first.fill(v)
+            log.append({"field": name, "value": f"{v} (replaced '{cur}')"})
+            continue
+        if box.count() and v and not cur:
             row = box.first.locator("xpath=ancestor::div[contains(@class,'input-row')][1]")
             if box.first.get_attribute("role") == "combobox":
                 _combo_pick(page, row, v)
@@ -254,6 +261,24 @@ def _upload(page, app_row, log):
                     page.wait_for_timeout(4000)
                     log.append({"field": f"upload {lab}", "value": path.split("/")[-1]})
                 break
+
+
+def _drop_unnamed_licenses(page, log):
+    """Oracle's résumé parser adds empty "Unnamed License" tiles that block Submit; remove them (UCSF 12/09)."""
+    for _ in range(40):
+        tile = page.locator("li, div").filter(has_text=re.compile(r"^\s*Unnamed License\s*Fields to fix", re.I)).last
+        if not tile.count():
+            return
+        btn = tile.locator("button").last
+        if not btn.count():
+            return
+        btn.click(timeout=5000)
+        page.wait_for_timeout(800)
+        yes = page.locator("button:visible").filter(has_text=re.compile(r"^\s*(yes|delete|remove|ok)\s*$", re.I))
+        if yes.count():
+            yes.first.click()
+            page.wait_for_timeout(800)
+        log.append({"field": "licenses", "value": "removed an empty 'Unnamed License' tile from résumé parsing"})
 
 
 def _click_pill(page, row, raw_label: str, idx: int, text: str) -> bool:
@@ -411,6 +436,9 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
         if blocked:
             raise Blocked(blocked)
         if page.locator("button:visible:has-text('Submit')").count():
+            _drop_unnamed_licenses(page, log)
+            if page.get_by_text(re.compile(r"Fields to fix", re.I)).count():
+                raise Blocked(["[Oracle] a profile block (license/experience/education) still has fields to fix"])
             errs = page.locator(".input-row--invalid:visible")
             for k in range(errs.count() - 1, -1, -1):
                 # an optional field left invalid (e.g. "Length of Willing to Relocate" holding text): clear it
