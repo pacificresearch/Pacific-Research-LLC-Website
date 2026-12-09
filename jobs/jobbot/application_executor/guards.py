@@ -45,7 +45,7 @@ SENSITIVE = [
     ("visa_status_na", r"optional practical training|\bopt\b(?![- ]?(out|in)\b)|stem extension|h-?1b (transfer|cap)|f-?1 student|tn status|e-?3"),
     ("conflict_of_interest", r"conflicts? of interest"),
     ("noncompete", r"non[- ]?compet|non[- ]?solicit|restrictive covenant"),
-    ("work_auth_type", r"what (type|kind) of (valid )?(work )?authori[sz]ation|^(current )?(work authori[sz]ation|immigration) (type|status)\b"),
+    ("work_auth_type", r"what (type|kind) of (valid )?(work )?authori[sz]ation|what is your (current )?(work|employment) authori[sz]ation\??$|^(current )?(work authori[sz]ation|immigration) (type|status)\b"),
     ("e_signature", r"applicant.?s statement|statement (&|and) acknowledg|type your (full )?(legal )?name (above |below )?to (agree|acknowledge|sign)|"
                     r"electronic (name|signature)|e-?signature|sign(ature)? by typing"),
     ("relatives_here", r"relatives?|(family|household) members?.{0,40}(work|employ)|related to (anyone|someone|any (current )?employee|(teammates?|employees?|staff|team members?) (working|employed) (for|at|by))"),
