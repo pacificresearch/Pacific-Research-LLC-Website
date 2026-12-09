@@ -313,11 +313,23 @@ def _do_section(page, job, pr, log) -> list[str]:
             val = next((o for o in opts if re.search(r"(careers?|company|employer|ucsf|university).{0,15}(web)?site", o, re.I)),
                        None) or next((o for o in opts if re.search(r"linkedin", o, re.I)), None)
             src = "how_did_you_hear (closest listed source)"
+        if val is None and f["type"] == "combo" and opts and \
+                any(re.search(r"diversity link|linkedin|indeed|glassdoor|ache|circa", o, re.I) for o in opts):
+            # long, virtualised job-source list: type to filter instead of reading every option
+            for cand in ("Careers", "Website", "LinkedIn", "Indeed"):
+                if _combo_pick(page, row, cand):
+                    log.append({"field": label[:200], "value": cand, "source": "how_did_you_hear (closest listed source)"})
+                    break
+            else:
+                cand = None
+            if cand:
+                page.wait_for_timeout(400)
+                continue
         if val is None and key == "gender" and f["required"]:
             val, src = (pr.get("approved_answers") or {}).get("gender_forced"), "gender_forced"
         if val is None:
             if f["required"]:
-                blocked.append(f"[Oracle] required question needs your answer: '{label[:200]}' {opts[:6]}")
+                blocked.append(f"[Oracle] required question needs your answer: '{label[:200]}' {opts[:60]}")
             continue
         if f["type"] == "pills":
             pick = match_option(str(val), opts) or next((o for o in opts if o.lower().startswith(str(val).lower())), None)
