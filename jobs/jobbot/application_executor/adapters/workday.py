@@ -727,6 +727,39 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
             req = f["required"]
             _dbg(f"FIELD id={f['id']} type={f['type']} label={label[:60]!r} value={str(f['value'])[:40]!r} key={key}")
             loc = page.locator(f"[data-jobbot-wd='{f['i']}']")
+            if re.fullmatch(r"certifications?", label, re.I) and f["type"] == "multiselect" and req \
+                    and f["value"] in ("", "0 items selected"):
+                # required certification picker (WashU, CHOA): pick a credential he actually holds (profile certifications)
+                held = [("ACRP", r"\bACRP\b|association of clinical research prof"),
+                        ("Clinical Research Professional", r"ACRP|association of clinical research prof"),
+                        ("Biomedical", r"\bCBET\b|certified biomedical equipment tech"),
+                        ("CBET", r"\bCBET\b|certified biomedical equipment tech"),
+                        ("NREMT", r"\bNREMT\b|national registry.{0,20}emergency medical"),
+                        ("Emergency Medical", r"\bNREMT\b|national registry.{0,20}emergency medical")]
+                got = None
+                for term, ok in held:
+                    try:
+                        page.keyboard.press("Escape")
+                        cand, texts = _choose_multiselect(page, loc, term)
+                    except Exception:
+                        cand, texts = None, []
+                    if cand and re.search(ok, cand, re.I):
+                        got = cand
+                        break
+                    if cand:  # picked something that is not his credential: undo it
+                        _unselect(page, loc, cand)
+                    hit = next((t for t in (texts or []) if re.search(ok, t, re.I)), None)
+                    if hit:
+                        page.keyboard.press("Escape")
+                        cand, _t = _choose_multiselect(page, loc, hit, exact=True)
+                        if cand:
+                            got = cand
+                            break
+                page.keyboard.press("Escape")
+                log.append({"label": label, "key": "certification", "value": got, "ok": bool(got)})
+                if not got:
+                    blockers.append(f"custom question needs your answer: '{label}' (no held credential in the list)")
+                continue
             _opts = f.get("options") or []
             if not _opts and f["type"] == "select" and req and (pr.get("answer_policy") or {}).get("accept_consents") \
                     and re.search(r"notice|provision|release|policy|acknowledg|statement|authori[sz]ation", label[:200], re.I):
