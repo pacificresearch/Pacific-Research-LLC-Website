@@ -299,6 +299,10 @@ def _do_section(page, job, pr, log) -> list[str]:
         if not f["required"] and (key in DECLINE_KEYS or f["type"] == "checkbox" or
                                   re.search(r"ethnic|race|legal sex|gender|veteran|disab|link \d|website", label, re.I)):
             continue  # optional voluntary disclosure / optional extras: skip
+        if not f["required"] and re.search(r"length of willing|relocation reason|^comments$|consider (temporary|part time)|"
+                                           r"flexible schedule|travel (domestically|internationally)|willing to relocate",
+                                           label, re.I):
+            continue  # optional Oracle "work preferences" block: leave blank (UCSF 12/09)
         row = _row(page, f)
         opts = f["options"]
         if f["type"] == "combo":
