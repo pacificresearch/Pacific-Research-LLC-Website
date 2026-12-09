@@ -888,6 +888,8 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                                     break
                             if not pick:
                                 raise RuntimeError("no affirmative option")
+                        elif f["type"] in ("text", "textarea"):  # 'By entering your name below...' (CHOP)
+                            loc.locator("input, textarea").first.fill(pr["contact"]["name"])
                         else:
                             _tick(page, loc)
                         log.append({"label": label, "key": "attestation", "value": f"<consented {aid}>", "ok": True})
