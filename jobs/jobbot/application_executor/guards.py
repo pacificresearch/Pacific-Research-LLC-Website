@@ -266,6 +266,12 @@ def salary_answer(rule: str | None, job: dict) -> str | None:
         floor = int(m.group(1))
         lo, hi = job.get("salary_min"), job.get("salary_max")
         mid = (lo + hi) / 2 if lo and hi and job.get("salary_label") == "advertised" else 0
+        crc_lane = not re.search(r"\b(manager|director|head|chief|vice president|vp|officer|administrator)\b",
+                                 job.get("title") or "", re.I)
+        if crc_lane:  # Andrew 12/08: CRC / coordinator / assistant lane = posted midpoint, no minimum
+            if not mid and lo and hi:
+                mid = (lo + hi) / 2
+            return f"{round(mid, -3):,.0f}" if mid else "Negotiable"
         return f"{max(round(mid, -3), floor):,.0f}"
     if rule == "advertised_midpoint":
         lo, hi = job.get("salary_min"), job.get("salary_max")
