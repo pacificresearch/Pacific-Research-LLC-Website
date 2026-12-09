@@ -890,8 +890,23 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                                 raise RuntimeError("no affirmative option")
                         elif f["type"] in ("text", "textarea"):  # 'By entering your name below...' (CHOP)
                             loc.locator("input, textarea").first.fill(pr["contact"]["name"])
+                        elif loc.locator("input[type=radio]").count():  # consent as a Yes / I agree radio group
+                            rads, hit = loc.locator("input[type=radio]"), None
+                            for r_i in range(rads.count()):
+                                rid = rads.nth(r_i).get_attribute("id") or ""
+                                lab = page.locator(f"label[for='{rid}']").first.inner_text().strip() if rid else ""
+                                if re.match(r"\s*(yes|i (agree|accept|acknowledge|understand|consent)|agree|accept|acknowledged?)\b", lab, re.I):
+                                    hit = rads.nth(r_i)
+                                    break
+                            if hit is None:
+                                raise RuntimeError("no affirmative radio")
+                            hit.check(force=True)
                         else:
-                            _tick(page, loc)
+                            ti = loc.locator("input[type=text], textarea")
+                            if not loc.locator("input[type=checkbox], [role=checkbox]").count() and ti.count():
+                                ti.first.fill(pr["contact"]["name"])  # typed-signature box under a checkbox-styled label
+                            else:
+                                _tick(page, loc)
                         log.append({"label": label, "key": "attestation", "value": f"<consented {aid}>", "ok": True})
                     except Exception:
                         blockers.append(f"could not tick approved box [{aid}]: '{label[:120]}'")
