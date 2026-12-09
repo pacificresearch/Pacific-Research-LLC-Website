@@ -66,6 +66,7 @@ TITLE_FOCUS = [
     (r"clinical research associate", "multi-study clinical research coordination"),
     (r"coordinator-clin research|clin research coord", "multi-study clinical research coordination"),
     (r"clinical studies coordinator|study coordinator", "multi-study clinical research coordination"),
+    (r"(clinical )?research assistant", "participant-facing clinical research and study coordination"),
     (r"clinical research analyst", "clinical research data management and study operations"),
     (r"supervisor - research|research department", "running clinical research programs and the coordinator teams behind them"),
     (r"clinical trials? coordinator", "multi-study clinical research coordination"),
