@@ -94,6 +94,10 @@ def sign_in_or_create(page, url, pr, log):
         btn = A("click_filter") if page.locator(A("click_filter")).count() else A("signInSubmitButton")
         page.click(btn)
     page.wait_for_timeout(6000)
+    for _ in range(3):  # slow tenants: Create Account can take >6 s to clear (NCH/OSU/Lurie 12/09)
+        if not (new and page.locator(A("createAccountSubmitButton")).count()) or page.locator(A("errorMessage")).count():
+            break
+        page.wait_for_timeout(5000)
     body = page.inner_text("body").lower()
     if "verify your account" in body or "verification email" in body:
         credentials.set_status(url, "needs_email_verification")
