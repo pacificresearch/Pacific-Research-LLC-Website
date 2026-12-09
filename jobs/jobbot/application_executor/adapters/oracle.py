@@ -324,7 +324,7 @@ def _click_pill(page, row, raw_label: str, idx: int, text: str) -> bool:
     return False
 
 
-def _do_section(page, job, pr, log) -> list[str]:
+def _do_section(page, job, pr, log, _depth=0) -> list[str]:
     blocked = []
     fields = page.evaluate(ROWS_JS)
     for f in fields:
@@ -340,6 +340,8 @@ def _do_section(page, job, pr, log) -> list[str]:
                 _row(page, f).locator("input").first.fill(pr["contact"]["name"])
                 log.append({"field": label, "value": pr["contact"]["name"], "source": "e-signature"})
             continue
+        if f["type"] == "pills" and re.search(r"hear about", label, re.I) and _depth > 0:
+            continue  # answered just before this re-read
         if f["value"] and f["type"] != "checkbox" and not (f["type"] == "combo" and f["value"].strip() == "Indeed") \
                 and not (f["type"] == "pills" and re.search(r"hear about", label, re.I)):
             continue  # (an "Indeed" job source left by an earlier test run is re-answered truthfully)
@@ -394,6 +396,11 @@ def _do_section(page, job, pr, log) -> list[str]:
                 blocked.append(f"[Oracle] could not click '{pick}' for '{label[:150]}'")
                 continue
             val = pick
+            if re.search(r"hear about", label, re.I) and _depth < 2:
+                # the answer swaps in a different follow-up question: re-read the form from here
+                log.append({"field": label[:200], "value": str(val)[:200], "source": src})
+                page.wait_for_timeout(1500)
+                return blocked + _do_section(page, job, pr, log, _depth + 1)
         elif f["type"] == "combo":
             pick = match_option(str(val), opts) if opts else None
             if not _combo_choose(page, row, pick or str(val)):
