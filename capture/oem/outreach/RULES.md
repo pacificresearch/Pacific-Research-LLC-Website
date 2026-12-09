@@ -14,7 +14,8 @@ send without asking for approval of the list. These rules govern every manufactu
    error code. If 2 or more come back as spam (550 5.7.350 or similar), stop sending for the day.
 
 ## Writing
-6. Under 90 words, plain text only (bodyType text). No HTML, links, images, attachments or tables.
+6. Under 90 words, plain text only (bodyType text). No HTML, images, attachments or tables, and no
+   links except the one website line in the signature (rule 11).
 7. No em dashes or special characters anywhere, subject included. Plain hyphens and commas.
 8. No dollar figures or statistics in the first email.
 9. None of: "partnership opportunity", "long-term commercial partnership", "expand sales for both
@@ -24,8 +25,14 @@ send without asking for approval of the list. These rules govern every manufactu
     program on its site, recent news), then close with exactly these two sentences (Andrew 12-08: the
     single-sentence version read awkwardly): "Do you work with distributors or dealers on government
     orders? If so, who would be the best person to speak with?"
-11. Signature: Andrew O'Donnell / Pacific Research Group LLC / (650) 213-2381. No UEI, CAGE or
-    certification lines in the first email.
+11. Signature, four lines (Andrew 12-09: always end with the PRG website link):
+    Andrew O'Donnell
+    Pacific Research Group LLC
+    (650) 213-2381
+    https://pacificresearchllc.com
+    The full https:// URL makes Outlook and most mail clients show it as a clickable link in a
+    plain-text email (checked 12-09: the site answers 200). No UEI, CAGE or certification lines in
+    the first email.
 
 ## Default
 12. Unless Andrew says "send", create Outlook drafts instead. (He said "send" on 11/30.)
