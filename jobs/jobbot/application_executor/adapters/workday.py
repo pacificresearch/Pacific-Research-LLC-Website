@@ -888,7 +888,9 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                 if f["type"] in ("checkbox",):
                     _tick(page, loc)
                 elif f["type"] == "select":
-                    _choose_listbox(page, loc, "Yes")
+                    for _c in ("Yes", "I agree", "I certify", "Agree", "I acknowledge"):
+                        if _choose_listbox(page, loc, _c)[0]:
+                            break
                 elif f["type"] in ("text", "textarea"):
                     loc.locator("input, textarea").first.fill(pr["contact"]["name"])
                 log.append({"label": label, "key": "truth_certification", "value": "<certified (approved 11/4)>", "ok": True})

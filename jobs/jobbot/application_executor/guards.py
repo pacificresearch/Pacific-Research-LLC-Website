@@ -53,7 +53,7 @@ SENSITIVE = [
                      r"sunshine act|open payments|general medical council|\bgmc\b|are you a physician"),
     ("undisclosed_employment", r"employment (that is )?not listed|not listed on your (cv|resume)|other employment"),
     ("electronic_offer", r"(submitted|sent|delivered) to you electronic|electronic(ally)? (delivery|offer)"),
-    ("truth_certification", r"certify .{0,40}(truthful|true|accurate|correct|complete)|(truthful|true and (correct|complete)).{0,30}certif"),
+    ("truth_certification", r"certify .{0,80}(truthful|true|accurate|correct|complete)|(truthful|true and (correct|complete)).{0,30}certif"),
     ("sms_consent", r"consent to (receiv|be contacted)|text messag|\bsms\b"),
     ("requires_sponsorship", r"sponsorship|\bvisa\b|h-?1b|immigration status|sponsor (you|your|an? (employment|work))"),
     ("legally_authorized_us", r"(legally )?(authori[sz]ed|eligible|permitted) to work|work authori[sz]ation|right to work|"
