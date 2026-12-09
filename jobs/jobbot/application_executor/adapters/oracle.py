@@ -256,6 +256,27 @@ def _upload(page, app_row, log):
                 break
 
 
+def _click_pill(page, row, raw_label: str, idx: int, text: str) -> bool:
+    """Answering one question can re-render the form (conditional rows), which drops our row markers; on a
+    miss, re-mark the rows and find this question again by its label (UCSF 12/09)."""
+    sel = "button[role=radio], button[role=checkbox]"
+    try:
+        row.locator(sel).nth(idx).click(timeout=6000)
+        return True
+    except Exception:
+        pass
+    for f in page.evaluate(ROWS_JS):
+        if f["label"] == raw_label:
+            r = _row(page, f)
+            btn = r.locator(sel).filter(has_text=re.compile(rf"^\s*{re.escape(text)}\s*$"))
+            try:
+                (btn.first if btn.count() else r.locator(sel).nth(idx)).click(timeout=6000)
+                return True
+            except Exception:
+                return False
+    return False
+
+
 def _do_section(page, job, pr, log) -> list[str]:
     blocked = []
     fields = page.evaluate(ROWS_JS)
@@ -294,7 +315,9 @@ def _do_section(page, job, pr, log) -> list[str]:
             if pick is None:
                 blocked.append(f"[Oracle] answer '{val}' not among options for '{label[:150]}' {opts[:6]}")
                 continue
-            row.locator("button[role=radio], button[role=checkbox]").nth(opts.index(pick)).click()
+            if not _click_pill(page, row, f["label"], opts.index(pick), pick):
+                blocked.append(f"[Oracle] could not click '{pick}' for '{label[:150]}'")
+                continue
             val = pick
         elif f["type"] == "combo":
             pick = match_option(str(val), opts) if opts else None
