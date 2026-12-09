@@ -340,7 +340,8 @@ def _do_section(page, job, pr, log) -> list[str]:
                 _row(page, f).locator("input").first.fill(pr["contact"]["name"])
                 log.append({"field": label, "value": pr["contact"]["name"], "source": "e-signature"})
             continue
-        if f["value"] and f["type"] != "checkbox" and not (f["type"] == "combo" and f["value"].strip() == "Indeed"):
+        if f["value"] and f["type"] != "checkbox" and not (f["type"] == "combo" and f["value"].strip() == "Indeed") \
+                and not (f["type"] == "pills" and re.search(r"hear about", label, re.I)):
             continue  # (an "Indeed" job source left by an earlier test run is re-answered truthfully)
         _, key = classify(label)
         if not f["required"] and (key in DECLINE_KEYS or f["type"] == "checkbox" or
@@ -381,7 +382,10 @@ def _do_section(page, job, pr, log) -> list[str]:
         if f["type"] == "pills":
             pick = match_option(str(val), opts) or next((o for o in opts if o.lower().startswith(str(val).lower())), None)
             if pick is None and re.search(r"hear about|learn about|referral source|how did you find", label, re.I):
+                # UCSF 12/09: "Advertisement/Job Posting Website" leads to a list without LinkedIn or the employer
+                # site, so the truthful route there is Social Media -> LinkedIn
                 pick = next((o for o in opts if re.search(r"careers? (web)?site|company website", o, re.I)), None) or \
+                    next((o for o in opts if re.search(r"linkedin|social media", o, re.I)), None) or \
                     next((o for o in opts if re.search(r"job (posting|board)|website|online|internet", o, re.I)), None)
             if pick is None:
                 blocked.append(f"[Oracle] answer '{val}' not among options for '{label[:150]}' {opts[:6]}")
