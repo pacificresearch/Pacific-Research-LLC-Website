@@ -62,6 +62,8 @@ def needed(job: dict, category: str, score: float) -> tuple[bool, str]:
 TITLE_FOCUS = [
     (r"regulatory (coordinator|specialist)|research regulatory", "research regulatory affairs and IRB compliance"),
     (r"screening coordinator|recruitment|enrollment", "trial screening, eligibility review and participant enrollment"),
+    (r"research data (associate|coordinator|specialist)|clinical data (associate|coordinator)", "clinical research data management and query resolution"),
+    (r"clinical research associate", "multi-study clinical research coordination"),
     (r"clinical trials? coordinator", "multi-study clinical research coordination"),
     (r"coordiantor", "multi-study clinical research coordination"),
     (r"research assistant \(regulatory\)", "research regulatory affairs and IRB compliance"),
