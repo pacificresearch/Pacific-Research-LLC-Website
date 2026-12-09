@@ -308,6 +308,11 @@ def _do_section(page, job, pr, log) -> list[str]:
         if f["type"] == "combo":
             opts = _combo_options(page, row)
         val, src = _answer(label, opts, job, pr, f["type"])
+        if val is None and opts and any(re.search(r"linkedin|indeed|glassdoor|diversity link", o, re.I) for o in opts):
+            # follow-up to "how did you hear": which site (UCSF 12/09) — employer careers site, else LinkedIn
+            val = next((o for o in opts if re.search(r"(careers?|company|employer|ucsf|university).{0,15}(web)?site", o, re.I)),
+                       None) or next((o for o in opts if re.search(r"linkedin", o, re.I)), None)
+            src = "how_did_you_hear (closest listed source)"
         if val is None and key == "gender" and f["required"]:
             val, src = (pr.get("approved_answers") or {}).get("gender_forced"), "gender_forced"
         if val is None:
