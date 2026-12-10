@@ -31,6 +31,17 @@ under Archive (outlook_batch_modify_labels with moveToFolderId); never a Deleted
 | `Notifications` | Credit-score-went-up alerts, account "tips", app/security notices that need no action, DMARC reports, calendar auto-replies, "accepted:" meeting receipts, newsletters |
 | `Promotions` | Marketing, sales pitches, cold outreach from vendors (e.g. financing offers), webinars, surveys |
 
+## Forwarded personal Outlook (aodhan.o@outlook.com → PRG Gmail, Andrew 12/10)
+Andrew forwards his personal Outlook into PRG Gmail. Find it with
+`(to:aodhan.o@outlook.com OR from:aodhan.o@outlook.com OR deliveredto:aodhan.o@outlook.com)`.
+- Every such thread also gets the label `Outlook (aodhan)` so he can see where it came from.
+- Then sort it by the same rules above: money / personal / real follow-ups stay in the inbox; everything
+  automated gets its category label and is archived.
+- If Andrew set the Gmail filter ("Skip the Inbox" + label `Outlook (aodhan)`), forwarded mail never lands in
+  the inbox: sweep that label instead and **move the keepers back to the inbox** (add `INBOX`).
+- Volume control: besides the nightly run, the 3-hourly keep-alive does a light sweep of the last 4 hours of
+  forwarded mail (same rules, same report counts roll into the nightly line).
+
 ## Report
 Add one line to the nightly email: "Inbox cleanup: archived N (Applications a, Alerts b, …); kept M in inbox."
 If an archived thread later gets a reply from a person, Gmail puts it back in the inbox on its own; leave it.
