@@ -184,7 +184,11 @@ def _slug(s: str, n: int = 40) -> str:
 def file_stem(name: str, title: str, suffix: str = "") -> str:
     """Andrew 11/7: 'AO_' + the job title, e.g. AO_Manager_Clinical_Operations (+ '_Cover_Letter')."""
     initials = "".join(w[0] for w in name.replace("'", "").split() if w[:1].isalpha()).upper()
-    t = "_".join(re.findall(r"[A-Za-z0-9]+", title))[:60].strip("_")
+    # Andrew 12/10: SHORT job title only - drop parentheticals, "- dept/location" tails and req numbers.
+    short = re.sub(r"\(.*?\)|\[.*?\]", " ", title)
+    short = re.split(r"\s[-–—|:]\s", short)[0]
+    words = re.findall(r"[A-Za-z0-9]+", short)
+    t = "_".join(words[:5])[:45].strip("_") or "_".join(re.findall(r"[A-Za-z0-9]+", title))[:45]
     return f"{initials}_{t}{suffix}"
 
 
