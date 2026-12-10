@@ -247,6 +247,25 @@ def match_option(answer: str, options: list[str]) -> str | None:
     for o, n in opts:
         if n == a:
             return o
+    if re.fullmatch(r"\d+(\.\d+)?", a.replace(" ", ".")):  # 12/10: numeric years -> range bucket ("3 - 5 years", "6+ years")
+        x = float(a.replace(" ", "."))
+        hits = []
+        for o, _ in opts:
+            s = o.lower()
+            if re.search(r"\bno experience\b|^none\b", s):
+                lo, hi = 0, 0
+            elif m := re.search(r"less than (\d+)", s):
+                lo, hi = 0, float(m.group(1)) - 1e-9
+            elif m := re.search(r"(\d+)\s*(?:\+|or more|and (?:above|over|more)|plus)", s):
+                lo, hi = float(m.group(1)), 1e9
+            elif m := re.search(r"(\d+)\s*(?:-|–|to)\s*(\d+)", s):
+                lo, hi = float(m.group(1)), float(m.group(2)) + 0.999
+            else:
+                continue
+            if lo <= x <= hi:
+                hits.append(o)
+        if len(hits) == 1:
+            return hits[0]
     NEG = re.compile(r"\b(not|don ?t|do not|disagree|decline|refuse|no longer)\b")
     if not NEG.search(a):  # a positive answer never lands on a negated option ("I agree" vs "I do not agree")
         opts = [(o, n) for o, n in opts if not NEG.search(n)] or opts
