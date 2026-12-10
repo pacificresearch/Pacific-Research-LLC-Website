@@ -188,7 +188,10 @@ def file_stem(name: str, title: str, suffix: str = "") -> str:
     short = re.sub(r"\(.*?\)|\[.*?\]", " ", title)
     short = re.split(r"\s[-–—|:]\s", short)[0]
     words = re.findall(r"[A-Za-z0-9]+", short)
-    t = "_".join(words[:5])[:45].strip("_") or "_".join(re.findall(r"[A-Za-z0-9]+", title))[:45]
+    words = words[:4]
+    while len(words) > 1 and len("_".join(words)) > 45:   # cut at a word boundary, never mid-word
+        words = words[:-1]
+    t = "_".join(words) or "_".join(re.findall(r"[A-Za-z0-9]+", title))[:45]
     return f"{initials}_{t}{suffix}"
 
 
