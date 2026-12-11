@@ -35,9 +35,11 @@ def backup(out_dir: Path) -> Path:
         with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
             z.write(snap, "data/jobbot.sqlite")
             for root, dirs, files in os.walk(DATA):
-                dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
+                # packet folders/zips are copies of materials (already emailed); they pushed the zip past
+                # the Drive connector's ~7 MB upload limit on 12/10
+                dirs[:] = [d for d in dirs if d not in SKIP_DIRS and not d.startswith("packets")]
                 for f in files:
-                    if f.startswith("jobbot.sqlite"):
+                    if f.startswith("jobbot.sqlite") or f.endswith(".zip"):
                         continue
                     p = Path(root) / f
                     z.write(p, p.relative_to(ROOT))
