@@ -10,7 +10,9 @@ Invariants enforced here (not in callers):
 """
 from __future__ import annotations
 
+import hashlib
 import json
+import re
 import sqlite3
 import threading
 from contextlib import contextmanager
@@ -158,6 +160,17 @@ def set_setting(key: str, value) -> None:
 
 
 # ---------------------------------------------------------------- jobs
+_REQ_RX = re.compile(r"(?:_|/|-|\b)(R-?\d{4,}(?:-\d+)?|JR-?\d{4,}|REQ-?\d{4,}|\d{5,}WD|\d{5,})(?=[/_?#.-]|$)", re.I)
+
+
+def _req_id(url):
+    """Requisition id from a posting URL (Workday _R100098756, Oracle /job/396238, Yale 140117WD); None if absent."""
+    if not url:
+        return None
+    m = _REQ_RX.findall(url.split("?")[0])
+    return m[-1].upper() if m else None
+
+
 def upsert_job(job: dict) -> tuple[int, bool]:
     """Insert or refresh a normalized job. Returns (job_id, is_new).
 
@@ -169,7 +182,13 @@ def upsert_job(job: dict) -> tuple[int, bool]:
         r = con.execute("SELECT id FROM jobs WHERE source=? AND source_job_id=?",
                         (job["source"], job["source_job_id"])).fetchone()
         if r is None:
-            r = con.execute("SELECT id, also_seen_on FROM jobs WHERE fingerprint=?", (job["fingerprint"],)).fetchone()
+            r = con.execute("SELECT id, also_seen_on, job_url FROM jobs WHERE fingerprint=?", (job["fingerprint"],)).fetchone()
+            new_req, old_req = _req_id(job.get("job_url")), _req_id(r["job_url"]) if r is not None else None
+            if r is not None and new_req and old_req and new_req != old_req:
+                # same employer/title/location but a different requisition (e.g. UMiami posts seven "CRC 2" reqs,
+                # 12/12): a distinct opening, not a cross-board duplicate
+                job["fingerprint"] = hashlib.sha1(f'{job["fingerprint"]}|{new_req}'.encode()).hexdigest()
+                r = con.execute("SELECT id, also_seen_on FROM jobs WHERE fingerprint=?", (job["fingerprint"],)).fetchone()
             if r is not None:
                 seen = set(json.loads(r["also_seen_on"] or "[]"))
                 seen.add(f'{job["source"]}:{job["source_job_id"]}')
