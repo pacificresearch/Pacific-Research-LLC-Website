@@ -31,7 +31,8 @@ SENSITIVE = [
     ("ai_opt_out", r"(would you like|do you wish|do you want) to opt[- ]out of (this|the) (ai )?(feature|tool|screening)"),
     ("consent_choice", r"by selecting .{0,3}yes.{0,3},? you (consent|agree)|consent to the use of (ai|artificial intelligence)|"
                        r"(do you )?consent to (us )?(using|use of) (ai|artificial intelligence|automated)|"
-                       r"(do you )?(permit|allow|authori[sz]e) (the )?use of (ai|artificial intelligence|automated)"),
+                       r"(do you )?(permit|allow|authori[sz]e) (the )?use of (ai|artificial intelligence|automated)|"
+                       r"automated processing.{0,120}may use (ai|artificial intelligence)"),
     ("outside_business_detail", r"(describe|explain|provide (details|more information)|please specify|if yes).{0,80}(other|outside) (business|employment|work|activit)"),
     ("outside_business", r"(engaged|involved) in any other (business|employment)|(other|outside) business or employment|"
                          r"maintain any outside (employment|business|work)|outside (employment|business activit)|"
