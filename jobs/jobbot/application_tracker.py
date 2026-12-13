@@ -167,8 +167,18 @@ def _req_id(url):
     """Requisition id from a posting URL (Workday _R100098756, Oracle /job/396238, Yale 140117WD); None if absent."""
     if not url:
         return None
-    m = _REQ_RX.findall(url.split("?")[0])
-    return m[-1].upper() if m else None
+    base, _, query = url.partition("?")
+    m = _REQ_RX.findall(base)
+    if m:
+        return m[-1].upper()
+    # PeopleSoft JobOpeningId=54883, ?jobId= / ?reqId= query forms
+    q = re.search(r"(?:^|&)(?:JobOpeningId|jobId|job_id|reqId|req_id|requisitionId)=([A-Za-z0-9-]{3,})", query, re.I)
+    if q:
+        return q.group(1).upper()
+    # Oracle HCM short ids (/job/2393) and slug-plus-UUID postings (Columbia, NORC)
+    m = re.search(r"/job/(\d{3,})(?:[/?#]|$)", base) or re.search(
+        r"([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})/?$", base, re.I)
+    return m.group(1).upper() if m else None
 
 
 def upsert_job(job: dict) -> tuple[int, bool]:
