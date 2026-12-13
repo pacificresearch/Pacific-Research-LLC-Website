@@ -13,7 +13,7 @@ import re
 # order matters: first match wins
 SENSITIVE = [
     ("employers_past_3_years", r"how many employers have you worked for"),
-    ("terminated_or_resigned_in_lieu", r"\b(fired|discharged)\b|asked to resign|resign(ed)? in lieu|terminated (from|by) (a |any )?(position|job|employ)|involuntar(il)?y (terminat|separat)"),
+    ("terminated_or_resigned_in_lieu", r"\b(fired|discharged)\b|asked to resign|resign(ed)? in lieu|terminated (from|by) (an? |any )?(position|job|employ)|involuntar(il)?y (terminat|separat)"),
     # follow-up shown only for an "Other" choice we did not make (e.g. "If you selected 'Other,' specify the visa")
     ("conditional_other", r"^if (you (selected|chose|answered|picked) .{0,3}other|other)\b"),
     ("essential_functions", r"essential functions"),
@@ -242,6 +242,10 @@ def match_option(answer: str, options: list[str]) -> str | None:
         if na:
             return na[0]
         answer = "No"
+    if norm(answer) == "no" and not any(norm(o).split()[:1] == ["no"] for o in options):
+        none = [o for o in options if re.fullmatch(r"none of the above|neither|none", norm(o))]
+        if len(none) == 1:
+            return none[0]  # 12/13 Arkansas Children's: current/former employee? -> 'None of the Above'
     if norm(answer) == "no" and any(norm(o) == "stop" for o in options) and not any(norm(o) == "no" for o in options):
         return next(o for o in options if norm(o) == "stop")  # SMS opt-in rendered as HELP/STOP: 'No' = STOP
     a = norm(answer)
