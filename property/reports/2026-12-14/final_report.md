@@ -1,6 +1,6 @@
-# PRG Property Acquisition Screener — 2026-12-14-af3dad
+# PRG Property Acquisition Screener — 2026-12-14-b7ab74
 
-_Generated 2026-12-14T13:40:39.943869+00:00_. Cadence: weekly. Strategy: 2–4 unit pure cash flow, ≤ $400,000, conventional investor financing, VA entitlement preserved (never modelled).
+_Generated 2026-12-14T13:50:38.867970+00:00_. Cadence: weekly. Strategy: 2–4 unit pure cash flow, ≤ $400,000, conventional investor financing, VA entitlement preserved (never modelled).
 
 ## 0. Self-test and data sources
 
@@ -41,15 +41,15 @@ _Generated 2026-12-14T13:40:39.943869+00:00_. Cadence: weekly. Strategy: 2–4 u
 | 6 | Bangor, ME | 75.6 | $274,203 | $1,530 | 6.7% | 3.1% | 8.71 | 3.4 | 4.7% | 3.1 | 48.6 |  |
 | 7 | Jackson, TN | 74.6 | $200,556 | $1,388 | 8.3% | 1.7% | 5.83 | 3.7 | 5.7% | 2.57 | 48.3 |  |
 | 8 | Iowa City, IA | 74.5 | $298,537 | $1,873 | 7.5% | 4.0% | -2.75 | 2.8 | 3.9% | 6.93 | 26.3 |  |
-| 9 | Gulfport-Biloxi, MS | 73.1 | $221,697 | $1,420 | 7.7% | 2.4% | 4.32 | 3.1 | 3.1% | 7.76 | 29.6 |  |
-| 10 | Winston-Salem, NC | 73.1 | $275,635 | $1,495 | 6.5% | 4.2% | 8.69 | 3.2 | 4.4% | 6.66 | 49.3 |  |
-| 11 | Augusta-Richmond County, GA-SC | 72.5 | $247,989 | $1,469 | 7.1% | 4.0% | 7.44 | 4.0 | 4.4% | 6.5 | 72.9 |  |
-| 12 | Johnson City, TN | 72.3 | $277,718 | $1,471 | 6.3% | 3.6% | 15.21 | 3.2 | 5.3% | 4.26 | 54.1 |  |
-| 13 | Dothan, AL | 72.2 | $191,224 | $1,192 | 7.5% | 2.4% | 7.88 | 3.6 | 4.9% | 3.81 | 38.9 |  |
-| 14 | Pittsburgh, PA | 72.0 | $225,658 | $1,478 | 7.9% | -1.0% | -2.27 | 3.0 | 4.6% | 2.39 | 43.3 |  |
+| 9 | Gulfport-Biloxi, MS | 73.1 | $221,697 | $1,420 | 7.7% | 2.4% | 4.32 | 3.1 | 3.1% | 7.76 | 29.8 |  |
+| 10 | Winston-Salem, NC | 73.1 | $275,635 | $1,495 | 6.5% | 4.2% | 8.69 | 3.2 | 4.4% | 6.66 | 49.6 |  |
+| 11 | Augusta-Richmond County, GA-SC | 72.5 | $247,989 | $1,469 | 7.1% | 4.0% | 7.44 | 4.0 | 4.4% | 6.5 | 75.6 |  |
+| 12 | Johnson City, TN | 72.3 | $277,718 | $1,471 | 6.3% | 3.6% | 15.21 | 3.2 | 5.3% | 4.26 | 54.5 |  |
+| 13 | Dothan, AL | 72.2 | $191,224 | $1,192 | 7.5% | 2.4% | 7.88 | 3.6 | 4.9% | 3.81 | 49.4 |  |
+| 14 | Pittsburgh, PA | 72.0 | $225,658 | $1,478 | 7.9% | -1.0% | -2.27 | 3.0 | 4.6% | 2.39 | 44.5 |  |
 | 15 | Spartanburg, SC | 71.6 | $274,268 | $1,448 | 6.3% | 11.0% | 23.72 | 3.8 | 5.1% | 11.01 | 92.9 |  |
 | 16 | Cleveland, OH | 71.4 | $249,000 | $1,417 | 6.8% | -0.6% | -2.23 | 1.9 | 6.3% | 1.92 | 57.2 | ✓ |
-| 17 | Hagerstown-Martinsburg, MD-WV | 71.4 | $321,112 | $1,581 | 5.9% | 5.7% | 12.59 | 3.3 | 4.7% | 5.22 | 56.8 |  |
+| 17 | Hagerstown-Martinsburg, MD-WV | 71.4 | $321,112 | $1,581 | 5.9% | 5.7% | 12.59 | 3.3 | 4.7% | 5.22 | 58.4 |  |
 | 44 | Toledo, OH | 67.1 | $201,281 | $1,248 | 7.4% | -0.7% | -2.54 | 3.9 | 5.5% | 0.82 | 32.5 | ✓ |
 | 45 | Fort Wayne, IN | 66.9 | $256,388 | $1,252 | 5.9% | 3.2% | 1.48 | 3.4 | 5.2% | 3.54 | 56.3 | ✓ |
 | 48 | Odessa, TX | 66.3 | $250,549 | $1,572 | 7.5% | 2.7% | -0.04 | 3.7 | 4.9% | 5.42 | 35.8 | ✓ |
@@ -88,7 +88,7 @@ Listings pulled: 0 · candidates after early filter: 0 · underwritten: 0 · ski
 | Winston-Salem, NC | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 4.2% | -0.6% | UNKNOWN | 9.2% | 6.66 | Innovation Quarter Phase II expansion (28 acres, up to 2.7M  | Hanesbrands, the city's largest public c | Forsyth County Community & Eco | 94.0 |
 | Augusta-Richmond County, GA-SC | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 4.0% | 2.6% | UNKNOWN | 8.3% | 6.5 | Savannah River Plutonium Processing Facility (SRPPF) — NNSA  | Federal concentration: Fort Gordon (rena | Georgia Dream Homeownership Pr | 94.0 |
 | Johnson City, TN | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 3.6% | -0.8% | UNKNOWN | 10.3% | 4.26 | BWXT High Purity Depleted Uranium (HPDU) metal plant expansi | Economy anchored by three institutions — | Northeast Tennessee/Virginia H | 94.0 |
-| Dothan, AL | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 2.4% | -1.9% | UNKNOWN | 7.3% | 3.81 | Southeast Health Emergency Department and Patient Tower expa | hospital-and-government concentration: S | Alabama Housing Finance Author | 94.0 |
+| Dothan, AL | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 2.4% | -1.9% | UNKNOWN | 7.3% | 3.81 | Niron Magnetics rare-earth-free Iron Nitride permanent-magne | hospital-and-government concentration: S | Alabama Housing Finance Author | 94.0 |
 | Pittsburgh, PA | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | -1.0% | 2.1% | UNKNOWN | 6.5% | 2.39 | Eos Energy Enterprises headquarters relocation (Nova Place,  | court-ordered countywide reassessment (L | Urban Redevelopment Authority  | 88.0 |
 | Spartanburg, SC | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 11.0% | 4.1% | UNKNOWN | 8.9% | 11.01 | BMW Group Plant Woodruff high-voltage battery assembly (Wood | SC taxes non-owner-occupied residential  | City of Spartanburg Community  | 94.0 |
 | Cleveland, OH | 0 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | -0.6% | 0.9% | UNKNOWN | 8.2% | 1.92 | Enclosed Huntington Bank Field (Browns dome) + adjoining mix | healthcare concentration — Cleveland Cli | Cuyahoga County Down Payment A | 88.0 |
