@@ -1,7 +1,7 @@
-# research/markets/27740.yaml — Johnson City, TN (Washington County; CBSA also Carter + Unicoi). Filled 2026-11-30 from primary sources where marked verified.
+# research/markets/27740.yaml — Johnson City, TN (Washington County; CBSA also Carter + Unicoi). Filled 2026-11-30 from primary sources where marked verified; refreshed 2026-12-14 (Comptroller 2025 tax rates; HOME Consortium DPA packet; ETSU cost; URLTA + detainer statutes re-read on FindLaw).
 cbsa: "27740"
 name: "Johnson City, TN"
-retrieved_at: "2026-11-30"
+retrieved_at: "2026-12-14"
 cities: ["Johnson City"]
 single_employer_dependence: false
 energy_boom_watch: false
@@ -11,6 +11,7 @@ risks:
   - "Washington County reappraises on a 5-year cycle (last 2024, next 2029); Comptroller 2026 appraisal ratio 0.9049, i.e. appraised values already ~9.5% below market two years into the cycle — the 2029 reset will move values up and individual bills shift even though the county rate is recertified revenue-neutral"
   - "MD Carts (200 jobs, 2024) jobs are 'upon completion' over five years — not yet verified as filled"
   - "Population growth modest: 133,225 (2020) to 136,261 (2024), +2.3%; TNECD forecast 150,356"
+  - "No new state/company-announced catalyst found for the metro between 2026-11-30 and 2026-12-14 (TNECD, tn.gov/ecd, local press searched)"
 major_employers:
   - "East Tennessee State University (university, ~2,400) — https://tnecd.com/counties/washington/"
   - "Veterans Health Administration — James H. Quillen VA Medical Center, Mountain Home (federal/hospital, ~2,400) — https://tnecd.com/counties/washington/"
@@ -58,59 +59,66 @@ catalysts:
     status: announced
     source_url: "https://tnecd.com/news/governor-lee-commissioner-mcwhorter-announce-md-carts-llc-to-expand-manufacturing-presence-in-northeast-tennessee/"
     verified: true
-  - name: "ETSU Academic Building (67,000 sq ft, state-funded; opened 2026-08) — cost not stated on ETSU page (UNKNOWN; student press reported $62.5M budget)"
+  - name: "ETSU Academic Building (state-funded; opened 2026-08) — $62.5M total cost per ETSU Advancement page (read 2026-12-14; State of Tennessee funds construction with a $3.9M private match); ETSU pages give 62,000 vs 67,000 sq ft; replaced the demolished Campus Center Building; construction began 2024-01"
     company: "East Tennessee State University"
     sector: "university"
-    investment_usd: 0
+    investment_usd: 62500000
     jobs: 0
     avg_wage: null
     announced: ""
-    start: ""
+    start: "2024-01"
     completion: "2026-08"
     status: completed
-    source_url: "https://news.etsu.edu/articles/etsu-celebrates-opening-of-new-academic-building"
+    source_url: "https://www.etsu.edu/news/advancement/academic-building.php"
     verified: true
 
 incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI
-  - program: "Northeast Tennessee/Virginia HOME Consortium Down Payment Assistance (HUD HOME funds via First Tennessee Development District) — due-on-sale deferred payment loan; members include Johnson City and Washington County TN"
+  - program: "Northeast Tennessee/Virginia HOME Consortium Down Payment Assistance (HUD HOME funds administered by First Tennessee Development District) — due-on-sale deferred payment loan; service area Washington County TN (Jonesborough town limits EXCLUDED), Johnson City, Sullivan County, Kingsport, Bristol TN/VA, Bluff City. Terms below are from the consortium's 2021-22 application packet (most recent full program document found, read 2026-12-14); the current consortium web page states only 'first-time homebuyers who meet low-income requirements' and up to $15,000 — current-year income limits and value limits are UNPUBLISHED"
     dollar_value: 15000
     cash_or_noncash: cash
-    eligibility: "first-time homebuyers meeting low/moderate-income requirements (specific income limits not published on the consortium page — UNKNOWN; HOME program normally 80% AMI); amount $1,000-$15,000 set by a subsidy analysis"
-    minimum_income: "none stated; must qualify for a first mortgage with a partner lender"
+    eligibility: "household income at or below 80% of HUD area median income (2021 Washington County limits in packet: 1p $33,800 / 2p $38,600 / 3p $43,450 / 4p $48,250 / 5p $52,150 — current-year limits UNKNOWN); applicant must not have owned a home in the last 12 months; minimum $500 personal investment; homebuyer education class (Eastern Eight) before closing; fee-simple title; amount set by a Subsidy Needs Analysis (packet: $1,000-$10,000; current page: up to $15,000)"
+    minimum_income: "none stated; must qualify for a first mortgage with a partner lender (fixed rate preferred; ARM acceptable only if fixed for first 10 years)"
     employment_requirement: "none stated"
-    home_purchase_requirement: "property types and price limits not published (UNKNOWN); 2-4 unit eligibility UNKNOWN — confirm with FTDD before relying on it"
-    residency_requirement: "not published (HOME rules require owner-occupancy as principal residence)"
-    minimum_stay: "due-on-sale deferred loan — repaid when the home is sold; affordability period not published (UNKNOWN)"
-    application_deadline: "none listed; applicants told to contact FTDD housing staff before applying (423-722-5122)"
+    home_purchase_requirement: "per 2021-22 packet: single-family site-built home, condominium unit, townhouse, or double-wide manufactured home on a permanent foundation ONLY — 2-4 unit properties are NOT listed, so NOT applicable to a 2-4 unit purchase as written; property must not be tenant-occupied; appraised value may not exceed HUD HOME limits (2021-22: $190,000 existing in Washington County/Johnson City, $243,000 new construction — current limits UNKNOWN); must pass a lead and visual inspection"
+    residency_requirement: "applicant must occupy the property as principal residence"
+    minimum_stay: "due-on-sale deferred loan with a 10-year maturity secured by a recorded deed of trust; no forgiveness in years 1-5, then forgiven 20% per year in years 6-10 (fully forgiven at year 10); recapture on sale limited to net proceeds"
+    application_deadline: "none listed; funds reserved per application (checklist for reservation of funds) — contact FTDD housing staff before applying (423-722-5122)"
     funding_availability: "subject to available HUD HOME funding; current totals not published"
-    source_url: "https://www.kingsporttn.gov/?p=45425"
-    verified: false
+    source_url: "https://www.kingsporttn.gov/wp-content/uploads/2022/01/HBA-Application-Packet-Downpayment-Assistance.pdf"
+    verified: true
 
 landlord_law:
-  verified: false                # 66-35-102 and 66-28-102 read on FindLaw (code-publisher) this run; URLTA notice/deposit sections cited from the prior-run CAATN compilation, not re-read; Johnson City Title 13 read from the MTAS code PDF
+  verified: false                # 2026-12-14: URLTA 66-28-201/301/505/512 and detainer 29-18-117/126 now re-read on FindLaw (code publisher, 'current as of 2024-01-02'); Justia 403; the official TCA (LexisNexis-hosted via tncourts/legislature) not fetchable — nothing read on a government code site, so stays false. Johnson City Title 13 read from the MTAS code PDF 2026-11-30; building-code title not read
   rent_control: "no — state preemption, Tenn. Code Ann. 66-35-102(a) (read 2026-11-30): a local governmental unit shall not enact, maintain or enforce an ordinance or resolution that would have the effect of controlling the amount of rent charged for leasing private residential or commercial property; (b) also bars mandatory below-market/inclusionary requirements, voluntary incentives allowed"
-  just_cause_eviction: "no — Tennessee URLTA (66-28) applies in Washington County (66-28-102(a): counties with population over 75,000 per the 2010 federal census — Washington County qualifies; 2020 pop. 133,225 per TNECD) and has no just-cause requirement. Month-to-month terminable by either party on 30 days' written notice (66-28-512(b)); nonpayment/curable breach 14-day notice to cure or terminate (66-28-505(a)(2)), 7 days on repeat within 6 months; 3-day termination for violence/drug activity (66-28-517). Court (detainer warrant, General Sessions) timeline after notice: UNKNOWN"
-  eviction_timeline_days: null
+  just_cause_eviction: "no — Tennessee URLTA (66-28) applies in Washington County (66-28-102(a): counties with population over 75,000 per the 2010 federal census — Washington County qualifies; 2020 pop. 133,225 per TNECD) and has no just-cause requirement. Month-to-month terminable by either party on 30 days' written notice before the periodic rental date, week-to-week 10 days (66-28-512, re-read 2026-12-14); rent has a 5-day grace period and late fees are capped at 10% of past-due rent (66-28-201(d)); nonpayment/curable breach 14-day notice to cure or terminate (66-28-505(a)(2)), 7 days on repeat within 6 months, 14-day termination for non-curable breach (505(a)(3)); a lease may waive nonpayment notice in 12-point bold so a detainer warrant can be filed immediately after the grace period (505(b)); 3-day termination for violence/drug activity (66-28-517). Court path (General Sessions detainer warrant): trial no sooner than 6 days after service (29-18-117); no writ of possession until 10 days after judgment (29-18-126); 10-day appeal window (29-18-129)"
+  eviction_timeline_days: 35
   rental_licensing: "no — Johnson City Municipal Code Title 13 (Property Maintenance Regulations, 1985 Code) has no rental registration or rental license; only a rooming house license (13-502) and a board of dwelling standards enforcing minimum housing standards (chapters 2-5). State landlord-registration statute 66-28-107 applies only to metropolitan governments >500,000 (Nashville). TCA 13-21-304 allows a city rental-inspection ordinance only with no registration fee — none found for Johnson City"
   rental_license_fee_annual: null
   inspection_frequency: "no routine rental inspection cycle found; Johnson City board of dwelling standards / codes enforce minimum standards on complaint basis (Title 13 ch. 2-5)"
   lead_rules: "federal only (pre-1978 housing: EPA/HUD Section 1018 — EPA pamphlet, disclosure of known lead-based paint/hazards and records, Lead Warning Statement in lease, records kept 3 years); no Johnson City or Washington County lead ordinance found"
   certificate_of_occupancy_rules: "no point-of-sale certificate of occupancy or rental inspection on sale found in Johnson City Title 13 — UNKNOWN beyond that title (building code title not read)"
-  security_deposit_limits: "no statutory cap. URLTA 66-28-301: deposit must be held in a dedicated account at a TN/federally regulated institution and tenant told the account location at signing; move-out inspection and itemized damage list required; landlord forfeits right to retain any deposit if not held in the required account or no damage list; unclaimed refund reverts after 60 days"
-  local_landlord_taxes_fees: "none Johnson City-specific found. Statewide 66-28-302 (as amended eff. 2025-01-01) requires written disclosure of managing agent, owner/agent for service of process and a maintenance contact, binding successor owners. Property tax: Washington County + City of Johnson City rates not read (UNKNOWN); residential/rental real property assessed at 25% of appraised value"
+  security_deposit_limits: "no statutory cap. URLTA 66-28-301 (re-read 2026-12-14): deposit must be held in a separate account used only for deposits at a state/federally regulated bank and tenant told the account location at signing (account number not required); tenant may attend a move-out inspection (on move-out day or within 4 days after) and both sign an itemized damage list; landlord who neither holds the deposit in the required account nor provides the damage list forfeits any right to retain it; unpaid rent may be deducted; refund notice to last known address and unclaimed refund reverts after 60 days; later-discovered physical damage claimable only within 30 days of vacancy or 7 days after a new tenant takes possession"
+  local_landlord_taxes_fees: "none Johnson City-specific found. Statewide 66-28-302 (as amended eff. 2025-01-01) requires written disclosure of managing agent, owner/agent for service of process and a maintenance contact, binding successor owners. Property tax (Comptroller 2025 Tax Aggregate Report, read 2026-12-14): Washington County $1.7100 + City of Johnson City $1.3785 = $3.0885 per $100 of assessed value for 2025 (2024: $1.7100 + $1.3541 = $3.0641; Jonesborough 2025 $1.2400); residential/rental real property assessed at 25% of appraised value, so the Johnson City effective rate is ~0.77% of appraised value (Comptroller 2025 WAETR 0.9174 on assessed base)"
   utility_obligations: "URLTA 66-28-304(a): landlord must comply with building/housing codes affecting health and safety, keep premises fit and habitable, keep common areas clean and safe, and in complexes of 4+ units provide waste receptacles; no statutory requirement that landlord pay utilities — allocation by lease. Johnson City Title 13 ch. 4 sets minimum heating, plumbing and lighting facilities the owner must provide"
   sources:
     - "https://codes.findlaw.com/tn/title-66-property/tn-code-sect-66-35-102/"
     - "https://codes.findlaw.com/tn/title-66-property/tn-code-sect-66-28-102/"
+    - "https://codes.findlaw.com/tn/title-66-property/tn-code-sect-66-28-201/"
+    - "https://codes.findlaw.com/tn/title-66-property/tn-code-sect-66-28-301/"
+    - "https://codes.findlaw.com/tn/title-66-property/tn-code-sect-66-28-505/"
+    - "https://codes.findlaw.com/tn/title-66-property/tn-code-sect-66-28-512/"
+    - "https://codes.findlaw.com/tn/title-29-remedies-and-special-proceedings/tn-code-sect-29-18-117/"
+    - "https://codes.findlaw.com/tn/title-29-remedies-and-special-proceedings/tn-code-sect-29-18-126/"
     - "https://assets-002.noviams.com/novi-file-uploads/caatn/URLTA_2025.pdf"
     - "https://www.mtas.tennessee.edu/system/files/codes/JohnsonCity_t13.pdf"
     - "https://law.justia.com/codes/tennessee/2019/title-66/chapter-28/part-1/section-66-28-107/"
     - "https://law.justia.com/codes/tennessee/2018/title-13/chapter-21/part-3/section-13-21-304/"
+    - "https://comptroller.tn.gov/content/dam/cot/pa/documents/tax-aggregate-reports/2025TaxAggregateReport.pdf"
     - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
 
 tax_rules:
   verified: true
-  post_sale_treatment: "No sale-triggered reassessment in Tennessee. Washington County reappraises on a 5-year cycle: last reappraisal 2024, next 2029 (Assessor FAQ: 'Washington County conducts regular reappraisals every five years... next reappraisal is scheduled for 2024'; Town of Jonesborough: 'most recent reappraisal took place in 2024', next 2029). Between reappraisals value changes only for physical changes. Residential/rental real property assessed at 25% of appraised value. Comptroller 2026 Appraisal Ratio Study puts Washington County at 0.9049 (63,913 real parcels), so appraised values sit ~9.5% below market now and the gap will widen until the 2029 reset; county-wide rate is then recertified revenue-neutral (Certified Tax Rate, 67-5-1701) but individual bills shift. Seller's current bill is a reasonable proxy only until 2029"
+  post_sale_treatment: "No sale-triggered reassessment in Tennessee. Washington County reappraises on a 5-year cycle: last reappraisal 2024, next 2029 (Assessor FAQ: 'Washington County conducts regular reappraisals every five years... next reappraisal is scheduled for 2024'; Town of Jonesborough: 'most recent reappraisal took place in 2024', next 2029). Between reappraisals value changes only for physical changes. Residential/rental real property assessed at 25% of appraised value; 2025 rates (Comptroller 2025 Tax Aggregate Report) Washington County $1.7100 + Johnson City $1.3785 = $3.0885 per $100 assessed. Comptroller 2026 Appraisal Ratio Study puts Washington County at 0.9049 (63,913 real parcels), so appraised values sit ~9.5% below market now and the gap will widen until the 2029 reset; county-wide rate is then recertified revenue-neutral (Certified Tax Rate, 67-5-1701) but individual bills shift. Seller's current bill is a reasonable proxy only until 2029"
   risk: "LOW"
   assessor_url: "https://www.washingtoncountytn.org/233/Property-Assessor"
   treasurer_url: "https://www.washingtoncountytn.org/243/Trustee"
