@@ -190,6 +190,19 @@ def screen(job: dict, facts: dict) -> dict:
                 break
 
     # 5. degree ---------------------------------------------------------------------------
+    # 12/14: Baystate rejected him on "minimum qualifications" for a role requiring a Bachelor of Science. A required
+    # BS with no BA / any-field / experience alternative is a failed requirement (he holds a BA).
+    if not degrees & {"bs", "bsc", "phd", "md"}:
+        for s in sents:
+            l = s.lower()
+            if _req_context(s) != "required" or "prefer" in l:
+                continue
+            if re.search(r"bachelor[’']?s? (of|in) science|\bb\.s\.(?!n)|\bbs\b(?!n)|\bbsc\b", l) and not re.search(
+                    r"bachelor[’']?s? (of|in) arts|\bb\.a\.|\bba\b|any (field|discipline|major)|equivalent|in lieu|"
+                    r"combination|or (an? )?(associate|master|higher)|or (relevant|related|commensurate|comparable) "
+                    r"(work )?experience|\bor\b[^.;]{0,40}years? of", l):
+                add("degree", "fail", "Bachelor of Science required (BA held)", s)
+                break
     for s in sents:
         l = s.lower()
         if _req_context(s) != "required":
