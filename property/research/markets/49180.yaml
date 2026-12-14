@@ -1,7 +1,7 @@
-# research/markets/49180.yaml — Winston-Salem, NC (Forsyth County). Filled 2026-11-30 from primary sources where marked verified; UNKNOWN left blank.
+# research/markets/49180.yaml — Winston-Salem, NC (Forsyth County). Filled 2026-11-30 from primary sources where marked verified; refreshed 2026-12-14 (statutes re-read on ncleg.gov, Excel Interior Door release opened, Siemens Energy and Modular Closets added); UNKNOWN left blank.
 cbsa: "49180"
 name: "Winston-Salem, NC"
-retrieved_at: "2026-11-30"
+retrieved_at: "2026-12-14"
 cities: ["Winston-Salem"]
 single_employer_dependence: false
 energy_boom_watch: false
@@ -10,13 +10,14 @@ risks:
   - "Innovation Quarter Phase II (28 acres, up to 2.7M sq ft) has a refreshed master plan and $25M of completed horizontal infrastructure but no committed vertical investment, tenant or job total yet"
   - "Employment base leans on healthcare/eds-and-meds (Atrium Health Wake Forest Baptist, Novant, Wake Forest University) and local government — stable but reimbursement/budget exposed"
   - "Forsyth reappraised effective 2025-01-01 on a four-year cycle; next reappraisal (likely 2029, inferred) will capture 2023-28 appreciation; county + city rates are re-set every June"
+  - "Siemens Energy's 2026-02 US expansion names Winston-Salem for gas turbine parts but gives no site-level dollar or job figure; the 500 NC jobs are shared with Charlotte and Raleigh — do not count a Winston-Salem share until the company or NC Commerce states one"
 major_employers:
-  - "Atrium Health Wake Forest Baptist (hospital/academic medical center, headcount UNKNOWN; Innovation Quarter district alone 4,000+ FTE per 2025-11 release) — https://newsroom.wakehealth.edu/news-releases/2025/11/innovation-quarter-unveils-refreshed-master-plan-and-new-renderings-for-phase-ii-expansion"
+  - "Atrium Health Wake Forest Baptist (hospital/academic medical center, 'more than 20,000 teammates' system-wide incl. five community hospitals per Atrium Health release 2022-10 — Winston-Salem-only headcount UNKNOWN; Innovation Quarter district alone 4,000+ FTE per 2025-11 release) — https://atriumhealth.org/about-us/newsroom/news/2022/10/dr-ebony-boulware-named-dean-of-wake-forest-university-school-of-medicine-and-chief-science-officer"
   - "Winston-Salem/Forsyth County Schools (education, ~5,500 per WStoday, undated) — https://wstoday.6amcity.com/city-guide/work/top-industries-employers-winston-salem-nc"
   - "Truist Financial (banking, ~4,000 local per WStoday, undated) — https://wstoday.6amcity.com/city-guide/work/top-industries-employers-winston-salem-nc"
   - "Novant Health / Forsyth Medical Center (hospital, headcount UNKNOWN) — https://businessnc.com/winston-salem-groups-plot-strategic-plan/"
   - "Hanesbrands / Gildan (apparel HQ operations, headcount UNKNOWN; acquisition closed 2025-12-01) — https://gildancorp.com/en/gildan-and-hanesbrands-homepage/"
-  - "Wake Forest University (university, headcount UNKNOWN) — https://businessnc.com/winston-salem-groups-plot-strategic-plan/"
+  - "Wake Forest University (university; about.wfu.edu search snippet shows Fall 2026 full-time faculty 3,184 and staff 5,842, but the page returned 403 on 2026-12-14 and was not read, and whether the figures include the School of Medicine is UNKNOWN) — https://about.wfu.edu/"
 state_income_tax: "flat 3.99% for tax years after 2025 (NCDOR Tax Rate Schedules: 'For Taxable Years after 2025, the North Carolina individual income tax rate is 3.99%'); NCDOR notes further trigger-based cuts may apply from TY2027 — https://www.ncdor.gov/taxes-forms/individual-income-tax/tax-rate-schedules"
 cost_of_living: ""
 
@@ -42,7 +43,7 @@ catalysts:
     announced: "2023-09"
     start: "2025-05"
     completion: "2026"
-    status: under_construction     # 165,000 sq ft renovation; opening 'in 2026' per 2025-05 release — opening not confirmed this run
+    status: under_construction     # 165,000 sq ft renovation; opening 'in 2026' per 2025-05 release — opening not confirmed as of 2026-12-14
     source_url: "https://newsroom.wakehealth.edu/news-releases/2025/05/renovations-begin-on-atrium-health-wake-forest-baptist-eye-institute"
     verified: true
   - name: "GMAX Industries first North American production facility (144,000 sq ft, Winston-Salem)"
@@ -57,18 +58,42 @@ catalysts:
     status: announced              # One NC Fund $75K (2025-07) plus $175K Rural Infrastructure Authority building-reuse grant (2026-02)
     source_url: "https://www.commerce.nc.gov/news/press-releases/2025/07/11/health-care-company-gmax-industries-selects-forsyth-county-its-first-north-american-production-site"
     verified: true
-  - name: "Excel Interior Door headquarters relocation and production site (Winston-Salem)"
-    company: "Excel Interior Door"
+  - name: "Excel Interior Door headquarters relocation and 148,000 sq ft production plant (Winston-Salem)"
+    company: "Excel Interior Door, LLC"
     sector: "manufacturing"
     investment_usd: 10500000
     jobs: 37
-    avg_wage: null
+    avg_wage: 64474
     announced: "2024-06"
     start: ""
     completion: ""
-    status: announced
+    status: announced              # One NC Fund $75K performance-based; NC Commerce release read 2026-12-14 (avg wage $64,474 vs Forsyth avg $60,038)
     source_url: "https://www.commerce.nc.gov/news/press-releases/2024/06/26/door-manufacturer-locate-headquarters-and-new-production-site-forsyth-county"
-    verified: false                # NC Commerce release surfaced in search; page not opened this run
+    verified: true
+  - name: "Siemens Energy gas turbine parts expansion (Winston-Salem site; part of $1B US / 500-job NC program)"
+    company: "Siemens Energy AG"
+    sector: "manufacturing"
+    investment_usd: null           # release states $1B US total and 500 jobs across Charlotte, Winston-Salem and Raleigh; no Winston-Salem-specific $ or job count. Press (WFAE, Carolina Journal 2026-02) puts the NC share at $421M; a Forsyth County meeting record (govly.com, 2026-12-07) says commissioners approved performance-based incentives in 2026-11 for a 'potential $65 million' expansion creating 'at least 68 jobs' — neither figure is in a primary source read this run
+    jobs: 0
+    avg_wage: null
+    announced: "2026-02"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://www.siemens-energy.com/global/en/home/press-releases/siemens-energy-is-investing--1-billion-and-creating-highly-skill.html"
+    verified: true                 # company release (2026-02-03) read 2026-12-14 at its redirect host omterra.com; verified only for 'Winston-Salem will produce gas turbine parts' — site-level $ and jobs UNKNOWN
+  - name: "Modular Closets manufacturing relocation to Kernersville (Forsyth County)"
+    company: "Modular Closets"
+    sector: "manufacturing"
+    investment_usd: 30000000
+    jobs: 100
+    avg_wage: null
+    announced: "2025-10"
+    start: ""
+    completion: ""
+    status: announced              # move from New Jersey into former Sara Lee plant on N. Main St; 100 jobs expected in 2026 per press
+    source_url: "https://www.wxii12.com/article/modular-closets-investing-30-million-winston-salem/69140875"
+    verified: false                # local press only (WXII 2025-10-23 citing Greater Winston-Salem Chamber); no NC Commerce / governor release found on commerce.nc.gov search 2026-12-14
 
 incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI
   - program: "Forsyth County Community & Economic Development homebuyer assistance — NCHFA Community Partners Loan Pool (CPLP, county-wide incl. Winston-Salem, up to $50,000) and AHOP-HOME (up to $40,000, outside Winston-Salem and Walkertown limits); 0% deferred second mortgage; NOTE: eligible property types are single-family, townhouse, condo, modular and new manufactured only — NOT applicable to a 2-4 unit purchase"
@@ -86,25 +111,29 @@ incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, ne
     verified: true
 
 landlord_law:
-  verified: false                 # NC statute cites (G.S. 42-14.1, 42-26 ff., 42-28, 42-36.2, 42-42, 42-51, 160D-1207) follow the standing NC frame used in the Greenville and Hickory files; ncleg.gov pages were not re-opened this run, and the Winston-Salem local items are 'none found' negatives from secondary sources
-  rent_control: "no — state preemption, G.S. 42-14.1(a): no county or city may enact, maintain, or enforce any ordinance regulating the amount of rent for privately owned residential or commercial rental property"
+  verified: true                  # 2026-12-14: every statute item re-read on ncleg.gov (G.S. 42-14.1, 42-28, 42-36.2, 42-42, 42-42.1, 42-50, 42-51, 160D-1207, 7A-228), EPA lead page read, City of Winston-Salem Code Enforcement page read (complaint-based; no registration/licensing/fee/CO program on it), FY2026 rates read on forsyth.cc 2026-11-30. One aside stays secondary and is flagged inline: the 1995 local act on agent-for-service (ncleg library doc not read)
+  rent_control: "no — state preemption, G.S. 42-14.1(a): no county or city (as defined by G.S. 160A-1) may enact, maintain, or enforce any ordinance or resolution regulating the amount of rent for privately owned single-family, multi-unit residential or commercial rental property (ncleg.gov, read 2026-12-14)"
   just_cause_eviction: "no — no just-cause statute in NC Ch. 42 and no Winston-Salem ordinance found; landlord uses summary ejectment (G.S. 42-26 et seq.) for breach, holdover or lease expiry"
-  eviction_timeline_days: 30      # statutory floor ≈ summons appearance ≤7 business days from issuance (G.S. 42-28) + 10-day appeal window (G.S. 7A-228) + sheriff executes writ ≤5 days of receipt (G.S. 42-36.2) + notice/filing time; uncontested cases typically ~3-5 weeks
-  rental_licensing: "no — no citywide rental registration or permit program found for Winston-Salem (third-party rule sites only; cityofws.org not confirmed); G.S. 160D-1207(c) bars local permits-to-lease and general rental registration except for individual properties with >4 verified violations/12 mo, 2+ in 30 days, or top-10% crime/disorder; a 1995 local act reportedly authorized the city to require rental owners to name an agent for service of process (ncleg.gov library doc, not read this run)"
-  rental_license_fee_annual: null  # none; statutory cap $500/12-month period applies only to violation-flagged properties (G.S. 160D-1207)
-  inspection_frequency: "none periodic — G.S. 160D-1207(a) limits inspections to reasonable cause (complaint, visible violation, >2 verified violations/12 mo) or designated blighted areas; Winston-Salem enforces its Minimum Housing Code on complaint through Community Development (third-party report; city code chapter not confirmed)"
-  lead_rules: "federal only — pre-1978 units: EPA/HUD Lead Disclosure Rule (Title X §1018): EPA pamphlet, disclosure of known LBP/hazards and records, Lead Warning Statement in lease, keep 3 years; no Winston-Salem or Forsyth County lead rental ordinance found"
-  certificate_of_occupancy_rules: "none on sale or re-rent found for Winston-Salem; G.S. 160D-1207(c) bars conditioning a CO on enrollment in any rental program or inspection before utility service"
-  security_deposit_limits: "G.S. 42-51(b): max 1.5 months' rent for month-to-month tenancies, 2 months' rent for terms longer than month-to-month; must be held in NC trust account or bonded"
-  local_landlord_taxes_fees: "none rental-specific — G.S. 160D-1207(c) bars fees/taxes levied only on rental property; ad valorem property tax FY2026: Forsyth County $0.5540 + City of Winston-Salem $0.5890 = $1.143 per $100 assessed (forsyth.cc Tax Rates)"
-  utility_obligations: "G.S. 42-42: landlord must maintain electrical, plumbing, sanitary, heating, ventilating and A/C systems; heat capable of 65°F Nov 1-Mar 31; smoke alarms (10-yr lithium on replacement) and CO alarm per level where fossil-fuel appliance or attached garage; landlord may bill tenants for water/sewer under G.S. 42-42.1; no local master-metering rule found"
+  eviction_timeline_days: 30      # statutory floor: magistrate hearing set ≤7 days from summons issuance excluding weekends/holidays (G.S. 42-28) + 10-day appeal window after judgment (G.S. 7A-228(b); appeal costs due within 10 days in summary ejectment or appeal dismissed) + sheriff executes writ ≤5 days of receipt with 2-day (hand) / 5-day (mail) tenant notice (G.S. 42-36.2) + notice/filing time; uncontested cases typically ~3-5 weeks (all three sections read on ncleg.gov 2026-12-14)
+  rental_licensing: "no — City of Winston-Salem Code Enforcement page (cityofws.org/164, read 2026-12-14) describes complaint-based minimum-housing enforcement and mentions no rental registration, permit, license or landlord fee; G.S. 160D-1207(c) bars local permits-to-lease and general rental registration except for individual properties with >4 verified violations in a rolling 12 months, 2+ in a rolling 30 days, or top-10% crime/disorder (a 'verified violation' = uncorrected 21 days after written notice); a 1995 local act reportedly authorized the city to require rental owners to name an agent for service of process (ncleg.gov library doc — secondary mention, not read)"
+  rental_license_fee_annual: null  # none; statutory cap $500 per 12-month period applies only to violation-flagged exception properties (G.S. 160D-1207(c))
+  inspection_frequency: "none periodic — G.S. 160D-1207(a) limits inspections to reasonable cause (complaint or request, >2 verified violations/12 mo, department's actual knowledge of an unsafe condition, or violations visible from outside), plus other units of a multifamily building when one unit shows an immediate hazard; City of Winston-Salem Code Enforcement enforces minimum housing on complaint (tenants call 336-727-8000 for an inspection; city page cites no routine program; the governing City Code chapter number is not confirmed — secondary sources disagree)"
+  lead_rules: "federal only — pre-1978 units: EPA/HUD Lead Disclosure Rule (Title X §1018): EPA pamphlet 'Protect Your Family From Lead In Your Home', disclosure of known LBP/hazards and all available records (incl. common areas/other units in multi-unit buildings), Lead Warning Statement in lease, all before signing, keep signed disclosure 3 years (epa.gov read 2026-12-14); no Winston-Salem or Forsyth County lead rental ordinance found"
+  certificate_of_occupancy_rules: "none on sale or re-rent found for Winston-Salem (city Code Enforcement page silent); G.S. 160D-1207(c) bars conditioning a CO on enrollment in any rental program and bars requiring inspection before local utility service"
+  security_deposit_limits: "G.S. 42-51(b): max 2 weeks' rent week-to-week, 1.5 months' rent month-to-month, 2 months' rent for terms longer than month-to-month; G.S. 42-50: held in a trust account at a licensed, federally insured NC depository institution or secured by a bond from an NC-licensed insurer, with the institution/insurer named to the tenant within 30 days of lease start (both read on ncleg.gov 2026-12-14)"
+  local_landlord_taxes_fees: "none rental-specific — G.S. 160D-1207(c) bars fees/taxes levied only on rental property unless levied on other commercial and residential property too, authorized by general law, or limited to exception properties; ad valorem property tax FY2026: Forsyth County $0.5540 + City of Winston-Salem $0.5890 = $1.143 per $100 assessed (forsyth.cc Tax Rates)"
+  utility_obligations: "G.S. 42-42(a): landlord must maintain electrical, plumbing, sanitary, heating, ventilating and A/C systems and supplied appliances; lack of heat able to reach 65°F at 20°F outside Nov 1-Mar 31 is an 'imminently dangerous condition' (a)(8)(h); smoke alarms (tamper-resistant 10-yr lithium battery on install/replacement after 2012-12-31 unless hardwired with battery backup) and CO alarm per level where a fossil-fuel appliance/fireplace or attached garage, repaired within 15 days of written notice; G.S. 42-42.1: landlord may bill tenants for water/sewer only under a written rental agreement and as allowed by G.S. 62-110(g), and may not disconnect service for nonpayment of that charge; no local master-metering rule found"
   sources:
     - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-14.1.html"
+    - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-50.html"
     - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-51.html"
     - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-28.html"
     - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-36.2.html"
     - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-42.html"
+    - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-42.1.html"
+    - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_7A/GS_7A-228.html"
     - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-1207.html"
+    - "https://www.cityofws.org/164/Code-Enforcement"
     - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
     - "https://www.forsyth.cc/Tax/taxRates.aspx"
     - "https://canons.sog.unc.edu/periodic-inspections-permits-registration-residential-rental-property-changes-2017"
