@@ -509,6 +509,13 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
         if inval.count() and "section" in page.url and step > 0:
             # Next did not advance: report what is invalid
             msgs = [t.replace("\n", " ")[:160] for t in inval.all_inner_texts()[:5]]
+            try:  # 12/15 Northwell: keep the invalid rows' HTML + a screenshot to debug pills that do not register
+                page.screenshot(path=str(evid / "could_not_advance.png"), full_page=True)
+                (evid / "could_not_advance.html").write_text("\n\n".join(inval.nth(k).evaluate("e => e.outerHTML")
+                                                                         for k in range(min(inval.count(), 5))))
+                (evid / "could_not_advance.log.json").write_text(__import__("json").dumps(log[-30:], default=str))
+            except Exception:
+                pass
             raise Blocked([f"[Oracle] could not advance — invalid: {msgs}"])
     raise OracleError("Oracle flow did not reach the Submit step")
 
