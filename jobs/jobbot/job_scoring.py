@@ -226,7 +226,7 @@ MASS_INDUSTRY_RX = re.compile(r"\bicon\b|iqvia|parexel|syneos|thermo fisher|\bpp
                               r"medpace|resmed|beone|precision for medicine")
 
 
-HEALTH_SYSTEM_RX = re.compile(r"health|hospital|medical cent|medicine|clinic\b|children'?s|cancer cent|universit|"
+HEALTH_SYSTEM_RX = re.compile(r"health|hospital|medical cent|medicine|clinic\b|children'?s|cancer (cent|inst)|dana-farber|fred hutch|research institute|universit|"
                               r"mass general|cedars|kaiser|mayo|moffitt|st\.? jude|musc|vumc|ochsner|memorial", re.I)
 
 
