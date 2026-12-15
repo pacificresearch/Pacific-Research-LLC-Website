@@ -250,6 +250,12 @@ def match_option(answer: str, options: list[str]) -> str | None:
         return next(o for o in options if norm(o) == "stop")  # SMS opt-in rendered as HELP/STOP: 'No' = STOP
     a = norm(answer)
     opts = [(o, norm(o)) for o in options if norm(o) and norm(o) not in ("select", "select one", "please select", "")]
+    if a in ("yes", "no") and len(opts) == 2 and not any(n.split()[:1] in (["yes"], ["no"]) for _, n in opts):
+        # 12/15 WSU: options are sentences ("I need a visa sponsorship..." / "I do not need a visa sponsorship...");
+        # map Yes/No only when exactly one of the two is the negated form of the other
+        neg = [o for o, n in opts if re.search(r"\b(do not|don ?t|does not|doesn ?t|am not|not|never|no longer)\b", n)]
+        if len(neg) == 1:
+            return neg[0] if a == "no" else next(o for o, _ in opts if o != neg[0])
     for o, n in opts:
         if n == a:
             return o
