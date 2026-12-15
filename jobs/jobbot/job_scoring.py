@@ -150,6 +150,14 @@ def score(job: dict, elig: dict, cfg: dict, terms: dict, tiers: dict, evidence_l
         interview += 6
     if fit >= 75:
         interview += 8
+    # Andrew 12/15 outcome review: 125 applications to large CRO/pharma/medtech -> 71 rejections, 0 interviews;
+    # every interview came from academic medical centers / health systems (or a recruiter).
+    if MASS_INDUSTRY_RX.search(job["employer"].lower()):
+        interview -= 20
+    elif is_health_system(job, cfg):
+        interview += 8
+    if re.search(r"\b(iii|senior|sr\.?)\b", title) and re.search(r"coordinator|crc", title):
+        interview += 4  # CRC III / Senior CRC: higher pay and his one CRC-lane interview so far
     interview = max(5, min(interview, 100))
 
     # --- compensation
@@ -211,6 +219,11 @@ def score(job: dict, elig: dict, cfg: dict, terms: dict, tiers: dict, evidence_l
         total = 0.0
     return {"category": category, "family": family_for(job, category), "score": round(total, 1),
             "subscores": sub, "salary": sal}
+
+
+MASS_INDUSTRY_RX = re.compile(r"\bicon\b|iqvia|parexel|syneos|thermo fisher|\bppd\b|medtronic|\bbd\b|becton|abbott|"
+                              r"johnson & johnson|janssen|philips|ge health|stryker|baxter|edwards|fortrea|labcorp|"
+                              r"medpace|resmed|beone|precision for medicine")
 
 
 HEALTH_SYSTEM_RX = re.compile(r"health|hospital|medical cent|medicine|clinic\b|children'?s|cancer cent|universit|"
