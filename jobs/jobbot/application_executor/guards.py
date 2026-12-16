@@ -23,7 +23,7 @@ SENSITIVE = [
     ("uc_student", r"current or former university of california student|(current|former) uc student"),
     ("qualifying_titles_hours", r"(list|provide) (all )?(relevant |qualifying )?(position |job )?titles.{0,200}(hours|week)|average (weekly )?hours (per|a) week.{0,120}(position|title)"),
     # Andrew 12/15 standing answers (approved by email reply "I approve all these updates")
-    ("min_qualifications", r"meet (all |the )?(of )?(the )?(mini(mum)?|required)( job| position)? (requirements|qualifications)|meet all mini|meet the minimum (years|level) of (relevant )?(experience|education)|do you have one of the following\??\s*\(?1\)? ?\)?.{0,40}(diploma|degree|years)"),
+    ("min_qualifications", r"meet (all |the )?(of )?(the )?(mini(mum)?|required)( job| position)? (requirements|qualifications)|meet all mini|meet the minimum (years|level) of (relevant )?(experience|education)|(do you )?have the required education for this position|do you have one of the following\??\s*\(?1\)? ?\)?.{0,40}(diploma|degree|years)"),
     ("flu_vaccine", r"influenza|flu shot|flu vaccin"),
     ("smoke_free", r"smoke[- ]free|no smoking|tobacco[- ]free"),
     ("patient_abuse", r"abuse of a patient|patient abuse|(physical|verbal) abuse"),
@@ -71,7 +71,7 @@ SENSITIVE = [
     ("undisclosed_employment", r"employment (that is )?not listed|not listed on your (cv|resume)|other employment"),
     ("electronic_offer", r"(submitted|sent|delivered) to you electronic|electronic(ally)? (delivery|offer)"),
     ("truth_certification", r"certify .{0,80}(truthful|true|accurate|correct|complete)|(truthful|true and (correct|complete)).{0,30}certif"),
-    ("sms_consent", r"consent to (receiv|be contacted)|text messag|\bsms\b"),
+    ("sms_consent", r"consent to (receiv|be contacted)|text messag|\bsms\b|how would you like to receive communications"),
     ("requires_sponsorship", r"sponsorship|\bvisa\b|h-?1b|immigration status|sponsor (you|your|an? (employment|work))"),
     ("legally_authorized_us", r"(legally )?(authori[sz]ed|eligible|permitted|entitled) to work|work authori[sz]ation|right to work|"
                               r"(legal )?(authori[sz]ation|eligibility|permission) to (work|be employed)|(legally )?eligible for employment in the (u\.?s|united states)"),
@@ -261,6 +261,11 @@ def match_option(answer: str, options: list[str]) -> str | None:
             return none[0]  # 12/13 Arkansas Children's: current/former employee? -> 'None of the Above'
     if norm(answer) == "no" and any(norm(o) == "stop" for o in options) and not any(norm(o) == "no" for o in options):
         return next(o for o in options if norm(o) == "stop")  # SMS opt-in rendered as HELP/STOP: 'No' = STOP
+    if norm(answer) in ("yes", "no"):  # Providence 12/16: 'Text Opt-In' / 'Text Opt-Out' for SMS consent
+        want = r"opt[- ]?in\b" if norm(answer) == "yes" else r"opt[- ]?out\b"
+        hit = [o for o in options if re.search(want, o, re.I)]
+        if len(hit) == 1 and not any(norm(o) in ("yes", "no") for o in options):
+            return hit[0]
     a = norm(answer)
     opts = [(o, norm(o)) for o in options if norm(o) and norm(o) not in ("select", "select one", "please select", "")]
     if a in ("yes", "no") and len(opts) == 2 and not any(n.split()[:1] in (["yes"], ["no"]) for _, n in opts):
