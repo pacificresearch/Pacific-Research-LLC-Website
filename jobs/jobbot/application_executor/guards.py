@@ -49,7 +49,7 @@ SENSITIVE = [
                               r"government (employee|employment|official)|public official|government agency or entity"),
     ("offer_factors", r"factors .{0,40}should consider|anything (else )?we should (know|consider) (about|regarding) (an )?offer"),
     ("debarment", r"debarred|debarment|disqualified from or denied participation in any (federal|state)|unable to participate in medicare|ineligible to participate in a federal health ?care program|excluded.*federal|ineligible to participate in federal|oig exclusion|"
-                  r"sanctioned by (the )?(fda|oig|hhs)|list of excluded|\boig\b|disqualified or restricted by the (fda|hhs)|"
+                  r"sanctioned by (the )?(fda|oig|hhs|an? (enforcement|regulatory|government\w*) agency)|list of excluded|\boig\b|disqualified or restricted by the (fda|hhs)|"
                   r"receiving investigational (drugs|products)|disqualified from working or volunteering in a federally funded"),
     ("contact_method", r"preferred (method|mode|way) of (communication|contact)|how (should|would you like) (we|us to) contact"),
     ("future_opportunities", r"(interested in|like to) (hear|be contacted|be considered|learn) (about|for) (other|future|contract|additional)|"
