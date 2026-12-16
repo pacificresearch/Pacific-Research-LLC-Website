@@ -555,6 +555,17 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
                 raise Blocked([f"[Oracle] field still invalid before submit: "
                                f"{errs.first.inner_text()[:200]}"])
             return log
+        zp = page.locator("input[name=postalCode]:visible")
+        if zp.count():
+            # Northwell 1827 (12/16): the résumé re-import blanks the ZIP a few seconds AFTER the post-upload refill;
+            # re-check right before leaving the contact page
+            page.wait_for_timeout(4000)
+            if not zp.first.input_value().strip():
+                _fill_contact(page, pr, job, alias, log)
+                page.wait_for_timeout(1500)
+                if not zp.first.input_value().strip():
+                    raise Blocked(["[Oracle] ZIP code blanked by résumé re-import and would not refill — not submitting"])
+                log.append({"field": "postalCode", "value": "refilled after résumé re-import blanked it"})
         page.keyboard.press("Escape")  # close any open dropdown that can cover NEXT (Mount Sinai 1103 diversity page)
         page.wait_for_timeout(400)
         page.locator("button:visible:has-text('Next')").first.click()
