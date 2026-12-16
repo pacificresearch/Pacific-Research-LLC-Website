@@ -1,51 +1,53 @@
 # Partner team-ups: 2026-12-16
 
-Federal: SAM.gov notices posted in the last 30 day(s) under the partners' codes (1669 pulled).
+Federal: SAM.gov notices posted in the last 30 day(s) under the partners' codes (1643 pulled).
 State and local: LA County (LACoBids open solicitations) (live); California state (Cal eProcure) (not reachable); City/county portals on PlanetBids, OpenGov, Bonfire (not pulled).
 
 A flag is a lead to talk through with the partner. Nothing is sent and no partner is named to an agency without Andrew.
 
-**65 flag(s) across 11 partner(s).**
+**64 flag(s) across 10 partner(s).**
 
 ## BurnBot (2)
 _Prescribed burning and wildfire fuel reduction (SAM: support activities for forestry, logging)._  
-Contact: Ford Ainslie (cc William Robbins, Lorelei Norby). Intro call held Tue 12-15. Thread subject: 'Teaming on federal contracts: SDVOSB prime for BurnBot'.
+Contact: Ford Ainslie (cc William Robbins, Lorelei Norby). Intro call held Tue 12-15. Thread subject: 'Teaming on federal contracts: SDVOSB prime for BurnBot'.  
+⚠ No capability statement on file: matched on SAM codes and our emails only. Ask them for one.
 
 | Notice | Buyer | Set-aside | Due | Why it fits | Team play |
 |---|---|---|---|---|---|
 | [W9127N27Q9957](https://sam.gov/opp/2d279b8d1f014118bb3f38e6512f663c/view) Notice of Intent to Solicit Directly | Dept Of Defense | Total Small Business Set-Aside (FAR 19.5) | 2026-12-22 | NAICS 561730 + scope: vegetation management | Total small business: PRG or BurnBot primes (confirm BurnBot is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small. |
 | [W912P927QA008](https://sam.gov/opp/cef80a01fad4447e845b7feecb45d67d/view) Rend Lake Vegetation Management IDIQ | Dept Of Defense | Total Small Business Set-Aside (FAR 19.5) | 2026-12-28 | title: vegetation management | Total small business: PRG or BurnBot primes (confirm BurnBot is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small. |
 
-## MicroHealth (8)
+## MicroHealth (9)
 _Health IT and research operations for DoD/DHA and federal health (SAM primary: R&D in physical, engineering and life sciences)._  
-Contact: Drew Lee, John Lee, Phillip Edmonds; contracts: Calvin Nguyen. General NDA fully executed 12-03. Call held 12-01. Prime on DHA OMNIBUS IV; wants to grow research operations. Not pursuing NIMHD.
+Contact: Drew Lee, John Lee, Phillip Edmonds; contracts: Calvin Nguyen. General NDA fully executed 12-03. Call held 12-01. Prime on DHA OMNIBUS IV; wants to grow research operations. Not pursuing NIMHD.  
+Matched against their capability statement (MicroHealth-CapStmt-AllCapabilities (2026).pdf, received 2026-11-19).
 
 | Notice | Buyer | Set-aside | Due | Why it fits | Team play |
 |---|---|---|---|---|---|
+| [36C10B27Q0132](https://sam.gov/opp/2625cc3b56c4412ab2baa9a3af5b71d0/view) R617--(RFI Action):Enterprise Dental Clinical Record Platform  (VA-27-00023254) | Veterans Affairs, Department Of | None | 2026-12-17 | NAICS 541519 + scope: electronic health record, health interoperability | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
+| [PANDHA-27-P-0000_051954](https://sam.gov/opp/60109f598eb14cd18cb79d4fa6423ba5/view) Artificial Intelligence Machine Learning Tool |  | NONE | 2026-12-17 | NAICS 541715 + scope: health data | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
 | [A030551](https://sam.gov/opp/e78316a016774c8c898f753f79dd66e4/view) NAMRU SOUTH Research and Administrative Support Services | Dept Of Defense | Total Small Business Set-Aside (FAR 19.5) | 2026-12-17 | NAICS 541715 + scope: medical research | Total small business: PRG or MicroHealth primes (confirm MicroHealth is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small. |
-| [75N93027R00005](https://sam.gov/opp/a2568f386e1c477ea538d79677c30b36/view) Diagnostics Development Services Program | Health And Human Services, Department Of | None | 2026-12-18 | NAICS 541714 + scope: human subjects | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
 | [75N94026R00008](https://sam.gov/opp/eec4a9a4199148529fbb7f9dace2ba86/view) Best Pharmaceuticals for Children Act Data Coordination Center | Health And Human Services, Department Of | None | 2026-12-18 ⏳ 2d left (under the 7-day bid floor) | NAICS 541715 + scope: clinical research | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
-| [HT9426-27-EACE-RFI](https://sam.gov/opp/875aebfe5bb546cfa7bf0f00a95483b5/view) Extremity Trauma and Amputation Center of Excellence (EACE) Extremity Trauma Research Tran | Dept Of Defense | None | 2026-12-18 | title: defense health agency | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
-| [HT942727RE006](https://sam.gov/opp/0c89c928449444738597a11d8a90bdb1/view) Biomedical Research Application Evaluation and Support (BRAES) | Dept Of Defense | None | 2026-12-23 | title: biomedical research, medical research | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
-| [75N95022C00024](https://sam.gov/opp/17755678d72c42f6ad5b4b5b6dbb831a/view) NIDA Animal Care and Research Support Contract | Health And Human Services, Department Of | None | 2026-12-26 | NAICS 541715 + scope: research support services | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
-| [N0002427S0001](https://sam.gov/opp/04b625430cb74cda88aec1fc875cea57/view) BROAD AGENCY ANNOUNCEMENT - BIOMEDICAL RESEARCH AND DIVING EQUIPMENT DEVELOPMENT | Dept Of Defense | None | 2027-11-30 | title: biomedical research, medical research | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
-| [HT942627RE002](https://sam.gov/opp/8255a2871cf844cfa0006a3a10668cce/view) Pre-solicitation Notice: On-Ramp for the Department of Defense OMNIBUS IV Multiple-Award C |  | 8(a) | n/a | NAICS 541714 + scope: medical research, defense health agency | 8(a): PRG cannot prime. Only if MicroHealth holds that status and primes with PRG as sub. |
+| [HT9426-27-EACE-RFI](https://sam.gov/opp/875aebfe5bb546cfa7bf0f00a95483b5/view) Extremity Trauma and Amputation Center of Excellence (EACE) Extremity Trauma Research Tran | Dept Of Defense | None | 2026-12-18 | PSC R499 + scope: clinical research | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
+| [HT942727RE006](https://sam.gov/opp/0c89c928449444738597a11d8a90bdb1/view) Biomedical Research Application Evaluation and Support (BRAES) | Dept Of Defense | None | 2026-12-23 | title: medical research, biomedical research | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
+| [HS-1171](https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=HS-1171) Epic Electronic Health Records System (EPIC EHR) Implementation and Support Services RFP | Los Angeles County | LA County (local preference rules) | 12/24/2026 12:00 PM | title: electronic health record, health records | State/local buy: no federal set-aside rules. PRG bids as a CA DVBE/SDVOSB if the agency gives a preference; MicroHealth performs. |
+| [75D30127RFIDE2](https://sam.gov/opp/d8b331030e6a459daf51e2538a673b62/view) Custom Data Extracts and Reports for CDC Surveillance and Program Activities | Health And Human Services, Department Of | None | 2027-01-06 | NAICS 541715 + scope: health data, public health data | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
+| [N0002427S0001](https://sam.gov/opp/04b625430cb74cda88aec1fc875cea57/view) BROAD AGENCY ANNOUNCEMENT - BIOMEDICAL RESEARCH AND DIVING EQUIPMENT DEVELOPMENT | Dept Of Defense | None | 2027-11-30 | title: medical research, biomedical research | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
 
-## Forrey Services (SDVOSB) (1)
+## Forrey Services (SDVOSB) (0)
 _Healthcare operations, health system optimization, revenue cycle management and program management for DoD, VA and federal health (SAM narrative). Navy healthcare ops; built a surgical group's business side._  
-Contact: Gabe Forrey. Replied 12-15; Andrew offered calls 12-22, 12-23 or 12-28. SBA SDVOSB certified 2026 (his email).
+Contact: Gabe Forrey. Replied 12-15; Andrew offered calls 12-22, 12-23 or 12-28. SBA SDVOSB certified 2026 (his email).  
+Matched against their capability statement (Forrey Services Capability Statement Dec 2026.pdf, received 2026-12-16).
 
-| Notice | Buyer | Set-aside | Due | Why it fits | Team play |
-|---|---|---|---|---|---|
-| [36C24827Q0200](https://sam.gov/opp/cbb8638b8662421aa0ccf8d89951284e/view) U009--FY27 Physician Led Education | Veterans Affairs, Department Of | None | 2026-12-22 | NAICS 611430 + scope: medical coding, coding audit | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
+No matching notice this run.
 
 ## Penflex (35)
 _US-made corrugated metal hose, braided hose and expansion joints._  
-Contact: Caleb Tillotson, Director of Business Development. Replied 12-15: send bids his way; sent company overview and catalog.
+Contact: Caleb Tillotson, Director of Business Development. Replied 12-15: send bids his way; sent company overview and catalog.  
+Matched against their product line (Penflex company overview (Caleb Tillotson email)).
 
 | Notice | Buyer | Set-aside | Due | Why it fits | Team play |
 |---|---|---|---|---|---|
-| [SPMYM327Q3105](https://sam.gov/opp/670fe51072ac46408ac61af70e09c168/view) Flex Connectors, Flexible, Ventilation, 30 Items | Dept Of Defense | NONE | 2026-12-17 ⏳ 1d left (under the 7-day bid floor) | title: flex connector | Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first. |
 | [SPE7M427T4657](https://sam.gov/opp/3f2739f68a284342a9b4bdbdcc7b3b57/view) 47--HOSE ASSEMBLY,METALLIC | Dept Of Defense | Total Small Business Set-Aside (FAR 19.5) | 2026-12-21 ⏳ 5d left (under the 7-day bid floor) | title: hose assembly,metal | Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first. |
 | [SPE7M327T1835](https://sam.gov/opp/2c9f64f2557540a2a713bcf294d7e4a0/view) 47--EXPANSION JOINT,PIP | Dept Of Defense | Total Small Business Set-Aside (FAR 19.5) | 2026-12-21 ⏳ 5d left (under the 7-day bid floor) | title: expansion joint | Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first. |
 | [SPE7M427T4658](https://sam.gov/opp/792ef24b692e45d092a8243b4bdd8497/view) 47--HOSE ASSEMBLY,METALLIC | Dept Of Defense | Total Small Business Set-Aside (FAR 19.5) | 2026-12-21 ⏳ 5d left (under the 7-day bid floor) | title: hose assembly,metal | Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first. |
@@ -80,69 +82,76 @@ Contact: Caleb Tillotson, Director of Business Development. Replied 12-15: send 
 | [SPE7L327U1317](https://sam.gov/opp/ab6124319a144c0698212f6274409939/view) 47--HOSE ASSEMBLY,METALLIC | Dept Of Defense | Total Small Business Set-Aside (FAR 19.5) | 2026-12-29 | title: hose assembly,metal | Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first. |
 | [SPE7L327U1219](https://sam.gov/opp/7f901e3229754ed280daf0f3420cf9eb/view) 47--HOSE ASSEMBLY,METALLIC | Dept Of Defense | Total Small Business Set-Aside (FAR 19.5) | 2026-12-29 | title: hose assembly,metal | Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first. |
 | [SPE7L327U1069](https://sam.gov/opp/82710f00d6554391bcf03ca51a1d99ce/view) 47--HOSE ASSEMBLY,METALLIC | Dept Of Defense | Total Small Business Set-Aside (FAR 19.5) | 2026-12-29 | title: hose assembly,metal | Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first. |
+| [N0010427QFA64](https://sam.gov/opp/0e65eab407b64496b776d124d7aa0fed/view) ADAPTER,STRAIGHT,HO | Dept Of Defense | None | 2026-12-30 | PSC 4730 + scope: flexible hose | Unrestricted supply buy: PRG quotes Penflex product as dealer. |
 
 ## Vestil Manufacturing (1)
 _Material handling: lift tables, carts, dock plates, drum handlers, hand trucks, hoppers, bollards (vestil.com)._  
-Contact: Lisa Cary, sales. Distributor form returned 12-02; signed resale certificate sent 12-15; waiting on distributor portal login. Drop-ships to end user.
+Contact: Lisa Cary, sales. Distributor form returned 12-02; signed resale certificate sent 12-15; waiting on distributor portal login. Drop-ships to end user.  
+Matched against their product line (Vestil catalog / distributor portal (Lisa Cary)).
 
 | Notice | Buyer | Set-aside | Due | Why it fits | Team play |
 |---|---|---|---|---|---|
 | [FA860427QB002](https://sam.gov/opp/ffe01a40515a436d9cb249b77fa87efe/view) Material Handling and Storage Aid Systems at JB Lindsey Graham, SC | Dept Of Defense | Total Small Business Set-Aside (FAR 19.5) | 2027-01-07 | title: material handling | Total small business supply buy: PRG quotes Vestil Manufacturing product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Vestil Manufacturing's size first. |
 
-## Binnacle Services (+ Compendious IT Solutions) (3)
+## Binnacle Services (+ Compendious IT Solutions) (2)
 _Military patient administration, IDES (Integrated Disability Evaluation System, VA/DoD), medical records, plus IT and telecom through Compendious (SAM narratives)._  
-Contact: Brian Johnson, Raul Jurado (Compendious). Video call held 12-07; Andrew sent a thank-you. No next step set.
+Contact: Brian Johnson, Raul Jurado (Compendious). Video call held 12-07; Andrew sent a thank-you. No next step set.  
+⚠ No capability statement on file: matched on SAM codes and our emails only. Ask them for one.
 
 | Notice | Buyer | Set-aside | Due | Why it fits | Team play |
 |---|---|---|---|---|---|
 | [36C10B27Q0132](https://sam.gov/opp/2625cc3b56c4412ab2baa9a3af5b71d0/view) R617--(RFI Action):Enterprise Dental Clinical Record Platform  (VA-27-00023254) | Veterans Affairs, Department Of | None | 2026-12-17 | NAICS 541519 + scope: patient registration | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
 | [N0018926A034658](https://sam.gov/opp/bd273669adaa46488eaab2517469d057/view) Navy Virtual Medical Evaluation Board (MEB) Support Services | Dept Of Defense | NONE | 2026-12-28 | title: medical evaluation board | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
-| [W911YP27QA003](https://sam.gov/opp/0943b47389414270a5fa5331d40acec5/view) Combined Synopsis/Solicitation 8(a) Competitive Set-Aside for UTARNG Case Management servi | Dept Of Defense | 8(a) | 2027-01-04 | NAICS 541611 + scope: patient administration, medical records, medical evaluation board | 8(a): PRG cannot prime. Only if Binnacle Services holds that status and primes with PRG as sub. |
 
-## Symmetric Program Management (3)
+## Symmetric Program Management (4)
 _Lean / high-reliability (HRO) transformation, training and coaching for VA hospitals; SAM also lists facilities codes (janitorial, landscaping, repair)._  
-Contact: Dr. Thomas Jackson. Primed the VA Orlando Lean/HRO sources sought (11-17) with PRG on the team; prime handles all VA correspondence.
+Contact: Dr. Thomas Jackson. Primed the VA Orlando Lean/HRO sources sought (11-17) with PRG on the team; prime handles all VA correspondence.  
+Matched against their capability statement (Symmetric_Program_Management_Capability_Statement_2026.pdf, received 2026-11-18).
 
 | Notice | Buyer | Set-aside | Due | Why it fits | Team play |
 |---|---|---|---|---|---|
-| [REQT-OMAS-PS-2027-00096](https://sam.gov/opp/ce42ba09d72649a588e8cfadd2c4fffe/view) Project Mobilizing to Advance Resilient Relationships, Independence, Achievement, Growth,  | Health And Human Services, Department Of | Total Small Business Set-Aside (FAR 19.5) | 2026-12-17 | NAICS 541611 + scope: continuous improvement | Total small business: PRG or Symmetric Program Management primes (confirm Symmetric Program Management is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small. |
+| [36C24827Q0200](https://sam.gov/opp/cbb8638b8662421aa0ccf8d89951284e/view) U009--FY27 Physician Led Education | Veterans Affairs, Department Of | None | 2026-12-22 | NAICS 611430 + scope: management development training | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
+| [SS_TMF_SOLIDWASTE](https://sam.gov/opp/c79d8ac798984f739bd15e7bede67be5/view) Technical, Managerial, and Financial (TMF) Support and Training for Tribal Solid Waste Pro | Health And Human Services, Department Of | Indian small business | 2026-12-28 | NAICS 611430 + scope: management development training | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
 | [APP-H-2027-082](https://sam.gov/opp/751e62244ee14368b4a8330905406ee1/view) 232 Risk Mitigation Framework Consulting Services | Housing And Urban Development, Department Of | NONE | 2027-01-04 | NAICS 541611 + scope: process improvement | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
-| [36C10D27Q0017](https://sam.gov/opp/6c3af5f0459a45138c0444dd6b6e154c/view) R499--Pension and Fiduciary Service Automation    Amendment 0001 | Veterans Affairs, Department Of | None | 2027-01-07 | PSC R499 + scope: process improvement | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
+| [69056727Q000014](https://sam.gov/opp/d17b000b6702449aac26dfed8050625a/view) On-site Negotiation Training for Construction Staff | Transportation, Department Of | Total Small Business Set-Aside (FAR 19.5) | 2027-01-05 | NAICS 611430 + scope: management development training | Total small business: PRG or Symmetric Program Management primes (confirm Symmetric Program Management is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small. |
 
-## Osborne Strategic Health Solutions (4)
+## Osborne Strategic Health Solutions (2)
 _Healthcare consulting for military and VA health systems: operations, quality, readiness, training (SAM codes; his emails)._  
-Contact: Dr. Travis Osborne. Filed his own VA Orlando sources sought; open to teaming. Has PRG's capability statement (11-24).
+Contact: Dr. Travis Osborne. Filed his own VA Orlando sources sought; open to teaming. Has PRG's capability statement (11-24).  
+Matched against their capability statement (oshs-capability-statement.pdf, received 2026-11-19).
 
 | Notice | Buyer | Set-aside | Due | Why it fits | Team play |
 |---|---|---|---|---|---|
-| [HT9426-27-EACE-RFI](https://sam.gov/opp/875aebfe5bb546cfa7bf0f00a95483b5/view) Extremity Trauma and Amputation Center of Excellence (EACE) Extremity Trauma Research Tran | Dept Of Defense | None | 2026-12-18 | NAICS 541990 + scope: medical readiness | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
-| [36C24527Q0114](https://sam.gov/opp/ee274b5f1eb74f3f9a2e091d9f4716d4/view) R499--CAP SURVEY LINERARITY AND CALIBRATION VERIFICATION PROGRAM | Veterans Affairs, Department Of | None | 2026-12-20 | PSC R499 + scope: quality management | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
-| [APP-H-2027-082](https://sam.gov/opp/751e62244ee14368b4a8330905406ee1/view) 232 Risk Mitigation Framework Consulting Services | Housing And Urban Development, Department Of | NONE | 2027-01-04 | NAICS 541611 + scope: healthcare consulting | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
-| [W911YP27QA003](https://sam.gov/opp/0943b47389414270a5fa5331d40acec5/view) Combined Synopsis/Solicitation 8(a) Competitive Set-Aside for UTARNG Case Management servi | Dept Of Defense | 8(a) | 2027-01-04 | NAICS 541611 + scope: medical readiness | 8(a): PRG cannot prime. Only if Osborne Strategic Health Solutions holds that status and primes with PRG as sub. |
+| [36C25727Q0118](https://sam.gov/opp/f2b07323f95248c4950448b53e022f58/view) Enterprise Mindset Coaching and Training - Brand Name or Equal | Veterans Affairs, Department Of | SDVOSB Set-Aside (FAR 19.14) | 2026-12-29 | NAICS 611430 + scope: organizational transformation | SDVOSB set-aside: PRG or Osborne Strategic Health Solutions primes; both SDVOSB (similarly situated), so the sub's share counts toward the 50% limit. |
+| [75D301-27-R-73532](https://sam.gov/opp/a26d1e7d031e4e7da7fdd02419afc2bb/view) Safety, Prevention, Epidemiology, and Education Development for Health Care and Antimicrob | Health And Human Services, Department Of | Partial Small Business Set-Aside (FAR 19.5) | 2027-01-22 | NAICS 541690 + scope: program evaluation, global health | Partial small business: PRG or Osborne Strategic Health Solutions primes (confirm Osborne Strategic Health Solutions is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small. |
 
-## Delta Summit (4)
+## Delta Summit (5)
 _Management consulting, training, research and survey work (SAM codes: 541720 social science research, 541910 survey research, 611430 training)._  
-Contact: Anthony Scroggins. Interested in teaming (NIMHD); PRG sent the clinical research capability statement and call times 11-24.
+Contact: Anthony Scroggins. Interested in teaming (NIMHD); PRG sent the clinical research capability statement and call times 11-24.  
+⚠ No capability statement on file: matched on SAM codes and our emails only. Ask them for one.
 
 | Notice | Buyer | Set-aside | Due | Why it fits | Team play |
 |---|---|---|---|---|---|
-| [W912P526QAIW](https://sam.gov/opp/f00812645eb04e33806b3ce9fbb42d73/view) APPLIED AI SOULTION TRAINING WORKSHOP | Dept Of Defense | None | 2026-12-16 ⏳ due today | NAICS 611430 + scope: instructional design | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
-| [36C25727Q0118](https://sam.gov/opp/47299a5196944031a8e01c3a10ad2587/view) Enterprise Mindset Coaching and Training - Brand Name or Equal | Veterans Affairs, Department Of | SDVOSB Set-Aside (FAR 19.14) | 2026-12-17 ⏳ 1d left (under the 7-day bid floor) | NAICS 611430 + scope: workforce development | SDVOSB set-aside: PRG or Delta Summit primes; both SDVOSB (similarly situated), so the sub's share counts toward the 50% limit. |
+| [36C25727Q0118](https://sam.gov/opp/f2b07323f95248c4950448b53e022f58/view) Enterprise Mindset Coaching and Training - Brand Name or Equal | Veterans Affairs, Department Of | SDVOSB Set-Aside (FAR 19.14) | 2026-12-29 | NAICS 611430 + scope: workforce development | SDVOSB set-aside: PRG or Delta Summit primes; both SDVOSB (similarly situated), so the sub's share counts toward the 50% limit. |
 | [SP470227Q0002](https://sam.gov/opp/6fe10aac839a42a0b58ceeb51b4522f8/view) Responsible Super Intelligence Ethics Training for DLA LMS Deployment | Dept Of Defense | None | 2027-01-08 | NAICS 611430 + scope: learning management | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
-| [75D301-27-R-73532](https://sam.gov/opp/7a36c1ddfa534e55bb6690901593e1b9/view) Safety, Prevention, Epidemiology, and Education Development for Health Care and Antimicrob | Health And Human Services, Department Of | Partial Small Business Set-Aside (FAR 19.5) | 2027-01-22 | PSC R499 + scope: program evaluation | Partial small business: PRG or Delta Summit primes (confirm Delta Summit is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small. |
+| [75N98027Q00173](https://sam.gov/opp/66dc7355af694bd489bc45e1d8d942fc/view) Support for NIH Tribal Advisory Committee and Related Activities | Health And Human Services, Department Of | None | 2027-01-08 | PSC R499 + scope: program evaluation | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
+| [75D301-27-R-73532](https://sam.gov/opp/a26d1e7d031e4e7da7fdd02419afc2bb/view) Safety, Prevention, Epidemiology, and Education Development for Health Care and Antimicrob | Health And Human Services, Department Of | Partial Small Business Set-Aside (FAR 19.5) | 2027-01-22 | PSC R499 + scope: program evaluation | Partial small business: PRG or Delta Summit primes (confirm Delta Summit is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small. |
+| [N4571A-27-R-0002](https://sam.gov/opp/ced85aab43214633bc52b2e0cd014ca7/view) MilLife Learning Management System Support Service | Dept Of Defense | NONE | 2027-02-01 | title: learning management | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
 
 ## East Quarry (2)
 _Emergency management, continuity and disaster recovery consulting (his email; SAM 624230 emergency relief, 541618)._  
-Contact: Edward Westfall. Replied: overlap is at the edges (medical readiness, healthcare continuity in emergency management); glad to stay in touch. PRG link sent 11-24.
+Contact: Edward Westfall. Replied: overlap is at the edges (medical readiness, healthcare continuity in emergency management); glad to stay in touch. PRG link sent 11-24.  
+Matched against their capability statement (EastQuarry_CapabilityStatement.pdf, received 2026-11-23).
 
 | Notice | Buyer | Set-aside | Due | Why it fits | Team play |
 |---|---|---|---|---|---|
-| [75D301-27-R-73532](https://sam.gov/opp/7a36c1ddfa534e55bb6690901593e1b9/view) Safety, Prevention, Epidemiology, and Education Development for Health Care and Antimicrob | Health And Human Services, Department Of | Partial Small Business Set-Aside (FAR 19.5) | 2027-01-22 | NAICS 541690 + scope: emergency preparedness | Partial small business: PRG or East Quarry primes (confirm East Quarry is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small. |
-| [FEMA-RFI(PA-TAC-VI)](https://sam.gov/opp/3036611b02c84acfa1bbd334327d3fc5/view) Request for Information - FEMA Public-Assistance Technical Assistance (PA-TAC) VI Contract | Homeland Security, Department Of | None | n/a | NAICS 541611 + scope: emergency management | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
+| [70FA2027I00000001](https://sam.gov/opp/c1b8229f8de347e29cc4cdd779353967/view) Training Operations Support Services | Homeland Security, Department Of | 8(a) | 2026-12-16 ⏳ due today | PSC R499 + scope: emergency management, all hazards | 8(a): PRG cannot prime. Only if East Quarry holds that status and primes with PRG as sub. |
+| [FEMA-RFI(PA-TAC-VI)](https://sam.gov/opp/3036611b02c84acfa1bbd334327d3fc5/view) Request for Information - FEMA Public-Assistance Technical Assistance (PA-TAC) VI Contract | Homeland Security, Department Of | None | n/a | NAICS 541611 + scope: emergency management, public assistance | Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG. |
 
 ## Rich in Thought (2)
 _Lean and HRO coaching, leadership and organizational development training (his email; SAM codes)._  
-Contact: Rich Turner. Offered a call on Lean and HRO coaching (11-19); PRG kept the door open.
+Contact: Rich Turner. Offered a call on Lean and HRO coaching (11-19); PRG kept the door open.  
+⚠ No capability statement on file: matched on SAM codes and our emails only. Ask them for one.
 
 | Notice | Buyer | Set-aside | Due | Why it fits | Team play |
 |---|---|---|---|---|---|

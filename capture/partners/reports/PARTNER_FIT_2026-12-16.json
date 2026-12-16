@@ -2,7 +2,7 @@
  "meta": {
   "date": "2026-12-16",
   "days": 30,
-  "sam_count": 1669,
+  "sam_count": 1643,
   "sam_failed": [],
   "sled_failed": false
  },
@@ -1036,6 +1036,12 @@
    },
    "fits": [
     {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "NAICS 541519 + scope: electronic health record, health interoperability",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    },
+    {
      "partner_id": "binnacle",
      "partner": "Binnacle Services (+ Compendious IT Solutions)",
      "why": "NAICS 541519 + scope: patient registration",
@@ -1070,44 +1076,10 @@
      "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
     },
     {
-     "partner_id": "osborne",
-     "partner": "Osborne Strategic Health Solutions",
-     "why": "NAICS 541611 + scope: healthcare consulting",
-     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
-    },
-    {
      "partner_id": "richinthought",
      "partner": "Rich in Thought",
      "why": "NAICS 541611 + scope: process improvement",
      "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
-    }
-   ]
-  },
-  {
-   "notice": {
-    "source": "federal",
-    "id": "ce42ba09d72649a588e8cfadd2c4fffe",
-    "number": "REQT-OMAS-PS-2027-00096",
-    "title": "Project Mobilizing to Advance Resilient Relationships, Independence, Achievement, Growth, and Empowerment (MARRIAGE)",
-    "naics": "541611",
-    "psc": "R499",
-    "setaside_code": "SBA",
-    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
-    "type": "Sources Sought",
-    "agency": "Health And Human Services, Department Of",
-    "office": "Omas Strategic Buying Center - Professional Services",
-    "posted": "2026-12-11",
-    "due": "2026-12-17",
-    "state": "DC",
-    "link": "https://sam.gov/opp/ce42ba09d72649a588e8cfadd2c4fffe/view",
-    "status": ""
-   },
-   "fits": [
-    {
-     "partner_id": "symmetric",
-     "partner": "Symmetric Program Management",
-     "why": "NAICS 541611 + scope: continuous improvement",
-     "team_play": "Total small business: PRG or Symmetric Program Management primes (confirm Symmetric Program Management is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
     }
    ]
   },
@@ -1162,7 +1134,7 @@
     {
      "partner_id": "eastquarry",
      "partner": "East Quarry",
-     "why": "NAICS 541611 + scope: emergency management",
+     "why": "NAICS 541611 + scope: emergency management, public assistance",
      "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
     }
    ]
@@ -1198,41 +1170,7 @@
   {
    "notice": {
     "source": "federal",
-    "id": "0943b47389414270a5fa5331d40acec5",
-    "number": "W911YP27QA003",
-    "title": "Combined Synopsis/Solicitation 8(a) Competitive Set-Aside for UTARNG Case Management services",
-    "naics": "541611",
-    "psc": "Q802",
-    "setaside_code": "8A",
-    "setaside": "8(a)",
-    "type": "Combined Synopsis/Solicitation",
-    "agency": "Dept Of Defense",
-    "office": "W7N3 Uspfo Activity Ut Arng",
-    "posted": "2026-12-07",
-    "due": "2027-01-04",
-    "state": "UT",
-    "link": "https://sam.gov/opp/0943b47389414270a5fa5331d40acec5/view",
-    "status": ""
-   },
-   "fits": [
-    {
-     "partner_id": "binnacle",
-     "partner": "Binnacle Services (+ Compendious IT Solutions)",
-     "why": "NAICS 541611 + scope: patient administration, medical records, medical evaluation board",
-     "team_play": "8(a): PRG cannot prime. Only if Binnacle Services holds that status and primes with PRG as sub."
-    },
-    {
-     "partner_id": "osborne",
-     "partner": "Osborne Strategic Health Solutions",
-     "why": "NAICS 541611 + scope: medical readiness",
-     "team_play": "8(a): PRG cannot prime. Only if Osborne Strategic Health Solutions holds that status and primes with PRG as sub."
-    }
-   ]
-  },
-  {
-   "notice": {
-    "source": "federal",
-    "id": "7a36c1ddfa534e55bb6690901593e1b9",
+    "id": "a26d1e7d031e4e7da7fdd02419afc2bb",
     "number": "75D301-27-R-73532",
     "title": "Safety, Prevention, Epidemiology, and Education Development for Health Care and Antimicrobial Resistance - SPEED 2027-2032",
     "naics": "541690",
@@ -1242,51 +1180,51 @@
     "type": "Presolicitation",
     "agency": "Health And Human Services, Department Of",
     "office": "Cdc Office Of Acquisition Services",
-    "posted": "2026-12-07",
+    "posted": "2026-12-16",
     "due": "2027-01-22",
     "state": "GA",
-    "link": "https://sam.gov/opp/7a36c1ddfa534e55bb6690901593e1b9/view",
+    "link": "https://sam.gov/opp/a26d1e7d031e4e7da7fdd02419afc2bb/view",
     "status": ""
    },
    "fits": [
+    {
+     "partner_id": "osborne",
+     "partner": "Osborne Strategic Health Solutions",
+     "why": "NAICS 541690 + scope: program evaluation, global health",
+     "team_play": "Partial small business: PRG or Osborne Strategic Health Solutions primes (confirm Osborne Strategic Health Solutions is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    },
     {
      "partner_id": "deltasummit",
      "partner": "Delta Summit",
      "why": "PSC R499 + scope: program evaluation",
      "team_play": "Partial small business: PRG or Delta Summit primes (confirm Delta Summit is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
-    },
-    {
-     "partner_id": "eastquarry",
-     "partner": "East Quarry",
-     "why": "NAICS 541690 + scope: emergency preparedness",
-     "team_play": "Partial small business: PRG or East Quarry primes (confirm East Quarry is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
     }
    ]
   },
   {
    "notice": {
     "source": "federal",
-    "id": "a2568f386e1c477ea538d79677c30b36",
-    "number": "75N93027R00005",
-    "title": "Diagnostics Development Services Program",
-    "naics": "541714",
-    "psc": "AN11",
+    "id": "d8b331030e6a459daf51e2538a673b62",
+    "number": "75D30127RFIDE2",
+    "title": "Custom Data Extracts and Reports for CDC Surveillance and Program Activities",
+    "naics": "541715",
+    "psc": "",
     "setaside_code": "",
     "setaside": "None",
     "type": "Sources Sought",
     "agency": "Health And Human Services, Department Of",
-    "office": "National Institutes Of Health Niaid",
-    "posted": "2026-12-04",
-    "due": "2026-12-18",
-    "state": "MD",
-    "link": "https://sam.gov/opp/a2568f386e1c477ea538d79677c30b36/view",
+    "office": "Cdc Office Of Acquisition Services",
+    "posted": "2026-12-16",
+    "due": "2027-01-06",
+    "state": "GA",
+    "link": "https://sam.gov/opp/d8b331030e6a459daf51e2538a673b62/view",
     "status": ""
    },
    "fits": [
     {
      "partner_id": "microhealth",
      "partner": "MicroHealth",
-     "why": "NAICS 541714 + scope: human subjects",
+     "why": "NAICS 541715 + scope: health data, public health data",
      "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
     }
    ]
@@ -1294,83 +1232,27 @@
   {
    "notice": {
     "source": "federal",
-    "id": "8255a2871cf844cfa0006a3a10668cce",
-    "number": "HT942627RE002",
-    "title": "Pre-solicitation Notice: On-Ramp for the Department of Defense OMNIBUS IV Multiple-Award Contract",
-    "naics": "541714",
-    "psc": "AN14",
-    "setaside_code": "8A",
-    "setaside": "8(a)",
-    "type": "Presolicitation",
+    "id": "60109f598eb14cd18cb79d4fa6423ba5",
+    "number": "PANDHA-27-P-0000_051954",
+    "title": "Artificial Intelligence Machine Learning Tool",
+    "naics": "541715",
+    "psc": "AJ12",
+    "setaside_code": "NONE",
+    "setaside": "NONE",
+    "type": "Sources Sought",
     "agency": "",
     "office": "",
-    "posted": "2026-12-01",
-    "due": "",
-    "state": "",
-    "link": "https://sam.gov/opp/8255a2871cf844cfa0006a3a10668cce/view",
+    "posted": "2026-12-04",
+    "due": "2026-12-17",
+    "state": "WA",
+    "link": "https://sam.gov/opp/60109f598eb14cd18cb79d4fa6423ba5/view",
     "status": ""
    },
    "fits": [
     {
      "partner_id": "microhealth",
      "partner": "MicroHealth",
-     "why": "NAICS 541714 + scope: medical research, defense health agency",
-     "team_play": "8(a): PRG cannot prime. Only if MicroHealth holds that status and primes with PRG as sub."
-    }
-   ]
-  },
-  {
-   "notice": {
-    "source": "federal",
-    "id": "04b625430cb74cda88aec1fc875cea57",
-    "number": "N0002427S0001",
-    "title": "BROAD AGENCY ANNOUNCEMENT - BIOMEDICAL RESEARCH AND DIVING EQUIPMENT DEVELOPMENT",
-    "naics": "541714",
-    "psc": "AN12",
-    "setaside_code": "",
-    "setaside": "None",
-    "type": "Solicitation",
-    "agency": "Dept Of Defense",
-    "office": "Navsea Hq",
-    "posted": "2026-11-25",
-    "due": "2027-11-30",
-    "state": "DC",
-    "link": "https://sam.gov/opp/04b625430cb74cda88aec1fc875cea57/view",
-    "status": ""
-   },
-   "fits": [
-    {
-     "partner_id": "microhealth",
-     "partner": "MicroHealth",
-     "why": "title: biomedical research, medical research",
-     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
-    }
-   ]
-  },
-  {
-   "notice": {
-    "source": "federal",
-    "id": "17755678d72c42f6ad5b4b5b6dbb831a",
-    "number": "75N95022C00024",
-    "title": "NIDA Animal Care and Research Support Contract",
-    "naics": "541715",
-    "psc": "R499",
-    "setaside_code": "",
-    "setaside": "None",
-    "type": "Presolicitation",
-    "agency": "Health And Human Services, Department Of",
-    "office": "National Institutes Of Health Olao",
-    "posted": "2026-12-11",
-    "due": "2026-12-26",
-    "state": "",
-    "link": "https://sam.gov/opp/17755678d72c42f6ad5b4b5b6dbb831a/view",
-    "status": ""
-   },
-   "fits": [
-    {
-     "partner_id": "microhealth",
-     "partner": "MicroHealth",
-     "why": "NAICS 541715 + scope: research support services",
+     "why": "NAICS 541715 + scope: health data",
      "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
     }
    ]
@@ -1454,14 +1336,36 @@
     {
      "partner_id": "microhealth",
      "partner": "MicroHealth",
-     "why": "title: defense health agency",
+     "why": "PSC R499 + scope: clinical research",
      "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
-    },
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "c1b8229f8de347e29cc4cdd779353967",
+    "number": "70FA2027I00000001",
+    "title": "Training Operations Support Services",
+    "naics": "541990",
+    "psc": "R499",
+    "setaside_code": "8A",
+    "setaside": "8(a)",
+    "type": "Sources Sought",
+    "agency": "Homeland Security, Department Of",
+    "office": "Preparedness Section(Pre20)",
+    "posted": "2026-12-04",
+    "due": "2026-12-16",
+    "state": "AL",
+    "link": "https://sam.gov/opp/c1b8229f8de347e29cc4cdd779353967/view",
+    "status": "\u23f3 due today"
+   },
+   "fits": [
     {
-     "partner_id": "osborne",
-     "partner": "Osborne Strategic Health Solutions",
-     "why": "NAICS 541990 + scope: medical readiness",
-     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+     "partner_id": "eastquarry",
+     "partner": "East Quarry",
+     "why": "PSC R499 + scope: emergency management, all hazards",
+     "team_play": "8(a): PRG cannot prime. Only if East Quarry holds that status and primes with PRG as sub."
     }
    ]
   },
@@ -1496,28 +1400,90 @@
   {
    "notice": {
     "source": "federal",
-    "id": "f00812645eb04e33806b3ce9fbb42d73",
-    "number": "W912P526QAIW",
-    "title": "APPLIED AI SOULTION TRAINING WORKSHOP",
+    "id": "d17b000b6702449aac26dfed8050625a",
+    "number": "69056727Q000014",
+    "title": "On-site Negotiation Training for Construction Staff",
     "naics": "611430",
-    "psc": "",
-    "setaside_code": "",
-    "setaside": "None",
-    "type": "Sources Sought",
+    "psc": "U009",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Transportation, Department Of",
+    "office": "690567 Western Federal Lands Div",
+    "posted": "2026-12-16",
+    "due": "2027-01-05",
+    "state": "WA",
+    "link": "https://sam.gov/opp/d17b000b6702449aac26dfed8050625a/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "symmetric",
+     "partner": "Symmetric Program Management",
+     "why": "NAICS 611430 + scope: management development training",
+     "team_play": "Total small business: PRG or Symmetric Program Management primes (confirm Symmetric Program Management is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "ced85aab43214633bc52b2e0cd014ca7",
+    "number": "N4571A-27-R-0002",
+    "title": "MilLife Learning Management System Support Service",
+    "naics": "611430",
+    "psc": "DA01",
+    "setaside_code": "NONE",
+    "setaside": "NONE",
+    "type": "Solicitation",
     "agency": "Dept Of Defense",
-    "office": "W072 Endist Nashville",
-    "posted": "2026-12-15",
-    "due": "2026-12-16",
-    "state": "TN",
-    "link": "https://sam.gov/opp/f00812645eb04e33806b3ce9fbb42d73/view",
-    "status": "\u23f3 due today"
+    "office": "Commander Navy Installations Cmd",
+    "posted": "2026-12-16",
+    "due": "2027-02-01",
+    "state": "DC",
+    "link": "https://sam.gov/opp/ced85aab43214633bc52b2e0cd014ca7/view",
+    "status": ""
    },
    "fits": [
     {
      "partner_id": "deltasummit",
      "partner": "Delta Summit",
-     "why": "NAICS 611430 + scope: instructional design",
+     "why": "title: learning management",
      "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "f2b07323f95248c4950448b53e022f58",
+    "number": "36C25727Q0118",
+    "title": "Enterprise Mindset Coaching and Training - Brand Name or Equal",
+    "naics": "611430",
+    "psc": "U008",
+    "setaside_code": "SDVOSBC",
+    "setaside": "SDVOSB Set-Aside (FAR 19.14)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Veterans Affairs, Department Of",
+    "office": "257-Network Contract Office 17 (36C257)",
+    "posted": "2026-12-16",
+    "due": "2026-12-29",
+    "state": "TX",
+    "link": "https://sam.gov/opp/f2b07323f95248c4950448b53e022f58/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "osborne",
+     "partner": "Osborne Strategic Health Solutions",
+     "why": "NAICS 611430 + scope: organizational transformation",
+     "team_play": "SDVOSB set-aside: PRG or Osborne Strategic Health Solutions primes; both SDVOSB (similarly situated), so the sub's share counts toward the 50% limit."
+    },
+    {
+     "partner_id": "deltasummit",
+     "partner": "Delta Summit",
+     "why": "NAICS 611430 + scope: workforce development",
+     "team_play": "SDVOSB set-aside: PRG or Delta Summit primes; both SDVOSB (similarly situated), so the sub's share counts toward the 50% limit."
     }
    ]
   },
@@ -1570,9 +1536,9 @@
    },
    "fits": [
     {
-     "partner_id": "forrey",
-     "partner": "Forrey Services (SDVOSB)",
-     "why": "NAICS 611430 + scope: medical coding, coding audit",
+     "partner_id": "symmetric",
+     "partner": "Symmetric Program Management",
+     "why": "NAICS 611430 + scope: management development training",
      "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
     }
    ]
@@ -1580,56 +1546,84 @@
   {
    "notice": {
     "source": "federal",
-    "id": "47299a5196944031a8e01c3a10ad2587",
-    "number": "36C25727Q0118",
-    "title": "Enterprise Mindset Coaching and Training - Brand Name or Equal",
+    "id": "c79d8ac798984f739bd15e7bede67be5",
+    "number": "SS_TMF_SOLIDWASTE",
+    "title": "Technical, Managerial, and Financial (TMF) Support and Training for Tribal Solid Waste Programs",
     "naics": "611430",
     "psc": "U008",
-    "setaside_code": "SDVOSBC",
-    "setaside": "SDVOSB Set-Aside (FAR 19.14)",
-    "type": "Combined Synopsis/Solicitation",
-    "agency": "Veterans Affairs, Department Of",
-    "office": "257-Network Contract Office 17 (36C257)",
-    "posted": "2026-12-08",
-    "due": "2026-12-17",
-    "state": "TX",
-    "link": "https://sam.gov/opp/47299a5196944031a8e01c3a10ad2587/view",
-    "status": "\u23f3 1d left (under the 7-day bid floor)"
+    "setaside_code": "ISBEE",
+    "setaside": "Indian small business",
+    "type": "Sources Sought",
+    "agency": "Health And Human Services, Department Of",
+    "office": "Albuquerque Area Indian Health Svc",
+    "posted": "2026-11-27",
+    "due": "2026-12-28",
+    "state": "NM",
+    "link": "https://sam.gov/opp/c79d8ac798984f739bd15e7bede67be5/view",
+    "status": ""
    },
    "fits": [
     {
-     "partner_id": "deltasummit",
-     "partner": "Delta Summit",
-     "why": "NAICS 611430 + scope: workforce development",
-     "team_play": "SDVOSB set-aside: PRG or Delta Summit primes; both SDVOSB (similarly situated), so the sub's share counts toward the 50% limit."
+     "partner_id": "symmetric",
+     "partner": "Symmetric Program Management",
+     "why": "NAICS 611430 + scope: management development training",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
     }
    ]
   },
   {
    "notice": {
     "source": "federal",
-    "id": "670fe51072ac46408ac61af70e09c168",
-    "number": "SPMYM327Q3105",
-    "title": "Flex Connectors, Flexible, Ventilation, 30 Items",
+    "id": "0e65eab407b64496b776d124d7aa0fed",
+    "number": "N0010427QFA64",
+    "title": "ADAPTER,STRAIGHT,HO",
     "naics": "332919",
     "psc": "4730",
-    "setaside_code": "NONE",
-    "setaside": "NONE",
-    "type": "Combined Synopsis/Solicitation",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Solicitation",
     "agency": "Dept Of Defense",
-    "office": "Dla Maritime - Portsmouth",
-    "posted": "2026-12-03",
-    "due": "2026-12-17",
-    "state": "ME",
-    "link": "https://sam.gov/opp/670fe51072ac46408ac61af70e09c168/view",
-    "status": "\u23f3 1d left (under the 7-day bid floor)"
+    "office": "Navsup Weapon Systems Support Mech",
+    "posted": "2026-12-15",
+    "due": "2026-12-30",
+    "state": "",
+    "link": "https://sam.gov/opp/0e65eab407b64496b776d124d7aa0fed/view",
+    "status": ""
    },
    "fits": [
     {
      "partner_id": "penflex",
      "partner": "Penflex",
-     "why": "title: flex connector",
-     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+     "why": "PSC 4730 + scope: flexible hose",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "04b625430cb74cda88aec1fc875cea57",
+    "number": "N0002427S0001",
+    "title": "BROAD AGENCY ANNOUNCEMENT - BIOMEDICAL RESEARCH AND DIVING EQUIPMENT DEVELOPMENT",
+    "naics": "541714",
+    "psc": "AN12",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Navsea Hq",
+    "posted": "2026-11-25",
+    "due": "2027-11-30",
+    "state": "DC",
+    "link": "https://sam.gov/opp/04b625430cb74cda88aec1fc875cea57/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "title: medical research, biomedical research",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
     }
    ]
   },
@@ -1656,7 +1650,7 @@
     {
      "partner_id": "microhealth",
      "partner": "MicroHealth",
-     "why": "title: biomedical research, medical research",
+     "why": "title: medical research, biomedical research",
      "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
     }
    ]
@@ -1664,56 +1658,56 @@
   {
    "notice": {
     "source": "federal",
-    "id": "ee274b5f1eb74f3f9a2e091d9f4716d4",
-    "number": "36C24527Q0114",
-    "title": "R499--CAP SURVEY LINERARITY AND CALIBRATION VERIFICATION PROGRAM",
-    "naics": "541380",
+    "id": "66dc7355af694bd489bc45e1d8d942fc",
+    "number": "75N98027Q00173",
+    "title": "Support for NIH Tribal Advisory Committee and Related Activities",
+    "naics": "561920",
     "psc": "R499",
     "setaside_code": "",
     "setaside": "None",
     "type": "Sources Sought",
-    "agency": "Veterans Affairs, Department Of",
-    "office": "245-Network Contract Office 5 (36C245)",
-    "posted": "2026-12-10",
-    "due": "2026-12-20",
-    "state": "",
-    "link": "https://sam.gov/opp/ee274b5f1eb74f3f9a2e091d9f4716d4/view",
+    "agency": "Health And Human Services, Department Of",
+    "office": "National Institutes Of Health Olao",
+    "posted": "2026-12-16",
+    "due": "2027-01-08",
+    "state": "MD",
+    "link": "https://sam.gov/opp/66dc7355af694bd489bc45e1d8d942fc/view",
     "status": ""
    },
    "fits": [
     {
-     "partner_id": "osborne",
-     "partner": "Osborne Strategic Health Solutions",
-     "why": "PSC R499 + scope: quality management",
+     "partner_id": "deltasummit",
+     "partner": "Delta Summit",
+     "why": "PSC R499 + scope: program evaluation",
      "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
     }
    ]
   },
   {
    "notice": {
-    "source": "federal",
-    "id": "6c3af5f0459a45138c0444dd6b6e154c",
-    "number": "36C10D27Q0017",
-    "title": "R499--Pension and Fiduciary Service Automation    Amendment 0001",
-    "naics": "518210",
-    "psc": "R499",
+    "source": "state_local",
+    "id": "LACO-HS-1171",
+    "number": "HS-1171",
+    "title": "Epic Electronic Health Records System (EPIC EHR) Implementation and Support Services RFP",
+    "naics": "",
+    "psc": "",
     "setaside_code": "",
-    "setaside": "None",
-    "type": "Sources Sought",
-    "agency": "Veterans Affairs, Department Of",
-    "office": "Veterans Benefits Admin (36C10D)",
-    "posted": "2026-12-03",
-    "due": "2027-01-07",
-    "state": "",
-    "link": "https://sam.gov/opp/6c3af5f0459a45138c0444dd6b6e154c/view",
+    "setaside": "LA County (local preference rules)",
+    "type": "Service",
+    "agency": "Los Angeles County",
+    "office": "Health Services",
+    "posted": "",
+    "due": "12/24/2026 12:00 PM",
+    "state": "CA",
+    "link": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=HS-1171",
     "status": ""
    },
    "fits": [
     {
-     "partner_id": "symmetric",
-     "partner": "Symmetric Program Management",
-     "why": "PSC R499 + scope: process improvement",
-     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "title: electronic health record, health records",
+     "team_play": "State/local buy: no federal set-aside rules. PRG bids as a CA DVBE/SDVOSB if the agency gives a preference; MicroHealth performs."
     }
    ]
   }

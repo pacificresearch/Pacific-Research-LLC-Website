@@ -6,8 +6,9 @@
     "match.naics_alone": "a notice under one of these NAICS is flagged on the code alone",
     "match.psc_alone": "same, for PSC (product/service) codes",
     "match.naics_with_keyword": "flagged only if a keyword also appears in the title or description",
-    "match.keywords": "lower-case phrases; one hit in the TITLE flags it, a hit in the description needs a listed NAICS",
-    "match.exclude": "phrases that veto a flag (e.g. a different trade with the same words)"
+    "match.keywords": "lower-case phrases naming WORK the partner says it does (traceable to capability_source). Never an agency or buyer name. One hit in the TITLE flags it; a hit in the description needs a listed code.",
+    "match.exclude": "phrases that veto a flag (e.g. a different trade with the same words)",
+    "capability_source": "Where the match rules come from. capability_statement = keywords and codes are taken from the partner's own capability statement (doc + date); supplier_catalog = product line from the supplier; none = no statement on file yet, flags are looser and say so."
   },
   "partners": [
     {
@@ -74,6 +75,10 @@
           "fire extinguisher",
           "fire suppression system"
         ]
+      },
+      "capability_source": {
+        "type": "none",
+        "note": "No capability statement on file. Profile from SAM registration, website and our emails. Ask for one; flags are a looser fit until then."
       }
     },
     {
@@ -97,42 +102,63 @@
         "psc_alone": [],
         "naics_with_keyword": [
           "541715",
-          "541714",
-          "541611",
-          "541519",
+          "541511",
           "541512",
-          "541690",
-          "621999",
-          "541990"
+          "541519",
+          "541611",
+          "541690"
         ],
         "psc_with_keyword": [
           "AN11",
           "AN12",
           "AN13",
           "AJ11",
-          "R408",
-          "R499",
           "DA01",
-          "DA10"
+          "DA10",
+          "DB10",
+          "R408",
+          "R499"
         ],
         "keywords": [
+          "healthcare it",
+          "health it",
+          "health information technology",
+          "electronic health record",
+          "ehr modernization",
+          "health records",
+          "health information exchange",
+          "telehealth",
+          "virtual health",
+          "clinical information system",
+          "medical device integration",
+          "medical simulation",
+          "credentialing and privileging",
+          "health data",
+          "public health data",
           "clinical research",
           "clinical trial",
           "research operations",
-          "research support services",
-          "biomedical research",
           "medical research",
-          "research coordinator",
-          "human subjects",
-          "institutional review board",
-          "regulatory affairs",
-          "health informatics",
-          "medical informatics",
-          "research data management",
-          "defense health agency",
-          "military health system"
+          "biomedical research",
+          "health interoperability",
+          "ehr interoperability",
+          "medical data interoperability",
+          "health data warehouse"
         ],
-        "exclude": []
+        "exclude": [
+          "animal care",
+          "animal husbandry",
+          "vivarium",
+          "laboratory animal",
+          "veterinary"
+        ]
+      },
+      "capability_source": {
+        "type": "capability_statement",
+        "doc": "MicroHealth-CapStmt-AllCapabilities (2026).pdf",
+        "received": "2026-11-19",
+        "via": "Drew Lee email, NIMHD teaming thread",
+        "also": "Drew Lee 11-19: 'interested in research operation work to expand our capabilities' (the PRG research-ops seam)"
       }
     },
     {
@@ -162,39 +188,48 @@
         "psc_alone": [],
         "naics_with_keyword": [
           "541611",
-          "541612",
           "541219",
-          "561110",
-          "611430",
-          "541618"
+          "561110"
         ],
         "psc_with_keyword": [
           "R408",
           "R499",
-          "R410",
-          "R406",
-          "R431",
-          "R710",
-          "R405"
+          "R703"
         ],
         "keywords": [
           "revenue cycle",
-          "medical coding",
-          "coding audit",
-          "charge capture",
-          "denials management",
           "medical billing",
+          "medical coding",
+          "coding workflow",
+          "charge capture",
+          "denial",
+          "accounts receivable",
           "third party collection",
           "third-party collection",
-          "health system optimization",
-          "healthcare operations",
-          "practice management",
-          "patient access",
-          "clinic operations",
-          "medical claims",
-          "uniform business office"
+          "other health insurance",
+          "uniform business office",
+          "business office",
+          "purchased care",
+          "purchased-care",
+          "referral management",
+          "referral recapture",
+          "right of first refusal",
+          "tricare operations",
+          "healthcare business",
+          "staffing model",
+          "workforce planning",
+          "demand forecast",
+          "clinic operations"
         ],
-        "exclude": []
+        "exclude": [
+          "denial of service"
+        ]
+      },
+      "capability_source": {
+        "type": "capability_statement",
+        "doc": "Forrey Services Capability Statement Dec 2026.pdf",
+        "received": "2026-12-16",
+        "via": "Gabe Forrey email"
       }
     },
     {
@@ -255,6 +290,12 @@
           "non-metal",
           "rubber hose"
         ]
+      },
+      "capability_source": {
+        "type": "supplier_catalog",
+        "doc": "Penflex company overview (Caleb Tillotson email)",
+        "received": "2026-12-15",
+        "note": "Product line: metal hose and expansion joints."
       }
     },
     {
@@ -325,6 +366,12 @@
           "fork lift",
           "compactor"
         ]
+      },
+      "capability_source": {
+        "type": "supplier_catalog",
+        "doc": "Vestil catalog / distributor portal (Lisa Cary)",
+        "received": "2026-12-16",
+        "note": "Product line: material handling."
       }
     },
     {
@@ -409,6 +456,10 @@
           "medical transcription"
         ],
         "exclude": []
+      },
+      "capability_source": {
+        "type": "none",
+        "note": "No capability statement on file. Profile from SAM registration, website and our emails. Ask for one; flags are a looser fit until then."
       }
     },
     {
@@ -432,17 +483,12 @@
         "psc_alone": [],
         "naics_with_keyword": [
           "611430",
-          "541611",
-          "541612",
-          "541618",
-          "541690",
-          "611519"
+          "541611"
         ],
         "psc_with_keyword": [
           "U008",
           "U009",
-          "R408",
-          "R499"
+          "R408"
         ],
         "keywords": [
           "lean six sigma",
@@ -450,15 +496,26 @@
           "lean transformation",
           "high reliability",
           "high-reliability",
-          "hro ",
           "process improvement",
-          "continuous improvement",
-          "systems redesign",
           "performance improvement",
-          "operational excellence",
-          "change management"
+          "process mapping",
+          "change management",
+          "curriculum design",
+          "curriculum development",
+          "project management training",
+          "professional development training",
+          "management development training",
+          "adult education",
+          "technical writing"
         ],
         "exclude": []
+      },
+      "capability_source": {
+        "type": "capability_statement",
+        "doc": "Symmetric_Program_Management_Capability_Statement_2026.pdf",
+        "received": "2026-11-18",
+        "via": "Thomas Jackson email, Orlando VA Lean/HRO thread",
+        "also": "Thomas Jackson 11-18: 'VA Lean/HRO experience (personal) and Lean training at the hospital and contractual levels'"
       }
     },
     {
@@ -495,26 +552,34 @@
         ],
         "psc_with_keyword": [
           "R408",
-          "R431",
-          "U008",
           "R410",
-          "R499"
+          "U008"
         ],
         "keywords": [
-          "joint commission",
-          "accreditation readiness",
-          "survey readiness",
-          "patient safety",
-          "quality management",
-          "clinical quality",
-          "healthcare consulting",
-          "health care consulting",
-          "hospital operations",
-          "medical readiness",
-          "patient experience",
-          "credentialing and privileging"
+          "program evaluation",
+          "evaluation design",
+          "performance measures",
+          "organizational transformation",
+          "health transformation",
+          "change management",
+          "program management office",
+          "pmo support",
+          "executive leadership",
+          "leadership advisory",
+          "organizational behavior",
+          "global health",
+          "vaccine implementation",
+          "immunization program",
+          "clinical education",
+          "public health operations"
         ],
         "exclude": []
+      },
+      "capability_source": {
+        "type": "capability_statement",
+        "doc": "oshs-capability-statement.pdf",
+        "received": "2026-11-19",
+        "via": "Travis Osborne email, Orlando VA Lean/HRO thread"
       }
     },
     {
@@ -577,6 +642,10 @@
           "data collection"
         ],
         "exclude": []
+      },
+      "capability_source": {
+        "type": "none",
+        "note": "No capability statement on file. Profile from SAM registration, website and our emails. Ask for one; flags are a looser fit until then."
       }
     },
     {
@@ -604,37 +673,33 @@
       "what_they_do": "Emergency management, continuity and disaster recovery consulting (his email; SAM 624230 emergency relief, 541618).",
       "role": "Pair on emergency-management work with a medical or healthcare-continuity piece; both SDVOSB.",
       "match": {
-        "naics_alone": [
-          "624230"
-        ],
+        "naics_alone": [],
         "psc_alone": [],
         "naics_with_keyword": [
-          "541618",
           "541611",
-          "541690",
-          "611430",
-          "488390"
+          "541618",
+          "541690"
         ],
         "psc_with_keyword": [
           "R408",
+          "R499",
           "R429",
-          "R799",
           "R707"
         ],
         "keywords": [
           "emergency management",
-          "continuity of operations",
-          "coop plan",
-          "emergency preparedness",
-          "tabletop exercise",
-          "hazard mitigation",
-          "disaster recovery",
-          "recovery planning",
           "emergency operations",
-          "mass care",
-          "public health emergency",
+          "disaster response",
+          "disaster recovery",
+          "public assistance",
+          "cost recovery",
+          "incident support",
+          "all-hazards",
+          "all hazards",
+          "multi-agency coordination",
+          "wildfire forecasting",
           "healthcare continuity",
-          "medical surge"
+          "government relations"
         ],
         "exclude": [
           "disaster recovery as a service",
@@ -643,6 +708,13 @@
           "software",
           "cyberark"
         ]
+      },
+      "capability_source": {
+        "type": "capability_statement",
+        "doc": "EastQuarry_CapabilityStatement.pdf",
+        "received": "2026-11-23",
+        "via": "Ed Westfall email",
+        "also": "Ed Westfall 11-23: overlap with PRG is only at the edges, 'medical readiness and healthcare continuity on the emergency management side' (so those words are not match keywords on their own)"
       }
     },
     {
@@ -700,6 +772,10 @@
           "team building"
         ],
         "exclude": []
+      },
+      "capability_source": {
+        "type": "none",
+        "note": "No capability statement on file. Profile from SAM registration, website and our emails. Ask for one; flags are a looser fit until then."
       }
     }
   ]
