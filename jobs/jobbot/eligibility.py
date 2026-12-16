@@ -71,15 +71,18 @@ def screen(job: dict, facts: dict) -> dict:
     crc_lane = not re.search(r"\b(manager|director|head|chief|vice president|vp|officer|administrator)\b", title, re.I)
     # Andrew 12/15: research manager / project manager roles at academic medical centers and health systems
     # (where his interviews came from) use a $95K posted-max floor; $120K stays everywhere else
-    if re.search(r"research|clinical trial|clinical stud|trials office", title, re.I):
-        from .job_scoring import is_health_system
-        if is_health_system(job, {}):
+    if re.search(r"research|clinical trial|clinical stud|trials office|cancer (center|institute)", title, re.I):
+        from .job_scoring import is_health_system, HEALTH_SYSTEM_RX
+        emp = (job.get("employer") or "").lower()
+        # ATS-independent: hand-sourced AMC roles often come in with ats='other'
+        if is_health_system(job, {}) or (HEALTH_SYSTEM_RX.search(emp) and not re.search(r"health(care)? (tech|ai)", emp)) \
+                or re.search(r"medical center|\bva\b|research (and|&) education foundation|research institute", emp):
             floor = min(floor, float(facts.get("amc_research_min_posted_pay_max", 95000)))
     if smax and not crc_lane and (job.get("salary_currency") or "USD") == "USD" and float(smax) < floor:
         add("pay_floor", "fail", f"posted pay tops out at ${float(smax):,.0f} (< ${floor:,.0f} floor)")
 
     # 1. security clearance --------------------------------------------------------
-    if re.search(r"\bts/sci\b|\bts w/|\btop secret\b|polygraph|\bsci\b(?!\s+clinical)(?!.*spinal)", title.lower()) and clearance in ("none", "", "unknown"):
+    if re.search(r"\bts/sci\b|\bts w/|\btop secret\b|polygraph|(?<!-)\bsci\b(?![- ]cto)(?!\s+clinical)(?!.*spinal)", title.lower()) and clearance in ("none", "", "unknown"):
         add("clearance", "fail", "title requires TS/SCI or polygraph; no active clearance", title)
     for s in sents:
         l = s.lower()

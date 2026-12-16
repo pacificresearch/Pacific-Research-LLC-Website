@@ -67,6 +67,10 @@ def classify_location(loc: str | None, country_hint: str | None = None) -> tuple
         return hint, remote
     if re.search(r"\b(united states|usa|u\.s\.)\b", l):
         return "united states", remote
+    # "City, ST" (Lebanon, NH / Jordan, MN / Peru, IN) is a US town, not the country of the same name
+    m = re.search(r",\s*([A-Z]{2})\s*(\d{5})?\s*$", (loc or "").strip())
+    if m and m.group(1) in US_STATES:
+        return "united states", remote
     for c in COUNTRIES:
         if re.search(rf"\b{re.escape(c)}\b", l):
             return ALIASES.get(c, c), remote
