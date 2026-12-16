@@ -324,10 +324,13 @@ def salary_answer(rule: str | None, job: dict) -> str | None:
 # Andrew 11/6 "yes always consent": required consent / terms / privacy / acknowledgement boxes may be ticked.
 # Never a box that asserts a FACT about the candidate (that stays a human decision).
 CONSENT_RX = re.compile(r"\b(consent|agree|accept|acknowledge|terms|conditions|privacy|personal data|data processing|"
-                        r"have read|i understand|authori[sz]e)\b", re.I)
-FACT_CLAIM_RX = re.compile(r"\b(certify|i am (not )?(a|an|currently)|i have (not )?(been|held|worked|never)|i hold|"
-                           r"i do not have|truthful|true and (correct|complete)|accurate and complete|convicted|"
-                           r"licensed|citizen|authori[sz]ed to work|sponsorship|over 18|years of age)\b", re.I)
+                        r"have read|i understand|authori[sz]e|certify|truthful|true and (correct|complete)|accurate and complete)\b", re.I)
+FACT_CLAIM_RX = re.compile(r"\b(i am (not )?(a|an|currently)|i have (not )?(been|held|worked|never)|i hold|"
+                           r"i do not have|convicted|licensed|citizen|authori[sz]ed to work|sponsorship|over 18|years of age|"
+                           r"arbitrat\w*|jury|class action|waive\w*|non[- ]?compet\w*|conflicts? of interest)\b", re.I)
+# Andrew 12/15: "I approve all these boilerplate types of statements, only bother me for actual input" -> read/understand/
+# accept, terms/privacy, and 'my answers are true and complete' sign-offs are accepted; anything that asserts a specific
+# fact about him (above) or waives a legal right (arbitration, jury, class action) still stops for him.
 
 
 def is_plain_consent(label: str) -> bool:
