@@ -483,10 +483,6 @@ class WorkAuthClassifyTest(unittest.TestCase):
         self.assertEqual(sc("legally_authorized_us", "Are you authorized to work in the US?", {"country": ""}), "legally_authorized_us")
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class AvatureAdapterTest(unittest.TestCase):
     """Avature (UCLA Health) helpers — pure functions, no browser, fictional profile values."""
     PR = {"contact": {"name": "Pat Example", "phone": "555.010.0000", "email": "pat@example.com", "location": "Orange, CA",
@@ -553,3 +549,7 @@ class AvatureAdapterTest(unittest.TestCase):
         self.assertEqual(a(self.f("Gender", required=False, options=["Male", "Female"]))[0], "skip")
         self.assertEqual(a(self.f("Do you hold an active RN license in California?"))[0], "block")
         self.assertEqual(a(self.f("Password", "password", ()))[0], "password")
+
+
+if __name__ == "__main__":
+    unittest.main()

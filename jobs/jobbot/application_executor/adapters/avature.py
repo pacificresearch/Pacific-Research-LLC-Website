@@ -396,6 +396,8 @@ def _answer(f: dict, job: dict, pr: dict, step: str) -> tuple[str, object, str]:
         val, src = salary_answer(ans.get("salary_expectation_rule"), job), "salary_rule"
     else:
         val, src = oracle_answer(label, opts, job, pr, f["type"])
+        if kind == "sensitive" and src == "evidence":
+            val, src = None, ""  # sensitive questions: approved answers / Andrew's overrides only, never inferred
     if val is None:
         return "block", f"[Avature] required question needs your answer: '{label[:200]}'" + (f" {opts[:10]}" if opts else ""), ""
     if f["type"] in ("select", "radio"):
