@@ -880,7 +880,9 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
                 (evid / f"step{step_no}.txt").write_text(page.url + "\n" + name + "\n" + page.inner_text("body")[:8000])
             except Exception:
                 pass
-            if re.search(r"review", name, re.I) or (_submit_button(page).count() and not
+            if "/careers/Success" in page.url:
+                raise AvatureError("reached the Success page before the Review step (unexpected) - check My Applications")
+            if re.search(r"review", name, re.I) or "ApplicationReview" in page.url or (_submit_button(page).count() and not
                                                      page.locator("form.tpt_wizard button[name=save]:visible, form.tpt_wizard button[name=next]:visible").count()):
                 if not _submit_button(page).count():
                     raise Blocked([f"[Avature] reached '{name}' but found no Submit button"])
@@ -914,7 +916,7 @@ def submit(page):
     page.wait_for_timeout(8000)
 
 
-CONFIRM_URL_RX = re.compile(r"/careers/(ApplicationConfirmation|ApplicationComplete|ApplicationSuccess|FinishApplication|"
+CONFIRM_URL_RX = re.compile(r"/careers/(Success\b|ApplicationComplete|ApplicationSuccess|FinishApplication|"
                             r"ThankYou|Confirmation)", re.I)
 CONFIRM_TEXT_RX = re.compile(r"thank(s| you) for (applying|your (application|interest))|your application (has been|was) "
                              r"(successfully )?(sent|received|submitted|completed)|application (successfully )?(submitted|sent|received)|"
