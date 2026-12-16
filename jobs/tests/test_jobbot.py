@@ -485,3 +485,71 @@ class WorkAuthClassifyTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AvatureAdapterTest(unittest.TestCase):
+    """Avature (UCLA Health) helpers — pure functions, no browser, fictional profile values."""
+    PR = {"contact": {"name": "Pat Example", "phone": "555.010.0000", "email": "pat@example.com", "location": "Orange, CA",
+                      "linkedin": "linkedin.com/in/x"},
+          "application_email": "apply@example.com",
+          "address": {"line1": "1 Main St", "city": "Orange", "state": "California", "postal_code": "92867"},
+          "prior_employers": ["Stanford"],
+          "answer_policy": {"skip_optional": True, "decline_disclosures": True, "accept_consents": True,
+                            "e_sign_when_all_answers_from_profile": True},
+          "approved_answers": {"sms_consent": "Yes"},
+          "experience": [{"title": "Managing Director", "org": "Example Group LLC", "dates": "Mar 2026 - Present",
+                          "bullets": [{"text": "Ran the business."}, {"text": "Priced bids."}]},
+                         {"title": "Coordinator", "org": "Stanford University Department of Medicine",
+                          "dates": "Nov 2021 - Feb 2026", "bullets": [{"text": "A" * 50}, {"text": "B" * 50}]}],
+          "education_structured": [{"school": "Chapman University", "degree": "Master's Degree",
+                                    "discipline": "International Studies", "start": "2016-08", "end": "2018-06"}],
+          "education": ["MA, International Studies | Chapman University, Orange, CA",
+                        "Certificate in Pre-Medicine and General Sciences with Distinction | UCLA Extension, Los Angeles, CA"]}
+    JOB = {"id": 1, "employer": "UCLA Health", "title": "Clinical Research Coordinator", "apply_url": ""}
+
+    @staticmethod
+    def f(label, type_="select", options=("Select an option", "No", "Yes"), required=True, **kw):
+        return dict({"name": "9", "label": label, "type": type_, "options": list(options), "values": list(options),
+                     "required": required, "value": "", "desc": "", "checked": []}, **kw)
+
+    def test_route_and_apply_url(self):
+        from jobbot.application_executor import route
+        from jobbot.application_executor.adapters import avature as av
+        u = "https://uclahealth.avature.net/careers/JobDetail/Clinical-Research-Coordinator/34559"
+        self.assertEqual(route({"apply_url": u}), "avature")
+        self.assertEqual(av.apply_url(u), "https://uclahealth.avature.net/careers/ApplicationMethods?jobId=34559")
+        self.assertEqual(av.apply_url("https://uclahealth.avature.net/careers/ApplicationMethods?jobId=33561"),
+                         "https://uclahealth.avature.net/careers/ApplicationMethods?jobId=33561")
+
+    def test_cv_rows(self):
+        from jobbot.application_executor.adapters import avature as av
+        roles = self.PR["experience"]
+        self.assertEqual(av.match_role("Stanford University Department of Medici", "Coordinator", roles, set()), 1)
+        self.assertIsNone(av.match_role("Some Other Co", "Barista", roles, set()))
+        self.assertEqual(av._role_dates(roles[0]), ("2026-03", None, True))
+        self.assertEqual(av._role_dates(roles[1]), ("2021-11", "2026-02", False))
+        self.assertEqual(av.duties_text(roles[1], limit=60), "- " + "A" * 50)  # cut at a bullet boundary
+        edu = av.education_entries(self.PR)
+        self.assertEqual([e["school"] for e in edu], ["Chapman University", "UCLA Extension"])
+        self.assertEqual(edu[1]["discipline"], "Pre-Medicine and General Sciences")
+        self.assertEqual(av.match_school("California State University Long Beach",
+                                         [{"school": "California State University, Long Beach"}], set()), 0)
+
+    def test_answers_follow_the_guards(self):
+        from jobbot.application_executor.adapters import avature as av
+        a = lambda f, pr=self.PR: av._answer(f, self.JOB, pr, "step")  # noqa: E731
+        self.assertEqual(a(self.f("Are you currently an employee of UCLA Health?"))[:2], ("select", "No"))
+        self.assertEqual(a(self.f("Do you have a legal middle name?", options=["", "Yes"]))[0], "block")  # never guessed
+        pr2 = dict(self.PR, approved_answers={"sms_consent": "Yes", "legal_middle_name": "No"})
+        self.assertEqual(a(self.f("Do you have a legal middle name?", options=["", "Yes"]), pr2)[0], "clear")
+        self.assertEqual(a(self.f("I agree to receive text messages from UCLA Health"))[:2], ("select", "Yes"))
+        self.assertEqual(a(self.f("Email", "email", ()))[:2], ("fill", "apply@example.com"))
+        ack = self.f("I acknowledge", "checkbox", ("",), desc="I acknowledge that I have read the Privacy Policy and consent.")
+        self.assertEqual(a(ack)[0], "check")
+        fact = self.f("I attest", "checkbox", ("",), desc="I certify that I have never been convicted of a felony.")
+        self.assertEqual(a(fact)[0], "block")
+        vet = self.f("Veteran Status", options=["Select", "I am a protected veteran", "I do not wish to self-identify"])
+        self.assertEqual(a(vet)[:2], ("select", "I do not wish to self-identify"))
+        self.assertEqual(a(self.f("Gender", required=False, options=["Male", "Female"]))[0], "skip")
+        self.assertEqual(a(self.f("Do you hold an active RN license in California?"))[0], "block")
+        self.assertEqual(a(self.f("Password", "password", ()))[0], "password")
