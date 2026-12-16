@@ -18,7 +18,7 @@ SENSITIVE = [
     ("terminated_or_resigned_in_lieu", r"\b(fired|discharged)\b|asked to resign|resign(ed)? in lieu|terminated (from|by) (an? |any )?(position|job|employ)|involuntar(il)?y (terminat|separat)"),
     # follow-up shown only for an "Other" choice we did not make (e.g. "If you selected 'Other,' specify the visa")
     ("conditional_other", r"^if (you (selected|chose|answered|picked) .{0,3}other|other)\b"),
-    ("essential_functions", r"essential functions"),
+    ("essential_functions", r"essential (job )?functions"),
     ("years_clinical_research", r"how many years of experience do you have in roles or projects that (closely )?align"),
     ("uc_student", r"current or former university of california student|(current|former) uc student"),
     ("qualifying_titles_hours", r"(list|provide) (all )?(relevant |qualifying )?(position |job )?titles.{0,200}(hours|week)|average (weekly )?hours (per|a) week.{0,120}(position|title)"),
@@ -35,7 +35,7 @@ SENSITIVE = [
     ("employer_affiliation", r"(affiliation|working relationship) with .{0,60}(other than|in any capacity)"),
     ("child_protection_history", r"protect the rights of children|children and youth|child protective|child abuse|child welfare"),
     ("licenses_active_by_start", r"licenses? (and/or|or|and) certifications? .{0,120}(active|good standing).{0,60}(prior to|before|by) .{0,30}(first day|start)"),
-    ("license_revoked", r"licen[cs]e.{0,160}(revoked|suspended|restricted)|(revoked|suspended).{0,80}licen"),
+    ("license_revoked", r"licen[cs]e.{0,160}(revoked|suspended|restricted|relinquish)|(revoked|suspended|relinquish\w*).{0,80}licen|pending investigations? into.{0,80}licen"),
     ("third_party_engagements", r"engagements? with third[- ]party organi[sz]ations"),
     ("advisory_board_member", r"institutional review board|\birb\b|ethics committee|advisory board"),
     ("temporary_work_auth", r"temporary (work )?authori[sz]ation|temporary work (permit|visa|status)"),
