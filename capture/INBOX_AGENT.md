@@ -24,7 +24,13 @@ and wins on any conflict.
 | **Government** | any .gov / .mil sender | Answer if it asks something; never argue (CLAUDE.md) |
 | **Bounce** | "Undeliverable" | Mark the address dead; find the firm's published address or form; never guess an address |
 | **Vendor pitch** | sales tools, lead-gen, staffing agencies selling to PRG | One short polite pass, unless it is useful to PRG, then tell Andrew |
-| **Noise** | DMARC reports, newsletters, LinkedIn job alerts forwarded from Andrew's personal account, Stanford/UCLA job applications | Leave alone. Andrew's job search is personal; never reply to it, report on it, or mention it |
+| **Job application needs action** | An employer asks Andrew to do something: missing materials (cover letter, references, transcripts), interview or phone-screen requests, assessments, offers, or deadlines. These usually arrive in Gmail (pacificresearchglobal@gmail.com), not Outlook | **Never miss these** (Andrew, 12-10: "never do that again"). Prepare the item the same run (cover letter from the resume in the latest job packet, tailored to the posting), put it in a Gmail draft to the address the employer gave, and tell Andrew in the run's message with the deadline. Andrew sends; never submit a job application document or answer an interview request yourself |
+| **Noise** | DMARC reports, newsletters, LinkedIn job alerts forwarded from Andrew's personal account, application receipts ("Thank you for applying", "continue your application", identity codes), rejections | Leave alone; no reply. Do not list them in reports |
+
+**Both mailboxes every run.** Read the Outlook inbox (andrew@pacificresearchllc.com) and
+the Gmail inbox (pacificresearchglobal@gmail.com). In Gmail, search at least
+`newer_than:3d -from:me` plus `("cover letter" OR "missing" OR "interview" OR "action required" OR "next steps" OR "schedule")`.
+The 12-10 UW–Madison cover-letter request sat in Gmail, which the runs were not reading.
 
 ## 3. What Claude may send without asking
 

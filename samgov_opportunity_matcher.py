@@ -4303,6 +4303,13 @@ def export_spreadsheet(results, path, recompetes=None, grants=None, sbir=None,
         ("Low-Barrier (Warm Body)", _LOWBAR_COLS, low_barrier),
         ("International (Consulting)", _CORE_COLS, international),
     ]
+    _tu = _RUN_STATE.get("teamups")
+    if _tu:
+        try:
+            sheets.insert(2, ("Partner Team-Ups", _tu["mod"].SHEET_COLS,
+                              _tu["mod"].sheet_rows(_tu["found"])))
+        except Exception as exc:                 # noqa: BLE001
+            sys.stderr.write(f"WARNING: partner tab not written: {exc}\n")
     # Priority-agency tabs (VA / HHS / DTRA): live, still-open opportunities at
     # each target agency, drawn from the same SAM.gov pull, ranked by win score.
     for a in AGENCY_TARGETS:
@@ -4969,6 +4976,15 @@ def export_html_report(results, path, days, recompetes=None, grants=None,
     p.append('<div class="card"><h3>Opportunities by Fulfillment Model</h3>'
              + _svg_hbars(chart_models, lambda v: str(int(v))) + '</div>')
     p.append('</section>')
+
+    # Partner team-ups (capture/partners/): flagged leads per partner.
+    _tu = _RUN_STATE.get("teamups")
+    if _tu:
+        try:
+            p.append(_tu["mod"].render_html(_tu["found"], _tu["partners"],
+                                            _tu["meta"], esc=_html_escape))
+        except Exception as exc:                 # noqa: BLE001
+            sys.stderr.write(f"WARNING: partner section not rendered: {exc}\n")
 
     # Contract matrix (interactive: filter buttons + live search).
     p.append('<section><h2>Contract / Opportunity Matrix</h2>')
@@ -6771,6 +6787,87 @@ def run_selftests():
 # MAIN
 # ---------------------------------------------------------------------------
 
+# ---------------------------------------------------------------------------
+# PARTNER TEAM-UPS (Andrew, 12-16: "when you search SAM daily you flag ones
+# that BurnBot and PRG can team on ... State and Local as well.")
+# The registry and matching live in capture/partners/ so they can be edited
+# without touching this file. Andrew's PC holds only this script, so there the
+# module and registry are fetched from main next to it and the last good copy
+# is reused if GitHub is unreachable. A failure here never stops the run.
+# ---------------------------------------------------------------------------
+
+PARTNER_RAW = ("https://raw.githubusercontent.com/pacificresearch/"
+               "Pacific-Research-LLC-Website/main/capture/partners/")
+
+
+def _load_partner_module():
+    here = os.path.dirname(os.path.abspath(__file__))
+    path = os.path.join(here, "capture", "partners", "partner_fit.py")
+    if not os.path.exists(path):
+        path = os.path.join(here, "partner_fit.py")
+        for name in ("partner_fit.py", "partners.json"):
+            try:
+                resp = requests.get(PARTNER_RAW + name, timeout=30)
+                if resp.status_code == 200 and resp.content:
+                    with open(os.path.join(here, name), "wb") as fh:
+                        fh.write(resp.content)
+            except Exception:            # keep the last good copy
+                pass
+        if not os.path.exists(path):
+            return None
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("partner_fit", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def partner_teamups(all_opps, api_key, posted_from, posted_to, limit,
+                    sled=True):
+    """Flag open notices each partner and PRG could team on.
+
+    Matches every notice this run already pulled, then pulls the partners'
+    own NAICS/PSC codes that PRG's lists do not cover (BurnBot's forestry
+    work, Penflex hose, Vestil material handling), then LA County bids.
+    Returns None when the module cannot be loaded."""
+    try:
+        pf = _load_partner_module()
+    except Exception as exc:                     # noqa: BLE001
+        sys.stderr.write(f"  Partner team-ups skipped: {exc}\n")
+        return None
+    if not pf:
+        sys.stderr.write("  Partner team-ups skipped: partner registry not "
+                         "found and not downloadable.\n")
+        return None
+    partners = pf.load_partners()
+    naics, psc = pf.query_codes(partners)
+    seen = {o.get("noticeId") for o in all_opps}
+    extra = []
+    jobs = ([("ncode", c) for c in naics if c not in ALL_QUERY_NAICS]
+            + [("ccode", c) for c in psc if c not in TARGET_PSC])
+    # The extra pulls use SAM's keyless public search, so they never spend the
+    # API key's daily quota (12-16: test runs exhausted it once).
+    sys.stderr.write(f"  Partner team-ups: {len(partners)} partners, "
+                     f"{len(jobs)} extra partner code(s) via keyless search...\n")
+    for param, code in jobs:
+        for o in fetch_public(code, posted_from, posted_to, limit,
+                              code_param=param):
+            if o.get("noticeId") not in seen:
+                seen.add(o.get("noticeId"))
+                extra.append(o)
+    notices = [pf.normalize_sam(o) for o in list(all_opps) + extra]
+    sled_rows = pf.sweep_lacounty() if sled else None
+    notices += sled_rows or []
+    found = pf.find_fits(notices, partners)
+    meta = {"date": dt.date.today().isoformat(), "days": None,
+            "sam_count": len(all_opps) + len(extra),
+            "sam_failed": list(_RUN_STATE.get("failed_codes") or []),
+            "sled_failed": bool(sled and sled_rows is None)}
+    sys.stderr.write(f"    {sum(len(f) for _, f in found)} partner flag(s) on "
+                     f"{len(found)} notice(s)\n")
+    return {"mod": pf, "partners": partners, "found": found, "meta": meta}
+
+
 def parse_args(argv):
     parser = argparse.ArgumentParser(
         description="SAM.gov capability matcher for Pacific Research Group LLC.",
@@ -6824,6 +6921,12 @@ def parse_args(argv):
                         help="Skip the SBIR.gov open-solicitation pull.")
     parser.add_argument("--no-reliefweb", action="store_true",
                         help="Skip the ReliefWeb international-consultancy pull.")
+    parser.add_argument("--no-partners", action="store_true",
+                        help="Skip the partner team-ups section "
+                             "(capture/partners/partners.json).")
+    parser.add_argument("--no-sled", action="store_true",
+                        help="Skip the state/local (LA County) bid pull in the "
+                             "partner team-ups section.")
     parser.add_argument("--recompete-months", type=int, default=18, metavar="N",
                         help="Recompete horizon: contracts expiring within N "
                              "months (default: 18).")
@@ -7323,8 +7426,27 @@ def _run(argv=None):
         reverse=True,
     )
 
+    # PARTNER TEAM-UPS — which open notices each partner and PRG can team on.
+    # Domestic runs only; never allowed to stop the report.
+    teamups = None
+    if not args.no_partners and not INTL_MODE and results:
+        try:
+            teamups = partner_teamups(all_opps, api_key, posted_from,
+                                      posted_to, args.limit,
+                                      sled=not args.no_sled)
+        except Exception as exc:                 # noqa: BLE001
+            sys.stderr.write(f"  Partner team-ups failed: {exc}\n")
+            teamups = None
+        if teamups:
+            teamups["meta"]["days"] = args.days
+    _RUN_STATE["teamups"] = teamups
+
     if not args.no_print:
         render_report(results)
+        if teamups:
+            print()
+            print(teamups["mod"].render_markdown(
+                teamups["found"], teamups["partners"], teamups["meta"]))
 
     # Resolve output paths. --outdir writes date-stamped files into a folder
     # (for the scheduled automation history); otherwise write to the Desktop.

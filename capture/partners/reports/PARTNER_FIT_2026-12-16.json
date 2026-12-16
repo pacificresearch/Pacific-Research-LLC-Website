@@ -1,0 +1,1721 @@
+{
+ "meta": {
+  "date": "2026-12-16",
+  "days": 30,
+  "sam_count": 1669,
+  "sam_failed": [],
+  "sled_failed": false
+ },
+ "flags": [
+  {
+   "notice": {
+    "source": "federal",
+    "id": "cef80a01fad4447e845b7feecb45d67d",
+    "number": "W912P927QA008",
+    "title": "Rend Lake Vegetation Management IDIQ",
+    "naics": "115112",
+    "psc": "F006",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "W07V Endist St Louis",
+    "posted": "2026-12-11",
+    "due": "2026-12-28",
+    "state": "",
+    "link": "https://sam.gov/opp/cef80a01fad4447e845b7feecb45d67d/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "burnbot",
+     "partner": "BurnBot",
+     "why": "title: vegetation management",
+     "team_play": "Total small business: PRG or BurnBot primes (confirm BurnBot is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "38154a2caf6742eab4c8c06bab9bee07",
+    "number": "SPE7L327U1401",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "326220",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-14",
+    "due": "2026-12-29",
+    "state": "",
+    "link": "https://sam.gov/opp/38154a2caf6742eab4c8c06bab9bee07/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "9cf429b9834b4982ac22aa423599abf8",
+    "number": "SPE7L327U1397",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "326220",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-14",
+    "due": "2026-12-29",
+    "state": "",
+    "link": "https://sam.gov/opp/9cf429b9834b4982ac22aa423599abf8/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "3f2739f68a284342a9b4bdbdcc7b3b57",
+    "number": "SPE7M427T4657",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "326220",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-10",
+    "due": "2026-12-21",
+    "state": "",
+    "link": "https://sam.gov/opp/3f2739f68a284342a9b4bdbdcc7b3b57/view",
+    "status": "\u23f3 5d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "14d9c96145924e14bca921cdf0741c15",
+    "number": "SPE7L327U0884",
+    "title": "47--HOSE,METALLIC",
+    "naics": "326220",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-08",
+    "due": "2026-12-23",
+    "state": "",
+    "link": "https://sam.gov/opp/14d9c96145924e14bca921cdf0741c15/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "4652257e472f460fafa5da0c05ce275d",
+    "number": "SPE7L327U0828",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "326220",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-08",
+    "due": "2026-12-23",
+    "state": "",
+    "link": "https://sam.gov/opp/4652257e472f460fafa5da0c05ce275d/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "ec9e5ba98c9e4cffb82fd99419ce69c5",
+    "number": "SPE7L327U0536",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "326220",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-08",
+    "due": "2026-12-23",
+    "state": "",
+    "link": "https://sam.gov/opp/ec9e5ba98c9e4cffb82fd99419ce69c5/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "6b90c4947431439ebb21c7ae7e7a4d86",
+    "number": "SPE7L327U0687",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "326220",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-08",
+    "due": "2026-12-23",
+    "state": "",
+    "link": "https://sam.gov/opp/6b90c4947431439ebb21c7ae7e7a4d86/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "5b42469b7fa8464486468e529c9c86ac",
+    "number": "SPE7L327U0810",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "326220",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-08",
+    "due": "2026-12-23",
+    "state": "",
+    "link": "https://sam.gov/opp/5b42469b7fa8464486468e529c9c86ac/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "c7d5fc626ab54500a7099d9c55e57288",
+    "number": "N0010427QBD87",
+    "title": "HOSE,METALLIC",
+    "naics": "326220",
+    "psc": "4720",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Navsup Weapon Systems Support Mech",
+    "posted": "2026-12-04",
+    "due": "2026-12-28",
+    "state": "",
+    "link": "https://sam.gov/opp/c7d5fc626ab54500a7099d9c55e57288/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "90b6c46e416e4b9bbaa7cdd4c50dea77",
+    "number": "N0010427RBA33",
+    "title": "47--HOSE ASSEMBLY,METAL",
+    "naics": "326220",
+    "psc": "4720",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Navsup Weapon Systems Support Mech",
+    "posted": "2026-11-25",
+    "due": "2026-12-28",
+    "state": "",
+    "link": "https://sam.gov/opp/90b6c46e416e4b9bbaa7cdd4c50dea77/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "2c9f64f2557540a2a713bcf294d7e4a0",
+    "number": "SPE7M327T1835",
+    "title": "47--EXPANSION JOINT,PIP",
+    "naics": "332312",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-09",
+    "due": "2026-12-21",
+    "state": "",
+    "link": "https://sam.gov/opp/2c9f64f2557540a2a713bcf294d7e4a0/view",
+    "status": "\u23f3 5d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: expansion joint",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "5080fcfbd19646fa9f4511bc26bfebb7",
+    "number": "SPE7L327U0713",
+    "title": "47--EXPANSION JOINT,PIPE",
+    "naics": "332312",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-08",
+    "due": "2026-12-23",
+    "state": "",
+    "link": "https://sam.gov/opp/5080fcfbd19646fa9f4511bc26bfebb7/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: expansion joint",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "ec191fdb7d96492cbd13b4702c957cb6",
+    "number": "SPE7L327U1295",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-14",
+    "due": "2026-12-29",
+    "state": "",
+    "link": "https://sam.gov/opp/ec191fdb7d96492cbd13b4702c957cb6/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "b080b23a4f6b471b9ddf73610a18320a",
+    "number": "SPE7L327U1480",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-14",
+    "due": "2026-12-29",
+    "state": "",
+    "link": "https://sam.gov/opp/b080b23a4f6b471b9ddf73610a18320a/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "ab6124319a144c0698212f6274409939",
+    "number": "SPE7L327U1317",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-14",
+    "due": "2026-12-29",
+    "state": "",
+    "link": "https://sam.gov/opp/ab6124319a144c0698212f6274409939/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "7f901e3229754ed280daf0f3420cf9eb",
+    "number": "SPE7L327U1219",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-14",
+    "due": "2026-12-29",
+    "state": "",
+    "link": "https://sam.gov/opp/7f901e3229754ed280daf0f3420cf9eb/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "82710f00d6554391bcf03ca51a1d99ce",
+    "number": "SPE7L327U1069",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-14",
+    "due": "2026-12-29",
+    "state": "",
+    "link": "https://sam.gov/opp/82710f00d6554391bcf03ca51a1d99ce/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "826da5dc0ae1447c9a8813b1397b8ad4",
+    "number": "SPE7M427T4718",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-13",
+    "due": "2026-12-24",
+    "state": "",
+    "link": "https://sam.gov/opp/826da5dc0ae1447c9a8813b1397b8ad4/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "c52a1b8fa9694fab89e3c23cb26f316a",
+    "number": "SPE7M427T4715",
+    "title": "47--HOSE ASSEMBLY,METAL",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-13",
+    "due": "2026-12-24",
+    "state": "",
+    "link": "https://sam.gov/opp/c52a1b8fa9694fab89e3c23cb26f316a/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "792ef24b692e45d092a8243b4bdd8497",
+    "number": "SPE7M427T4658",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-10",
+    "due": "2026-12-21",
+    "state": "",
+    "link": "https://sam.gov/opp/792ef24b692e45d092a8243b4bdd8497/view",
+    "status": "\u23f3 5d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "8b3bf1e5509d40239f83e96a544aa73c",
+    "number": "SPE7L327U0875",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-08",
+    "due": "2026-12-23",
+    "state": "",
+    "link": "https://sam.gov/opp/8b3bf1e5509d40239f83e96a544aa73c/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "71be56184e824f1890e53c6455255db5",
+    "number": "SPE7L327U0711",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-08",
+    "due": "2026-12-23",
+    "state": "",
+    "link": "https://sam.gov/opp/71be56184e824f1890e53c6455255db5/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "90ce6160219847f8bd89f379e1c05e2e",
+    "number": "SPE7L327U0714",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-08",
+    "due": "2026-12-23",
+    "state": "",
+    "link": "https://sam.gov/opp/90ce6160219847f8bd89f379e1c05e2e/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "402ec8794187474a870c127f9cb24bc3",
+    "number": "SPE7L327U0685",
+    "title": "47--HOSE,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-08",
+    "due": "2026-12-23",
+    "state": "",
+    "link": "https://sam.gov/opp/402ec8794187474a870c127f9cb24bc3/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "a0b859e49be74f0fbf41bd564dfbdb70",
+    "number": "SPE7M127U2524",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-06",
+    "due": "2026-12-21",
+    "state": "",
+    "link": "https://sam.gov/opp/a0b859e49be74f0fbf41bd564dfbdb70/view",
+    "status": "\u23f3 5d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "315c2d321fb14644b9d442c96a093a4b",
+    "number": "SPE7M127U2667",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-06",
+    "due": "2026-12-21",
+    "state": "",
+    "link": "https://sam.gov/opp/315c2d321fb14644b9d442c96a093a4b/view",
+    "status": "\u23f3 5d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "96d1dd06a8af43128d5e4e808c3e848b",
+    "number": "SPE7M127U2521",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-06",
+    "due": "2026-12-21",
+    "state": "",
+    "link": "https://sam.gov/opp/96d1dd06a8af43128d5e4e808c3e848b/view",
+    "status": "\u23f3 5d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "a445be806b51480c9c15ad804b75bfcc",
+    "number": "SPE7M127U2533",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-06",
+    "due": "2026-12-21",
+    "state": "",
+    "link": "https://sam.gov/opp/a445be806b51480c9c15ad804b75bfcc/view",
+    "status": "\u23f3 5d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "a14667c5d4f8462083f4ae9366e15629",
+    "number": "SPE7M127U2394",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "WOSB",
+    "setaside": "WOSB",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-06",
+    "due": "2026-12-21",
+    "state": "",
+    "link": "https://sam.gov/opp/a14667c5d4f8462083f4ae9366e15629/view",
+    "status": "\u23f3 5d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "WOSB: PRG cannot prime. Only if Penflex holds that status and primes with PRG as sub."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "3167d3c100924ade9c1315672af72b18",
+    "number": "SPE7M127U2406",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-06",
+    "due": "2026-12-21",
+    "state": "",
+    "link": "https://sam.gov/opp/3167d3c100924ade9c1315672af72b18/view",
+    "status": "\u23f3 5d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "1c6108c9642d466bb9fff40188a4a9c0",
+    "number": "SPE7M127U2299",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-06",
+    "due": "2026-12-21",
+    "state": "",
+    "link": "https://sam.gov/opp/1c6108c9642d466bb9fff40188a4a9c0/view",
+    "status": "\u23f3 5d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "a2bad7fdc88e470ebfa4dc3d0f988b86",
+    "number": "SPE7M127U2349",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-06",
+    "due": "2026-12-21",
+    "state": "",
+    "link": "https://sam.gov/opp/a2bad7fdc88e470ebfa4dc3d0f988b86/view",
+    "status": "\u23f3 5d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "236d371d034b486d9160146840254656",
+    "number": "SPE7M127U2151",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-06",
+    "due": "2026-12-21",
+    "state": "",
+    "link": "https://sam.gov/opp/236d371d034b486d9160146840254656/view",
+    "status": "\u23f3 5d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "cdc4855076bc40218102f16ef871847f",
+    "number": "SPE7M127U1939",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Land And Maritime",
+    "posted": "2026-12-06",
+    "due": "2026-12-21",
+    "state": "",
+    "link": "https://sam.gov/opp/cdc4855076bc40218102f16ef871847f/view",
+    "status": "\u23f3 5d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "ffe01a40515a436d9cb249b77fa87efe",
+    "number": "FA860427QB002",
+    "title": "Material Handling and Storage Aid Systems at JB Lindsey Graham, SC",
+    "naics": "333922",
+    "psc": "3990",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Fa8604  Aflcmc Pzi",
+    "posted": "2026-12-03",
+    "due": "2027-01-07",
+    "state": "",
+    "link": "https://sam.gov/opp/ffe01a40515a436d9cb249b77fa87efe/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "vestil",
+     "partner": "Vestil Manufacturing",
+     "why": "title: material handling",
+     "team_play": "Total small business supply buy: PRG quotes Vestil Manufacturing product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Vestil Manufacturing's size first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "2625cc3b56c4412ab2baa9a3af5b71d0",
+    "number": "36C10B27Q0132",
+    "title": "R617--(RFI Action):Enterprise Dental Clinical Record Platform  (VA-27-00023254)",
+    "naics": "541519",
+    "psc": "R617",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Veterans Affairs, Department Of",
+    "office": "Technology Acquisition Center Nj (36C10B)",
+    "posted": "2026-12-07",
+    "due": "2026-12-17",
+    "state": "",
+    "link": "https://sam.gov/opp/2625cc3b56c4412ab2baa9a3af5b71d0/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "binnacle",
+     "partner": "Binnacle Services (+ Compendious IT Solutions)",
+     "why": "NAICS 541519 + scope: patient registration",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "751e62244ee14368b4a8330905406ee1",
+    "number": "APP-H-2027-082",
+    "title": "232 Risk Mitigation Framework Consulting Services",
+    "naics": "541611",
+    "psc": "R408",
+    "setaside_code": "NONE",
+    "setaside": "NONE",
+    "type": "Sources Sought",
+    "agency": "Housing And Urban Development, Department Of",
+    "office": "Cpo : Fha Housing Support Division",
+    "posted": "2026-12-11",
+    "due": "2027-01-04",
+    "state": "DC",
+    "link": "https://sam.gov/opp/751e62244ee14368b4a8330905406ee1/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "symmetric",
+     "partner": "Symmetric Program Management",
+     "why": "NAICS 541611 + scope: process improvement",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    },
+    {
+     "partner_id": "osborne",
+     "partner": "Osborne Strategic Health Solutions",
+     "why": "NAICS 541611 + scope: healthcare consulting",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    },
+    {
+     "partner_id": "richinthought",
+     "partner": "Rich in Thought",
+     "why": "NAICS 541611 + scope: process improvement",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "ce42ba09d72649a588e8cfadd2c4fffe",
+    "number": "REQT-OMAS-PS-2027-00096",
+    "title": "Project Mobilizing to Advance Resilient Relationships, Independence, Achievement, Growth, and Empowerment (MARRIAGE)",
+    "naics": "541611",
+    "psc": "R499",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Sources Sought",
+    "agency": "Health And Human Services, Department Of",
+    "office": "Omas Strategic Buying Center - Professional Services",
+    "posted": "2026-12-11",
+    "due": "2026-12-17",
+    "state": "DC",
+    "link": "https://sam.gov/opp/ce42ba09d72649a588e8cfadd2c4fffe/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "symmetric",
+     "partner": "Symmetric Program Management",
+     "why": "NAICS 541611 + scope: continuous improvement",
+     "team_play": "Total small business: PRG or Symmetric Program Management primes (confirm Symmetric Program Management is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "3959114a5c604dd4baff9d31806ec57e",
+    "number": "36C25927Q0085",
+    "title": "AB12--Veteran Engagement Meetings and Trainings    Aurora, Colorado",
+    "naics": "541611",
+    "psc": "AB12",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Veterans Affairs, Department Of",
+    "office": "Network Contract Office 19 (36C259)",
+    "posted": "2026-12-09",
+    "due": "2026-12-17",
+    "state": "",
+    "link": "https://sam.gov/opp/3959114a5c604dd4baff9d31806ec57e/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "richinthought",
+     "partner": "Rich in Thought",
+     "why": "NAICS 541611 + scope: organizational development",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "3036611b02c84acfa1bbd334327d3fc5",
+    "number": "FEMA-RFI(PA-TAC-VI)",
+    "title": "Request for Information - FEMA Public-Assistance Technical Assistance (PA-TAC) VI Contract",
+    "naics": "541611",
+    "psc": "R429",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Homeland Security, Department Of",
+    "office": "Community Survivor  Assistance Sec",
+    "posted": "2026-12-09",
+    "due": "",
+    "state": "",
+    "link": "https://sam.gov/opp/3036611b02c84acfa1bbd334327d3fc5/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "eastquarry",
+     "partner": "East Quarry",
+     "why": "NAICS 541611 + scope: emergency management",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "bd273669adaa46488eaab2517469d057",
+    "number": "N0018926A034658",
+    "title": "Navy Virtual Medical Evaluation Board (MEB) Support Services",
+    "naics": "541611",
+    "psc": "Q999",
+    "setaside_code": "NONE",
+    "setaside": "NONE",
+    "type": "Sources Sought",
+    "agency": "Dept Of Defense",
+    "office": "Navsup Flt Log Ctr Norfolk",
+    "posted": "2026-12-08",
+    "due": "2026-12-28",
+    "state": "DC",
+    "link": "https://sam.gov/opp/bd273669adaa46488eaab2517469d057/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "binnacle",
+     "partner": "Binnacle Services (+ Compendious IT Solutions)",
+     "why": "title: medical evaluation board",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "0943b47389414270a5fa5331d40acec5",
+    "number": "W911YP27QA003",
+    "title": "Combined Synopsis/Solicitation 8(a) Competitive Set-Aside for UTARNG Case Management services",
+    "naics": "541611",
+    "psc": "Q802",
+    "setaside_code": "8A",
+    "setaside": "8(a)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "W7N3 Uspfo Activity Ut Arng",
+    "posted": "2026-12-07",
+    "due": "2027-01-04",
+    "state": "UT",
+    "link": "https://sam.gov/opp/0943b47389414270a5fa5331d40acec5/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "binnacle",
+     "partner": "Binnacle Services (+ Compendious IT Solutions)",
+     "why": "NAICS 541611 + scope: patient administration, medical records, medical evaluation board",
+     "team_play": "8(a): PRG cannot prime. Only if Binnacle Services holds that status and primes with PRG as sub."
+    },
+    {
+     "partner_id": "osborne",
+     "partner": "Osborne Strategic Health Solutions",
+     "why": "NAICS 541611 + scope: medical readiness",
+     "team_play": "8(a): PRG cannot prime. Only if Osborne Strategic Health Solutions holds that status and primes with PRG as sub."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "7a36c1ddfa534e55bb6690901593e1b9",
+    "number": "75D301-27-R-73532",
+    "title": "Safety, Prevention, Epidemiology, and Education Development for Health Care and Antimicrobial Resistance - SPEED 2027-2032",
+    "naics": "541690",
+    "psc": "R499",
+    "setaside_code": "SBP",
+    "setaside": "Partial Small Business Set-Aside (FAR 19.5)",
+    "type": "Presolicitation",
+    "agency": "Health And Human Services, Department Of",
+    "office": "Cdc Office Of Acquisition Services",
+    "posted": "2026-12-07",
+    "due": "2027-01-22",
+    "state": "GA",
+    "link": "https://sam.gov/opp/7a36c1ddfa534e55bb6690901593e1b9/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "deltasummit",
+     "partner": "Delta Summit",
+     "why": "PSC R499 + scope: program evaluation",
+     "team_play": "Partial small business: PRG or Delta Summit primes (confirm Delta Summit is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    },
+    {
+     "partner_id": "eastquarry",
+     "partner": "East Quarry",
+     "why": "NAICS 541690 + scope: emergency preparedness",
+     "team_play": "Partial small business: PRG or East Quarry primes (confirm East Quarry is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "a2568f386e1c477ea538d79677c30b36",
+    "number": "75N93027R00005",
+    "title": "Diagnostics Development Services Program",
+    "naics": "541714",
+    "psc": "AN11",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Health And Human Services, Department Of",
+    "office": "National Institutes Of Health Niaid",
+    "posted": "2026-12-04",
+    "due": "2026-12-18",
+    "state": "MD",
+    "link": "https://sam.gov/opp/a2568f386e1c477ea538d79677c30b36/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "NAICS 541714 + scope: human subjects",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "8255a2871cf844cfa0006a3a10668cce",
+    "number": "HT942627RE002",
+    "title": "Pre-solicitation Notice: On-Ramp for the Department of Defense OMNIBUS IV Multiple-Award Contract",
+    "naics": "541714",
+    "psc": "AN14",
+    "setaside_code": "8A",
+    "setaside": "8(a)",
+    "type": "Presolicitation",
+    "agency": "",
+    "office": "",
+    "posted": "2026-12-01",
+    "due": "",
+    "state": "",
+    "link": "https://sam.gov/opp/8255a2871cf844cfa0006a3a10668cce/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "NAICS 541714 + scope: medical research, defense health agency",
+     "team_play": "8(a): PRG cannot prime. Only if MicroHealth holds that status and primes with PRG as sub."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "04b625430cb74cda88aec1fc875cea57",
+    "number": "N0002427S0001",
+    "title": "BROAD AGENCY ANNOUNCEMENT - BIOMEDICAL RESEARCH AND DIVING EQUIPMENT DEVELOPMENT",
+    "naics": "541714",
+    "psc": "AN12",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Navsea Hq",
+    "posted": "2026-11-25",
+    "due": "2027-11-30",
+    "state": "DC",
+    "link": "https://sam.gov/opp/04b625430cb74cda88aec1fc875cea57/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "title: biomedical research, medical research",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "17755678d72c42f6ad5b4b5b6dbb831a",
+    "number": "75N95022C00024",
+    "title": "NIDA Animal Care and Research Support Contract",
+    "naics": "541715",
+    "psc": "R499",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Presolicitation",
+    "agency": "Health And Human Services, Department Of",
+    "office": "National Institutes Of Health Olao",
+    "posted": "2026-12-11",
+    "due": "2026-12-26",
+    "state": "",
+    "link": "https://sam.gov/opp/17755678d72c42f6ad5b4b5b6dbb831a/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "NAICS 541715 + scope: research support services",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "e78316a016774c8c898f753f79dd66e4",
+    "number": "A030551",
+    "title": "NAMRU SOUTH Research and Administrative Support Services",
+    "naics": "541715",
+    "psc": "AN42",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Presolicitation",
+    "agency": "Dept Of Defense",
+    "office": "Navsup Flt Log Ctr Norfolk",
+    "posted": "2026-12-02",
+    "due": "2026-12-17",
+    "state": "PE-LMA",
+    "link": "https://sam.gov/opp/e78316a016774c8c898f753f79dd66e4/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "NAICS 541715 + scope: medical research",
+     "team_play": "Total small business: PRG or MicroHealth primes (confirm MicroHealth is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "eec4a9a4199148529fbb7f9dace2ba86",
+    "number": "75N94026R00008",
+    "title": "Best Pharmaceuticals for Children Act Data Coordination Center",
+    "naics": "541715",
+    "psc": "AN12",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Solicitation",
+    "agency": "Health And Human Services, Department Of",
+    "office": "National Institutes Of Health Nichd",
+    "posted": "2026-11-27",
+    "due": "2026-12-18",
+    "state": "",
+    "link": "https://sam.gov/opp/eec4a9a4199148529fbb7f9dace2ba86/view",
+    "status": "\u23f3 2d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "NAICS 541715 + scope: clinical research",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "875aebfe5bb546cfa7bf0f00a95483b5",
+    "number": "HT9426-27-EACE-RFI",
+    "title": "Extremity Trauma and Amputation Center of Excellence (EACE) Extremity Trauma Research Translation & Clinical Integration Services for Defense Health Agency (DHA)",
+    "naics": "541990",
+    "psc": "R499",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Dept Of Defense",
+    "office": "Defense Health Agency",
+    "posted": "2026-12-15",
+    "due": "2026-12-18",
+    "state": "VA",
+    "link": "https://sam.gov/opp/875aebfe5bb546cfa7bf0f00a95483b5/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "title: defense health agency",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    },
+    {
+     "partner_id": "osborne",
+     "partner": "Osborne Strategic Health Solutions",
+     "why": "NAICS 541990 + scope: medical readiness",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "2d279b8d1f014118bb3f38e6512f663c",
+    "number": "W9127N27Q9957",
+    "title": "Notice of Intent to Solicit Directly",
+    "naics": "561730",
+    "psc": "S208",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Presolicitation",
+    "agency": "Dept Of Defense",
+    "office": "W071 Endist Portland",
+    "posted": "2026-12-07",
+    "due": "2026-12-22",
+    "state": "OR",
+    "link": "https://sam.gov/opp/2d279b8d1f014118bb3f38e6512f663c/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "burnbot",
+     "partner": "BurnBot",
+     "why": "NAICS 561730 + scope: vegetation management",
+     "team_play": "Total small business: PRG or BurnBot primes (confirm BurnBot is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "f00812645eb04e33806b3ce9fbb42d73",
+    "number": "W912P526QAIW",
+    "title": "APPLIED AI SOULTION TRAINING WORKSHOP",
+    "naics": "611430",
+    "psc": "",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Dept Of Defense",
+    "office": "W072 Endist Nashville",
+    "posted": "2026-12-15",
+    "due": "2026-12-16",
+    "state": "TN",
+    "link": "https://sam.gov/opp/f00812645eb04e33806b3ce9fbb42d73/view",
+    "status": "\u23f3 due today"
+   },
+   "fits": [
+    {
+     "partner_id": "deltasummit",
+     "partner": "Delta Summit",
+     "why": "NAICS 611430 + scope: instructional design",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "6fe10aac839a42a0b58ceeb51b4522f8",
+    "number": "SP470227Q0002",
+    "title": "Responsible Super Intelligence Ethics Training for DLA LMS Deployment",
+    "naics": "611430",
+    "psc": "",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Dept Of Defense",
+    "office": "Dcso Columbus-Division-1",
+    "posted": "2026-12-15",
+    "due": "2027-01-08",
+    "state": "",
+    "link": "https://sam.gov/opp/6fe10aac839a42a0b58ceeb51b4522f8/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "deltasummit",
+     "partner": "Delta Summit",
+     "why": "NAICS 611430 + scope: learning management",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "cbb8638b8662421aa0ccf8d89951284e",
+    "number": "36C24827Q0200",
+    "title": "U009--FY27 Physician Led Education",
+    "naics": "611430",
+    "psc": "U009",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Veterans Affairs, Department Of",
+    "office": "248-Network Contract Office 8 (36C248)",
+    "posted": "2026-12-15",
+    "due": "2026-12-22",
+    "state": "",
+    "link": "https://sam.gov/opp/cbb8638b8662421aa0ccf8d89951284e/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "forrey",
+     "partner": "Forrey Services (SDVOSB)",
+     "why": "NAICS 611430 + scope: medical coding, coding audit",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "47299a5196944031a8e01c3a10ad2587",
+    "number": "36C25727Q0118",
+    "title": "Enterprise Mindset Coaching and Training - Brand Name or Equal",
+    "naics": "611430",
+    "psc": "U008",
+    "setaside_code": "SDVOSBC",
+    "setaside": "SDVOSB Set-Aside (FAR 19.14)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Veterans Affairs, Department Of",
+    "office": "257-Network Contract Office 17 (36C257)",
+    "posted": "2026-12-08",
+    "due": "2026-12-17",
+    "state": "TX",
+    "link": "https://sam.gov/opp/47299a5196944031a8e01c3a10ad2587/view",
+    "status": "\u23f3 1d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "deltasummit",
+     "partner": "Delta Summit",
+     "why": "NAICS 611430 + scope: workforce development",
+     "team_play": "SDVOSB set-aside: PRG or Delta Summit primes; both SDVOSB (similarly situated), so the sub's share counts toward the 50% limit."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "670fe51072ac46408ac61af70e09c168",
+    "number": "SPMYM327Q3105",
+    "title": "Flex Connectors, Flexible, Ventilation, 30 Items",
+    "naics": "332919",
+    "psc": "4730",
+    "setaside_code": "NONE",
+    "setaside": "NONE",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Maritime - Portsmouth",
+    "posted": "2026-12-03",
+    "due": "2026-12-17",
+    "state": "ME",
+    "link": "https://sam.gov/opp/670fe51072ac46408ac61af70e09c168/view",
+    "status": "\u23f3 1d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: flex connector",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "0c89c928449444738597a11d8a90bdb1",
+    "number": "HT942727RE006",
+    "title": "Biomedical Research Application Evaluation and Support (BRAES)",
+    "naics": "813920",
+    "psc": "R408",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Army Med Res Acq Activity",
+    "posted": "2026-12-03",
+    "due": "2026-12-23",
+    "state": "",
+    "link": "https://sam.gov/opp/0c89c928449444738597a11d8a90bdb1/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "title: biomedical research, medical research",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "ee274b5f1eb74f3f9a2e091d9f4716d4",
+    "number": "36C24527Q0114",
+    "title": "R499--CAP SURVEY LINERARITY AND CALIBRATION VERIFICATION PROGRAM",
+    "naics": "541380",
+    "psc": "R499",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Veterans Affairs, Department Of",
+    "office": "245-Network Contract Office 5 (36C245)",
+    "posted": "2026-12-10",
+    "due": "2026-12-20",
+    "state": "",
+    "link": "https://sam.gov/opp/ee274b5f1eb74f3f9a2e091d9f4716d4/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "osborne",
+     "partner": "Osborne Strategic Health Solutions",
+     "why": "PSC R499 + scope: quality management",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "6c3af5f0459a45138c0444dd6b6e154c",
+    "number": "36C10D27Q0017",
+    "title": "R499--Pension and Fiduciary Service Automation    Amendment 0001",
+    "naics": "518210",
+    "psc": "R499",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Veterans Affairs, Department Of",
+    "office": "Veterans Benefits Admin (36C10D)",
+    "posted": "2026-12-03",
+    "due": "2027-01-07",
+    "state": "",
+    "link": "https://sam.gov/opp/6c3af5f0459a45138c0444dd6b6e154c/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "symmetric",
+     "partner": "Symmetric Program Management",
+     "why": "PSC R499 + scope: process improvement",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  }
+ ]
+}

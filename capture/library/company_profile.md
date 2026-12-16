@@ -68,7 +68,13 @@ U.S. military veteran; biomedical engineering systems (AAMI CBET, USAF
 4A2X5); federal healthcare operations (Operation Allies Welcome, 25K+
 evacuees); clinical-database optimization incl. Stanford University
 Department of Medicine; ACRP-PM/CP; NREMT; formal Honest Broker for
-major pharmaceutical clinical systems. Full credential map in CLAUDE.md;
+major pharmaceutical clinical systems. MA International Studies
+(Chapman): thesis on UN REDD+ environmental governance analyzed through
+Ostrom's commons-governance principles (per Andrew 2026-12-15) — cite
+for environmental/forestry/climate-adjacent requirements. Concentration
+listing (political economy and environmental sustainability) is
+UNVERIFIED pending Andrew checking the transcript; do not cite the
+concentration by name until confirmed. Full credential map in CLAUDE.md;
 resume variants in `resumes/`.
 
 ## Delivery model (limitations-on-subcontracting posture)
