@@ -511,12 +511,18 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
                 raise Blocked([f"[Oracle] field still invalid before submit: "
                                f"{errs.first.inner_text()[:200]}"])
             return log
+        page.keyboard.press("Escape")  # close any open dropdown that can cover NEXT (Mount Sinai 1103 diversity page)
+        page.wait_for_timeout(400)
         page.locator("button:visible:has-text('Next')").first.click()
         page.wait_for_timeout(6000)
         inval = page.locator(".input-row--invalid:visible")
+        if page.locator("button:visible:has-text('Submit')").count() or \
+                not page.locator("button:visible:has-text('Next')").count():
+            continue  # advanced to the review/submit step (Mount Sinai 1103): the loop top handles it
         if inval.count() and "section" in page.url and step > 0:
             # 12/16 Northwell: questions that render late (after contact/upload) were never scanned; answer the
             # rows that are now visible, then try Next once more before reporting
+            reached_end = False
             for _retry in range(3):
                 again = _do_section(page, job, pr, log)
                 if again:
@@ -527,11 +533,17 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
                         fn.nth(k).fill(pr["contact"]["name"])
                         fn.nth(k).press("Tab")
                         log.append({"field": "Full Name", "value": pr["contact"]["name"], "source": "e-signature (late row)"})
-                page.locator("button:visible:has-text('Next')").first.click()
+                nxt = page.locator("button:visible:has-text('Next')")
+                if not nxt.count() or page.locator("button:visible:has-text('Submit')").count():
+                    reached_end = True
+                    break
+                nxt.first.click()
                 page.wait_for_timeout(6000)
                 inval = page.locator(".input-row--invalid:visible")
                 if not (inval.count() and "section" in page.url):
                     break
+            if reached_end:
+                continue
         if inval.count() and "section" in page.url and step > 0:
             # Next did not advance: report what is invalid
             msgs = [t.replace("\n", " ")[:160] for t in inval.all_inner_texts()[:5]]
