@@ -61,7 +61,7 @@ def needed(job: dict, category: str, score: float) -> tuple[bool, str]:
 # clinical program manager because the posting mentioned a lab, and "federal health programs" for Amgen).
 TITLE_FOCUS = [
     (r"trial master file|\btmf\b", "trial master file and essential-document management"),
-    (r"\bclin rsch crd\b|clin(ical)? res(earch)? coord", "multi-study clinical research coordination"),
+    (r"\bclin rsch crd\b|\bclin rsch coord|clin(ical)? res(earch)? coord|\bcrc\b", "multi-study clinical research coordination"),
     (r"manager,? clinical research|clinical research manager", "clinical research operations and team leadership"),
     (r"investigator site services|site services", "investigator site support and study documentation"),
     (r"coverage analysis|medicare coverage", "clinical trial billing compliance and coverage analysis"),
