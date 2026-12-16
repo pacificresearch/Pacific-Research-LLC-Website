@@ -26,7 +26,7 @@ from .guards import CONFIRM_RX, VALIDATION_RX
 
 log = logging.getLogger("jobbot.executor")
 
-AUTOMATABLE = {"greenhouse", "ashby", "workday", "oracle"}  # oracle on 12/09 after UCSF prefill verified (Stanford blocks automated sign-in)  # lever: 0 confirmed in 10 tries (invisible hCaptcha) — packets  # oracle: adapter WIP (pre-submit section check needed)
+AUTOMATABLE = {"greenhouse", "ashby", "workday", "oracle", "avature"}  # oracle on 12/09 after UCSF prefill verified (Stanford blocks automated sign-in)  # lever: 0 confirmed in 10 tries (invisible hCaptcha) — packets  # oracle: adapter WIP (pre-submit section check needed)
 MANUAL_REASONS = {
     "lever": "Lever forms run an invisible human-verification check at submit — apply with the prepared packet",
     "usajobs": "USAJOBS applications are filed through Login.gov/USAJOBS — use the prepared federal packet",
@@ -55,6 +55,8 @@ def route(job: dict) -> str:
         return "workday"
     if "hcmui/candidateexperience" in url:
         return "oracle"
+    if ".avature.net" in url:
+        return "avature"
     if "usajobs.gov" in url:
         return "usajobs"
     if "careers.un.org" in url:
@@ -146,7 +148,7 @@ def execute(app_id: int, mode: str = "review", headless: bool = False, wait_huma
         # ---- submit
         db.mark_submit_clicked(attempt)  # durable BEFORE the click
         adapter.submit(page)
-        result = verify(page, evid, wait_human_seconds)
+        result = verify(page, evid, wait_human_seconds, adapter)
         db.finish_attempt(attempt, result["state"], evidence_dir=str(evid), field_log=log_fields)
         if result["state"] == "confirmed":
             db.transition(app_id, "SUBMITTED", "employer confirmation page",
@@ -239,14 +241,19 @@ def _poll_code(page, f, deadline, fetch_security_code):
         time.sleep(10)
 
 
-def verify(page, evid: Path, wait_human_seconds: int = 0) -> dict:
+def verify(page, evid: Path, wait_human_seconds: int = 0, adapter=None) -> dict:
     from .adapters.base import captcha_visible
+    own = getattr(adapter, "is_confirmation", None)  # ATS-specific success page (Avature)
     deadline_ms = 25000 + wait_human_seconds * 1000
     waited = 0
     while waited < deadline_ms:
         page.wait_for_timeout(1500)
         waited += 1500
         body = page.inner_text("body")[:20000]
+        hit = own(page) if own else None
+        if hit:
+            page.screenshot(path=str(evid / "confirmation.png"), full_page=True)
+            return {"state": "confirmed", "text": hit}
         if CONFIRM_RX.search(body) or re.search(r"confirm|thank", page.url, re.I):
             page.screenshot(path=str(evid / "confirmation.png"), full_page=True)
             m = CONFIRM_RX.search(body)
