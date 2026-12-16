@@ -514,12 +514,21 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
         if inval.count() and "section" in page.url and step > 0:
             # 12/16 Northwell: questions that render late (after contact/upload) were never scanned; answer the
             # rows that are now visible, then try Next once more before reporting
-            again = _do_section(page, job, pr, log)
-            if again:
-                raise Blocked(again)
-            page.locator("button:visible:has-text('Next')").first.click()
-            page.wait_for_timeout(6000)
-            inval = page.locator(".input-row--invalid:visible")
+            for _retry in range(3):
+                again = _do_section(page, job, pr, log)
+                if again:
+                    raise Blocked(again)
+                fn = page.locator("input[name=fullName]:visible")
+                for k in range(fn.count()):  # e-signature line rendered after the questions (Northwell 1828)
+                    if not fn.nth(k).input_value().strip():
+                        fn.nth(k).fill(pr["contact"]["name"])
+                        fn.nth(k).press("Tab")
+                        log.append({"field": "Full Name", "value": pr["contact"]["name"], "source": "e-signature (late row)"})
+                page.locator("button:visible:has-text('Next')").first.click()
+                page.wait_for_timeout(6000)
+                inval = page.locator(".input-row--invalid:visible")
+                if not (inval.count() and "section" in page.url):
+                    break
         if inval.count() and "section" in page.url and step > 0:
             # Next did not advance: report what is invalid
             msgs = [t.replace("\n", " ")[:160] for t in inval.all_inner_texts()[:5]]
