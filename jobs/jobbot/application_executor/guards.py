@@ -13,6 +13,8 @@ import re
 # order matters: first match wins
 SENSITIVE = [
     ("employers_past_3_years", r"how many employers have you worked for"),
+    ("employer_discipline", r"disciplin(ed|ary action).{0,80}(employer|job|position)|(employer|job).{0,60}disciplin(ed|ary)|reprimand|warned, disciplined"),
+    ("volunteered_here", r"(ever been|are you currently or were you previously|were you ever) a volunteer (at|with|for)"),
     ("terminated_or_resigned_in_lieu", r"\b(fired|discharged)\b|asked to resign|resign(ed)? in lieu|terminated (from|by) (an? |any )?(position|job|employ)|involuntar(il)?y (terminat|separat)"),
     # follow-up shown only for an "Other" choice we did not make (e.g. "If you selected 'Other,' specify the visa")
     ("conditional_other", r"^if (you (selected|chose|answered|picked) .{0,3}other|other)\b"),
