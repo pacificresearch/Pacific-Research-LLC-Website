@@ -206,7 +206,13 @@ def _postal(page, inp, value: str, log):
     log.append({"field": "postal_options", "value": texts[:8]})
     pick = next((i for i, t in enumerate(texts) if t.startswith(value)), None)
     if pick is not None:
-        opts.nth(pick).click()
+        # Northwell 1826-1828 (12/16): a mouse click on the gridcell leaves only typed text in the input — the
+        # cx-select model stays empty and the ZIP is blank on the next page / at submit. Keyboard selection
+        # (ArrowDown to the option, Enter) commits it; verified live on 1766.
+        for _ in range(pick + 1):
+            inp.press("ArrowDown")
+            page.wait_for_timeout(250)
+        inp.press("Enter")
         page.wait_for_timeout(1500)
     else:
         page.keyboard.press("Tab")
