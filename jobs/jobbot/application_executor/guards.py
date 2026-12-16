@@ -18,7 +18,7 @@ SENSITIVE = [
     ("conditional_other", r"^if (you (selected|chose|answered|picked) .{0,3}other|other)\b"),
     ("essential_functions", r"essential functions"),
     # Andrew 12/15 standing answers (approved by email reply "I approve all these updates")
-    ("min_qualifications", r"meet (all |the )?(of )?(the )?mini(mum)?( job| position)? (requirements|qualifications)|meet all mini"),
+    ("min_qualifications", r"meet (all |the )?(of )?(the )?(mini(mum)?|required)( job| position)? (requirements|qualifications)|meet all mini"),
     ("flu_vaccine", r"influenza|flu shot|flu vaccin"),
     ("smoke_free", r"smoke[- ]free|no smoking|tobacco[- ]free"),
     ("patient_abuse", r"abuse of a patient|patient abuse|(physical|verbal) abuse"),
@@ -112,7 +112,7 @@ ROUTINE = [
     ("discipline", r"^\s*(discipline|field of study|major)\s*$"),
     ("referred_by_employee", r"referred by|referral from an? (current )?employee"),
     ("email", r"e-?mail"),
-    ("phone", r"phone|mobile|telephone"),
+    ("phone", r"phone|mobile|telephone|number to (contact|reach) you"),
     ("location", r"^\s*(current )?location\b|where are you (located|based)|confirm (your )?current location"),
     ("addr_county", r"^\s*county\s*$|county of residence|^\s*county/parish"),
     ("addr_zip", r"zip|postal"),
