@@ -756,15 +756,36 @@ def _closed(page) -> bool:
                           body, re.I)) and not page.locator("input[type=file], form.tpt_wizard select").count()
 
 
+def _closed_reason(page, target: str) -> str | None:
+    """The apply page errored (UCLA: HTTP 403 'Page not found'): read the public job page to tell a closed posting
+    (gone, or no external 'Apply Now' left) from a transient error."""
+    u, jid = urlparse(target), job_id(target)
+    resp = page.goto(f"{u.scheme or 'https'}://{u.netloc}/careers/JobDetail/job/{jid}", wait_until="domcontentloaded",
+                     timeout=60000)
+    page.wait_for_timeout(2000)
+    if (resp is not None and resp.status in (403, 404, 410)) or page.title().lower().startswith("error"):
+        return "Avature job page no longer exists"
+    external = page.locator("a[href*='ApplicationMethods'], a[href*='/careers/Apply']")
+    if external.count():
+        return None
+    if page.locator("a[href*='/internalcareers/']").count():
+        return "Avature posting is open to internal/current employees only (no external 'Apply Now')"
+    return "Avature job page offers no 'Apply' link (applications closed)"
+
+
 def _upload_resume_step(page, app_row, log):
     page.locator("input[type=file][name=resumeFile]").first.set_input_files(app_row["resume_path"])
-    page.wait_for_timeout(1500)
-    page.evaluate("() => { const b = document.getElementById('uploadFileResume'); if (b) b.click(); }")
-    page.wait_for_load_state("domcontentloaded")
-    for _ in range(20):
-        page.wait_for_timeout(1500)
-        if page.locator("form.tpt_wizard").count() and "ApplicationMethods" not in page.url:
+    page.wait_for_timeout(3000)
+    for attempt in range(3):
+        # "Continue" is rendered off-screen (Playwright calls it not visible): click it through the DOM
+        page.evaluate("() => { const b = document.getElementById('uploadFileResume'); if (b) b.click(); }")
+        for _ in range(15):
+            page.wait_for_timeout(1500)
+            if "ApplicationMethods" not in page.url and page.locator("form.tpt_wizard").count():
+                break
+        if "ApplicationMethods" not in page.url:
             break
+        page.wait_for_timeout(2000)
     page.wait_for_timeout(2500)
     log.append({"field": "Select your Resume", "value": app_row["resume_path"].split("/")[-1], "source": "upload (parsed by Avature)"})
 
@@ -804,9 +825,15 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
     log: list[dict] = []
     state: dict = {}
     try:
-        page.goto(target, wait_until="domcontentloaded", timeout=60000)
+        resp = page.goto(target, wait_until="domcontentloaded", timeout=60000)
         page.wait_for_timeout(3000)
         _dismiss_cookies(page)
+        if (resp is not None and resp.status in (403, 404)) or page.title().lower().startswith("error"):
+            why = _closed_reason(page, target)
+            if why:
+                raise Blocked([f"POSTING CLOSED: {why}"])
+            raise AvatureError(f"Avature apply page returned an error (HTTP {resp.status if resp else '?'}) "
+                               "although the job page still offers 'Apply Now' — retry later")
         if "Already have a profile" in page.inner_text("body") and _sign_in(page, target, pr, log):
             page.goto(target, wait_until="domcontentloaded", timeout=60000)
             page.wait_for_timeout(3000)
@@ -819,6 +846,11 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
             raise Blocked(["POSTING CLOSED: Avature says the job is no longer available"])
         if re.search(r"already applied|you have applied", page.inner_text("body"), re.I):
             raise Blocked(["[Avature] the portal says an application to this job already exists — check before re-applying"])
+        if not page.locator("form.tpt_wizard").count():
+            try:  # the résumé picker is rendered by script after load
+                page.wait_for_selector("input[type=file][name=resumeFile]", state="attached", timeout=20000)
+            except Exception:
+                pass
         if page.locator("input[type=file][name=resumeFile]").count():
             _upload_resume_step(page, app_row, log)
         if not page.locator("form.tpt_wizard").count():
