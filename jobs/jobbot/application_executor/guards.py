@@ -54,7 +54,8 @@ SENSITIVE = [
     ("offer_factors", r"factors .{0,40}should consider|anything (else )?we should (know|consider) (about|regarding) (an )?offer"),
     ("debarment", r"debarred|debarment|disqualified from or denied participation in any (federal|state)|unable to participate in medicare|ineligible to participate in a federal health ?care program|excluded.*federal|ineligible to participate in federal|oig exclusion|"
                   r"sanctioned by (the )?(fda|oig|hhs|an? (enforcement|regulatory|government\w*) agency)|list of excluded|\boig\b|disqualified or restricted by the (fda|hhs)|"
-                  r"receiving investigational (drugs|products)|disqualified from working or volunteering in a federally funded"),
+                  r"receiving investigational (drugs|products)|disqualified from working or volunteering in a federally funded|"
+                  r"exclusion list|pending action or proceeding involving fraud|sanctioned as a result of (alleged )?fraud"),
     ("contact_method", r"preferred (method|mode|way) of (communication|contact)|how (should|would you like) (we|us to) contact"),
     ("future_opportunities", r"(interested in|like to) (hear|be contacted|be considered|learn) (about|for) (other|future|contract|additional)|"
                              r"if not selected.*(interested|consider)|talent (community|pool)"),
@@ -77,7 +78,7 @@ SENSITIVE = [
     ("us_citizen", r"\bcitizen(ship)?\b|\bnationality\b"),
     ("ever_held_clearance", r"(ever|previously|have you) (held|had|been granted).*clearance|clearance.*(ever|previous|history)"),
     ("security_clearance", r"clearance"),
-    ("veteran_status", r"veteran|military (service|spouse)|armed forces|uniformed service"),
+    ("veteran_status", r"veteran|military (service|spouse)|armed forces|uniformed service|serv(ed|ing) in the (u\.?s\.?|united states) military"),
     ("disability_status", r"disabilit"),
     ("hispanic_latino", r"hispanic|latin[oax]"),
     ("race_ethnicity", r"\brace\b|ethnic"),
