@@ -282,31 +282,46 @@ def _upload(page, app_row, log):
 
 
 def _drop_unnamed_licenses(page, log, evid=None):
-    """Oracle's résumé parser adds empty "Unnamed License" tiles that block Submit; remove them (UCSF 12/09)."""
+    """Oracle's résumé parser adds empty "Unnamed License" tiles that block Submit; remove them (UCSF 12/09;
+    Northwell 1766 12/16: 13 tiles, target the tile's delete icon and wait for the confirm dialog)."""
+    tiles = lambda: page.locator("[data-profile-item-tile][aria-label^='Unnamed License']")
     for n in range(40):
-        lab = page.get_by_text(re.compile(r"^\s*Unnamed License\s*$", re.I))
-        if not lab.count():
-            return
-        tile = lab.first.locator("xpath=ancestor::*[.//button][1]")
+        t = tiles()
+        if not t.count():
+            lab = page.get_by_text(re.compile(r"^\s*Unnamed License\s*$", re.I))
+            if not lab.count():
+                return
+            tile = lab.first.locator("xpath=ancestor::*[.//button][1]")
+        else:
+            tile = t.first
         if evid is not None and n == 0:
             try:
                 (evid / "license_tile.html").write_text(tile.evaluate("e => e.outerHTML")[:6000])
             except Exception:
                 pass
-        btn = tile.locator("button").last
+        btn = tile.locator("button.apply-flow-profile-item-tile__delete-icon, button[aria-label=Delete]")
+        if not btn.count():
+            btn = tile.locator("button").last
         if not btn.count():
             return
-        before = lab.count()
-        btn.click(timeout=5000)
-        page.wait_for_timeout(900)
-        yes = page.locator("button:visible").filter(has_text=re.compile(r"^\s*(yes|delete|remove|ok|confirm)\s*$", re.I))
-        if yes.count():
-            yes.first.click()
-            page.wait_for_timeout(900)
-        if page.get_by_text(re.compile(r"^\s*Unnamed License\s*$", re.I)).count() >= before:
+        before = max(tiles().count(), page.get_by_text(re.compile(r"^\s*Unnamed License\s*$", re.I)).count())
+        btn.first.click(timeout=5000)
+        page.wait_for_timeout(1500)
+        dlg = page.locator("[role=dialog]:visible, [role=alertdialog]:visible, .oj-dialog:visible")
+        if dlg.count():  # confirm only inside a dialog: page-level "Remove" buttons include the uploaded files
+            yes = dlg.last.locator("button:visible").filter(has_text=re.compile(r"\b(yes|delete|remove|ok|confirm)\b", re.I))
+            if yes.count():
+                yes.last.click()
+        page.wait_for_timeout(2000)
+        after = max(tiles().count(), page.get_by_text(re.compile(r"^\s*Unnamed License\s*$", re.I)).count())
+        if after >= before:
+            if evid is not None:
+                try:
+                    page.screenshot(path=str(evid / "license_delete_failed.png"), full_page=True)
+                except Exception:
+                    pass
             return  # the click did not remove it; stop rather than loop
         log.append({"field": "licenses", "value": "removed an empty 'Unnamed License' tile from résumé parsing"})
-
 
 def _click_pill(page, row, raw_label: str, idx: int, text: str) -> bool:
     """Answering one question can re-render the form (conditional rows), which drops our row markers; on a
