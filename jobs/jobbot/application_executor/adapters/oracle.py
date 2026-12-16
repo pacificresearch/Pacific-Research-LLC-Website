@@ -458,6 +458,9 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
     blocked: list[str] = []
     for step in range(8):
         _dismiss_cookies(page)
+        if page.get_by_text(re.compile(r"you already applied for this job|you have already applied", re.I)).count():
+            # UCSF 1443 (12/16): an earlier attempt already went through; no Next button exists on this page
+            raise Blocked(["already applied: Oracle says 'You already applied for this job' — mark SUBMITTED"])
         try:
             page.screenshot(path=str(evid / f"step{step}.png"), full_page=True)
             (evid / f"step{step}.txt").write_text(page.url + "\n" + page.inner_text("body")[:6000])
