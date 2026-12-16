@@ -17,6 +17,7 @@ SENSITIVE = [
     # follow-up shown only for an "Other" choice we did not make (e.g. "If you selected 'Other,' specify the visa")
     ("conditional_other", r"^if (you (selected|chose|answered|picked) .{0,3}other|other)\b"),
     ("essential_functions", r"essential functions"),
+    ("qualifying_titles_hours", r"(list|provide) (all )?(relevant |qualifying )?(position |job )?titles.{0,200}(hours|week)|average (weekly )?hours (per|a) week.{0,120}(position|title)"),
     # Andrew 12/15 standing answers (approved by email reply "I approve all these updates")
     ("min_qualifications", r"meet (all |the )?(of )?(the )?(mini(mum)?|required)( job| position)? (requirements|qualifications)|meet all mini"),
     ("flu_vaccine", r"influenza|flu shot|flu vaccin"),
