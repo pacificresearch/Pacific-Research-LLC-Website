@@ -502,6 +502,9 @@ def find_fits(notices, partners, today=None):
         kind = str(n.get("type") or "").lower()
         if kind.startswith(("award", "justification", "sale of surplus", "intent to bundle")):
             continue                    # nothing left to bid
+        if "intent to sole source" in _norm(n.get("title")) or \
+                "sole source award to" in _norm(n.get("title")):
+            continue                    # a named firm already has it
         status = deadline_status(n, today)
         if status is None:              # deadline passed
             continue
@@ -518,6 +521,16 @@ def by_partner(found, partners):
         for f in fits:
             groups[f["partner_id"]].append((n, f))
     return groups
+
+
+def source_line(p):
+    """One line saying where a partner's match rules come from."""
+    cs = p.get("capability_source") or {}
+    if cs.get("type") == "capability_statement":
+        return f"Matched against their capability statement ({cs.get('doc')}, received {cs.get('received')})."
+    if cs.get("type") == "supplier_catalog":
+        return f"Matched against their product line ({cs.get('doc')})."
+    return "⚠ No capability statement on file: matched on SAM codes and our emails only. Ask them for one."
 
 
 def render_markdown(found, partners, meta):
@@ -542,7 +555,8 @@ def render_markdown(found, partners, meta):
         rows = groups[p["id"]]
         L.append(f"## {p['name']} ({len(rows)})")
         L.append(f"_{p.get('what_they_do', '')}_  ")
-        L.append(f"Contact: {p.get('contact', '')}. {p.get('relationship', '')}")
+        L.append(f"Contact: {p.get('contact', '')}. {p.get('relationship', '')}  ")
+        L.append(source_line(p))
         L.append("")
         if not rows:
             L.append("No matching notice this run.")
@@ -601,7 +615,8 @@ def render_html(found, partners, meta, esc=html.escape):
             continue
         p.append(f'<h3 style="margin:16px 0 4px">{esc(prt["name"])} ({len(rows)})</h3>'
                  f'<p class="muted" style="font-size:12px;margin:0 0 6px">'
-                 f'{esc(prt.get("what_they_do", ""))} Contact: {esc(prt.get("contact", ""))}.</p>')
+                 f'{esc(prt.get("what_they_do", ""))} Contact: {esc(prt.get("contact", ""))}.<br>'
+                 f'<i>{esc(source_line(prt))}</i></p>')
         p.append('<div class="scroll"><table><thead><tr><th>Notice</th><th>Buyer</th>'
                  '<th>Set-aside</th><th>Due</th><th>Why it fits</th><th>Team play</th>'
                  '</tr></thead><tbody>')
@@ -664,6 +679,10 @@ def run(days=1, sled=True, api_key=None, write=True, log=sys.stderr):
 # Self-test (offline)
 # --------------------------------------------------------------------------
 
+AGENCY_WORDS = ("defense health agency", "military health system", "veterans affairs",
+                "veterans health", "national institutes of health", "department of")
+
+
 def selftest():
     partners = load_partners()
     ids = {p["id"] for p in partners}
@@ -671,6 +690,12 @@ def selftest():
     for p in partners:
         assert p.get("uei") and len(p["uei"]) == 12, p["id"] + ": UEI missing"
         assert p.get("match", {}).get("keywords"), p["id"] + ": no keywords"
+        assert (p.get("capability_source") or {}).get("type") in (
+            "capability_statement", "supplier_catalog", "none"), p["id"] + ": no capability_source"
+        # A keyword must name work the partner does, never a buyer: an agency
+        # name in a notice says who is buying, not whether the partner fits.
+        for k in p["match"]["keywords"]:
+            assert not any(a in k for a in AGENCY_WORDS), f"{p['id']}: agency keyword {k!r}"
 
     def fits(**kw):
         n = {"title": "", "description": "", "naics": "", "psc": "",
@@ -695,9 +720,26 @@ def selftest():
     assert not f, "a broad NAICS alone must not flag anyone: %s" % list(f)
     f = fits(title="Clinical research coordinator support, WRNMMC", naics="541715")
     assert "microhealth" in f
+    f = fits(title="NIDA Animal Care and Research Support Contract", naics="541715",
+             description="research support services for the animal care program")
+    assert "microhealth" not in f, "animal care is not MicroHealth's work"
+    f = fits(title="Extremity Trauma Center of Excellence RFI", naics="541715",
+             description="Defense Health Agency military health system requirement")
+    assert "microhealth" not in f, "a DHA buyer alone is not a capability fit"
+    f = fits(title="Digital twins for highway automation", naics="541715",
+             description="interoperability of sensor systems")
+    assert "microhealth" not in f, "generic interoperability is not health IT"
+    f = fits(title="Modernized public health data services", psc="R499")
+    assert "microhealth" in f
+    f = fits(title="Joint Commission accreditation readiness", naics="541611")
+    assert "osborne" not in f, "accreditation is not in Osborne's capability statement"
+    f = fits(title="Program evaluation support", naics="541611")
+    assert "osborne" in f
+    f = fits(title="Purchased care referral management", naics="541611")
+    assert "forrey" in f
     f = fits(title="Lean Six Sigma training", naics="611430", setaside_code="8A")
     assert "symmetric" in f and "cannot prime" in f["symmetric"]["team_play"]
-    f = fits(title="Continuity of operations plan update", naics="541618")
+    f = fits(title="Emergency management program advisory", naics="541618")
     assert "eastquarry" in f
     f = fits(title="IT disaster recovery services", naics="541618",
              description="backup and disaster recovery")

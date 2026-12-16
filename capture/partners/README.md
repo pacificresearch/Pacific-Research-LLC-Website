@@ -18,9 +18,21 @@ Compendious rides with Binnacle). Each block holds:
 - **Role**: who primes and who performs.
 - **match**: the NAICS, PSC codes and keywords that flag a notice for that
   partner. Tune these; the code does not need to change.
+- **capability_source** (Andrew, 12-16): where the match rules come from.
+  When PRG has the partner's capability statement, every keyword and code
+  is taken from it (the doc and date are recorded), so a flag means the
+  notice asks for work the partner says it does. Keywords name work, never
+  a buyer: "Defense Health Agency" says who is buying, not who fits (the
+  selftest rejects agency names). With no statement on file the report
+  says so on that partner's section, and the flags are a looser fit.
+
+Capability statements on file (12-16): MicroHealth, Forrey, East Quarry,
+Osborne, Symmetric. Still to request: BurnBot, Binnacle/Compendious,
+Delta Summit, Rich in Thought.
 
 To add a partner, copy a block, pull the firm from the SAM entity API (UEI,
-NAICS), fill in the relationship from the emails, and run the selftest.
+NAICS), fill in the relationship from the emails, build the match rules
+from their capability statement, and run the selftest.
 
 ## Where the flags show up
 
