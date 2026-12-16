@@ -1388,6 +1388,16 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
             page.wait_for_timeout(4000)
             continue
         if step in ("", "?") and not (nxt.count() and nxt.first.is_visible()):
+            body = ""
+            try:
+                body = page.inner_text("body", timeout=5000)
+            except Exception:
+                pass
+            if re.search(r"you've already applied for this job|you have already applied", body, re.I):
+                raise Blocked(["already applied: Workday says 'You've already applied for this job' — "
+                               "check Candidate Home (My Applications) for the date submitted"])
+            if re.search(r"the page you are looking for doesn't exist|job (posting )?is no longer available", body, re.I):
+                raise Blocked(["posting closed: Workday says the page doesn't exist"])
             # blank SPA render (seen on MGB/UChicago after a restart): wait, then reload the apply page once
             try:
                 page.wait_for_selector(A("pageFooterNextButton"), state="visible", timeout=30000)
