@@ -229,6 +229,21 @@ def _fill_contact(page, pr, job, alias, log):
         log.append({"field": "phone", "value": "(on file)"})
     z = page.locator("input[name=postalCode]:visible")
     if z.count() and not z.first.input_value() and addr.get("postal_code"):
+        # Northwell 1826 (12/16): a stale City combobox ("Los Angeles") constrains the geo hierarchy so the
+        # ZIP lookup returns no options; clear a mismatched City/County combobox first so the ZIP drives them
+        for name, v in (("city", addr.get("city")), ("region1", addr.get("county"))):
+            box = page.locator(f"input[name={name}]:visible")
+            cur = box.first.input_value().strip() if box.count() else ""
+            if cur and v and cur.lower() != v.lower() and box.first.get_attribute("role") == "combobox":
+                try:
+                    box.first.click()
+                    box.first.press("Control+A")
+                    box.first.press("Backspace")
+                    box.first.press("Tab")
+                    page.wait_for_timeout(800)
+                    log.append({"field": name, "value": f"cleared stale '{cur}' before ZIP lookup"})
+                except Exception:
+                    pass
         _postal(page, z.first, addr["postal_code"], log)
     for name, v in (("city", addr.get("city")), ("region2", addr.get("state")), ("region1", addr.get("county"))):
         box = page.locator(f"input[name={name}]:visible")
@@ -512,6 +527,12 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
                     page.wait_for_timeout(1500)
                     if not box.first.input_value().strip():
                         raise Blocked([f"[Oracle] contact field '{nm}' is empty at submit — not submitting"])
+            want_city = ((pr.get("address") or {}).get("city") or "").strip().lower()
+            cbox = page.locator("input[name=city]:visible")
+            if want_city and cbox.count() and cbox.first.input_value().strip() and \
+                    cbox.first.input_value().strip().lower() != want_city:
+                raise Blocked([f"[Oracle] City shows '{cbox.first.input_value().strip()}' but profile address is "
+                               f"'{want_city.title()}' — not submitting a wrong address"])
             if page.get_by_text(re.compile(r"Fields to fix", re.I)).count():
                 page.screenshot(path=str(evid / "fields_to_fix.png"), full_page=True)
                 (evid / "fields_to_fix.txt").write_text(page.inner_text("body"))
