@@ -81,6 +81,15 @@ def screen(job: dict, facts: dict) -> dict:
     if smax and not crc_lane and (job.get("salary_currency") or "USD") == "USD" and float(smax) < floor:
         add("pay_floor", "fail", f"posted pay tops out at ${float(smax):,.0f} (< ${floor:,.0f} floor)")
 
+    # 0c. Andrew 12/16: "stop applying to cleveland clinic jobs unless they are serious 120k good jobs" —
+    # Cleveland Clinic only for manager/senior-level research or operations roles with a posted max >= $120K
+    if re.search(r"cleveland clinic", (job.get("employer") or ""), re.I):
+        senior = re.search(r"\b(manager|director|head|chief|vice president|vp|administrator|senior|sr\.?|lead|principal)\b",
+                           title, re.I) and not re.search(r"coordinator|assistant|associate|\bcta\b|technician", title, re.I)
+        if not (senior and smax and float(smax) >= 120000):
+            add("employer_bar", "fail", "Cleveland Clinic: only manager/senior research or operations roles posted >= $120K "
+                "(Andrew 12/16)", f"title={title[:80]} posted_max={smax}")
+
     # 1. security clearance --------------------------------------------------------
     if re.search(r"\bts/sci\b|\bts w/|\btop secret\b|polygraph|(?<!-)\bsci\b(?![- ]cto)(?!\s+clinical)(?!.*spinal)", title.lower()) and clearance in ("none", "", "unknown"):
         add("clearance", "fail", "title requires TS/SCI or polygraph; no active clearance", title)
