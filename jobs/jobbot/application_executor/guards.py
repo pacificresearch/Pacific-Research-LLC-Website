@@ -17,6 +17,12 @@ SENSITIVE = [
     # follow-up shown only for an "Other" choice we did not make (e.g. "If you selected 'Other,' specify the visa")
     ("conditional_other", r"^if (you (selected|chose|answered|picked) .{0,3}other|other)\b"),
     ("essential_functions", r"essential functions"),
+    # Andrew 12/15 standing answers (approved by email reply "I approve all these updates")
+    ("min_qualifications", r"meet (all |the )?(of )?(the )?mini(mum)?( job| position)? (requirements|qualifications)|meet all mini"),
+    ("flu_vaccine", r"influenza|flu shot|flu vaccin"),
+    ("smoke_free", r"smoke[- ]free|no smoking|tobacco[- ]free"),
+    ("patient_abuse", r"abuse of a patient|patient abuse|(physical|verbal) abuse"),
+    ("if_yes_explain", r"^if yes,? (please )?(explain|describe|provide)"),
     # Andrew 12/08 answers; listed early because these long questions also mention employers/services
     ("noncompete", r"non[- ]?compet|non[- ]?solicit|restrictive covenant|restrict\w* your ability to (work|be employed|provide)|"
                    r"(agreement|document).{0,120}restrict\w*.{0,40}(work|employ|compet)"),
@@ -24,6 +30,7 @@ SENSITIVE = [
     ("employer_affiliation", r"(affiliation|working relationship) with .{0,60}(other than|in any capacity)"),
     ("child_protection_history", r"protect the rights of children|children and youth|child protective|child abuse|child welfare"),
     ("licenses_active_by_start", r"licenses? (and/or|or|and) certifications? .{0,120}(active|good standing).{0,60}(prior to|before|by) .{0,30}(first day|start)"),
+    ("license_revoked", r"licen[cs]e.{0,160}(revoked|suspended|restricted)|(revoked|suspended).{0,80}licen"),
     ("third_party_engagements", r"engagements? with third[- ]party organi[sz]ations"),
     ("advisory_board_member", r"institutional review board|\birb\b|ethics committee|advisory board"),
     ("temporary_work_auth", r"temporary (work )?authori[sz]ation|temporary work (permit|visa|status)"),
@@ -42,7 +49,7 @@ SENSITIVE = [
     ("offer_factors", r"factors .{0,40}should consider|anything (else )?we should (know|consider) (about|regarding) (an )?offer"),
     ("debarment", r"debarred|debarment|disqualified from or denied participation in any (federal|state)|unable to participate in medicare|ineligible to participate in a federal health ?care program|excluded.*federal|ineligible to participate in federal|oig exclusion|"
                   r"sanctioned by (the )?(fda|oig|hhs)|list of excluded|\boig\b|disqualified or restricted by the (fda|hhs)|"
-                  r"receiving investigational (drugs|products)"),
+                  r"receiving investigational (drugs|products)|disqualified from working or volunteering in a federally funded"),
     ("contact_method", r"preferred (method|mode|way) of (communication|contact)|how (should|would you like) (we|us to) contact"),
     ("future_opportunities", r"(interested in|like to) (hear|be contacted|be considered|learn) (about|for) (other|future|contract|additional)|"
                              r"if not selected.*(interested|consider)|talent (community|pool)"),
