@@ -692,6 +692,52 @@ def _upload_via_chooser(page, path, log) -> bool:
         return False
 
 
+COVER_REQUIRED_RX = re.compile(r"cover letter (is )?required|required[^.]{0,60}cover letter|(must|please) "
+                               r"(include|attach|submit|upload)[^.]{0,60}cover letter", re.I)
+
+_SECTION_JS = ("e => { let n = e; for (let i = 0; i < 12 && n; i++) { n = n.parentElement;"
+               " if (n && /resume|cv|curriculum|cover|attach|document/i.test(n.innerText || '') &&"
+               " (n.innerText || '').length < 1500) return n.innerText; } return ''; }")
+
+
+def _upload_cover(page, app_row, log) -> bool:
+    """Attach the cover letter on My Experience. Many tenants (UW-Madison: 'the application has only one
+    attachment field ... upload the cover letter and resume in that field') expose a single multi-file
+    Resume/CV zone, so a missing cover letter there gets the application screened out. Prefer a dedicated
+    cover-letter zone; otherwise add the file to the resume zone alongside the resume."""
+    cover = app_row["cover_path"] if "cover_path" in app_row.keys() else None
+    if not cover or not os.path.exists(cover):
+        return False
+    name = os.path.basename(cover)
+    try:
+        if page.get_by_text(name, exact=False).count():
+            log.append({"label": "Cover letter upload", "key": "cover_letter", "value": "already attached", "ok": True})
+            return True
+        up = page.locator("input[type=file]")
+        if not up.count():
+            log.append({"label": "Cover letter upload", "key": "cover_letter", "value": "no upload input", "ok": False})
+            return False
+        idx, resume_idx = None, up.count() - 1
+        for k in range(up.count()):
+            sect = up.nth(k).evaluate(_SECTION_JS) or ""
+            head = sect[:300]
+            if re.search(r"cover", head, re.I) and not re.search(r"certification|licen[cs]e", head, re.I):
+                idx = k
+                break
+            if re.search(r"resume|cv|curriculum", head, re.I) and not re.search(r"certification|licen[cs]e", head, re.I):
+                resume_idx = k
+        where = "cover zone" if idx is not None else "resume/attachments zone"
+        before = page.locator(A("file-upload-successful")).count()
+        up.nth(resume_idx if idx is None else idx).set_input_files(cover)
+        page.wait_for_timeout(5000)
+        ok = bool(page.get_by_text(name, exact=False).count()) or page.locator(A("file-upload-successful")).count() > before
+        log.append({"label": "Cover letter upload", "key": "cover_letter", "value": f"<file:{name}> ({where})", "ok": ok})
+        return ok
+    except Exception as ex:
+        log.append({"label": "Cover letter upload", "key": "cover_letter", "value": f"FAILED: {ex}"[:150], "ok": False})
+        return False
+
+
 def fill_step(page, job, pr, app_row, log) -> list[str]:
     """Fill the current Workday step. Returns blockers (empty = step complete)."""
     _settle(page)
@@ -728,6 +774,8 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                             "ok": bool(page.locator(A("file-upload-successful")).count())})
         if not page.locator(A("file-upload-successful")).count():
             _upload_via_chooser(page, app_row["resume_path"], log)
+        if not _upload_cover(page, app_row, log) and COVER_REQUIRED_RX.search(job.get("description") or ""):
+            blockers.append("posting requires a cover letter but it could not be attached")
         blockers += fill_work_experience(page, pr, log)
     done_labels: set[str] = set()
     for _pass in range(3):  # conditional questions appear only after earlier answers: re-scan for new fields
