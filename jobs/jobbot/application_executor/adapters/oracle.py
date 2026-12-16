@@ -27,7 +27,10 @@ ROWS_JS = r"""
   const lab = r.querySelector('label.input-row__label, legend, .input-row__label');
   const label = lab ? lab.innerText.replace(/\s+/g, ' ').trim() : '';
   const required = !!(lab && lab.className.includes('--required')) || !!r.querySelector('[aria-required=true]');
-  const pills = [...r.querySelectorAll('button[role=radio], button[role=checkbox]')];
+  let pills = [...r.querySelectorAll('button[role=radio], button[role=checkbox]')];
+  // Mount Sinai (12/16): hidden <input type=radio> + styled <label class=apply-flow-input-radio> groups
+  const radios = [...r.querySelectorAll('input[type=radio]')];
+  if (!pills.length && radios.length) pills = radios.map(x => document.querySelector(`label[for='${x.id}']`) || x);
   const combo = r.querySelector('input[role=combobox]');
   const cbs = [...r.querySelectorAll('input[type=checkbox]')];
   const ta = r.querySelector('textarea');
@@ -35,7 +38,9 @@ ROWS_JS = r"""
   const date = r.querySelector('input[placeholder*="/"], .input-row--date, oj-input-date');
   let type = pills.length ? 'pills' : combo ? 'combo' : cbs.length ? 'checkbox' : ta ? 'textarea' : inp ? 'text' : 'other';
   const options = pills.length ? pills.map(b => b.innerText.trim()) : cbs.map(c => { const l = document.querySelector(`label[for='${c.id}']`); return l ? l.innerText.trim() : c.value; });
-  const chosen = pills.filter(b => b.getAttribute('aria-checked') === 'true').map(b => b.innerText.trim());
+  const chosen = radios.length && !r.querySelector('button[role=radio]')
+      ? radios.filter(x => x.checked).map(x => { const l = document.querySelector(`label[for='${x.id}']`); return l ? l.innerText.trim() : x.value; })
+      : pills.filter(b => b.getAttribute('aria-checked') === 'true').map(b => b.innerText.trim());
   const value = combo ? combo.value : ta ? ta.value : inp ? inp.value : chosen.join('|');
   return {i, label, required, type, options, value, multi: !!r.querySelector('button[role=checkbox]'),
           contact: !!r.querySelector('input[type=tel], input[name=email], input[name=firstName], input[name=lastName]'),
@@ -306,7 +311,7 @@ def _drop_unnamed_licenses(page, log, evid=None):
 def _click_pill(page, row, raw_label: str, idx: int, text: str) -> bool:
     """Answering one question can re-render the form (conditional rows), which drops our row markers; on a
     miss, re-mark the rows and find this question again by its label (UCSF 12/09)."""
-    sel = "button[role=radio], button[role=checkbox]"
+    sel = "button[role=radio], button[role=checkbox], label.apply-flow-input-radio"
     try:
         row.locator(sel).nth(idx).click(timeout=6000)
         return True
