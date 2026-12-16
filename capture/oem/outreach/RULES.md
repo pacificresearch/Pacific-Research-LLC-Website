@@ -79,3 +79,8 @@ selector1 and selector2 CNAMEs present; DMARC `p=none` reporting to andrew@.
     domain/provider (rule 17).
 19. Never write that PRG "supplies" or "sells to" federal agencies. It has no supply sales yet.
     Say it "bids on federal supply orders" (Andrew 12-05: do not misrepresent sales history).
+20. Follow-ups (added 2026-12-16 after Andrew asked about the unanswered first wave). One follow-up
+    per firm, sent as a reply in the original thread, no sooner than 30 days after the first email
+    (rule 3), and only if there is no reply, no bounce and no do_not_contact. Under 50 words, same
+    rules 6-11, no new claims. A follow-up counts toward the 10-a-day cap. Never a second follow-up.
+    Carried first-time sends go before follow-ups. Mark it FOLLOWED_UP with the date in outreach.json.
