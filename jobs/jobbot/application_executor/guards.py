@@ -21,7 +21,7 @@ SENSITIVE = [
     ("uc_student", r"current or former university of california student|(current|former) uc student"),
     ("qualifying_titles_hours", r"(list|provide) (all )?(relevant |qualifying )?(position |job )?titles.{0,200}(hours|week)|average (weekly )?hours (per|a) week.{0,120}(position|title)"),
     # Andrew 12/15 standing answers (approved by email reply "I approve all these updates")
-    ("min_qualifications", r"meet (all |the )?(of )?(the )?(mini(mum)?|required)( job| position)? (requirements|qualifications)|meet all mini|meet the minimum (years|level) of (relevant )?(experience|education)"),
+    ("min_qualifications", r"meet (all |the )?(of )?(the )?(mini(mum)?|required)( job| position)? (requirements|qualifications)|meet all mini|meet the minimum (years|level) of (relevant )?(experience|education)|do you have one of the following\??\s*\(?1\)? ?\)?.{0,40}(diploma|degree|years)"),
     ("flu_vaccine", r"influenza|flu shot|flu vaccin"),
     ("smoke_free", r"smoke[- ]free|no smoking|tobacco[- ]free"),
     ("patient_abuse", r"abuse of a patient|patient abuse|(physical|verbal) abuse"),
