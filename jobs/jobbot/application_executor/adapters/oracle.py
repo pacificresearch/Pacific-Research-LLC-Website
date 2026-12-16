@@ -323,6 +323,14 @@ def _drop_unnamed_licenses(page, log, evid=None):
             return  # the click did not remove it; stop rather than loop
         log.append({"field": "licenses", "value": "removed an empty 'Unnamed License' tile from résumé parsing"})
 
+def _type_name(box, name: str) -> None:
+    """Mount Sinai 1099 (12/16): a pasted e-signature shows but knockout keeps it 'required'; type it key by key."""
+    box.click()
+    box.fill("")
+    box.press_sequentially(name, delay=40)
+    box.press("Tab")
+
+
 def _click_pill(page, row, raw_label: str, idx: int, text: str) -> bool:
     """Answering one question can re-render the form (conditional rows), which drops our row markers; on a
     miss, re-mark the rows and find this question again by its label (UCSF 12/09)."""
@@ -357,7 +365,7 @@ def _do_section(page, job, pr, log, _depth=0) -> list[str]:
             continue
         if re.search(r"full name", label, re.I) and f["type"] == "text":
             if not f["value"]:
-                _row(page, f).locator("input").first.fill(pr["contact"]["name"])
+                _type_name(_row(page, f).locator("input").first, pr["contact"]["name"])
                 log.append({"field": label, "value": pr["contact"]["name"], "source": "e-signature"})
             continue
         if f["type"] == "pills" and re.search(r"hear about", label, re.I) and _depth > 0:
@@ -545,8 +553,7 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
                 fn = page.locator("input[name=fullName]:visible")
                 for k in range(fn.count()):  # e-signature line rendered after the questions (Northwell 1828)
                     if not fn.nth(k).input_value().strip():
-                        fn.nth(k).fill(pr["contact"]["name"])
-                        fn.nth(k).press("Tab")
+                        _type_name(fn.nth(k), pr["contact"]["name"])
                         log.append({"field": "Full Name", "value": pr["contact"]["name"], "source": "e-signature (late row)"})
                 nxt = page.locator("button:visible:has-text('Next')")
                 if not nxt.count() or page.locator("button:visible:has-text('Submit')").count():
