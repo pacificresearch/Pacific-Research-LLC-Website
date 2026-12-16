@@ -321,7 +321,8 @@ def _answer(f: dict, job: dict, pr: dict, step: str) -> tuple[str, object, str]:
     if re.search(r"(lived|preferred) middle name|pronoun", low) and not req:
         return "skip", None, "optional"
     if re.search(r"^(mobile|cell|home|work|primary)?\s*phone( number)?$", low):
-        return "fill", ct["phone"], "contact (his only phone number)"
+        # Avature rejects dots ("only numbers, spaces, parentheses, dashes, +"): 999.999.9999 -> 999-999-9999
+        return "fill", re.sub(r"[^0-9()+ -]", "-", ct["phone"]), "contact (his only phone number)"
     if re.search(r"^e-?mail( address)?$", low):
         return "fill", ct["email"], "application_email"
     if re.search(r"^address( line)? ?1$|^street address$|^address$", low):
@@ -805,7 +806,7 @@ def _save_and_continue(page, evid, step_no: int, log) -> None:
         _evidence(page, evid, f"invalid_step{step_no}")
         raise Blocked([f"[Avature] fields still empty/invalid before Save and Continue: {labs[:8]}"])
     before = (_step_name(page), page.url, tuple(names))
-    page.locator("form.tpt_wizard button[name=save]:visible, form.tpt_wizard button.saveButton:visible").first.click()
+    page.locator("form.tpt_wizard button[name=save]:visible, form.tpt_wizard button.saveButton:visible, form.tpt_wizard button[name=next]:visible, form.tpt_wizard button.nextButton:visible").first.click()
     page.wait_for_load_state("domcontentloaded")
     page.wait_for_timeout(5000)
     if captcha_visible(page):
@@ -837,8 +838,21 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
             raise AvatureError(f"Avature apply page returned an error (HTTP {resp.status if resp else '?'}) "
                                "although the job page still offers 'Apply Now' — retry later")
         if "Already have a profile" in page.inner_text("body") and _sign_in(page, target, pr, log):
-            page.goto(target, wait_until="domcontentloaded", timeout=60000)
+            # 12/16: signed in, ApplicationMethods redirects to My Profile; a returning candidate applies through
+            # ApplicationConfirmation?jobId=<id> -> "Apply" (HiddenPage?jobId=<id>) -> the wizard
+            jid = re.search(r"jobId=(\d+)", target).group(1)
+            u = urlparse(target)
+            page.goto(f"{u.scheme}://{u.netloc}/careers/ApplicationConfirmation?jobId={jid}", wait_until="domcontentloaded", timeout=60000)
             page.wait_for_timeout(3000)
+            _dismiss_cookies(page)
+            btn = page.locator("a:has-text('Apply'), button:has-text('Apply')").filter(has_text=re.compile(r"^\s*Apply\s*$"))
+            if not btn.count():
+                _evidence(page, evid, "returning_no_apply")
+                raise Blocked(["[Avature] signed in, but the job offers no external 'Apply' for this account "
+                               "(an earlier draft/application may exist) - check My Applications"])
+            btn.first.click()
+            page.wait_for_load_state("domcontentloaded")
+            page.wait_for_timeout(5000)
         if captcha_visible(page):
             if wait_human_seconds:
                 page.wait_for_timeout(wait_human_seconds * 1000)
@@ -867,7 +881,7 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
             except Exception:
                 pass
             if re.search(r"review", name, re.I) or (_submit_button(page).count() and not
-                                                     page.locator("form.tpt_wizard button[name=save]:visible").count()):
+                                                     page.locator("form.tpt_wizard button[name=save]:visible, form.tpt_wizard button[name=next]:visible").count()):
                 if not _submit_button(page).count():
                     raise Blocked([f"[Avature] reached '{name}' but found no Submit button"])
                 errs = page.evaluate(ERRORS_JS)
