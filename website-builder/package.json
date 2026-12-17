@@ -13,7 +13,8 @@
     "build": "pnpm -r --workspace-concurrency=2 build",
     "dev": "pnpm --filter \"./sites/${SITE:-demo}\" dev",
     "test:engine": "pnpm --filter @wsb/engine test",
-    "test": "pnpm --filter @wsb/engine test"
+    "test": "pnpm --filter @wsb/engine test",
+    "verify": "node tools/verify/verify-site.mjs"
   },
   "devDependencies": {
     "@types/node": "22.10.5",

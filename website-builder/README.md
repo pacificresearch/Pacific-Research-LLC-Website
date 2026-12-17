@@ -55,6 +55,14 @@ pnpm build
 pnpm test:engine
 ```
 
+```bash
+pnpm verify -- --site=demo
+```
+
+`verify` builds the site and checks it in headless Chromium at 360/768/1440 px plus a
+WebGL-disabled run: overflow, page/console errors, section rendering, WCAG contrast,
+screenshots. See `docs/VERIFY.md`.
+
 `pnpm dev` alone serves `sites/demo` (set `SITE=<name>` to pick another on macOS/Linux).
 
 Generator options: `--name="Brand"`, `--direction-file=path.txt`, `--dry-run` (plan +
