@@ -24,6 +24,8 @@ SENSITIVE = [
     ("qualifying_titles_hours", r"(list|provide) (all )?(relevant |qualifying )?(position |job )?titles.{0,200}(hours|week)|average (weekly )?hours (per|a) week.{0,120}(position|title)"),
     # Andrew 12/15 standing answers (approved by email reply "I approve all these updates")
     ("min_qualifications", r"meet (all |the )?(of )?(the )?(mini(mum)?|required)( job| position)? (requirements|qualifications)|meet all mini|meet the minimum (years|level) of (relevant )?(experience|education)|(do you )?have the required education for this position|do you have one of the following\??\s*\(?1\)? ?\)?.{0,40}(diploma|degree|years)"),
+    # Andrew 12/17 ("say yes on cpt1"): current CA phlebotomy certification
+    ("cpt1_current", r"(current|active|valid).{0,60}(phlebotom\w*|\bcpt[- ]?(1|i)\b)|(phlebotom\w*|\bcpt[- ]?(1|i)\b).{0,60}(certif|licen)"),
     ("flu_vaccine", r"influenza|flu shot|flu vaccin"),
     ("smoke_free", r"smoke[- ]free|no smoking|tobacco[- ]free"),
     ("patient_abuse", r"abuse of a patient|patient abuse|(physical|verbal) abuse"),
