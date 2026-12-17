@@ -1,0 +1,506 @@
+{
+  "version": 1,
+  "site": "demo",
+  "title": "Meridian Field Lab",
+  "generatedAt": "2026-12-17T22:30:07.505Z",
+  "pages": [
+    {
+      "type": "page",
+      "id": "home",
+      "slug": "/",
+      "title": "Meridian Field Lab — We run research programs — calm, end to end.",
+      "description": "Meridian Field Lab brings a calm, warm discipline to evidence as an independent field research lab — so what matters is clear, and everything else gets out of the way.",
+      "sections": [
+        {
+          "type": "section",
+          "id": "hero",
+          "component": "ShaderHeroStage",
+          "tone": "base",
+          "scrim": 0.58,
+          "variant": "default",
+          "children": [
+            {
+              "type": "block",
+              "id": "hero-heading-1",
+              "kind": "heading",
+              "props": {
+                "text": "We run research programs — *calm*, end to end.",
+                "level": 1,
+                "eyebrow": "Meridian Field Lab · Calm / Precise"
+              }
+            },
+            {
+              "type": "block",
+              "id": "hero-text-1",
+              "kind": "text",
+              "props": {
+                "text": "Meridian Field Lab brings a calm, warm discipline to evidence as an independent field research lab — so what matters is clear, and everything else gets out of the way."
+              }
+            },
+            {
+              "type": "block",
+              "id": "hero-cta-1",
+              "kind": "cta",
+              "props": {
+                "label": "Start a conversation",
+                "href": "#contact",
+                "variant": "primary"
+              }
+            },
+            {
+              "type": "block",
+              "id": "hero-cta-2",
+              "kind": "cta",
+              "props": {
+                "label": "See the work",
+                "href": "#capabilities",
+                "variant": "ghost"
+              }
+            },
+            {
+              "type": "block",
+              "id": "hero-stat-1",
+              "kind": "stat",
+              "props": {
+                "value": "01",
+                "label": "Scope"
+              }
+            },
+            {
+              "type": "block",
+              "id": "hero-stat-2",
+              "kind": "stat",
+              "props": {
+                "value": "02",
+                "label": "Staff"
+              }
+            },
+            {
+              "type": "block",
+              "id": "hero-stat-3",
+              "kind": "stat",
+              "props": {
+                "value": "03",
+                "label": "Run"
+              }
+            },
+            {
+              "type": "block",
+              "id": "hero-stat-4",
+              "kind": "stat",
+              "props": {
+                "value": "04",
+                "label": "Report"
+              }
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "approach",
+          "component": "EditorialSplitBand",
+          "tone": "surface",
+          "scrim": 0.35,
+          "variant": "default",
+          "children": [
+            {
+              "type": "block",
+              "id": "approach-heading-1",
+              "kind": "heading",
+              "props": {
+                "text": "Built on *calm* foundations.",
+                "level": 2,
+                "eyebrow": "Approach"
+              }
+            },
+            {
+              "type": "block",
+              "id": "approach-text-1",
+              "kind": "text",
+              "props": {
+                "text": "Every engagement starts from the same place: a clear brief, an honest plan and one accountable lead. We keep the process warm so the outcome can be precise."
+              }
+            },
+            {
+              "type": "block",
+              "id": "approach-text-2",
+              "kind": "text",
+              "props": {
+                "text": "The result is evidence that reads as confidently on a phone at midnight as it does in a boardroom — legible, fast and unmistakably yours."
+              }
+            },
+            {
+              "type": "block",
+              "id": "approach-media-1",
+              "kind": "media",
+              "props": {
+                "visual": "orb",
+                "caption": "Fig. 01 — Precise form study",
+                "alt": "Abstract orb rendered in precise light"
+              }
+            },
+            {
+              "type": "block",
+              "id": "approach-cta-1",
+              "kind": "cta",
+              "props": {
+                "label": "How we work",
+                "href": "#principles",
+                "variant": "ghost"
+              }
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "capabilities",
+          "component": "BentoShowcaseGrid",
+          "tone": "base",
+          "scrim": 0.35,
+          "variant": "default",
+          "children": [
+            {
+              "type": "block",
+              "id": "capabilities-heading-1",
+              "kind": "heading",
+              "props": {
+                "text": "What Meridian Field Lab *does*.",
+                "level": 2,
+                "eyebrow": "Capabilities"
+              }
+            },
+            {
+              "type": "block",
+              "id": "capabilities-text-1",
+              "kind": "text",
+              "props": {
+                "text": "A focused set of capabilities, combined to fit the job — never a one-size template."
+              }
+            },
+            {
+              "type": "block",
+              "id": "capabilities-card-1",
+              "kind": "card",
+              "props": {
+                "title": "Program management",
+                "body": "One accountable lead from kickoff to closeout, with risks surfaced early.",
+                "span": "sm",
+                "tag": "Core",
+                "emphasis": false
+              }
+            },
+            {
+              "type": "block",
+              "id": "capabilities-card-2",
+              "kind": "card",
+              "props": {
+                "title": "Quality & compliance",
+                "body": "Audit-ready documentation, traceable decisions and controls that hold up.",
+                "span": "lg",
+                "tag": "Signature",
+                "emphasis": true
+              }
+            },
+            {
+              "type": "block",
+              "id": "capabilities-card-3",
+              "kind": "card",
+              "props": {
+                "title": "Research operations",
+                "body": "Protocols, sites and timelines run with the discipline that regulated work demands.",
+                "span": "md",
+                "tag": "Service",
+                "emphasis": false
+              }
+            },
+            {
+              "type": "block",
+              "id": "capabilities-card-4",
+              "kind": "card",
+              "props": {
+                "title": "Field operations",
+                "body": "People and logistics coordinated on the ground, wherever the work happens.",
+                "span": "md",
+                "tag": "Capability",
+                "emphasis": false
+              }
+            },
+            {
+              "type": "block",
+              "id": "capabilities-card-5",
+              "kind": "card",
+              "props": {
+                "title": "Technical writing",
+                "body": "Reports, SOPs and briefings written to be read, and acted on.",
+                "span": "xl",
+                "tag": "Practice",
+                "emphasis": false
+              }
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "principles",
+          "component": "MotionFeatureStrip",
+          "tone": "inverse",
+          "scrim": 0.35,
+          "variant": "default",
+          "children": [
+            {
+              "type": "block",
+              "id": "principles-heading-1",
+              "kind": "heading",
+              "props": {
+                "text": "Kept warm. Built to *move*.",
+                "level": 2,
+                "eyebrow": "Principles"
+              }
+            },
+            {
+              "type": "block",
+              "id": "principles-phrase-1",
+              "kind": "phrase",
+              "props": {
+                "text": "Signal over noise"
+              }
+            },
+            {
+              "type": "block",
+              "id": "principles-phrase-2",
+              "kind": "phrase",
+              "props": {
+                "text": "Calm"
+              }
+            },
+            {
+              "type": "block",
+              "id": "principles-phrase-3",
+              "kind": "phrase",
+              "props": {
+                "text": "Evidence"
+              }
+            },
+            {
+              "type": "block",
+              "id": "principles-phrase-4",
+              "kind": "phrase",
+              "props": {
+                "text": "Rigor"
+              }
+            },
+            {
+              "type": "block",
+              "id": "principles-phrase-5",
+              "kind": "phrase",
+              "props": {
+                "text": "Precise"
+              }
+            },
+            {
+              "type": "block",
+              "id": "principles-phrase-6",
+              "kind": "phrase",
+              "props": {
+                "text": "Accountability"
+              }
+            },
+            {
+              "type": "block",
+              "id": "principles-feature-1",
+              "kind": "feature",
+              "props": {
+                "title": "Scope",
+                "body": "Requirements traced to outcomes before work begins."
+              }
+            },
+            {
+              "type": "block",
+              "id": "principles-feature-2",
+              "kind": "feature",
+              "props": {
+                "title": "Staff",
+                "body": "The right specialists matched to each requirement."
+              }
+            },
+            {
+              "type": "block",
+              "id": "principles-feature-3",
+              "kind": "feature",
+              "props": {
+                "title": "Run",
+                "body": "Execution with weekly visibility and clear owners."
+              }
+            },
+            {
+              "type": "block",
+              "id": "principles-feature-4",
+              "kind": "feature",
+              "props": {
+                "title": "Report",
+                "body": "Results documented, defensible, delivered."
+              }
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "focus",
+          "component": "InteractiveSpotlightStage",
+          "tone": "surface",
+          "scrim": 0.35,
+          "variant": "default",
+          "children": [
+            {
+              "type": "block",
+              "id": "focus-heading-1",
+              "kind": "heading",
+              "props": {
+                "text": "Inspect the *detail*.",
+                "level": 2,
+                "eyebrow": "In focus"
+              }
+            },
+            {
+              "type": "block",
+              "id": "focus-text-1",
+              "kind": "text",
+              "props": {
+                "text": "Select a capability to bring it into focus. Drag the form to turn it in the light."
+              }
+            },
+            {
+              "type": "block",
+              "id": "focus-feature-1",
+              "kind": "feature",
+              "props": {
+                "title": "Data systems",
+                "body": "Clean capture, validation rules and dashboards that keep every record defensible."
+              }
+            },
+            {
+              "type": "block",
+              "id": "focus-feature-2",
+              "kind": "feature",
+              "props": {
+                "title": "Research operations",
+                "body": "Protocols, sites and timelines run with the discipline that regulated work demands."
+              }
+            },
+            {
+              "type": "block",
+              "id": "focus-feature-3",
+              "kind": "feature",
+              "props": {
+                "title": "Quality & compliance",
+                "body": "Audit-ready documentation, traceable decisions and controls that hold up."
+              }
+            },
+            {
+              "type": "block",
+              "id": "focus-feature-4",
+              "kind": "feature",
+              "props": {
+                "title": "Technical writing",
+                "body": "Reports, SOPs and briefings written to be read, and acted on."
+              }
+            },
+            {
+              "type": "block",
+              "id": "focus-media-1",
+              "kind": "media",
+              "props": {
+                "visual": "torus",
+                "alt": "Interactive orb that turns as you drag"
+              }
+            },
+            {
+              "type": "block",
+              "id": "focus-cta-1",
+              "kind": "cta",
+              "props": {
+                "label": "Discuss your project",
+                "href": "#contact",
+                "variant": "primary"
+              }
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "contact",
+          "component": "MinimalFooterCTA",
+          "tone": "base",
+          "scrim": 0.35,
+          "variant": "default",
+          "children": [
+            {
+              "type": "block",
+              "id": "contact-heading-1",
+              "kind": "heading",
+              "props": {
+                "text": "Start with a *conversation*.",
+                "level": 2,
+                "eyebrow": "Next step"
+              }
+            },
+            {
+              "type": "block",
+              "id": "contact-text-1",
+              "kind": "text",
+              "props": {
+                "text": "Tell us what you are working on. You will hear back from a person, not a pipeline."
+              }
+            },
+            {
+              "type": "block",
+              "id": "contact-cta-1",
+              "kind": "cta",
+              "props": {
+                "label": "Get in touch",
+                "href": "mailto:hello@example.com",
+                "variant": "primary"
+              }
+            },
+            {
+              "type": "block",
+              "id": "contact-link-1",
+              "kind": "link",
+              "props": {
+                "label": "Approach",
+                "href": "#approach"
+              }
+            },
+            {
+              "type": "block",
+              "id": "contact-link-2",
+              "kind": "link",
+              "props": {
+                "label": "Capabilities",
+                "href": "#capabilities"
+              }
+            },
+            {
+              "type": "block",
+              "id": "contact-link-3",
+              "kind": "link",
+              "props": {
+                "label": "Principles",
+                "href": "#principles"
+              }
+            },
+            {
+              "type": "block",
+              "id": "contact-link-4",
+              "kind": "link",
+              "props": {
+                "label": "Back to top",
+                "href": "#main"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

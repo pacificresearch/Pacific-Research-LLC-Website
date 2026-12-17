@@ -1,5 +1,7 @@
 import { createContext, useContext, useEffect, useMemo, type CSSProperties, type ReactNode } from "react";
-import { contrastRatio, hexToRgb, mixHex, type ArtDirection, type SectionNode } from "@wsb/schema";
+import { hexToRgb, toneColors, type ArtDirection, type SectionNode } from "@wsb/schema";
+
+export { toneColors, type ToneColors } from "@wsb/schema";
 
 const ArtCtx = createContext<ArtDirection | null>(null);
 
@@ -31,41 +33,6 @@ export function artVariables(art: ArtDirection): CSSProperties {
     "--display-tracking": `${art.typography.displayTracking}em`,
     ...toneVariables("base", art),
   } as CSSProperties;
-}
-
-export interface ToneColors {
-  bg: string;
-  fg: string;
-  muted: string;
-  accent: string;
-  line: string;
-}
-
-/** Pick whichever of the candidates reads best on `bg`. */
-function bestInk(bg: string, ...candidates: string[]): string {
-  let best = candidates[0] ?? "#ffffff";
-  for (const c of candidates) if (contrastRatio(bg, c) > contrastRatio(bg, best)) best = c;
-  return best;
-}
-
-export function toneColors(tone: SectionNode["tone"], art: ArtDirection): ToneColors {
-  const p = art.palette;
-  switch (tone) {
-    case "surface":
-      return { bg: p.surface, fg: p.ink, muted: p.inkMuted, accent: p.accent, line: mixHex(p.surface, p.ink, 0.14) };
-    case "accent": {
-      const fg = bestInk(p.accent, p.background, p.ink, "#0b0b0f", "#ffffff");
-      return { bg: p.accent, fg, muted: mixHex(p.accent, fg, 0.78), accent: fg, line: mixHex(p.accent, fg, 0.25) };
-    }
-    case "inverse": {
-      const fg = bestInk(p.ink, p.background, "#0b0b0f", "#ffffff");
-      const accent = contrastRatio(p.ink, p.accent2) >= 3 ? p.accent2 : fg;
-      return { bg: p.ink, fg, muted: mixHex(p.ink, fg, 0.72), accent, line: mixHex(p.ink, fg, 0.18) };
-    }
-    case "base":
-    default:
-      return { bg: p.background, fg: p.ink, muted: p.inkMuted, accent: p.accent, line: mixHex(p.background, p.ink, 0.14) };
-  }
 }
 
 export function toneVariables(tone: SectionNode["tone"], art: ArtDirection): CSSProperties {

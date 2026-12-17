@@ -98,7 +98,7 @@ export function normalizeDirection(input: string): string {
   return s.slice(0, 4000);
 }
 
-const RESERVED = new Set(["node_modules", "packages", "sites", "con", "prn", "aux", "nul", "dist"]);
+const RESERVED = new Set(["node_modules", "node-modules", "packages", "sites", "con", "prn", "aux", "nul", "dist"]);
 
 /** Lowercase kebab-case, ASCII only, ≤ 48 chars, never a path. */
 export function sanitizeSiteName(input: string): string {

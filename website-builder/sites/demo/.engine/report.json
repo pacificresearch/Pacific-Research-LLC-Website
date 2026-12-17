@@ -1,0 +1,446 @@
+{
+  "direction": "Deep-ocean midnight navy with bioluminescent teal and warm amber signal light; slow liquid shader like ink in water; editorial serif display over precise Swiss grid; calm, scientific, high-trust; glass orb forms catching rim light — for an independent field research lab called Meridian Field Lab.",
+  "passesCap": 2,
+  "nodes": 54,
+  "patched": 1,
+  "unresolved": 0,
+  "records": [
+    {
+      "path": "art",
+      "node": "art",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/hero/hero-heading-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/hero/hero-text-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/hero/hero-cta-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/hero/hero-cta-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/hero/hero-stat-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/hero/hero-stat-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/hero/hero-stat-3",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/hero/hero-stat-4",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/hero",
+      "node": "section",
+      "status": "patched",
+      "passes": 1,
+      "issues": [
+        {
+          "family": "contrast",
+          "message": "hero copy over shader 3.86:1 < 4.5:1 (scrim 0.4)"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "path": "home/approach/approach-heading-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/approach/approach-text-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/approach/approach-text-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/approach/approach-media-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/approach/approach-cta-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/approach",
+      "node": "section",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/capabilities/capabilities-heading-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/capabilities/capabilities-text-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/capabilities/capabilities-card-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/capabilities/capabilities-card-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/capabilities/capabilities-card-3",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/capabilities/capabilities-card-4",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/capabilities/capabilities-card-5",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/capabilities",
+      "node": "section",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/principles/principles-heading-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/principles/principles-phrase-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/principles/principles-phrase-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/principles/principles-phrase-3",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/principles/principles-phrase-4",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/principles/principles-phrase-5",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/principles/principles-phrase-6",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/principles/principles-feature-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/principles/principles-feature-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/principles/principles-feature-3",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/principles/principles-feature-4",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/principles",
+      "node": "section",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/focus/focus-heading-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/focus/focus-text-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/focus/focus-feature-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/focus/focus-feature-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/focus/focus-feature-3",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/focus/focus-feature-4",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/focus/focus-media-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/focus/focus-cta-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/focus",
+      "node": "section",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/contact/contact-heading-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/contact/contact-text-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/contact/contact-cta-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/contact/contact-link-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/contact/contact-link-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/contact/contact-link-3",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/contact/contact-link-4",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home/contact",
+      "node": "section",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "home",
+      "node": "page",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    }
+  ]
+}

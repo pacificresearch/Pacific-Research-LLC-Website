@@ -4,13 +4,16 @@
   "version": "1.0.0",
   "type": "module",
   "packageManager": "pnpm@10.28.0",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "generate": "tsx packages/engine/src/cli.ts",
     "typecheck": "pnpm -r --workspace-concurrency=4 typecheck",
     "build": "pnpm -r --workspace-concurrency=2 build",
     "dev": "pnpm --filter \"./sites/${SITE:-demo}\" dev",
-    "test:engine": "pnpm --filter @wsb/engine test"
+    "test:engine": "pnpm --filter @wsb/engine test",
+    "test": "pnpm --filter @wsb/engine test"
   },
   "devDependencies": {
     "@types/node": "22.10.5",

@@ -14,7 +14,7 @@ float starLayer(vec2 fragCoord, float cellSize, float threshold, float seed) {
   vec2 offset = vec2(hash12(cell + seed + 7.13), hash12(cell + seed + 3.71)) * 0.7 + 0.15;
   float dist = length(fract(g) - offset) * cellSize;
   float twinkle = 0.55 + 0.45 * sin(uTime * (0.8 + h * 3.0) + h * 40.0);
-  return smoothstep(1.8, 0.0, dist) * twinkle;
+  return (1.0 - smoothstep(0.0, 1.8, dist)) * twinkle;
 }
 
 void main() {

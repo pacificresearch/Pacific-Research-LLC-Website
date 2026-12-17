@@ -97,7 +97,7 @@ const MODEL_WORDS: Record<ModelPreset, string[]> = {
   orb: ["orb", "sphere", "blob", "bubble", "pearl", "organic", "droplet", "soft"],
   torus: ["torus", "ring", "loop", "orbit", "knot", "tech", "machine", "mechanical"],
   crystal: ["crystal", "glass", "prism", "gem", "jewel", "facet", "faceted", "diamond", "sharp", "ice"],
-  waves: ["waves", "terrain", "landscape", "topography", "field", "dunes", "ripple", "data"],
+  waves: ["waves", "terrain", "landscape", "topography", "dunes", "ripple", "contour"],
 };
 
 const VOICE_WORDS: Record<TypeVoice, string[]> = {
@@ -174,7 +174,10 @@ export function deriveName(direction: string, site: string, explicit?: string): 
 /** What the site is for — used by the copy writer. */
 export function deriveSubject(direction: string): string {
   const m = /\bfor (?:an? |the )?([^.,;:!?—–()]{3,80})/i.exec(direction);
-  return (m?.[1] ?? "").trim().replace(/\s+/g, " ");
+  return (m?.[1] ?? "")
+    .split(/\s+(?:called|named|branded)\s+/i)[0]!
+    .trim()
+    .replace(/\s+/g, " ");
 }
 
 export function detectFamily(tokens: string[]): Family {

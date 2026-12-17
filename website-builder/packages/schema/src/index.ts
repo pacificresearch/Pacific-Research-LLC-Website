@@ -291,3 +291,42 @@ export function mixHex(a: string, b: string, t: number): string {
 /** Desktop columns (of 6) each bento card span occupies. Shared by renderer and critic. */
 export const BENTO_SPAN_COLUMNS = { sm: 2, md: 3, lg: 4, xl: 6 } as const;
 export type BentoSpan = keyof typeof BENTO_SPAN_COLUMNS;
+
+/* ------------------------------------------------------------------ */
+/* Tone tokens (shared by renderer and critic so they never disagree)  */
+/* ------------------------------------------------------------------ */
+
+export interface ToneColors {
+  bg: string;
+  fg: string;
+  muted: string;
+  accent: string;
+  line: string;
+}
+
+/** Whichever candidate reads best on `bg`. */
+export function bestInk(bg: string, ...candidates: string[]): string {
+  let best = candidates[0] ?? "#ffffff";
+  for (const c of candidates) if (contrastRatio(bg, c) > contrastRatio(bg, best)) best = c;
+  return best;
+}
+
+export function toneColors(tone: SectionNode["tone"], art: ArtDirection): ToneColors {
+  const p = art.palette;
+  switch (tone) {
+    case "surface":
+      return { bg: p.surface, fg: p.ink, muted: p.inkMuted, accent: p.accent, line: mixHex(p.surface, p.ink, 0.14) };
+    case "accent": {
+      const fg = bestInk(p.accent, p.background, p.ink, "#0b0b0f", "#ffffff");
+      return { bg: p.accent, fg, muted: mixHex(p.accent, fg, 0.86), accent: fg, line: mixHex(p.accent, fg, 0.25) };
+    }
+    case "inverse": {
+      const fg = bestInk(p.ink, p.background, "#0b0b0f", "#ffffff");
+      const accent = contrastRatio(p.ink, p.accent2) >= 3 ? p.accent2 : contrastRatio(p.ink, p.accent) >= 3 ? p.accent : fg;
+      return { bg: p.ink, fg, muted: mixHex(p.ink, fg, 0.72), accent, line: mixHex(p.ink, fg, 0.18) };
+    }
+    case "base":
+    default:
+      return { bg: p.background, fg: p.ink, muted: p.inkMuted, accent: p.accent, line: mixHex(p.background, p.ink, 0.14) };
+  }
+}

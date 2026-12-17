@@ -27,7 +27,7 @@ void main() {
   col = mix(col, uColorA, smoothstep(0.55, 0.95, q.y) * 0.35);
 
   float ridge = abs(f - 0.5);
-  col += uColorC * smoothstep(0.06, 0.0, ridge) * 0.12 * (0.5 + uIntensity);
+  col += uColorC * (1.0 - smoothstep(0.0, 0.06, ridge)) * 0.12 * (0.5 + uIntensity);
 
   float vig = 1.0 - 0.35 * dot(uv, uv);
   col *= vig;

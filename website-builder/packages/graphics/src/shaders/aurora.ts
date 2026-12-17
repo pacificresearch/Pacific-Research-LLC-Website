@@ -9,7 +9,7 @@ void main() {
   float t = uTime * 0.1;
 
   vec3 col = mix(uColorA * 0.55, uColorA, smoothstep(0.0, 1.0, vUv.y));
-  col = mix(col, mix(uColorA, uColorB, 0.25), smoothstep(0.35, 0.0, vUv.y) * 0.5);
+  col = mix(col, mix(uColorA, uColorB, 0.25), (1.0 - smoothstep(0.0, 0.35, vUv.y)) * 0.5);
 
   vec3 light = vec3(0.0);
   for (int i = 0; i < 4; i++) {
