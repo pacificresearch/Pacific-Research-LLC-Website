@@ -24,7 +24,10 @@ Return ONLY a JSON object, no prose, with exactly these keys:
   "emphasize": ["evidence ids most relevant to this posting, best first, max 6"],
   "one_line_rationale": "..."}}
 
-Rules: always say "the candidate"; never use gendered pronouns. A requirement is mandatory only if the posting marks it required/minimum/must. Site-based clinical
+Rules: always say "the candidate"; never use gendered pronouns. A requirement is mandatory only if the posting marks it required/minimum/must. When a posting hires at
+"varying levels" (e.g. CRC 1-4, Level I/II/III) and lists separate minimums per level, the candidate needs to meet ONE
+level's minimums, not all of them: report only the highest level the candidate meets (plus any requirement common to
+every level), and never list a higher level's minimum or a licensed-track-only requirement as unmet. Site-based clinical
 research coordination is NOT sponsor/CRO monitoring experience. Founder/Managing Director of a new
 firm (2026-present) is real experience but not years of people management at scale.
 

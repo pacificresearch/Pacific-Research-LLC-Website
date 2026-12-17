@@ -162,7 +162,8 @@ def screen(job: dict, facts: dict) -> dict:
                              r"red cross|international organization)\b", low)
         if intl_org:
             add("work_authorization", "pass", "international organization (visa/status handled by employer)")
-        elif re.search(r"visa sponsorship|relocation (package|support|assistance)|we sponsor", low):
+        elif re.search(r"visa sponsorship|relocation (package|support|assistance)|we sponsor|"
+                       r"(seek|obtain|secure|sponsor|support) (a )?work (permits?|visas?)|sponsors? visas", low):
             add("work_authorization", "review", "outside US; sponsorship/relocation mentioned — confirm")
         else:
             # Andrew 11/20: never abroad postings that need local work rights (was "review", which let 349 through)
