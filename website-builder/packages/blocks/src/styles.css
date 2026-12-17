@@ -1,0 +1,44 @@
+/* Base layer shared by every generated site (imported after Tailwind). */
+html {
+  overflow-x: clip;            /* belt-and-braces: no horizontal scroll, ever */
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  overflow-x: clip;
+  min-width: 320px;
+  background: rgb(var(--c-bg));
+  color: rgb(var(--c-ink));
+  font-family: var(--f-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+*, *::before, *::after { box-sizing: border-box; }
+img, svg, video, canvas { max-width: 100%; }
+h1, h2, h3, p { overflow-wrap: break-word; hyphens: manual; }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+::selection { background: rgb(var(--c-accent) / 0.85); color: rgb(var(--c-bg)); }
+:focus-visible { outline: 2px solid rgb(var(--c-accent)); outline-offset: 3px; border-radius: 4px; }
+
+/* Text set over a live stage gets a soft halo so it stays legible over any frame. */
+.wsb-legible { text-shadow: 0 1px 2px rgb(var(--t-bg) / 0.35), 0 0 28px rgb(var(--t-bg) / 0.45); }
+
+.wsb-skip {
+  position: absolute; left: 1rem; top: -4rem; z-index: 100;
+  padding: .6rem 1rem; background: rgb(var(--c-accent)); color: rgb(var(--c-bg));
+  border-radius: 6px; transition: top .2s;
+}
+.wsb-skip:focus { top: 1rem; }
+
+.wsb-marquee-track { animation: wsb-marquee var(--wsb-marquee-duration, 40s) linear infinite; }
+.wsb-marquee-track[data-dir="rev"] { animation-direction: reverse; }
+@keyframes wsb-marquee { from { transform: translate3d(0,0,0); } to { transform: translate3d(-50%,0,0); } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .wsb-marquee-track { animation: none; }
+  *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; }
+}
