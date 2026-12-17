@@ -223,7 +223,8 @@ async function runBrowsers(chromium, url, out, rows) {
 }
 
 async function main() {
-  const { values } = parseArgs({ options: {
+  // pnpm forwards a literal `--` (`pnpm verify -- --site=x`); drop it before strict parsing.
+  const { values } = parseArgs({ args: process.argv.slice(2).filter(a => a !== '--'), options: {
     site: { type: 'string' }, 'no-build': { type: 'boolean' }, out: { type: 'string' },
   } })
   const { site } = values
