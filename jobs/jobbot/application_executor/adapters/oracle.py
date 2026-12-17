@@ -455,6 +455,13 @@ def _drop_uncataloged_license_tiles(page, log, evid=None):
 
 def _type_name(box, name: str) -> None:
     """Mount Sinai 1099 (12/16): a pasted e-signature shows but knockout keeps it 'required'; type it key by key."""
+    try:
+        if re.search(r"special characters or diacritical marks", box.page.inner_text("body"), re.I):
+            # Providence 1726 (12/17): the form says special characters are unsupported and rejected
+            # "Andrew O'Donnell" as an e-signature; sign the same name without punctuation
+            name = re.sub(r"[^A-Za-z ]", "", name)
+    except Exception:
+        pass
     box.click()
     box.fill("")
     box.press_sequentially(name, delay=40)
@@ -494,7 +501,7 @@ def _do_section(page, job, pr, log, _depth=0) -> list[str]:
                           r"title|suffix|preferred name|known as)\b", label, re.I) or f.get("contact"):
             continue
         if re.search(r"full name", label, re.I) and f["type"] == "text":
-            if not f["value"]:
+            if True:  # always retype: a saved draft can hold a signature form-validation rejects (Providence 1726)
                 _type_name(_row(page, f).locator("input").first, pr["contact"]["name"])
                 log.append({"field": label, "value": pr["contact"]["name"], "source": "e-signature"})
             continue
