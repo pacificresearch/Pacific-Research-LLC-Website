@@ -251,6 +251,10 @@ def _fill_contact(page, pr, job, alias, log):
                 except Exception:
                     pass
         _postal(page, z.first, addr["postal_code"], log)
+        # Northwell 1826 (12/17): when City was blank, the ZIP pick auto-fills City/County and that cascade
+        # resets the ZIP model (input still shows the text). Pick again once City is settled — harmless if set.
+        page.wait_for_timeout(1500)
+        _postal(page, z.first, addr["postal_code"], log)
     for name, v in (("city", addr.get("city")), ("region2", addr.get("state")), ("region1", addr.get("county"))):
         box = page.locator(f"input[name={name}]:visible")
         cur = box.first.input_value().strip() if box.count() else ""
