@@ -233,7 +233,11 @@ def _poll_code(page, f, deadline, fetch_security_code):
                 for k, ch in enumerate(code):
                     boxes.nth(k).fill(ch)
             else:
-                page.locator("input[name*='code'], input[id*='code']").first.fill(code)
+                # Providence 1966 (12/17): "input[id*='code']" matched Oracle's hidden country-codes phone combobox
+                page.locator("input[autocomplete='one-time-code']:visible, "
+                             "input[name*='code' i]:visible:not([id*='countr' i]):not([name*='phone' i]), "
+                             "input[id*='code' i]:visible:not([id*='countr' i]):not([name*='phone' i]), "
+                             "input[name*='pin' i]:visible, input[id*='verif' i]:visible").first.fill(code)
             page.locator("button[type=submit], button:has-text('Submit')").first.click()
             return code
         if time.time() >= deadline:
