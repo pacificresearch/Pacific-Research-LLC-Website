@@ -405,6 +405,15 @@ def _drop_uncataloged_license_tiles(page, log, evid=None):
     """Providence 1726 (12/17): résumé parsing creates license tiles with a Title but an empty required
     'License or Certificate' catalog picklist ("Fields to fix: 1"). Choosing a catalog entry could misstate a
     credential, so remove only tiles whose sole invalid field is that picklist; the CV still lists them."""
+    try:
+        return _drop_uncataloged_license_tiles_inner(page, log, evid)
+    except Exception as e:  # Mount Sinai 1099 (12/17): an Edit icon not clickable — leave it to the Blocked path
+        log.append({"field": "licenses", "value": f"license tile fixer stopped: {str(e)[:120]}"})
+        page.keyboard.press("Escape")
+        return 0
+
+
+def _drop_uncataloged_license_tiles_inner(page, log, evid=None):
     removed = 0
     for _ in range(25):
         marks = page.get_by_text(re.compile(r"Fields to fix", re.I))
