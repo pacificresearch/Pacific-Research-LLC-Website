@@ -190,8 +190,31 @@ def _answer(label: str, options: list[str], job: dict, pr: dict, kind: str):
     return None, f"no approved answer ({key or 'unclassified'})"
 
 
+def _zip_committed(inp) -> bool:
+    """A cx-select ZIP whose model is really set shows a reset (×) button; typed-but-uncommitted text does not
+    (Northwell 1826-1828, 12/17: input showed '92867', model empty, ZIP blank at submit)."""
+    try:
+        return bool(inp.evaluate(
+            "e => { const r = e.closest('.input-row') || e.parentElement.parentElement;"
+            " if (!r.querySelector('.cx-select-container')) return !!e.value.trim();"  # plain input: text is the value
+            " return !!r.querySelector('button.icon-clear, button[id$=reset-button]'); }"))
+    except Exception:
+        return bool(inp.input_value().strip())
+
+
 def _postal(page, inp, value: str, log):
     """UCSF-style postal code: a type-ahead input whose suggestions render in a detached listbox."""
+    if inp.input_value().strip() == value and _zip_committed(inp):
+        return
+    for attempt in range(3):
+        _postal_once(page, inp, value, log)
+        if _zip_committed(inp):
+            return
+        log.append({"field": "postalCode", "value": f"pick did not commit (try {attempt + 1}) — retrying"})
+        page.wait_for_timeout(1500)
+
+
+def _postal_once(page, inp, value: str, log):
     try:
         html = inp.evaluate("e => (e.closest('.input-row')||e.parentElement.parentElement).outerHTML.slice(0, 3000)")
         log.append({"field": "postal_dbg", "value": html})
@@ -234,7 +257,7 @@ def _fill_contact(page, pr, job, alias, log):
         tel.first.fill(re.sub(r"\D", "", c["phone"]))
         log.append({"field": "phone", "value": "(on file)"})
     z = page.locator("input[name=postalCode]:visible")
-    if z.count() and not z.first.input_value() and addr.get("postal_code"):
+    if z.count() and addr.get("postal_code") and (not z.first.input_value() or not _zip_committed(z.first)):
         # Northwell 1826 (12/16): a stale City combobox ("Los Angeles") constrains the geo hierarchy so the
         # ZIP lookup returns no options; clear a mismatched City/County combobox first so the ZIP drives them
         for name, v in (("city", addr.get("city")), ("region1", addr.get("county"))):
@@ -252,9 +275,10 @@ def _fill_contact(page, pr, job, alias, log):
                     pass
         _postal(page, z.first, addr["postal_code"], log)
         # Northwell 1826 (12/17): when City was blank, the ZIP pick auto-fills City/County and that cascade
-        # resets the ZIP model (input still shows the text). Pick again once City is settled — harmless if set.
+        # can reset the ZIP model (input still shows the text). Re-check once the cascade settles.
         page.wait_for_timeout(1500)
-        _postal(page, z.first, addr["postal_code"], log)
+        if not _zip_committed(z.first):
+            _postal(page, z.first, addr["postal_code"], log)
     for name, v in (("city", addr.get("city")), ("region2", addr.get("state")), ("region1", addr.get("county"))):
         box = page.locator(f"input[name={name}]:visible")
         cur = box.first.input_value().strip() if box.count() else ""
@@ -570,10 +594,10 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
             # Northwell 1827 (12/16): the résumé re-import blanks the ZIP a few seconds AFTER the post-upload refill;
             # re-check right before leaving the contact page
             page.wait_for_timeout(4000)
-            if not zp.first.input_value().strip():
+            if not zp.first.input_value().strip() or not _zip_committed(zp.first):
                 _fill_contact(page, pr, job, alias, log)
                 page.wait_for_timeout(1500)
-                if not zp.first.input_value().strip():
+                if not zp.first.input_value().strip() or not _zip_committed(zp.first):
                     raise Blocked(["[Oracle] ZIP code blanked by résumé re-import and would not refill — not submitting"])
                 log.append({"field": "postalCode", "value": "refilled after résumé re-import blanked it"})
         page.keyboard.press("Escape")  # close any open dropdown that can cover NEXT (Mount Sinai 1103 diversity page)
