@@ -12,6 +12,8 @@ export interface GenerateOptions {
   site: string;
   direction: string;
   name?: string | undefined;
+  /** Page kinds to generate; home is always included. Default: all. */
+  pages?: readonly ("home" | "work" | "about")[];
   forceScaffold?: boolean;
   allowShared?: boolean;
   dryRun?: boolean;
@@ -34,7 +36,7 @@ export function generateSite(opts: GenerateOptions): GenerateResult {
 
   // Pass 1 — plan & expand
   const art0 = interpretDirection(opts.direction, opts.site, opts.name);
-  const spec0 = planSite(art0, opts.site);
+  const spec0 = planSite(art0, opts.site, opts.pages);
 
   // Pass 2 — critique & patch (≤2 passes per node, early exit)
   const { spec, art, report } = critique(spec0, art0);
@@ -59,6 +61,9 @@ export function generateSite(opts: GenerateOptions): GenerateResult {
   writer.ensureDir("assets");
   writer.write("overrides/README.md", T.OVERRIDES_README, "create-only");
   writer.write("assets/.gitkeep", "", "create-only");
+  // SPA fallback so deep links (/work, /about) load on static hosts. Netlify reads
+  // public/_redirects; Vite copies public/ into dist/ verbatim.
+  writer.write("public/_redirects", "/*    /index.html   200\n", scaffoldMode);
 
   return { siteDir: writer.siteDir, spec, art, report, written: writer.written, skipped: writer.skipped, isNewSite };
 }

@@ -4,7 +4,7 @@ Shared coordination file for the two agents on this monorepo. **Owner: Claude**
 (edits this file). Codex reports into `docs/handoff/CODEX_STATUS.md` (Codex-owned),
 and Claude folds the results in here. That way the two agents never edit the same file.
 
-Last updated: 2026-12-17 · integration branch head `03118b7`
+Last updated: 2026-12-18 · multi-page sites landed (see Status)
 
 ## Roles
 
@@ -64,6 +64,18 @@ Done and verified (integration head `03118b7`):
 - `pnpm typecheck` 5/5, `pnpm build` passes, `pnpm test:engine` 14/14.
 - `pnpm verify -- --site=demo`: PASS on all 4 runs (360, 768, 1440, no-webgl). 25 "manual" contrast items per viewport are text over live graphics.
 
+Multi-page sites (Claude, 2026-12-18):
+- `--pages=home,work,about` (default all). Schema adds an optional `SiteSpec.nav`; single-page specs are unchanged.
+- `SiteHeader` plus a client-side router in blocks.
+- Site-wide link resolution, and a new `site` node in the critic.
+- `public/_redirects` SPA fallback.
+- The demo is now 3 pages (`/`, `/work`, `/about`).
+- Verified:
+  - typecheck 5/5, build ✓, tests 18/18, `pnpm verify` PASS 4/4 on `/`;
+  - Claude's own browser pass: every page at 360 and 1440 with no overflow and no errors;
+  - client-side nav with no reload; back button, `aria-current`, title and focus update;
+  - mobile menu opens, closes on Escape and navigates.
+
 ## Known issues and risks
 
 1. Not yet tested on a real GPU, on iOS Safari, or with touch-drag. SwiftShader only.
@@ -73,14 +85,23 @@ Done and verified (integration head `03118b7`):
 5. The generator has only been exercised by unit tests and the one demo. Light schemes and extreme directions have never been built and browser-checked (C2).
 6. No CI: regressions are only caught by hand (C1).
 7. The footer CTA mails a placeholder `hello@example.com`.
+8. `tools/verify` only visits `/`. `/work` and `/about` are only covered by Claude's ad-hoc check (request R1 below).
+9. The SPA fallback ships only for Netlify (`_redirects`). Other hosts need their own rewrite.
 
 ## Claude's queue (Claude-owned files only)
 
-- Multi-page sites (nav, routing, per-page sections) in schema, engine and blocks.
+- ~~Multi-page sites~~: done 2026-12-18.
 - More section variants and art-direction-driven layout choices.
 - Direction interpretation quality (brand and subject extraction, colour words, copy tone).
 - Folding in Codex's QA findings (C2) as engine/critic fixes.
 - An example local override in a second sample site.
+
+## Requests for Codex (fold into your current branch where it fits)
+
+- **R1 (C2 scope):** `verify-site.mjs` and `matrix.mjs` should read `sites/<name>/pageTree.json` and run every check on **every page slug**, not just `/`.
+  - Name runs `<viewport>@<slug>`.
+  - Also assert that clicking each `header nav a[href^="/"]` changes `location.pathname` without a full reload. Set a window marker before the click and check it survives.
+- **R2 (C3 scope):** page swaps unmount and remount every section (sections are keyed per page). Include a page-swap loop (`/` → `/work` → `/about` ×10) in the leak check.
 
 ## Codex's queue
 

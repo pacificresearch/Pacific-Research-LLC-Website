@@ -8,3 +8,5 @@ export { BentoShowcaseGrid } from "./sections/BentoShowcaseGrid.js";
 export { MotionFeatureStrip } from "./sections/MotionFeatureStrip.js";
 export { InteractiveSpotlightStage } from "./sections/InteractiveSpotlightStage.js";
 export { MinimalFooterCTA } from "./sections/MinimalFooterCTA.js";
+export { SiteHeader } from "./primitives/SiteHeader.js";
+export { useSitePath } from "./router.js";

@@ -6,8 +6,12 @@
  * forwarded by pnpm/npm, quoted multi-word values, and an unquoted
  * multi-word direction (trailing bare words are folded back into it).
  */
+export const PAGE_CHOICES = ["home", "work", "about"] as const;
+export type PageChoice = (typeof PAGE_CHOICES)[number];
+
 export interface CliOptions {
   site: string;
+  pages: PageChoice[];
   direction: string;
   name?: string | undefined;
   install: boolean;
@@ -24,7 +28,7 @@ export class CliError extends Error {
   }
 }
 
-const FLAG_KEYS = new Set(["site", "direction", "name", "direction-file"]);
+const FLAG_KEYS = new Set(["site", "direction", "name", "direction-file", "pages"]);
 const BOOL_KEYS = new Set(["no-install", "force-scaffold", "allow-shared", "dry-run", "help", "h"]);
 
 export function parseArgs(argv: readonly string[], readFile?: (p: string) => string): CliOptions {
@@ -62,7 +66,7 @@ export function parseArgs(argv: readonly string[], readFile?: (p: string) => str
   }
 
   if (bools.has("help") || bools.has("h")) {
-    return { site: "", direction: "", install: false, forceScaffold: false, allowShared: false, dryRun: false, help: true };
+    return { site: "", pages: [...PAGE_CHOICES], direction: "", install: false, forceScaffold: false, allowShared: false, dryRun: false, help: true };
   }
 
   if (values["direction-file"]) {
@@ -78,6 +82,7 @@ export function parseArgs(argv: readonly string[], readFile?: (p: string) => str
 
   return {
     site: sanitizeSiteName(values.site),
+    pages: parsePages(values.pages),
     direction,
     name: values.name?.trim() || undefined,
     install: !bools.has("no-install"),
@@ -86,6 +91,15 @@ export function parseArgs(argv: readonly string[], readFile?: (p: string) => str
     dryRun: bools.has("dry-run"),
     help: false,
   };
+}
+
+/** "home,work" → ["home","work"]; "all" or absent → every page; home is always included. */
+export function parsePages(input: string | undefined): PageChoice[] {
+  if (input === undefined || input.trim() === "" || input.trim().toLowerCase() === "all") return [...PAGE_CHOICES];
+  const wanted = input.toLowerCase().split(/[\s,]+/).filter(Boolean);
+  for (const w of wanted)
+    if (!(PAGE_CHOICES as readonly string[]).includes(w)) throw new CliError(`Unknown page "${w}". Choose from: ${PAGE_CHOICES.join(", ")} (or "all").`);
+  return PAGE_CHOICES.filter((p) => p === "home" || wanted.includes(p));
 }
 
 /** Collapse whitespace, strip control chars and wrapping quotes left by odd shells. */
@@ -123,6 +137,7 @@ Options
   --site=<name>            Target folder sites/<name>/ (sanitised to kebab-case)
   --direction="<text>"     Art / graphic direction, any length or punctuation
   --direction-file=<path>  Read the direction from a file instead
+  --pages=home,work,about  Pages to generate (default: all three; "home" = single page, no header)
   --name="<Brand>"         Display name (default: derived from the direction or site)
   --force-scaffold         Also rewrite entry files (index.html, main.tsx, vite/tailwind config)
   --no-install             Skip linking the new site into the workspace (pnpm install)

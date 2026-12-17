@@ -1,8 +1,8 @@
 {
   "direction": "Deep-ocean midnight navy with bioluminescent teal and warm amber signal light; slow liquid shader like ink in water; editorial serif display over precise Swiss grid; calm, scientific, high-trust; glass orb forms catching rim light — for an independent field research lab called Meridian Field Lab.",
   "passesCap": 2,
-  "nodes": 54,
-  "patched": 1,
+  "nodes": 124,
+  "patched": 3,
   "unresolved": 0,
   "records": [
     {
@@ -435,8 +435,578 @@
       "remaining": []
     },
     {
+      "path": "work/hero/hero-heading-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/hero/hero-text-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/hero/hero-cta-3",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/hero/hero-cta-4",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/hero",
+      "node": "section",
+      "status": "patched",
+      "passes": 1,
+      "issues": [
+        {
+          "family": "contrast",
+          "message": "hero copy over shader 2.24:1 < 4.5:1 (scrim 0.4)"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "path": "work/services/services-heading-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/services/services-text-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/services/services-card-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/services/services-card-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/services/services-card-3",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/services/services-card-4",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/services/services-card-5",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/services/services-card-6",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/services",
+      "node": "section",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/focus/focus-heading-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/focus/focus-text-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/focus/focus-feature-5",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/focus/focus-feature-6",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/focus/focus-feature-7",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/focus/focus-feature-8",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/focus/focus-media-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/focus/focus-cta-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/focus",
+      "node": "section",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/contact/contact-heading-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/contact/contact-text-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/contact/contact-cta-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/contact/contact-link-5",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/contact/contact-link-6",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/contact/contact-link-7",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/contact/contact-link-8",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work/contact",
+      "node": "section",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/hero/hero-heading-3",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/hero/hero-text-3",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/hero/hero-cta-5",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/hero/hero-cta-6",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/hero",
+      "node": "section",
+      "status": "patched",
+      "passes": 1,
+      "issues": [
+        {
+          "family": "contrast",
+          "message": "hero copy over shader 3.86:1 < 4.5:1 (scrim 0.4)"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "path": "about/story/story-heading-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/story/story-text-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/story/story-text-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/story/story-media-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/story",
+      "node": "section",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/principles/principles-heading-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/principles/principles-phrase-7",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/principles/principles-phrase-8",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/principles/principles-phrase-9",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/principles/principles-phrase-10",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/principles/principles-phrase-11",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/principles/principles-phrase-12",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/principles/principles-feature-5",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/principles/principles-feature-6",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/principles/principles-feature-7",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/principles/principles-feature-8",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/principles",
+      "node": "section",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/process/process-heading-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/process/process-text-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/process/process-text-2",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/process/process-media-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/process/process-cta-1",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/process",
+      "node": "section",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/contact/contact-heading-3",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/contact/contact-text-3",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/contact/contact-cta-3",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/contact/contact-link-9",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/contact/contact-link-10",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/contact/contact-link-11",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/contact/contact-link-12",
+      "node": "block",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about/contact",
+      "node": "section",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
       "path": "home",
       "node": "page",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "work",
+      "node": "page",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "about",
+      "node": "page",
+      "status": "pass",
+      "passes": 0,
+      "issues": [],
+      "remaining": []
+    },
+    {
+      "path": "site",
+      "node": "site",
       "status": "pass",
       "passes": 0,
       "issues": [],

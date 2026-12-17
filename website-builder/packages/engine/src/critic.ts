@@ -16,8 +16,10 @@ import {
   blocksOf,
   contrastRatio,
   mixHex,
+  normalizePath,
   parseSiteSpec,
   relativeLuminance,
+  splitHref,
   toneColors,
   type ArtDirection,
   type BentoSpan,
@@ -26,6 +28,7 @@ import {
   type PageNode,
   type SectionComponent,
   type SectionNode,
+  type NavItem,
   type SiteSpec,
 } from "@wsb/schema";
 
@@ -38,7 +41,7 @@ export interface Issue {
 }
 export interface NodeRecord {
   path: string;
-  node: "art" | "page" | "section" | "block";
+  node: "art" | "site" | "page" | "section" | "block";
   status: "pass" | "patched" | "unresolved";
   passes: number;
   issues: Issue[];
@@ -178,7 +181,7 @@ function longestWord(text: string): number {
   return Math.max(0, ...text.split(/\s+/).map((w) => w.replace(/\*/g, "").split(SHY).reduce((m, s) => Math.max(m, s.length), 0)));
 }
 
-const HREF = /^(#[a-z0-9][a-z0-9-]*|\/[\w\-./]*|https?:\/\/\S+|mailto:\S+@\S+|tel:[+\d\s()-]+)$/i;
+const HREF = /^(#[a-z0-9][a-z0-9-]*|\/[\w\-./]*(#[a-z0-9][a-z0-9-]*)?|https?:\/\/\S+|mailto:\S+@\S+|tel:[+\d\s()-]+)$/i;
 
 function truncateWords(s: string, max: number): string {
   if (s.length <= max) return s;
@@ -324,6 +327,19 @@ export function heroBackdrops(section: SectionNode, art: ArtDirection): string[]
   return art.graphics.shaderColors.map((c) => mixHex(c, t.bg, coverage));
 }
 
+/** Lowest scrim (≤0.9) that puts hero copy at AA over every shader colour; switch to the
+ * stronger left-wash layout if the centred one can't get there. */
+export function fitHeroScrim(s: SectionNode, art: ArtDirection): SectionNode {
+  const worst = (n: SectionNode) => Math.min(...heroBackdrops(n, art).map((bg) => contrastRatio(art.palette.ink, bg)));
+  for (const variant of s.variant === "centered" ? (["centered", "default"] as const) : ([s.variant] as const)) {
+    for (let scrim = Math.max(s.scrim, 0.2); scrim <= 0.9001; scrim += 0.02) {
+      const cand = { ...s, variant, scrim: Math.round(scrim * 100) / 100 };
+      if (worst(cand) >= AA) return cand;
+    }
+  }
+  return { ...s, variant: s.variant === "centered" ? "default" : s.variant, scrim: 0.9 };
+}
+
 function sectionChecker(art: ArtDirection): Check<SectionNode> {
   return (s) => {
     const issues: Issue[] = [];
@@ -462,7 +478,7 @@ function sectionPatcher(art: ArtDirection): Patch<SectionNode> {
     // contrast
     if (fams.has("contrast")) {
       if (contrastRatio(toneColors(next.tone, art).fg, toneColors(next.tone, art).bg) < AA) next = { ...next, tone: "base" };
-      if (s.component === "ShaderHeroStage") next = { ...next, scrim: Math.min(0.9, Math.round((next.scrim + 0.18) * 100) / 100) };
+      if (s.component === "ShaderHeroStage") next = fitHeroScrim(next, art);
     }
 
     // overflow: bento tiling
@@ -500,66 +516,137 @@ function collectAnchors(page: PageNode): Set<string> {
   return ids;
 }
 
-function checkPage(page: PageNode): Issue[] {
-  const issues: Issue[] = [];
-  const first = page.sections[0];
-  const last = page.sections[page.sections.length - 1];
-  if (first?.component !== "ShaderHeroStage") issues.push({ family: "structure", message: "page must open with ShaderHeroStage" });
-  if (last?.component !== "MinimalFooterCTA") issues.push({ family: "structure", message: "page must close with MinimalFooterCTA" });
-  const ids = new Set<string>();
-  for (const s of page.sections) {
-    if (ids.has(s.id)) issues.push({ family: "structure", message: `duplicate section id ${s.id}` });
-    ids.add(s.id);
-  }
-  const anchors = collectAnchors(page);
-  const walk = (bs: BlockNode[]) =>
-    bs.forEach((b) => {
-      if ((b.kind === "cta" || b.kind === "link") && b.props.href.startsWith("#") && !anchors.has(b.props.href.slice(1)))
-        issues.push({ family: "structure", message: `dead anchor ${b.props.href}` });
-      if (b.children) walk(b.children);
+/** slug → anchors on that page, for every page of the site. */
+type SiteIndex = Map<string, Set<string>>;
+function indexSite(pages: readonly PageNode[]): SiteIndex {
+  return new Map(pages.map((p) => [normalizePath(p.slug), collectAnchors(p)]));
+}
+
+/** Does an internal href resolve, seen from `from`? External links always "resolve". */
+export function resolves(href: string, from: PageNode, index: SiteIndex): boolean {
+  if (!href.startsWith("/") && !href.startsWith("#")) return true;
+  const { path, anchor } = splitHref(href);
+  const target = path === null ? normalizePath(from.slug) : normalizePath(path);
+  const anchors = index.get(target);
+  if (!anchors) return false;
+  return anchor === null || anchor === "" || anchors.has(anchor);
+}
+
+/** Closest working replacement for a dead internal link. */
+function repairHref(href: string, from: PageNode, index: SiteIndex): string {
+  const { path, anchor } = splitHref(href);
+  const target = path === null ? normalizePath(from.slug) : normalizePath(path);
+  const anchors = index.get(target);
+  if (anchors && path !== null) return target; // page exists, anchor doesn't → page top
+  if (anchor && index.get(normalizePath(from.slug))?.has(anchor)) return `#${anchor}`;
+  return index.get(normalizePath(from.slug))?.has("contact") ? "#contact" : "#main";
+}
+
+function pageChecker(index: SiteIndex): Check<PageNode> {
+  return (page) => {
+    const issues: Issue[] = [];
+    const first = page.sections[0];
+    const last = page.sections[page.sections.length - 1];
+    if (first?.component !== "ShaderHeroStage") issues.push({ family: "structure", message: "page must open with ShaderHeroStage" });
+    if (last?.component !== "MinimalFooterCTA") issues.push({ family: "structure", message: "page must close with MinimalFooterCTA" });
+    const ids = new Set<string>();
+    for (const s of page.sections) {
+      if (ids.has(s.id)) issues.push({ family: "structure", message: `duplicate section id ${s.id}` });
+      ids.add(s.id);
+    }
+    const live = new Map(index);
+    live.set(normalizePath(page.slug), collectAnchors(page));
+    const walk = (bs: BlockNode[]) =>
+      bs.forEach((b) => {
+        if ((b.kind === "cta" || b.kind === "link") && !resolves(b.props.href, page, live))
+          issues.push({ family: "structure", message: `dead link ${b.props.href}` });
+        if (b.children) walk(b.children);
+      });
+    page.sections.forEach((s) => walk(s.children));
+    for (let i = 1; i < page.sections.length; i++) {
+      const a = page.sections[i - 1]!;
+      const b = page.sections[i]!;
+      if (a.tone === b.tone && a.tone !== "base") issues.push({ family: "alignment", message: `adjacent ${a.tone} bands (${a.id}, ${b.id}) blur together` });
+    }
+    return issues;
+  };
+}
+
+function pagePatcher(index: SiteIndex): Patch<PageNode> {
+  return (page) => {
+    let sections = [...page.sections];
+    const hero = sections.findIndex((s) => s.component === "ShaderHeroStage");
+    if (hero > 0) sections.unshift(...sections.splice(hero, 1));
+    const footer = sections.findIndex((s) => s.component === "MinimalFooterCTA");
+    if (footer >= 0 && footer !== sections.length - 1) sections.push(...sections.splice(footer, 1));
+    const seen = new Set<string>();
+    sections = sections.map((s) => {
+      let id = s.id;
+      for (let k = 2; seen.has(id); k++) id = `${s.id}-${k}`;
+      seen.add(id);
+      return { ...s, id };
     });
-  page.sections.forEach((s) => walk(s.children));
-  for (let i = 1; i < page.sections.length; i++) {
-    const a = page.sections[i - 1]!;
-    const b = page.sections[i]!;
-    if (a.tone === b.tone && a.tone !== "base") issues.push({ family: "alignment", message: `adjacent ${a.tone} bands (${a.id}, ${b.id}) blur together` });
+    for (let i = 1; i < sections.length; i++) {
+      const prev = sections[i - 1]!;
+      const cur = sections[i]!;
+      if (prev.tone === cur.tone && cur.tone !== "base") sections[i] = { ...cur, tone: "base" };
+    }
+    const draft = { ...page, sections };
+    const live = new Map(index);
+    live.set(normalizePath(draft.slug), collectAnchors(draft));
+    const fix = (bs: BlockNode[]): BlockNode[] =>
+      bs.map((b) => {
+        const kids = b.children ? { children: fix(b.children) } : {};
+        if ((b.kind === "cta" || b.kind === "link") && !resolves(b.props.href, draft, live))
+          return { ...b, ...kids, props: { ...b.props, href: repairHref(b.props.href, draft, live) } } as BlockNode;
+        return { ...b, ...kids } as BlockNode;
+      });
+    return { ...draft, sections: draft.sections.map((s) => ({ ...s, children: fix(s.children) })) };
+  };
+}
+
+/* ------------------------------------------------------------------ */
+/* Site                                                                */
+/* ------------------------------------------------------------------ */
+
+function checkSite(spec: SiteSpec): Issue[] {
+  const issues: Issue[] = [];
+  const slugs = spec.pages.map((p) => normalizePath(p.slug));
+  if (new Set(slugs).size !== slugs.length) issues.push({ family: "structure", message: "duplicate page slugs" });
+  if (!slugs.includes("/")) issues.push({ family: "structure", message: "no page at /" });
+  if (spec.pages.length > 1) {
+    if (!spec.nav) issues.push({ family: "structure", message: "multi-page site without navigation" });
+    else {
+      const index = indexSite(spec.pages);
+      const home = spec.pages.find((p) => normalizePath(p.slug) === "/") ?? spec.pages[0]!;
+      for (const item of spec.nav) {
+        // "#x" nav items are resolved per page; require the anchor on every page.
+        const ok = item.href.startsWith("#")
+          ? spec.pages.every((p) => resolves(item.href, p, index))
+          : resolves(item.href, home, index);
+        if (!ok) issues.push({ family: "structure", message: `nav item "${item.label}" → ${item.href} does not resolve` });
+      }
+      const linked = new Set(spec.nav.map((n) => splitHref(n.href).path).filter((p): p is string => p !== null).map(normalizePath));
+      for (const s of slugs) if (!linked.has(s)) issues.push({ family: "structure", message: `page ${s} unreachable from navigation` });
+    }
   }
   return issues;
 }
 
-function patchPage(page: PageNode): PageNode {
-  let sections = [...page.sections];
-  // order
-  const hero = sections.findIndex((s) => s.component === "ShaderHeroStage");
-  if (hero > 0) sections.unshift(...sections.splice(hero, 1));
-  const footer = sections.findIndex((s) => s.component === "MinimalFooterCTA");
-  if (footer >= 0 && footer !== sections.length - 1) sections.push(...sections.splice(footer, 1));
-  // unique ids
+function patchSite(spec: SiteSpec): SiteSpec {
   const seen = new Set<string>();
-  sections = sections.map((s) => {
-    let id = s.id;
-    for (let k = 2; seen.has(id); k++) id = `${s.id}-${k}`;
-    seen.add(id);
-    return { ...s, id };
+  const pages = spec.pages.filter((p) => {
+    const s = normalizePath(p.slug);
+    if (seen.has(s)) return false;
+    seen.add(s);
+    return true;
   });
-  // tone rhythm
-  for (let i = 1; i < sections.length; i++) {
-    const prev = sections[i - 1]!;
-    const cur = sections[i]!;
-    if (prev.tone === cur.tone && cur.tone !== "base") sections[i] = { ...cur, tone: "base" };
-  }
-  const draft = { ...page, sections };
-  // dead anchors → nearest sensible target
-  const anchors = collectAnchors(draft);
-  const fallback = anchors.has("contact") ? "#contact" : "#main";
-  const fix = (bs: BlockNode[]): BlockNode[] =>
-    bs.map((b) => {
-      const kids = b.children ? { children: fix(b.children) } : {};
-      if ((b.kind === "cta" || b.kind === "link") && b.props.href.startsWith("#") && !anchors.has(b.props.href.slice(1)))
-        return { ...b, ...kids, props: { ...b.props, href: fallback } } as BlockNode;
-      return { ...b, ...kids } as BlockNode;
-    });
-  return { ...draft, sections: draft.sections.map((s) => ({ ...s, children: fix(s.children) })) };
+  if (!seen.has("/") && pages[0]) pages[0] = { ...pages[0], slug: "/" };
+  if (pages.length < 2) return { ...spec, pages };
+  const label = (p: PageNode) => (normalizePath(p.slug) === "/" ? "Home" : p.title.split(/\s+[—–-]\s+/)[0]!.slice(0, 24) || p.id);
+  const nav: NavItem[] = pages.map((p) => ({ label: label(p), href: normalizePath(p.slug) }));
+  if (pages.every((p) => collectAnchors(p).has("contact"))) nav.push({ label: "Contact", href: "#contact" });
+  return { ...spec, pages, nav: nav.slice(0, 7) };
 }
 
 /* ------------------------------------------------------------------ */
@@ -584,10 +671,15 @@ export function critique(spec: SiteSpec, art: ArtDirection): { spec: SiteSpec; a
       const audited = new Map(auditBlocks(added, path, records).map((b) => [b.id, b]));
       return { ...fixed, children: fixed.children.map((b) => audited.get(b.id) ?? b) };
     });
-    return refine({ ...page, sections }, page.id, "page", checkPage, patchPage, records);
+    return { ...page, sections };
   });
 
-  const finalSpec = parseSiteSpec({ ...spec, pages });
+  // Pages are audited against the whole site so cross-page links resolve.
+  const index = indexSite(pages);
+  const auditedPages = pages.map((page) => refine(page, page.id, "page", pageChecker(index), pagePatcher(index), records));
+  const site = refine({ ...spec, pages: auditedPages }, "site", "site", checkSite, patchSite, records);
+
+  const finalSpec = parseSiteSpec(site);
   const report: CritiqueReport = {
     passesCap: MAX_PASSES,
     nodes: records.length,

@@ -2,6 +2,7 @@ import { Component, useEffect, useMemo, type ComponentType, type ErrorInfo, type
 import {
   SECTION_COMPONENTS,
   parseArtDirection,
+  normalizePath,
   parseSiteSpec,
   type ArtDirection,
   type PageNode,
@@ -10,6 +11,8 @@ import {
 } from "@wsb/schema";
 import type { SectionComponentProps } from "./primitives/index.js";
 import { ArtDirectionProvider } from "./theme.js";
+import { useSitePath } from "./router.js";
+import { SiteHeader } from "./primitives/SiteHeader.js";
 import { ShaderHeroStage } from "./sections/ShaderHeroStage.js";
 import { EditorialSplitBand } from "./sections/EditorialSplitBand.js";
 import { BentoShowcaseGrid } from "./sections/BentoShowcaseGrid.js";
@@ -77,8 +80,7 @@ class SectionBoundary extends Component<{ name: string; children: ReactNode }, {
 }
 
 function pickPage(spec: SiteSpec, path: string): PageNode {
-  const norm = path.replace(/\/+$/, "") || "/";
-  return spec.pages.find((p) => p.slug === norm) ?? spec.pages[0]!;
+  return spec.pages.find((p) => normalizePath(p.slug) === path) ?? spec.pages[0]!;
 }
 
 export interface SiteRendererProps {
@@ -87,14 +89,16 @@ export interface SiteRendererProps {
   /** Raw art direction — validated here as well. */
   art: unknown;
   overrides?: OverrideMap;
-  /** Defaults to window.location.pathname. */
+  /** Pin the rendered path (tests, SSR). Omit to follow the URL with client-side routing. */
   path?: string;
 }
 
 export function SiteRenderer({ spec, art, overrides = {}, path }: SiteRendererProps) {
   const site = useMemo(() => parseSiteSpec(spec), [spec]);
   const direction: ArtDirection = useMemo(() => parseArtDirection(art), [art]);
-  const page = pickPage(site, path ?? (typeof window !== "undefined" ? window.location.pathname : "/"));
+  const slugs = useMemo(() => site.pages.map((p) => p.slug), [site]);
+  const current = useSitePath(slugs, path);
+  const page = pickPage(site, current);
 
   useEffect(() => {
     document.title = page.title;
@@ -112,11 +116,12 @@ export function SiteRenderer({ spec, art, overrides = {}, path }: SiteRendererPr
       <a className="wsb-skip" href="#main">
         Skip to content
       </a>
-      <main id="main" className="w-full overflow-x-clip">
+      {site.nav ? <SiteHeader brand={direction.name} nav={site.nav} path={normalizePath(page.slug)} /> : null}
+      <main id="main" tabIndex={-1} className="w-full overflow-x-clip outline-none">
         {page.sections.map((section, i) => {
           const Section = resolveSection(section.component, overrides);
           return (
-            <SectionBoundary key={section.id} name={section.component}>
+            <SectionBoundary key={`${page.id}/${section.id}`} name={section.component}>
               <Section section={section} art={direction} index={i} />
             </SectionBoundary>
           );

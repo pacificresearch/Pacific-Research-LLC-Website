@@ -65,7 +65,8 @@ screenshots. See `docs/VERIFY.md`.
 
 `pnpm dev` alone serves `sites/demo` (set `SITE=<name>` to pick another on macOS/Linux).
 
-Generator options: `--name="Brand"`, `--direction-file=path.txt`, `--dry-run` (plan +
+Generator options: `--pages=home,work,about` (default all three, with a header nav and
+client-side routing; `--pages=home` gives a single page with no header), `--name="Brand"`, `--direction-file=path.txt`, `--dry-run` (plan +
 critique, write nothing), `--force-scaffold` (rewrite entry files), `--no-install`,
 `--allow-shared` (lets the writer touch `packages/` — only for an explicitly requested
 shared fix). Exit codes: 0 ok · 2 bad arguments · 3 critic left a node unresolved ·
@@ -92,6 +93,14 @@ It resolves symlinks and refuses anything outside `sites/<name>/`. On regenerati
 `pageTree.json`, `artDirection.ts` and `index.html` are rewritten. The other entry
 files are created once and then kept, and `overrides/` and `assets/` are never
 touched.
+
+**Pages and routing.** Multi-page sites get a fixed header (`SiteHeader`, mobile
+disclosure menu) and a small client-side router. It handles same-origin links to known page
+slugs, history, scroll restore, focus on page change, and native `#anchor` links. The
+critic resolves every link site-wide (`/work#focus` must name a real page and section),
+and a site-level node checks the nav reaches every page. `public/_redirects` gives
+Netlify an SPA fallback so deep links load. Other static hosts need their own
+"rewrite everything to index.html" rule.
 
 **Overrides.** `sites/<name>/overrides/<SectionComponent>.tsx` (default export) wins
 over the shared component for that site only; see `overrides/README.md` in a site.

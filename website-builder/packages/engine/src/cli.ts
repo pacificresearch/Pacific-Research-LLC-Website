@@ -38,7 +38,8 @@ function main(): number {
   console.log(`  art: ${art.scheme} · ${art.graphics.shader} shader · ${art.graphics.model} model · ${art.typography.voice} · motion ${art.motion.intensity}`);
   console.log(`  mood: ${art.mood.join(", ")}`);
   const blocks = spec.pages.reduce((n, p) => n + p.sections.reduce((m, s) => m + s.children.length, 0), 0);
-  console.log(`  tree: ${spec.pages.length} page · ${spec.pages[0]!.sections.length} sections · ${blocks} blocks`);
+  const sections = spec.pages.reduce((n, p) => n + p.sections.length, 0);
+  console.log(`  tree: ${spec.pages.length} page${spec.pages.length === 1 ? "" : "s"} (${spec.pages.map((p) => p.slug).join(" ")}) · ${sections} sections · ${blocks} blocks${spec.nav ? ` · nav ${spec.nav.length}` : ""}`);
 
   console.log(`\nPass 2 — critique & patch (cap ${report.passesCap} passes/node)`);
   console.log(`  audited ${report.nodes} nodes · ${report.nodes - report.patched - report.unresolved} clean · ${report.patched} patched · ${report.unresolved} unresolved`);

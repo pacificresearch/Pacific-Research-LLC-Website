@@ -200,12 +200,23 @@ export const PageNodeSchema = z.object({
 });
 export type PageNode = z.infer<typeof PageNodeSchema>;
 
+/** Internal page path, optionally with a section anchor: "/", "/work", "/about#team", "#contact". */
+export const InternalHref = z.string().regex(/^(\/[a-z0-9-/]*)?(#[a-z0-9][a-z0-9-]*)?$/).min(1);
+
+export const NavItemSchema = z.object({
+  label: z.string().min(1).max(24),
+  href: InternalHref,
+});
+export type NavItem = z.infer<typeof NavItemSchema>;
+
 export const SiteSpecSchema = z.object({
   $schema: z.string().optional(),
   version: z.literal(1),
   site: z.string().regex(/^[a-z0-9][a-z0-9-]{0,47}$/),
   title: z.string().min(1).max(70),
   generatedAt: z.string(),
+  /** Optional header navigation. Absent = no header (single-page sites stay as they were). */
+  nav: z.array(NavItemSchema).min(1).max(7).optional(),
   pages: z.array(PageNodeSchema).min(1),
 });
 export type SiteSpec = z.infer<typeof SiteSpecSchema>;
@@ -329,4 +340,16 @@ export function toneColors(tone: SectionNode["tone"], art: ArtDirection): ToneCo
     default:
       return { bg: p.background, fg: p.ink, muted: p.inkMuted, accent: p.accent, line: mixHex(p.background, p.ink, 0.14) };
   }
+}
+
+/** Split an internal href into its page path (or null for same-page) and anchor. */
+export function splitHref(href: string): { path: string | null; anchor: string | null } {
+  const m = /^(\/[^#]*)?(?:#(.*))?$/.exec(href);
+  return { path: m?.[1] ?? null, anchor: m?.[2] ?? null };
+}
+
+/** Normalise a path: no trailing slash except the root. */
+export function normalizePath(path: string): string {
+  const p = path.replace(/\/+$/, "");
+  return p === "" ? "/" : p;
 }

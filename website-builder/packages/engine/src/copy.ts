@@ -117,6 +117,15 @@ export interface CopyDeck {
   rhythm: { eyebrow: string; title: string; phrases: string[]; steps: Array<[string, string]> };
   spotlight: { eyebrow: string; title: string; intro: string; features: Array<[string, string]>; alt: string; cta: string };
   closing: { eyebrow: string; title: string; body: string; cta: string };
+  work: {
+    hero: { eyebrow: string; title: string; lead: string };
+    showcase: { eyebrow: string; title: string; intro: string; cards: Array<{ title: string; body: string; tag: string }> };
+  };
+  about: {
+    hero: { eyebrow: string; title: string; lead: string };
+    story: { eyebrow: string; title: string; paras: [string, string]; caption: string; alt: string };
+    process: { eyebrow: string; title: string; paras: [string, string]; alt: string };
+  };
 }
 
 export function writeCopy(art: ArtDirection, seed: string): CopyDeck {
@@ -178,6 +187,45 @@ export function writeCopy(art: ArtDirection, seed: string): CopyDeck {
       features: rng.sample(domain.offerings, 4).map(([t, b]) => [t, b] as [string, string]),
       alt: `Interactive ${art.graphics.model} that turns as you drag`,
       cta: "Discuss your project",
+    },
+    work: {
+      hero: {
+        eyebrow: `${name} · Work`,
+        title: rng.pick([`${cap(domain.noun)} in *practice*.`, `What we *deliver*.`, `The work, *up close*.`]),
+        lead: `Every capability below is scoped, staffed and run with the same ${m1} discipline, so you know exactly what you are getting and who is accountable for it.`,
+      },
+      showcase: {
+        eyebrow: "Capabilities",
+        title: `Everything ${name} *offers*.`,
+        intro: `Combine what you need. Each engagement is shaped around the requirement, never a fixed package.`,
+        cards: domain.offerings.map(([title, body], i) => ({ title, body, tag: tags[i % tags.length]! })),
+      },
+    },
+    about: {
+      hero: {
+        eyebrow: `${name} · About`,
+        title: rng.pick([`Built on *${m1}* principles.`, `Who we are, *plainly*.`, `A ${m3} team with *${m2}* standards.`]),
+        lead: `${name} exists to ${domain.verb}. Here is how we think, how we work, and what you can hold us to.`,
+      },
+      story: {
+        eyebrow: "Our story",
+        title: rng.pick([`Small by design. *Serious* by default.`, `Why we *started*.`]),
+        paras: [
+          `We started ${name} because too much ${domain.noun} arrives late, unclear or unaccountable. We wanted to build the partner we would want to hire: ${m1}, ${m3} and direct.`,
+          `That still shapes every decision. Clear scope before work begins, one accountable lead throughout, and honest reporting when something needs to change.`,
+        ],
+        caption: `Fig. 02 — ${cap(m1)} study`,
+        alt: `Abstract ${art.graphics.model} form in ${m1} light`,
+      },
+      process: {
+        eyebrow: "How we work",
+        title: rng.pick([`Four steps, *no surprises*.`, `A process you can *see*.`]),
+        paras: [
+          domain.steps.map(([t, b]) => `${t}: ${b.replace(/\.$/, "")}.`).slice(0, 2).join(" "),
+          domain.steps.map(([t, b]) => `${t}: ${b.replace(/\.$/, "")}.`).slice(2).join(" "),
+        ],
+        alt: `Second view of the ${art.graphics.model} form`,
+      },
     },
     closing: {
       eyebrow: "Next step",

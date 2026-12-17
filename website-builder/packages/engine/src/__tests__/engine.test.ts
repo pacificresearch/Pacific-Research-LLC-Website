@@ -4,8 +4,8 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { test } from "node:test";
 import { parseSiteSpec } from "@wsb/schema";
-import { CliError, parseArgs, sanitizeSiteName } from "../args.js";
-import { bentoRows, critique, retileBento } from "../critic.js";
+import { CliError, parseArgs, parsePages, sanitizeSiteName } from "../args.js";
+import { bentoRows, critique, resolves, retileBento } from "../critic.js";
 import { interpretDirection } from "../direction.js";
 import { generateSite } from "../generate.js";
 import { PathGuardError, SiteWriter } from "../guard.js";
@@ -108,4 +108,49 @@ test("bento retile fills every row", () => {
   for (const spans of [["sm"], ["sm", "sm"], ["lg", "md"], ["md", "sm", "lg", "sm"]] as const) {
     assert.equal(bentoRows(retileBento([...spans])).leftover, 0, spans.join(","));
   }
+});
+
+/* ---------------- multi-page ---------------- */
+
+test("pages: parse, default all, home always included", () => {
+  assert.deepEqual(parsePages(undefined), ["home", "work", "about"]);
+  assert.deepEqual(parsePages("about"), ["home", "about"]);
+  assert.deepEqual(parsePages("work, HOME"), ["home", "work"]);
+  assert.throws(() => parsePages("blog"), CliError);
+});
+
+test("multi-page: nav covers every page and every link resolves site-wide", () => {
+  const art = interpretDirection("cosmic nebula, celestial violet", "mp");
+  const { spec, report } = critique(planSite(art, "mp"), art);
+  assert.equal(report.unresolved, 0);
+  assert.deepEqual(spec.pages.map((p) => p.slug), ["/", "/work", "/about"]);
+  assert.ok(spec.nav);
+  for (const slug of ["/", "/work", "/about"]) assert.ok(spec.nav!.some((n) => n.href === slug), slug);
+  const index = new Map(spec.pages.map((p) => [p.slug, new Set(["main", "top", ...p.sections.map((s) => s.id)])]));
+  for (const page of spec.pages)
+    for (const s of page.sections)
+      for (const b of s.children)
+        if (b.kind === "cta" || b.kind === "link") assert.ok(resolves(b.props.href, page, index), `${page.slug} ${b.props.href}`);
+});
+
+test("single page: no nav, only on-page anchors", () => {
+  const art = interpretDirection("calm ocean", "sp");
+  const { spec } = critique(planSite(art, "sp", ["home"]), art);
+  assert.equal(spec.pages.length, 1);
+  assert.equal(spec.nav, undefined);
+});
+
+test("critic repairs dead cross-page links and a nav missing a page", () => {
+  const art = interpretDirection("ember desert warm", "dl");
+  const spec = planSite(art, "dl");
+  const about = spec.pages.find((p) => p.slug === "/about")!;
+  const cta = about.sections[0]!.children.find((b) => b.kind === "cta")!;
+  if (cta.kind === "cta") cta.props.href = "/blog#nowhere";
+  spec.nav = spec.nav!.filter((n) => n.href !== "/work");
+  const { spec: fixed, report } = critique(spec, art);
+  assert.equal(report.unresolved, 0);
+  const statuses = Object.fromEntries(report.records.map((r) => [r.path, r.status]));
+  assert.equal(statuses.about, "patched");
+  assert.equal(statuses.site, "patched");
+  assert.ok(fixed.nav!.some((n) => n.href === "/work"));
 });
