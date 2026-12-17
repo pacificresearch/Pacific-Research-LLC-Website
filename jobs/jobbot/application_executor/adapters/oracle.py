@@ -242,6 +242,35 @@ def _postal_once(page, inp, value: str, log):
         page.wait_for_timeout(1500)
 
 
+def _page_tab(page, n: int):
+    return page.locator(":is(button,a,li):visible").filter(has_text=re.compile(rf"^\s*{n}\s*$"))
+
+
+def _recheck_zip_from_last_page(page, pr, log):
+    """Northwell 1826-1828 (12/16-17): the ZIP picked on page 1 is blank at submit, whatever we do on page 1.
+    What persisted (1766, verified live, then CONFIRMED): from the last page jump back to page 1 with the page
+    tab, pick the ZIP there, and jump forward again. Only acts when the ZIP on page 1 is not committed."""
+    want = ((pr.get("address") or {}).get("postal_code") or "").strip()
+    tabs = [n for n in range(2, 9) if _page_tab(page, n).count()]
+    if not want or not tabs or not _page_tab(page, 1).count():
+        return
+    last = max(tabs)
+    try:
+        _page_tab(page, 1).first.click()
+        page.wait_for_timeout(5000)
+        z = page.locator("input[name=postalCode]:visible")
+        if z.count() and not (z.first.input_value().strip() and _zip_committed(z.first)):
+            _postal(page, z.first, want, log)
+            page.wait_for_timeout(1500)
+            log.append({"field": "postalCode", "value": "re-picked from page 1 after reaching the last page"})
+        _page_tab(page, last).first.click()
+        page.wait_for_timeout(5000)
+    except Exception as e:
+        log.append({"field": "postalCode", "value": f"page-1 ZIP recheck failed: {str(e)[:120]}"})
+    if not page.locator("button:visible:has-text('Submit')").count():
+        raise Blocked(["[Oracle] could not return to the submit page after the ZIP recheck — not submitting"])
+
+
 def _fill_contact(page, pr, job, alias, log):
     c, addr = pr["contact"], pr.get("address") or {}
     first, last = c["name"].split()[0], c["name"].split()[-1]
@@ -553,6 +582,7 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
         if blocked:
             raise Blocked(blocked)
         if page.locator("button:visible:has-text('Submit')").count():
+            _recheck_zip_from_last_page(page, pr, log)
             _drop_unnamed_licenses(page, log, evid)
             for nm in ("addressLine1", "postalCode", "city", "lastName", "firstName"):
                 box = page.locator(f"input[name={nm}]:visible")
