@@ -594,6 +594,20 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
             # Northwell 1827 (12/16): the résumé re-import blanks the ZIP a few seconds AFTER the post-upload refill;
             # re-check right before leaving the contact page
             page.wait_for_timeout(4000)
+            want_zip = ((pr.get("address") or {}).get("postal_code") or "").strip()
+            if want_zip and zp.first.evaluate(
+                    "e => !!(e.closest('.input-row')||e.parentElement.parentElement).querySelector('.cx-select-container')"):
+                # Northwell 1827 (12/17): a ZIP picked BEFORE the résumé upload looks committed (text + reset button)
+                # yet is blank at submit; picked as the LAST action on the page it persists (verified live on 1766).
+                # So: clear it and pick it again right before leaving the contact page.
+                rb = zp.first.locator("xpath=ancestor::div[contains(@class,'input-row')][1]").locator(
+                    "button.icon-clear, button[id$=reset-button]")
+                if rb.count():
+                    rb.first.click()
+                    page.wait_for_timeout(1500)
+                _postal(page, zp.first, want_zip, log)
+                page.wait_for_timeout(1500)
+                log.append({"field": "postalCode", "value": "re-picked as the last action before leaving the page"})
             if not zp.first.input_value().strip() or not _zip_committed(zp.first):
                 _fill_contact(page, pr, job, alias, log)
                 page.wait_for_timeout(1500)
