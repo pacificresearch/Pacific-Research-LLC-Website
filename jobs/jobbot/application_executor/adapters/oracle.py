@@ -401,6 +401,58 @@ def _drop_unnamed_licenses(page, log, evid=None):
             return  # the click did not remove it; stop rather than loop
         log.append({"field": "licenses", "value": "removed an empty 'Unnamed License' tile from résumé parsing"})
 
+def _drop_uncataloged_license_tiles(page, log, evid=None):
+    """Providence 1726 (12/17): résumé parsing creates license tiles with a Title but an empty required
+    'License or Certificate' catalog picklist ("Fields to fix: 1"). Choosing a catalog entry could misstate a
+    credential, so remove only tiles whose sole invalid field is that picklist; the CV still lists them."""
+    removed = 0
+    for _ in range(25):
+        marks = page.get_by_text(re.compile(r"Fields to fix", re.I))
+        target = None
+        for i in range(marks.count()):
+            tile = marks.nth(i).locator("xpath=ancestor::*[@data-profile-item-tile][1]")
+            if not tile.count():
+                continue
+            edit = tile.first.locator("button.apply-flow-profile-item-tile__edit-item-icon, button[aria-label=Edit]")
+            if not edit.count():
+                continue
+            edit.first.click(timeout=5000)
+            page.wait_for_timeout(2500)
+            inv = page.evaluate("""() => [...document.querySelectorAll('.input-row--invalid')]
+                .filter(e => e.offsetParent).map(e => (e.innerText || '').trim())""")
+            page.keyboard.press("Escape")
+            page.wait_for_timeout(800)
+            cancel = page.locator("button:visible").filter(has_text=re.compile(r"^\s*cancel\s*$", re.I))
+            if cancel.count():
+                cancel.first.click()
+                page.wait_for_timeout(1200)
+            if inv and all(re.match(r"License or Certificate", t) for t in inv):
+                target = tile.first
+                break
+        if target is None:
+            break
+        label = (target.get_attribute("aria-label") or "")[:80]
+        before = page.get_by_text(re.compile(r"Fields to fix", re.I)).count()
+        target.locator("button.apply-flow-profile-item-tile__delete-icon, button[aria-label=Delete]").first.click(timeout=5000)
+        page.wait_for_timeout(1500)
+        dlg = page.locator("[role=dialog]:visible, [role=alertdialog]:visible, .oj-dialog:visible")
+        if dlg.count():
+            yes = dlg.last.locator("button:visible").filter(has_text=re.compile(r"\b(yes|delete|remove|ok|confirm)\b", re.I))
+            if yes.count():
+                yes.last.click()
+        page.wait_for_timeout(2000)
+        if page.get_by_text(re.compile(r"Fields to fix", re.I)).count() >= before:
+            if evid is not None:
+                try:
+                    page.screenshot(path=str(evid / "license_fix_failed.png"), full_page=True)
+                except Exception:
+                    pass
+            break
+        removed += 1
+        log.append({"field": "licenses", "value": f"removed résumé-parsed license tile with no catalog entry: {label}"})
+    return removed
+
+
 def _type_name(box, name: str) -> None:
     """Mount Sinai 1099 (12/16): a pasted e-signature shows but knockout keeps it 'required'; type it key by key."""
     box.click()
@@ -597,6 +649,8 @@ def open_and_fill(page, url, job, pr, app_row, evid, wait_human_seconds=0):
                     cbox.first.input_value().strip().lower() != want_city:
                 raise Blocked([f"[Oracle] City shows '{cbox.first.input_value().strip()}' but profile address is "
                                f"'{want_city.title()}' — not submitting a wrong address"])
+            if page.get_by_text(re.compile(r"Fields to fix", re.I)).count():
+                _drop_uncataloged_license_tiles(page, log, evid)
             if page.get_by_text(re.compile(r"Fields to fix", re.I)).count():
                 page.screenshot(path=str(evid / "fields_to_fix.png"), full_page=True)
                 (evid / "fields_to_fix.txt").write_text(page.inner_text("body"))
