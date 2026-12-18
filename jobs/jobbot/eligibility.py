@@ -71,7 +71,9 @@ def screen(job: dict, facts: dict) -> dict:
     crc_lane = not re.search(r"\b(manager|director|head|chief|vice president|vp|officer|administrator)\b", title, re.I)
     # Andrew 12/15: research manager / project manager roles at academic medical centers and health systems
     # (where his interviews came from) use a $95K posted-max floor; $120K stays everywhere else
-    if re.search(r"research|clinical trial|clinical stud|trials office|cancer (center|institute)", title, re.I):
+    from .tracks import _research_heavy   # 12/18: generic titles (e.g. "Industry Office Program Manager") at AMCs
+    if re.search(r"research|clinical trial|clinical stud|trials office|cancer (center|institute)", title, re.I) \
+            or _research_heavy((job.get("description") or "").lower()[:8000]):
         from .job_scoring import is_health_system, HEALTH_SYSTEM_RX
         emp = (job.get("employer") or "").lower()
         # ATS-independent: hand-sourced AMC roles often come in with ats='other'

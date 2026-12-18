@@ -53,6 +53,11 @@ COMPELLING_CRC_RX = re.compile(r"infectious|covid|long covid|pasc|vaccine|decent
                                r"platform trial|nih[- ]funded|multi-?site|emergency medicine|trauma|pediatric emergency")
 
 
+def _research_heavy(text: str) -> bool:
+    """Description is about running clinical research, not a passing mention of 'research'/'study'."""
+    return len(re.findall(r"clinical (trial|research|stud)|\birb\b|protocol|investigator|sponsor", text)) >= 4
+
+
 def track_for(job: dict, category: str | None = None) -> str:
     title = job.get("title") or ""
     t = title.lower()
@@ -68,7 +73,7 @@ def track_for(job: dict, category: str | None = None) -> str:
     if base in ("pm_manager", "supervisor_lead"):
         if etype in ("cro", "industry_other") and re.search(r"clinical (trial|study|operations)|\bctm\b|site", t):
             return "clinical_ops_industry"
-        return "research_pm" if RESEARCH_RX.search(t) or RESEARCH_RX.search(text[:1500]) else "healthcare_program"
+        return "research_pm" if RESEARCH_RX.search(t) or _research_heavy(text) else "healthcare_program"
     if base in ("crc_senior", "regulatory_quality", "data_analyst"):
         return "senior_crc"
     if base == "crc_routine":
