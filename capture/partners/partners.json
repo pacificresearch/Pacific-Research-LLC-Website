@@ -1,782 +1,905 @@
 {
-  "_about": "PRG partner registry (Andrew, 12-16): every company PRG has met. The daily SAM run and the state/local sweep flag notices each partner and PRG could team on. Identity, UEI, NAICS and SDVOSB fields come from SAM.gov's entity API (pulled 2026-12-16), never typed by hand. 'what_they_do' and 'relationship' come from the partner's own emails or SAM narrative. Edit 'match' to tune what gets flagged. Add a partner by copying a block and re-pulling SAM.",
-  "_fields": {
-    "status": "met = replied or talked; nda = NDA in force; supplier = distributor/dealer relationship",
-    "sam_sdvosb": "SAM business-type assertion, not proof of an SBA VetCert. Check search.certifications.sba.gov before a set-aside bid.",
-    "match.naics_alone": "a notice under one of these NAICS is flagged on the code alone",
-    "match.psc_alone": "same, for PSC (product/service) codes",
-    "match.naics_with_keyword": "flagged only if a keyword also appears in the title or description",
-    "match.keywords": "lower-case phrases naming WORK the partner says it does (traceable to capability_source). Never an agency or buyer name. One hit in the TITLE flags it; a hit in the description needs a listed code.",
-    "match.exclude": "phrases that veto a flag (e.g. a different trade with the same words)",
-    "capability_source": "Where the match rules come from. capability_statement = keywords and codes are taken from the partner's own capability statement (doc + date); supplier_catalog = product line from the supplier; none = no statement on file yet, flags are looser and say so."
+ "_about": "PRG partner registry (Andrew, 12-16): every company PRG has met. The daily SAM run and the state/local sweep flag notices each partner and PRG could team on. Identity, UEI, NAICS and SDVOSB fields come from SAM.gov's entity API (pulled 2026-12-16), never typed by hand. 'what_they_do' and 'relationship' come from the partner's own emails or SAM narrative. Edit 'match' to tune what gets flagged. Add a partner by copying a block and re-pulling SAM.",
+ "_fields": {
+  "status": "met = replied or talked; nda = NDA in force; supplier = distributor/dealer relationship",
+  "sam_sdvosb": "SAM business-type assertion, not proof of an SBA VetCert. Check search.certifications.sba.gov before a set-aside bid.",
+  "match.naics_alone": "a notice under one of these NAICS is flagged on the code alone",
+  "match.psc_alone": "same, for PSC (product/service) codes",
+  "match.naics_with_keyword": "flagged only if a keyword also appears in the title or description",
+  "match.keywords": "lower-case phrases naming WORK the partner says it does (traceable to capability_source). Never an agency or buyer name. One hit in the TITLE flags it; a hit in the description needs a listed code.",
+  "match.exclude": "phrases that veto a flag (e.g. a different trade with the same words)",
+  "capability_source": "Where the match rules come from. capability_statement = keywords and codes are taken from the partner's own capability statement (doc + date); supplier_catalog = product line from the supplier; none = no statement on file yet, flags are looser and say so.",
+  "sam_registered": "false = company has no SAM registration or UEI (allowed for subs and suppliers). Before a first-tier subcontract of $30K or more PRG must report the sub's UEI (FAR 52.204-10), so the sub then gets a free UEI at sam.gov."
+ },
+ "partners": [
+  {
+   "id": "burnbot",
+   "name": "BurnBot",
+   "legal_name": "BURNBOT INC",
+   "uei": "CNPWR7QVUCM1",
+   "cage": "9HV59",
+   "hq": "South San Francisco, CA",
+   "website": "www.burnbot.com",
+   "sam_naics": [
+    "113310",
+    "115310"
+   ],
+   "sam_primary_naics": "115310",
+   "sam_sdvosb": false,
+   "status": "met",
+   "contact": "Ford Ainslie (cc William Robbins, Lorelei Norby)",
+   "relationship": "Intro call held Tue 12-15. Thread subject: 'Teaming on federal contracts: SDVOSB prime for BurnBot'.",
+   "what_they_do": "Prescribed burning and wildfire fuel reduction (SAM: support activities for forestry, logging).",
+   "role": "PRG primes on set-asides; BurnBot performs the burn / fuels work.",
+   "match": {
+    "naics_alone": [],
+    "psc_alone": [],
+    "naics_with_keyword": [
+     "115310",
+     "113310",
+     "561730",
+     "562119",
+     "541620",
+     "115112"
+    ],
+    "psc_with_keyword": [
+     "F003",
+     "F004",
+     "F099",
+     "F005"
+    ],
+    "keywords": [
+     "prescribed burn",
+     "prescribed fire",
+     "pile burn",
+     "hazardous fuel",
+     "fuels reduction",
+     "fuel reduction",
+     "fuels treatment",
+     "fuel treatment",
+     "fuel break",
+     "fuelbreak",
+     "wildfire mitigation",
+     "wildfire risk",
+     "defensible space",
+     "vegetation management",
+     "mastication",
+     "slash pile",
+     "brush clearing",
+     "wildland fire",
+     "fire break",
+     "firebreak"
+    ],
+    "exclude": [
+     "fire alarm",
+     "fire sprinkler",
+     "fire extinguisher",
+     "fire suppression system"
+    ]
+   },
+   "capability_source": {
+    "type": "none",
+    "note": "No capability statement on file. Profile from SAM registration, website and our emails. Ask for one; flags are a looser fit until then."
+   }
   },
-  "partners": [
-    {
-      "id": "burnbot",
-      "name": "BurnBot",
-      "legal_name": "BURNBOT INC",
-      "uei": "CNPWR7QVUCM1",
-      "cage": "9HV59",
-      "hq": "South San Francisco, CA",
-      "website": "www.burnbot.com",
-      "sam_naics": [
-        "113310",
-        "115310"
-      ],
-      "sam_primary_naics": "115310",
-      "sam_sdvosb": false,
-      "status": "met",
-      "contact": "Ford Ainslie (cc William Robbins, Lorelei Norby)",
-      "relationship": "Intro call held Tue 12-15. Thread subject: 'Teaming on federal contracts: SDVOSB prime for BurnBot'.",
-      "what_they_do": "Prescribed burning and wildfire fuel reduction (SAM: support activities for forestry, logging).",
-      "role": "PRG primes on set-asides; BurnBot performs the burn / fuels work.",
-      "match": {
-        "naics_alone": [],
-        "psc_alone": [],
-        "naics_with_keyword": [
-          "115310",
-          "113310",
-          "561730",
-          "562119",
-          "541620",
-          "115112"
-        ],
-        "psc_with_keyword": [
-          "F003",
-          "F004",
-          "F099",
-          "F005"
-        ],
-        "keywords": [
-          "prescribed burn",
-          "prescribed fire",
-          "pile burn",
-          "hazardous fuel",
-          "fuels reduction",
-          "fuel reduction",
-          "fuels treatment",
-          "fuel treatment",
-          "fuel break",
-          "fuelbreak",
-          "wildfire mitigation",
-          "wildfire risk",
-          "defensible space",
-          "vegetation management",
-          "mastication",
-          "slash pile",
-          "brush clearing",
-          "wildland fire",
-          "fire break",
-          "firebreak"
-        ],
-        "exclude": [
-          "fire alarm",
-          "fire sprinkler",
-          "fire extinguisher",
-          "fire suppression system"
-        ]
-      },
-      "capability_source": {
-        "type": "none",
-        "note": "No capability statement on file. Profile from SAM registration, website and our emails. Ask for one; flags are a looser fit until then."
-      }
-    },
-    {
-      "id": "microhealth",
-      "name": "MicroHealth",
-      "legal_name": "MICROHEALTH LLC",
-      "uei": "C1RQANT6CG57",
-      "cage": "6KG35",
-      "hq": "Vienna, VA",
-      "website": "www.microhealthllc.com",
-      "sam_naics_count": 58,
-      "sam_primary_naics": "541715",
-      "sam_sdvosb": true,
-      "status": "nda",
-      "contact": "Drew Lee, John Lee, Phillip Edmonds; contracts: Calvin Nguyen",
-      "relationship": "General NDA fully executed 12-03. Call held 12-01. Prime on DHA OMNIBUS IV; wants to grow research operations. Not pursuing NIMHD.",
-      "what_they_do": "Health IT and research operations for DoD/DHA and federal health (SAM primary: R&D in physical, engineering and life sciences).",
-      "role": "MicroHealth primes large DHA work with PRG as research-ops sub; on SDVOSB set-asides either can prime and the other counts as similarly situated.",
-      "match": {
-        "naics_alone": [],
-        "psc_alone": [],
-        "naics_with_keyword": [
-          "541715",
-          "541511",
-          "541512",
-          "541519",
-          "541611",
-          "541690"
-        ],
-        "psc_with_keyword": [
-          "AN11",
-          "AN12",
-          "AN13",
-          "AJ11",
-          "DA01",
-          "DA10",
-          "DB10",
-          "R408",
-          "R499"
-        ],
-        "keywords": [
-          "healthcare it",
-          "health it",
-          "health information technology",
-          "electronic health record",
-          "ehr modernization",
-          "health records",
-          "health information exchange",
-          "telehealth",
-          "virtual health",
-          "clinical information system",
-          "medical device integration",
-          "medical simulation",
-          "credentialing and privileging",
-          "health data",
-          "public health data",
-          "clinical research",
-          "clinical trial",
-          "research operations",
-          "medical research",
-          "biomedical research",
-          "health interoperability",
-          "ehr interoperability",
-          "medical data interoperability",
-          "health data warehouse"
-        ],
-        "exclude": [
-          "animal care",
-          "animal husbandry",
-          "vivarium",
-          "laboratory animal",
-          "veterinary"
-        ]
-      },
-      "capability_source": {
-        "type": "capability_statement",
-        "doc": "MicroHealth-CapStmt-AllCapabilities (2026).pdf",
-        "received": "2026-11-19",
-        "via": "Drew Lee email, NIMHD teaming thread",
-        "also": "Drew Lee 11-19: 'interested in research operation work to expand our capabilities' (the PRG research-ops seam)"
-      }
-    },
-    {
-      "id": "forrey",
-      "name": "Forrey Services (SDVOSB)",
-      "legal_name": "FORREY SERVICES, INC.",
-      "uei": "JMZ7EMW97Y74",
-      "cage": "18F26",
-      "hq": "Huntington Beach, CA",
-      "website": "https://www.forreyservices.com",
-      "sam_naics": [
-        "541219",
-        "541611",
-        "541612",
-        "561110",
-        "611430"
-      ],
-      "sam_primary_naics": "541611",
-      "sam_sdvosb": true,
-      "status": "met",
-      "contact": "Gabe Forrey",
-      "relationship": "Replied 12-15; Andrew offered calls 12-22, 12-23 or 12-28. SBA SDVOSB certified 2026 (his email).",
-      "what_they_do": "Healthcare operations, health system optimization, revenue cycle management and program management for DoD, VA and federal health (SAM narrative). Navy healthcare ops; built a surgical group's business side.",
-      "role": "Either primes on SDVOSB healthcare-ops set-asides; both SDVOSB, so the sub's share counts toward the prime's 50%.",
-      "match": {
-        "naics_alone": [],
-        "psc_alone": [],
-        "naics_with_keyword": [
-          "541611",
-          "541219",
-          "561110"
-        ],
-        "psc_with_keyword": [
-          "R408",
-          "R499",
-          "R703"
-        ],
-        "keywords": [
-          "revenue cycle",
-          "medical billing",
-          "medical coding",
-          "coding workflow",
-          "charge capture",
-          "denial",
-          "accounts receivable",
-          "third party collection",
-          "third-party collection",
-          "other health insurance",
-          "uniform business office",
-          "business office",
-          "purchased care",
-          "purchased-care",
-          "referral management",
-          "referral recapture",
-          "right of first refusal",
-          "tricare operations",
-          "healthcare business",
-          "staffing model",
-          "workforce planning",
-          "demand forecast",
-          "clinic operations"
-        ],
-        "exclude": [
-          "denial of service"
-        ]
-      },
-      "capability_source": {
-        "type": "capability_statement",
-        "doc": "Forrey Services Capability Statement Dec 2026.pdf",
-        "received": "2026-12-16",
-        "via": "Gabe Forrey email"
-      }
-    },
-    {
-      "id": "penflex",
-      "name": "Penflex",
-      "legal_name": "PENFLEX CORP",
-      "uei": "GXA2LBM855N5",
-      "cage": "8DAM0",
-      "hq": "Gilbertsville, PA",
-      "website": "www.penflex.com",
-      "sam_naics": [
-        "332312",
-        "332999"
-      ],
-      "sam_primary_naics": "332999",
-      "sam_sdvosb": false,
-      "status": "supplier",
-      "contact": "Caleb Tillotson, Director of Business Development",
-      "relationship": "Replied 12-15: send bids his way; sent company overview and catalog.",
-      "what_they_do": "US-made corrugated metal hose, braided hose and expansion joints.",
-      "role": "PRG quotes Penflex product as a dealer. Set-aside supply: Penflex must be a small US manufacturer for the nonmanufacturer rule (size UNVERIFIED).",
-      "match": {
-        "naics_alone": [],
-        "psc_alone": [],
-        "naics_with_keyword": [
-          "332999",
-          "332312",
-          "326220",
-          "423840",
-          "423720"
-        ],
-        "psc_with_keyword": [
-          "4720",
-          "4730",
-          "4820",
-          "5330"
-        ],
-        "keywords": [
-          "metal hose",
-          "flexible hose",
-          "flex hose",
-          "expansion joint",
-          "bellows",
-          "braided hose",
-          "corrugated hose",
-          "flexible connector",
-          "flex connector",
-          "steam hose",
-          "exhaust hose",
-          "hose assembly,metal",
-          "metallic hose",
-          "stainless steel hose",
-          "stainless hose",
-          "hose,metal"
-        ],
-        "exclude": [
-          "nonmetal",
-          "non-metal",
-          "rubber hose"
-        ]
-      },
-      "capability_source": {
-        "type": "supplier_catalog",
-        "doc": "Penflex company overview (Caleb Tillotson email)",
-        "received": "2026-12-15",
-        "note": "Product line: metal hose and expansion joints."
-      }
-    },
-    {
-      "id": "vestil",
-      "name": "Vestil Manufacturing",
-      "legal_name": "VESTIL MANUFACTURING CORP",
-      "uei": "NRM2PPY23ZT1",
-      "cage": "1UQJ3",
-      "hq": "Angola, IN",
-      "website": "https://www.vestil.com",
-      "sam_naics": [
-        "332999"
-      ],
-      "sam_primary_naics": "332999",
-      "sam_sdvosb": false,
-      "status": "supplier",
-      "contact": "Lisa Cary, sales",
-      "relationship": "Distributor form returned 12-02; signed resale certificate sent 12-15; waiting on distributor portal login. Drop-ships to end user.",
-      "what_they_do": "Material handling: lift tables, carts, dock plates, drum handlers, hand trucks, hoppers, bollards (vestil.com).",
-      "role": "PRG resells Vestil as a distributor. Set-aside supply: nonmanufacturer rule applies (Vestil size UNVERIFIED).",
-      "match": {
-        "naics_alone": [],
-        "psc_alone": [
-          "3920"
-        ],
-        "naics_with_keyword": [
-          "333924",
-          "332999",
-          "423830",
-          "423840",
-          "333922"
-        ],
-        "psc_with_keyword": [
-          "3990",
-          "3910",
-          "3930",
-          "3950",
-          "5440",
-          "7125"
-        ],
-        "keywords": [
-          "lift table",
-          "scissor lift table",
-          "hand truck",
-          "platform truck",
-          "drum handler",
-          "drum cradle",
-          "drum dolly",
-          "dock plate",
-          "dock board",
-          "dockboard",
-          "pallet jack",
-          "pallet truck",
-          "material handling",
-          "self-dumping hopper",
-          "dumping hopper",
-          "work platform",
-          "steel bollard",
-          "utility cart",
-          "service cart",
-          "die cart",
-          "cylinder cart"
-        ],
-        "exclude": [
-          "software",
-          "medical cart",
-          "forklift",
-          "fork lift",
-          "compactor"
-        ]
-      },
-      "capability_source": {
-        "type": "supplier_catalog",
-        "doc": "Vestil catalog / distributor portal (Lisa Cary)",
-        "received": "2026-12-16",
-        "note": "Product line: material handling."
-      }
-    },
-    {
-      "id": "binnacle",
-      "name": "Binnacle Services (+ Compendious IT Solutions)",
-      "legal_name": "BINNACLE SERVICES LLC",
-      "uei": "GSP3SBHF2W13",
-      "cage": "9FTD6",
-      "hq": "Valley Center, CA",
-      "website": "www.binnacleservices.com",
-      "sam_naics": [
-        "517111",
-        "517112",
-        "517121",
-        "517122",
-        "541512",
-        "541513",
-        "541519",
-        "541611",
-        "541690",
-        "541990",
-        "621999"
-      ],
-      "sam_primary_naics": "541519",
-      "sam_sdvosb": true,
-      "teammate": {
-        "name": "Compendious IT Solutions",
-        "legal_name": "COMPENDIOUS IT SOLUTIONS, LLC",
-        "uei": "NKDUPJGA5CG5",
-        "cage": "04K11",
-        "hq": "Fairfax, VA",
-        "sam_naics": [
-          "541511",
-          "541512",
-          "541513",
-          "541519",
-          "541611",
-          "541612",
-          "541614",
-          "541618",
-          "621610"
-        ],
-        "sam_sdvosb": true
-      },
-      "status": "met",
-      "contact": "Brian Johnson, Raul Jurado (Compendious)",
-      "relationship": "Video call held 12-07; Andrew sent a thank-you. No next step set.",
-      "what_they_do": "Military patient administration, IDES (Integrated Disability Evaluation System, VA/DoD), medical records, plus IT and telecom through Compendious (SAM narratives).",
-      "role": "SDVOSB team: Binnacle/Compendious perform patient admin and IT; PRG primes or subs. All three SDVOSB, so similarly situated.",
-      "match": {
-        "naics_alone": [],
-        "psc_alone": [],
-        "naics_with_keyword": [
-          "541519",
-          "541512",
-          "541513",
-          "541611",
-          "541690",
-          "621999",
-          "621610",
-          "561110"
-        ],
-        "psc_with_keyword": [
-          "R408",
-          "R499",
-          "DA01",
-          "DA10",
-          "D399"
-        ],
-        "keywords": [
-          "patient administration",
-          "medical records",
-          "integrated disability evaluation",
-          "disability evaluation system",
-          "release of information",
-          "health information management",
-          "medical record coding",
-          "patient registration",
-          "medical evaluation board",
-          "physical evaluation board",
-          "tumor registry",
-          "medical transcription"
-        ],
-        "exclude": []
-      },
-      "capability_source": {
-        "type": "none",
-        "note": "No capability statement on file. Profile from SAM registration, website and our emails. Ask for one; flags are a looser fit until then."
-      }
-    },
-    {
-      "id": "symmetric",
-      "name": "Symmetric Program Management",
-      "legal_name": "SYMMETRIC PROGRAM MANAGEMENT LLC",
-      "uei": "VMNLQGCDUNM7",
-      "cage": "79LJ1",
-      "hq": "Greenwood, IN",
-      "website": "www.symmetricpm.com",
-      "sam_naics_count": 19,
-      "sam_primary_naics": "611430",
-      "sam_sdvosb": true,
-      "status": "met",
-      "contact": "Dr. Thomas Jackson",
-      "relationship": "Primed the VA Orlando Lean/HRO sources sought (11-17) with PRG on the team; prime handles all VA correspondence.",
-      "what_they_do": "Lean / high-reliability (HRO) transformation, training and coaching for VA hospitals; SAM also lists facilities codes (janitorial, landscaping, repair).",
-      "role": "Symmetric primes Lean/HRO work with PRG as sub, or PRG primes healthcare ops with Symmetric for Lean training.",
-      "match": {
-        "naics_alone": [],
-        "psc_alone": [],
-        "naics_with_keyword": [
-          "611430",
-          "541611"
-        ],
-        "psc_with_keyword": [
-          "U008",
-          "U009",
-          "R408"
-        ],
-        "keywords": [
-          "lean six sigma",
-          "lean management",
-          "lean transformation",
-          "high reliability",
-          "high-reliability",
-          "process improvement",
-          "performance improvement",
-          "process mapping",
-          "change management",
-          "curriculum design",
-          "curriculum development",
-          "project management training",
-          "professional development training",
-          "management development training",
-          "adult education",
-          "technical writing"
-        ],
-        "exclude": []
-      },
-      "capability_source": {
-        "type": "capability_statement",
-        "doc": "Symmetric_Program_Management_Capability_Statement_2026.pdf",
-        "received": "2026-11-18",
-        "via": "Thomas Jackson email, Orlando VA Lean/HRO thread",
-        "also": "Thomas Jackson 11-18: 'VA Lean/HRO experience (personal) and Lean training at the hospital and contractual levels'"
-      }
-    },
-    {
-      "id": "osborne",
-      "name": "Osborne Strategic Health Solutions",
-      "legal_name": "OSBORNE STRATEGIC HEALTH SOLUTIONS LLC",
-      "uei": "RXVLQXPM4PA9",
-      "cage": "25BQ8",
-      "hq": "Fort Hood, TX",
-      "website": "https://www.osbornestrategichealth.com",
-      "sam_naics": [
-        "541611",
-        "541618",
-        "541690",
-        "541990",
-        "611430"
-      ],
-      "sam_primary_naics": "541611",
-      "sam_sdvosb": true,
-      "status": "met",
-      "contact": "Dr. Travis Osborne",
-      "relationship": "Filed his own VA Orlando sources sought; open to teaming. Has PRG's capability statement (11-24).",
-      "what_they_do": "Healthcare consulting for military and VA health systems: operations, quality, readiness, training (SAM codes; his emails).",
-      "role": "Either primes on SDVOSB health-consulting set-asides; both SDVOSB.",
-      "match": {
-        "naics_alone": [],
-        "psc_alone": [],
-        "naics_with_keyword": [
-          "541611",
-          "541618",
-          "541690",
-          "541990",
-          "611430"
-        ],
-        "psc_with_keyword": [
-          "R408",
-          "R410",
-          "U008"
-        ],
-        "keywords": [
-          "program evaluation",
-          "evaluation design",
-          "performance measures",
-          "organizational transformation",
-          "health transformation",
-          "change management",
-          "program management office",
-          "pmo support",
-          "executive leadership",
-          "leadership advisory",
-          "organizational behavior",
-          "global health",
-          "vaccine implementation",
-          "immunization program",
-          "clinical education",
-          "public health operations"
-        ],
-        "exclude": []
-      },
-      "capability_source": {
-        "type": "capability_statement",
-        "doc": "oshs-capability-statement.pdf",
-        "received": "2026-11-19",
-        "via": "Travis Osborne email, Orlando VA Lean/HRO thread"
-      }
-    },
-    {
-      "id": "deltasummit",
-      "name": "Delta Summit",
-      "legal_name": "Delta Summit, LLC",
-      "uei": "QNYDFMSKASQ2",
-      "cage": "18VP4",
-      "hq": "Woodbridge, VA",
-      "website": "https://deltasummit.co",
-      "sam_naics": [
-        "541611",
-        "541612",
-        "541618",
-        "541720",
-        "541910",
-        "541990",
-        "611430",
-        "611710"
-      ],
-      "sam_primary_naics": "541611",
-      "sam_sdvosb": true,
-      "status": "met",
-      "contact": "Anthony Scroggins",
-      "relationship": "Interested in teaming (NIMHD); PRG sent the clinical research capability statement and call times 11-24.",
-      "what_they_do": "Management consulting, training, research and survey work (SAM codes: 541720 social science research, 541910 survey research, 611430 training).",
-      "role": "Either primes; both SDVOSB.",
-      "match": {
-        "naics_alone": [],
-        "psc_alone": [],
-        "naics_with_keyword": [
-          "541611",
-          "541612",
-          "541618",
-          "541720",
-          "541910",
-          "611430",
-          "611710"
-        ],
-        "psc_with_keyword": [
-          "B537",
-          "R410",
-          "R408",
-          "R499",
-          "U008",
-          "U099"
-        ],
-        "keywords": [
-          "program evaluation",
-          "survey research",
-          "needs assessment",
-          "population health",
-          "health services research",
-          "instructional design",
-          "curriculum development",
-          "training development",
-          "workforce development",
-          "learning management",
-          "focus group",
-          "data collection"
-        ],
-        "exclude": []
-      },
-      "capability_source": {
-        "type": "none",
-        "note": "No capability statement on file. Profile from SAM registration, website and our emails. Ask for one; flags are a looser fit until then."
-      }
-    },
-    {
-      "id": "eastquarry",
-      "name": "East Quarry",
-      "legal_name": "East Quarry LLC",
-      "uei": "XD39ZQYADNZ5",
-      "cage": "225J7",
-      "hq": "Gold River, CA",
-      "website": "",
-      "sam_naics": [
-        "488310",
-        "488390",
-        "541611",
-        "541618",
-        "541690",
-        "611430",
-        "624230"
-      ],
-      "sam_primary_naics": "541618",
-      "sam_sdvosb": true,
-      "status": "met",
-      "contact": "Edward Westfall",
-      "relationship": "Replied: overlap is at the edges (medical readiness, healthcare continuity in emergency management); glad to stay in touch. PRG link sent 11-24.",
-      "what_they_do": "Emergency management, continuity and disaster recovery consulting (his email; SAM 624230 emergency relief, 541618).",
-      "role": "Pair on emergency-management work with a medical or healthcare-continuity piece; both SDVOSB.",
-      "match": {
-        "naics_alone": [],
-        "psc_alone": [],
-        "naics_with_keyword": [
-          "541611",
-          "541618",
-          "541690"
-        ],
-        "psc_with_keyword": [
-          "R408",
-          "R499",
-          "R429",
-          "R707"
-        ],
-        "keywords": [
-          "emergency management",
-          "emergency operations",
-          "disaster response",
-          "disaster recovery",
-          "public assistance",
-          "cost recovery",
-          "incident support",
-          "all-hazards",
-          "all hazards",
-          "multi-agency coordination",
-          "wildfire forecasting",
-          "healthcare continuity",
-          "government relations"
-        ],
-        "exclude": [
-          "disaster recovery as a service",
-          "backup and disaster recovery",
-          "it disaster recovery",
-          "software",
-          "cyberark"
-        ]
-      },
-      "capability_source": {
-        "type": "capability_statement",
-        "doc": "EastQuarry_CapabilityStatement.pdf",
-        "received": "2026-11-23",
-        "via": "Ed Westfall email",
-        "also": "Ed Westfall 11-23: overlap with PRG is only at the edges, 'medical readiness and healthcare continuity on the emergency management side' (so those words are not match keywords on their own)"
-      }
-    },
-    {
-      "id": "richinthought",
-      "name": "Rich in Thought",
-      "legal_name": "RICH IN THOUGHT LLC",
-      "uei": "MQY7Z9QWSRG3",
-      "cage": "178Q0",
-      "hq": "Kalispell, MT",
-      "website": "www.richinthought.com",
-      "sam_naics": [
-        "541512",
-        "541611",
-        "541612",
-        "541618",
-        "541922",
-        "611430",
-        "611710"
-      ],
-      "sam_primary_naics": "541611",
-      "sam_sdvosb": true,
-      "status": "met",
-      "contact": "Rich Turner",
-      "relationship": "Offered a call on Lean and HRO coaching (11-19); PRG kept the door open.",
-      "what_they_do": "Lean and HRO coaching, leadership and organizational development training (his email; SAM codes).",
-      "role": "Lean/HRO coaching sub to PRG, or prime with PRG on healthcare ops; both SDVOSB.",
-      "match": {
-        "naics_alone": [],
-        "psc_alone": [],
-        "naics_with_keyword": [
-          "541611",
-          "541612",
-          "541618",
-          "611430",
-          "611710"
-        ],
-        "psc_with_keyword": [
-          "R408",
-          "R410",
-          "R431",
-          "U008",
-          "U009"
-        ],
-        "keywords": [
-          "lean six sigma",
-          "lean management",
-          "high reliability",
-          "high-reliability",
-          "hro ",
-          "leadership development",
-          "executive coaching",
-          "organizational development",
-          "process improvement",
-          "change management",
-          "team building"
-        ],
-        "exclude": []
-      },
-      "capability_source": {
-        "type": "none",
-        "note": "No capability statement on file. Profile from SAM registration, website and our emails. Ask for one; flags are a looser fit until then."
-      }
-    }
-  ]
+  {
+   "id": "microhealth",
+   "name": "MicroHealth",
+   "legal_name": "MICROHEALTH LLC",
+   "uei": "C1RQANT6CG57",
+   "cage": "6KG35",
+   "hq": "Vienna, VA",
+   "website": "www.microhealthllc.com",
+   "sam_naics_count": 58,
+   "sam_primary_naics": "541715",
+   "sam_sdvosb": true,
+   "status": "nda",
+   "contact": "Drew Lee, John Lee, Phillip Edmonds; contracts: Calvin Nguyen",
+   "relationship": "General NDA fully executed 12-03. Call held 12-01. Prime on DHA OMNIBUS IV; wants to grow research operations. Not pursuing NIMHD.",
+   "what_they_do": "Health IT and research operations for DoD/DHA and federal health (SAM primary: R&D in physical, engineering and life sciences).",
+   "role": "MicroHealth primes large DHA work with PRG as research-ops sub; on SDVOSB set-asides either can prime and the other counts as similarly situated.",
+   "match": {
+    "naics_alone": [],
+    "psc_alone": [],
+    "naics_with_keyword": [
+     "541715",
+     "541511",
+     "541512",
+     "541519",
+     "541611",
+     "541690"
+    ],
+    "psc_with_keyword": [
+     "AN11",
+     "AN12",
+     "AN13",
+     "AJ11",
+     "DA01",
+     "DA10",
+     "DB10",
+     "R408",
+     "R499"
+    ],
+    "keywords": [
+     "healthcare it",
+     "health it",
+     "health information technology",
+     "electronic health record",
+     "ehr modernization",
+     "health records",
+     "health information exchange",
+     "telehealth",
+     "virtual health",
+     "clinical information system",
+     "medical device integration",
+     "medical simulation",
+     "credentialing and privileging",
+     "health data",
+     "public health data",
+     "clinical research",
+     "clinical trial",
+     "research operations",
+     "medical research",
+     "biomedical research",
+     "health interoperability",
+     "ehr interoperability",
+     "medical data interoperability",
+     "health data warehouse"
+    ],
+    "exclude": [
+     "animal care",
+     "animal husbandry",
+     "vivarium",
+     "laboratory animal",
+     "veterinary"
+    ]
+   },
+   "capability_source": {
+    "type": "capability_statement",
+    "doc": "MicroHealth-CapStmt-AllCapabilities (2026).pdf",
+    "received": "2026-11-19",
+    "via": "Drew Lee email, NIMHD teaming thread",
+    "also": "Drew Lee 11-19: 'interested in research operation work to expand our capabilities' (the PRG research-ops seam)"
+   }
+  },
+  {
+   "id": "forrey",
+   "name": "Forrey Services (SDVOSB)",
+   "legal_name": "FORREY SERVICES, INC.",
+   "uei": "JMZ7EMW97Y74",
+   "cage": "18F26",
+   "hq": "Huntington Beach, CA",
+   "website": "https://www.forreyservices.com",
+   "sam_naics": [
+    "541219",
+    "541611",
+    "541612",
+    "561110",
+    "611430"
+   ],
+   "sam_primary_naics": "541611",
+   "sam_sdvosb": true,
+   "status": "met",
+   "contact": "Gabe Forrey",
+   "relationship": "Replied 12-15; Andrew offered calls 12-22, 12-23 or 12-28. SBA SDVOSB certified 2026 (his email).",
+   "what_they_do": "Healthcare operations, health system optimization, revenue cycle management and program management for DoD, VA and federal health (SAM narrative). Navy healthcare ops; built a surgical group's business side.",
+   "role": "Either primes on SDVOSB healthcare-ops set-asides; both SDVOSB, so the sub's share counts toward the prime's 50%.",
+   "match": {
+    "naics_alone": [],
+    "psc_alone": [],
+    "naics_with_keyword": [
+     "541611",
+     "541219",
+     "561110"
+    ],
+    "psc_with_keyword": [
+     "R408",
+     "R499",
+     "R703"
+    ],
+    "keywords": [
+     "revenue cycle",
+     "medical billing",
+     "medical coding",
+     "coding workflow",
+     "charge capture",
+     "denial",
+     "accounts receivable",
+     "third party collection",
+     "third-party collection",
+     "other health insurance",
+     "uniform business office",
+     "business office",
+     "purchased care",
+     "purchased-care",
+     "referral management",
+     "referral recapture",
+     "right of first refusal",
+     "tricare operations",
+     "healthcare business",
+     "staffing model",
+     "workforce planning",
+     "demand forecast",
+     "clinic operations"
+    ],
+    "exclude": [
+     "denial of service"
+    ]
+   },
+   "capability_source": {
+    "type": "capability_statement",
+    "doc": "Forrey Services Capability Statement Dec 2026.pdf",
+    "received": "2026-12-16",
+    "via": "Gabe Forrey email"
+   }
+  },
+  {
+   "id": "penflex",
+   "name": "Penflex",
+   "legal_name": "PENFLEX CORP",
+   "uei": "GXA2LBM855N5",
+   "cage": "8DAM0",
+   "hq": "Gilbertsville, PA",
+   "website": "www.penflex.com",
+   "sam_naics": [
+    "332312",
+    "332999"
+   ],
+   "sam_primary_naics": "332999",
+   "sam_sdvosb": false,
+   "status": "supplier",
+   "contact": "Caleb Tillotson, Director of Business Development",
+   "relationship": "Replied 12-15: send bids his way; sent company overview and catalog.",
+   "what_they_do": "US-made corrugated metal hose, braided hose and expansion joints.",
+   "role": "PRG quotes Penflex product as a dealer. Set-aside supply: Penflex must be a small US manufacturer for the nonmanufacturer rule (size UNVERIFIED).",
+   "match": {
+    "naics_alone": [],
+    "psc_alone": [],
+    "naics_with_keyword": [
+     "332999",
+     "332312",
+     "326220",
+     "423840",
+     "423720"
+    ],
+    "psc_with_keyword": [
+     "4720",
+     "4730",
+     "4820",
+     "5330"
+    ],
+    "keywords": [
+     "metal hose",
+     "flexible hose",
+     "flex hose",
+     "expansion joint",
+     "bellows",
+     "braided hose",
+     "corrugated hose",
+     "flexible connector",
+     "flex connector",
+     "steam hose",
+     "exhaust hose",
+     "hose assembly,metal",
+     "metallic hose",
+     "stainless steel hose",
+     "stainless hose",
+     "hose,metal"
+    ],
+    "exclude": [
+     "nonmetal",
+     "non-metal",
+     "rubber hose"
+    ]
+   },
+   "capability_source": {
+    "type": "supplier_catalog",
+    "doc": "Penflex company overview (Caleb Tillotson email)",
+    "received": "2026-12-15",
+    "note": "Product line: metal hose and expansion joints."
+   }
+  },
+  {
+   "id": "vestil",
+   "name": "Vestil Manufacturing",
+   "legal_name": "VESTIL MANUFACTURING CORP",
+   "uei": "NRM2PPY23ZT1",
+   "cage": "1UQJ3",
+   "hq": "Angola, IN",
+   "website": "https://www.vestil.com",
+   "sam_naics": [
+    "332999"
+   ],
+   "sam_primary_naics": "332999",
+   "sam_sdvosb": false,
+   "status": "supplier",
+   "contact": "Lisa Cary, sales",
+   "relationship": "Distributor form returned 12-02; signed resale certificate sent 12-15; waiting on distributor portal login. Drop-ships to end user.",
+   "what_they_do": "Material handling: lift tables, carts, dock plates, drum handlers, hand trucks, hoppers, bollards (vestil.com).",
+   "role": "PRG resells Vestil as a distributor. Set-aside supply: nonmanufacturer rule applies (Vestil size UNVERIFIED).",
+   "match": {
+    "naics_alone": [],
+    "psc_alone": [
+     "3920"
+    ],
+    "naics_with_keyword": [
+     "333924",
+     "332999",
+     "423830",
+     "423840",
+     "333922"
+    ],
+    "psc_with_keyword": [
+     "3990",
+     "3910",
+     "3930",
+     "3950",
+     "5440",
+     "7125"
+    ],
+    "keywords": [
+     "lift table",
+     "scissor lift table",
+     "hand truck",
+     "platform truck",
+     "drum handler",
+     "drum cradle",
+     "drum dolly",
+     "dock plate",
+     "dock board",
+     "dockboard",
+     "pallet jack",
+     "pallet truck",
+     "material handling",
+     "self-dumping hopper",
+     "dumping hopper",
+     "work platform",
+     "steel bollard",
+     "utility cart",
+     "service cart",
+     "die cart",
+     "cylinder cart"
+    ],
+    "exclude": [
+     "software",
+     "medical cart",
+     "forklift",
+     "fork lift",
+     "compactor"
+    ]
+   },
+   "capability_source": {
+    "type": "supplier_catalog",
+    "doc": "Vestil catalog / distributor portal (Lisa Cary)",
+    "received": "2026-12-16",
+    "note": "Product line: material handling."
+   }
+  },
+  {
+   "id": "binnacle",
+   "name": "Binnacle Services (+ Compendious IT Solutions)",
+   "legal_name": "BINNACLE SERVICES LLC",
+   "uei": "GSP3SBHF2W13",
+   "cage": "9FTD6",
+   "hq": "Valley Center, CA",
+   "website": "www.binnacleservices.com",
+   "sam_naics": [
+    "517111",
+    "517112",
+    "517121",
+    "517122",
+    "541512",
+    "541513",
+    "541519",
+    "541611",
+    "541690",
+    "541990",
+    "621999"
+   ],
+   "sam_primary_naics": "541519",
+   "sam_sdvosb": true,
+   "teammate": {
+    "name": "Compendious IT Solutions",
+    "legal_name": "COMPENDIOUS IT SOLUTIONS, LLC",
+    "uei": "NKDUPJGA5CG5",
+    "cage": "04K11",
+    "hq": "Fairfax, VA",
+    "sam_naics": [
+     "541511",
+     "541512",
+     "541513",
+     "541519",
+     "541611",
+     "541612",
+     "541614",
+     "541618",
+     "621610"
+    ],
+    "sam_sdvosb": true
+   },
+   "status": "met",
+   "contact": "Brian Johnson, Raul Jurado (Compendious)",
+   "relationship": "Video call held 12-07; Andrew sent a thank-you. No next step set.",
+   "what_they_do": "Military patient administration, IDES (Integrated Disability Evaluation System, VA/DoD), medical records, plus IT and telecom through Compendious (SAM narratives).",
+   "role": "SDVOSB team: Binnacle/Compendious perform patient admin and IT; PRG primes or subs. All three SDVOSB, so similarly situated.",
+   "match": {
+    "naics_alone": [],
+    "psc_alone": [],
+    "naics_with_keyword": [
+     "541519",
+     "541512",
+     "541513",
+     "541611",
+     "541690",
+     "621999",
+     "621610",
+     "561110"
+    ],
+    "psc_with_keyword": [
+     "R408",
+     "R499",
+     "DA01",
+     "DA10",
+     "D399"
+    ],
+    "keywords": [
+     "patient administration",
+     "medical records",
+     "integrated disability evaluation",
+     "disability evaluation system",
+     "release of information",
+     "health information management",
+     "medical record coding",
+     "patient registration",
+     "medical evaluation board",
+     "physical evaluation board",
+     "tumor registry",
+     "medical transcription"
+    ],
+    "exclude": []
+   },
+   "capability_source": {
+    "type": "none",
+    "note": "No capability statement on file. Profile from SAM registration, website and our emails. Ask for one; flags are a looser fit until then."
+   }
+  },
+  {
+   "id": "symmetric",
+   "name": "Symmetric Program Management",
+   "legal_name": "SYMMETRIC PROGRAM MANAGEMENT LLC",
+   "uei": "VMNLQGCDUNM7",
+   "cage": "79LJ1",
+   "hq": "Greenwood, IN",
+   "website": "www.symmetricpm.com",
+   "sam_naics_count": 19,
+   "sam_primary_naics": "611430",
+   "sam_sdvosb": true,
+   "status": "met",
+   "contact": "Dr. Thomas Jackson",
+   "relationship": "Primed the VA Orlando Lean/HRO sources sought (11-17) with PRG on the team; prime handles all VA correspondence.",
+   "what_they_do": "Lean / high-reliability (HRO) transformation, training and coaching for VA hospitals; SAM also lists facilities codes (janitorial, landscaping, repair).",
+   "role": "Symmetric primes Lean/HRO work with PRG as sub, or PRG primes healthcare ops with Symmetric for Lean training.",
+   "match": {
+    "naics_alone": [],
+    "psc_alone": [],
+    "naics_with_keyword": [
+     "611430",
+     "541611"
+    ],
+    "psc_with_keyword": [
+     "U008",
+     "U009",
+     "R408"
+    ],
+    "keywords": [
+     "lean six sigma",
+     "lean management",
+     "lean transformation",
+     "high reliability",
+     "high-reliability",
+     "process improvement",
+     "performance improvement",
+     "process mapping",
+     "change management",
+     "curriculum design",
+     "curriculum development",
+     "project management training",
+     "professional development training",
+     "management development training",
+     "adult education",
+     "technical writing"
+    ],
+    "exclude": []
+   },
+   "capability_source": {
+    "type": "capability_statement",
+    "doc": "Symmetric_Program_Management_Capability_Statement_2026.pdf",
+    "received": "2026-11-18",
+    "via": "Thomas Jackson email, Orlando VA Lean/HRO thread",
+    "also": "Thomas Jackson 11-18: 'VA Lean/HRO experience (personal) and Lean training at the hospital and contractual levels'"
+   }
+  },
+  {
+   "id": "osborne",
+   "name": "Osborne Strategic Health Solutions",
+   "legal_name": "OSBORNE STRATEGIC HEALTH SOLUTIONS LLC",
+   "uei": "RXVLQXPM4PA9",
+   "cage": "25BQ8",
+   "hq": "Fort Hood, TX",
+   "website": "https://www.osbornestrategichealth.com",
+   "sam_naics": [
+    "541611",
+    "541618",
+    "541690",
+    "541990",
+    "611430"
+   ],
+   "sam_primary_naics": "541611",
+   "sam_sdvosb": true,
+   "status": "met",
+   "contact": "Dr. Travis Osborne",
+   "relationship": "Filed his own VA Orlando sources sought; open to teaming. Has PRG's capability statement (11-24).",
+   "what_they_do": "Healthcare consulting for military and VA health systems: operations, quality, readiness, training (SAM codes; his emails).",
+   "role": "Either primes on SDVOSB health-consulting set-asides; both SDVOSB.",
+   "match": {
+    "naics_alone": [],
+    "psc_alone": [],
+    "naics_with_keyword": [
+     "541611",
+     "541618",
+     "541690",
+     "541990",
+     "611430"
+    ],
+    "psc_with_keyword": [
+     "R408",
+     "R410",
+     "U008"
+    ],
+    "keywords": [
+     "program evaluation",
+     "evaluation design",
+     "performance measures",
+     "organizational transformation",
+     "health transformation",
+     "change management",
+     "program management office",
+     "pmo support",
+     "executive leadership",
+     "leadership advisory",
+     "organizational behavior",
+     "global health",
+     "vaccine implementation",
+     "immunization program",
+     "clinical education",
+     "public health operations"
+    ],
+    "exclude": []
+   },
+   "capability_source": {
+    "type": "capability_statement",
+    "doc": "oshs-capability-statement.pdf",
+    "received": "2026-11-19",
+    "via": "Travis Osborne email, Orlando VA Lean/HRO thread"
+   }
+  },
+  {
+   "id": "deltasummit",
+   "name": "Delta Summit",
+   "legal_name": "Delta Summit, LLC",
+   "uei": "QNYDFMSKASQ2",
+   "cage": "18VP4",
+   "hq": "Woodbridge, VA",
+   "website": "https://deltasummit.co",
+   "sam_naics": [
+    "541611",
+    "541612",
+    "541618",
+    "541720",
+    "541910",
+    "541990",
+    "611430",
+    "611710"
+   ],
+   "sam_primary_naics": "541611",
+   "sam_sdvosb": true,
+   "status": "met",
+   "contact": "Anthony Scroggins",
+   "relationship": "Interested in teaming (NIMHD); PRG sent the clinical research capability statement and call times 11-24.",
+   "what_they_do": "Management consulting, training, research and survey work (SAM codes: 541720 social science research, 541910 survey research, 611430 training).",
+   "role": "Either primes; both SDVOSB.",
+   "match": {
+    "naics_alone": [],
+    "psc_alone": [],
+    "naics_with_keyword": [
+     "541611",
+     "541612",
+     "541618",
+     "541720",
+     "541910",
+     "611430",
+     "611710"
+    ],
+    "psc_with_keyword": [
+     "B537",
+     "R410",
+     "R408",
+     "R499",
+     "U008",
+     "U099"
+    ],
+    "keywords": [
+     "program evaluation",
+     "survey research",
+     "needs assessment",
+     "population health",
+     "health services research",
+     "instructional design",
+     "curriculum development",
+     "training development",
+     "workforce development",
+     "learning management",
+     "focus group",
+     "data collection"
+    ],
+    "exclude": []
+   },
+   "capability_source": {
+    "type": "none",
+    "note": "No capability statement on file. Profile from SAM registration, website and our emails. Ask for one; flags are a looser fit until then."
+   }
+  },
+  {
+   "id": "eastquarry",
+   "name": "East Quarry",
+   "legal_name": "East Quarry LLC",
+   "uei": "XD39ZQYADNZ5",
+   "cage": "225J7",
+   "hq": "Gold River, CA",
+   "website": "",
+   "sam_naics": [
+    "488310",
+    "488390",
+    "541611",
+    "541618",
+    "541690",
+    "611430",
+    "624230"
+   ],
+   "sam_primary_naics": "541618",
+   "sam_sdvosb": true,
+   "status": "met",
+   "contact": "Edward Westfall",
+   "relationship": "Replied: overlap is at the edges (medical readiness, healthcare continuity in emergency management); glad to stay in touch. PRG link sent 11-24.",
+   "what_they_do": "Emergency management, continuity and disaster recovery consulting (his email; SAM 624230 emergency relief, 541618).",
+   "role": "Pair on emergency-management work with a medical or healthcare-continuity piece; both SDVOSB.",
+   "match": {
+    "naics_alone": [],
+    "psc_alone": [],
+    "naics_with_keyword": [
+     "541611",
+     "541618",
+     "541690"
+    ],
+    "psc_with_keyword": [
+     "R408",
+     "R499",
+     "R429",
+     "R707"
+    ],
+    "keywords": [
+     "emergency management",
+     "emergency operations",
+     "disaster response",
+     "disaster recovery",
+     "public assistance",
+     "cost recovery",
+     "incident support",
+     "all-hazards",
+     "all hazards",
+     "multi-agency coordination",
+     "wildfire forecasting",
+     "healthcare continuity",
+     "government relations"
+    ],
+    "exclude": [
+     "disaster recovery as a service",
+     "backup and disaster recovery",
+     "it disaster recovery",
+     "software",
+     "cyberark"
+    ]
+   },
+   "capability_source": {
+    "type": "capability_statement",
+    "doc": "EastQuarry_CapabilityStatement.pdf",
+    "received": "2026-11-23",
+    "via": "Ed Westfall email",
+    "also": "Ed Westfall 11-23: overlap with PRG is only at the edges, 'medical readiness and healthcare continuity on the emergency management side' (so those words are not match keywords on their own)"
+   }
+  },
+  {
+   "id": "richinthought",
+   "name": "Rich in Thought",
+   "legal_name": "RICH IN THOUGHT LLC",
+   "uei": "MQY7Z9QWSRG3",
+   "cage": "178Q0",
+   "hq": "Kalispell, MT",
+   "website": "www.richinthought.com",
+   "sam_naics": [
+    "541512",
+    "541611",
+    "541612",
+    "541618",
+    "541922",
+    "611430",
+    "611710"
+   ],
+   "sam_primary_naics": "541611",
+   "sam_sdvosb": true,
+   "status": "met",
+   "contact": "Rich Turner",
+   "relationship": "Offered a call on Lean and HRO coaching (11-19); PRG kept the door open.",
+   "what_they_do": "Lean and HRO coaching, leadership and organizational development training (his email; SAM codes).",
+   "role": "Lean/HRO coaching sub to PRG, or prime with PRG on healthcare ops; both SDVOSB.",
+   "match": {
+    "naics_alone": [],
+    "psc_alone": [],
+    "naics_with_keyword": [
+     "541611",
+     "541612",
+     "541618",
+     "611430",
+     "611710"
+    ],
+    "psc_with_keyword": [
+     "R408",
+     "R410",
+     "R431",
+     "U008",
+     "U009"
+    ],
+    "keywords": [
+     "lean six sigma",
+     "lean management",
+     "high reliability",
+     "high-reliability",
+     "hro ",
+     "leadership development",
+     "executive coaching",
+     "organizational development",
+     "process improvement",
+     "change management",
+     "team building"
+    ],
+    "exclude": []
+   },
+   "capability_source": {
+    "type": "none",
+    "note": "No capability statement on file. Profile from SAM registration, website and our emails. Ask for one; flags are a looser fit until then."
+   }
+  },
+  {
+   "id": "caliberpaving",
+   "name": "Caliber Paving",
+   "legal_name": "CALIBER PAVING COMPANY INC",
+   "uei": null,
+   "cage": null,
+   "sam_registered": false,
+   "sam_naics": [],
+   "sam_primary_naics": null,
+   "sam_sdvosb": false,
+   "hq": "Tustin, CA (CSLB: 1153 Warner Ave; other listings show Santa Ana)",
+   "website": null,
+   "status": "met",
+   "contact": "Andrew's friend, a salesman at Caliber (name and email pending)",
+   "relationship": "Personal connection (Andrew, 2026-12-18). Not SAM-registered per Andrew. No outreach yet.",
+   "what_they_do": "Asphalt and concrete paving, earthwork. CSLB license 657602, classes A (General Engineering) and C-12 (Earthwork and Paving); CSLB lists expiry 2026-10-31, confirm renewal.",
+   "role": "PRG primes small unbonded federal and LA County paving / parking-lot / road-repair work; Caliber performs as licensed trade sub; PRG self-performs PM/QC/admin (>=15%). Bonded jobs or construction over $150K are a PASS until bonding is solved.",
+   "match": {
+    "naics_alone": [],
+    "psc_alone": [],
+    "naics_with_keyword": [
+     "237310",
+     "238990",
+     "238910",
+     "236220",
+     "561730"
+    ],
+    "psc_with_keyword": [
+     "Z1LB",
+     "Z2LB",
+     "Y1LB",
+     "Z1PZ",
+     "Z2PZ",
+     "Z1NA",
+     "Z2NA"
+    ],
+    "keywords": [
+     "paving",
+     "asphalt",
+     "repaving",
+     "resurfacing",
+     "slurry seal",
+     "seal coat",
+     "sealcoat",
+     "crack seal",
+     "parking lot",
+     "pavement repair",
+     "pavement maintenance",
+     "concrete flatwork",
+     "sidewalk repair",
+     "curb and gutter"
+    ],
+    "exclude": [
+     "paving stone",
+     "pavers for sale"
+    ]
+   },
+   "capability_source": {
+    "type": "none",
+    "note": "No capability statement. Profile from CSLB and public listings (thebluebook, levelset). Ask the contact for one."
+   }
+  },
+  {
+   "id": "fergusonwaterworks",
+   "name": "Ferguson Waterworks",
+   "legal_name": "Ferguson Enterprises",
+   "uei": null,
+   "cage": null,
+   "sam_registered": false,
+   "sam_naics": [],
+   "sam_primary_naics": null,
+   "sam_sdvosb": false,
+   "hq": "Local branch pending",
+   "website": "www.fergusonwaterworks.com",
+   "status": "supplier",
+   "contact": "Andrew's friend, a Ferguson salesman (name, email and branch pending)",
+   "relationship": "Personal connection (Andrew, 2026-12-18): asked to be added. SAM status not checked. Catalogs: capture/oem/research/ferguson_waterworks_catalogs.md.",
+   "what_they_do": "Large distributor: water/wastewater pipe, valves, fittings, hydrants, backflow, service brass, meters/AMI, geosynthetics, stormwater, tools/MRO (PollardWater).",
+   "role": "Materials source for PRG service/construction jobs and unrestricted supply buys. Large distributor: on SDVOSB set-aside SUPPLY buys the nonmanufacturer rule needs a small US maker's product.",
+   "match": {
+    "naics_alone": [],
+    "psc_alone": [],
+    "naics_with_keyword": [
+     "423720",
+     "423510",
+     "221310",
+     "237110"
+    ],
+    "psc_with_keyword": [
+     "4710",
+     "4730",
+     "4820",
+     "4210",
+     "6680",
+     "Z1NA",
+     "Z2NA"
+    ],
+    "keywords": [
+     "water main",
+     "waterline",
+     "fire hydrant",
+     "backflow",
+     "water meter",
+     "ductile iron pipe",
+     "hdpe pipe",
+     "gate valve",
+     "storm drain",
+     "manhole",
+     "geotextile",
+     "geogrid",
+     "erosion control"
+    ],
+    "exclude": [
+     "fire alarm",
+     "fire sprinkler"
+    ]
+   },
+   "capability_source": {
+    "type": "supplier_catalog",
+    "note": "Product lines from Ferguson's 2025 Products and Services brochure (see the catalog list file)."
+   }
+  }
+ ]
 }
