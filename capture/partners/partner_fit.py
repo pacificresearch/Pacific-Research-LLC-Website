@@ -688,7 +688,11 @@ def selftest():
     ids = {p["id"] for p in partners}
     assert len(ids) == len(partners), "duplicate partner id"
     for p in partners:
-        assert p.get("uei") and len(p["uei"]) == 12, p["id"] + ": UEI missing"
+        if p.get("sam_registered") is False:
+            # Not in SAM (fine for a sub or supplier); prime-side needs it before first-tier reporting.
+            assert p.get("uei") is None, p["id"] + ": sam_registered false but UEI set"
+        else:
+            assert p.get("uei") and len(p["uei"]) == 12, p["id"] + ": UEI missing"
         assert p.get("match", {}).get("keywords"), p["id"] + ": no keywords"
         assert (p.get("capability_source") or {}).get("type") in (
             "capability_statement", "supplier_catalog", "none"), p["id"] + ": no capability_source"
