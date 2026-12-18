@@ -1,0 +1,26 @@
+from jobbot import outcomes, tracks
+
+
+def J(title, employer="Stanford University", desc=""):
+    return {"title": title, "employer": employer, "description": desc, "country": "united states"}
+
+
+def test_track_mapping():
+    assert tracks.track_for(J("Clinical Research Project Manager")) == "research_pm"
+    assert tracks.track_for(J("Clinical Research Supervisor 1")) == "research_pm"
+    assert tracks.track_for(J("Senior Clinical Research Coordinator")) == "senior_crc"
+    assert tracks.track_for(J("Clinical Research Coordinator III - Oncology")) == "senior_crc"
+    assert tracks.track_for(J("Clinical Research Coordinator - Urology")) == "crc"
+    assert tracks.track_for(J("Clinical Trial Manager", "IQVIA")) == "clinical_ops_industry"
+    assert tracks.track_for(J("Senior Clinical Research Associate", "Medpace")) == "clinical_ops_industry"
+    assert tracks.track_for(J("Healthcare Technology Manager")) == "htm"
+    assert tracks.track_for(J("Clinical Engineering Supervisor")) == "htm"
+    assert tracks.track_for(J("Clinic Operations Manager")) == "healthcare_program"
+    assert tracks.track_for({**J("Programme Officer"), "country": "switzerland"}) == "international"
+
+
+def test_employer_type_and_compelling():
+    assert outcomes.employer_type("ICON plc") == "cro"
+    assert outcomes.employer_type("Washington University in St. Louis") == "amc_health_system"
+    assert tracks.compelling_crc(J("Clinical Research Coordinator", desc="NIH-funded multisite infectious disease trial"))
+    assert not tracks.compelling_crc(J("Clinical Research Coordinator", desc="dermatology cosmetic study"))

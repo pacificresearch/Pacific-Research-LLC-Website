@@ -148,3 +148,18 @@ the dashboard.
 Quotas live in the dashboard. Raise them only when the optimization report (generated every 100
 verified submissions, with Wilson intervals and a minimum of 20 per group) shows quality holding.
 The architecture (parallel discovery, per-host rate limits, an idempotent queue) handles 100+ per day.
+
+## Strategy v2: career tracks and outcome analytics (Andrew 12/18)
+
+- `python3 -m jobbot.outcomes`: interview conversion by career track, employer type, posted-pay band and resume version.
+  It counts only applications that reached an employer. "Silent" means 21+ days with no answer.
+- `python3 -m jobbot.tracks`: the seven career tracks (research_pm, senior_crc, crc, clinical_ops_industry,
+  healthcare_program, htm, international). Each track's interview-likelihood adjustment blends a strategy prior with
+  the observed interview rate (beta-binomial, 3% baseline). The output also gives tomorrow's per-track mix.
+  An untested track is capped at 3/day until it has 10 outcomes.
+- `pipeline.prepare` builds the resume for the job's track (`resume_builder.build(..., track=)`). Each track has its
+  own headline, summary and competencies (profile.yaml `tracks`), plus a role order and bullet budget
+  (`tracks.SPECS`). The manifest records `track` so outcomes can be compared across resume versions.
+  `resume_builder.build_track_baselines()` writes one baseline per track.
+- Routine CRC postings rank only when `tracks.compelling_crc()` matches; otherwise they take a -10 penalty.
+- `scripts/daily_summary.py` appends the track table to every daily report.

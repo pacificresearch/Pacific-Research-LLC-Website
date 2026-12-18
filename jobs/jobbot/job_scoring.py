@@ -158,6 +158,16 @@ def score(job: dict, elig: dict, cfg: dict, terms: dict, tiers: dict, evidence_l
         interview += 8
     if re.search(r"\b(iii|senior|sr\.?)\b", title) and re.search(r"coordinator|crc", title):
         interview += 4  # CRC III / Senior CRC: higher pay and his one CRC-lane interview so far
+    # Andrew 12/18: career-track prior blended with observed interview conversion (jobbot.tracks). Routine CRC
+    # roles went 0-for-34 decided; they only rank when the science/setting is a documented match.
+    try:
+        from . import tracks
+        trk = tracks.track_for(job, category)
+        interview += tracks.adaptive_adjustment(trk)
+        if trk == "crc" and not tracks.compelling_crc(job):
+            interview -= 10
+    except Exception:
+        trk = None
     interview = max(5, min(interview, 100))
 
     # --- compensation
@@ -217,7 +227,7 @@ def score(job: dict, elig: dict, cfg: dict, terms: dict, tiers: dict, evidence_l
         total += 6
     if elig["eligibility"] == "fail":
         total = 0.0
-    return {"category": category, "family": family_for(job, category), "score": round(total, 1),
+    return {"category": category, "family": family_for(job, category), "track": trk, "score": round(total, 1),
             "subscores": sub, "salary": sal}
 
 

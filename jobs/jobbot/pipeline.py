@@ -234,12 +234,13 @@ def prepare(app_ids: list[int], polish: bool = False, regenerate: bool = False) 
                 stats["errors"][aid] = "mandatory requirement not met (semantic review)"
                 continue
             s = db.connect().execute("SELECT * FROM assessments WHERE job_id=?", (job["id"],)).fetchone()
-        from .job_scoring import family_for
-        fam = family_for(job, a["category"])
+        from .tracks import SPECS, track_for
+        trk = track_for(job, a["category"])   # Andrew 12/18: distinct resume per career track
+        fam = SPECS[trk]["family"]
         sem = json.loads(s["semantic"]) if s["semantic"] else {}
         emph = sem.get("emphasize", [])
         try:
-            res = resume_builder.build(aid, job, fam, emph)
+            res = resume_builder.build(aid, job, fam, emph, track=trk)
             need, why = cover_letter_builder.needed(job, a["category"], s["score"] or 0)
             cov = cover_letter_builder.build(aid, job, fam, emph, polish=polish) if need else None
         except Exception as ex:
@@ -254,7 +255,7 @@ def prepare(app_ids: list[int], polish: bool = False, regenerate: bool = False) 
             stats["prepared"] += 1  # regenerated in place; status unchanged
             continue
         if a["status"] == "QUALIFIED":
-            db.transition(aid, "MATERIALS_READY", f"resume family={fam}; cover={'yes' if cov else 'no'}")
+            db.transition(aid, "MATERIALS_READY", f"resume track={trk} family={fam}; cover={'yes' if cov else 'no'}")
         db.transition(aid, "AWAITING_APPROVAL", "review mode: materials ready for your approval")
         stats["prepared"] += 1
     return stats

@@ -55,11 +55,22 @@ def _relevance(text: str, tags: list[str], job_text: str, job_tokens: set[str], 
     return tag_hits + boost + overlap
 
 
-def select(job: dict, family: str, emphasize: list[str] | None = None) -> dict:
-    """Return the structured, tailored resume content (all strings from the evidence library)."""
+def select(job: dict, family: str, emphasize: list[str] | None = None, track: str | None = None) -> dict:
+    """Return the structured, tailored resume content (all strings from the evidence library).
+
+    With a `track` (v2, Andrew 12/18) the resume is a distinct version for that career track: its own headline,
+    summary and curated competencies from profile `tracks`, role order and bullet budget from tracks.SPECS, and
+    the Stanford role annotated with the lead-coordinator responsibility it documents. Without one it is the v1
+    family resume.
+    """
+    from .tracks import SPECS
+    spec = SPECS.get(track) if track else None
+    if spec:
+        family = spec["family"]
     if family not in FAMILIES:
         raise ValueError(family)
     pr = profile()
+    tdef = (pr.get("tracks") or {}).get(track, {}) if spec else {}
     job_text = f"{job.get('title', '')}\n{job.get('description', '')}"
     jtok = _tokens(job_text)
     emphasize = set(emphasize or [])
@@ -73,22 +84,38 @@ def select(job: dict, family: str, emphasize: list[str] | None = None) -> dict:
                 if len(_tokens(v) & jtok) > len(_tokens(text) & jtok) + 3:
                     text = v
             s = _relevance(text, b.get("tags", []), job_text, jtok, family) + (6 if b["id"] in emphasize else 0)
+            if spec and b["id"] in spec.get("prg_prefer", []):
+                s += 8
             scored.append((s, b["id"], " ".join(text.split())))
-        k = PER_ROLE[family].get(role["id"], 3)
+        k = (spec["per_role"] if spec else PER_ROLE[family]).get(role["id"], 3)
+        if k <= 0:
+            continue
         top = sorted(scored, key=lambda x: -x[0])[:k]
-        roles.append({**{x: role[x] for x in ("title", "org", "location", "dates")},
-                      "bullets": [{"id": i, "text": t, "score": round(s, 2)} for s, i, t in top]})
+        r_out = {**{x: role[x] for x in ("title", "org", "location", "dates")},
+                 "bullets": [{"id": i, "text": t, "score": round(s, 2)} for s, i, t in top]}
+        if spec and spec.get("su_subtitle") and role["id"] == "su":
+            # documented in su.dct_lead; the official title is kept verbatim
+            r_out["title"] = f"{role['title']} (Lead Coordinator, ACTIV-6)"
+        roles.append((role["id"], r_out))
+    if spec:
+        rank = {rid: n for n, rid in enumerate(spec["order"])}
+        roles.sort(key=lambda x: rank.get(x[0], 99))
+    roles = [r for _, r in roles]
     skills = []
     for group in SKILL_ORDER[family]:
         items = pr["skills"].get(group, [])
         skills += sorted(items, key=lambda x: -len(_tokens(x) & jtok))
     seen, ordered = set(), []
+    if tdef.get("skills"):
+        skills = list(tdef["skills"])   # curated per track: a focused list beats a 26-keyword spray
     for s in skills:
         if s.lower() not in seen:
             seen.add(s.lower())
             ordered.append(s)
-    return {"family": family, "contact": pr["contact"], "headline": pr["headlines"][family],
-            "summary": " ".join(pr["summaries"][family].split()), "roles": roles, "skills": ordered[:26],
+    return {"family": family, "track": track if spec else None, "contact": pr["contact"],
+            "headline": tdef.get("headline") or pr["headlines"][family],
+            "summary": " ".join((tdef.get("summary") or pr["summaries"][family]).split()), "roles": roles,
+            "skills": ordered[:18 if tdef.get("skills") else 26],
             "certifications": pr["certifications"], "publications": pr["publications"],
             "education": pr["education"],
             "field_experience": " ".join(pr["field_experience"].split()) if family == "international" else None}
@@ -195,8 +222,9 @@ def file_stem(name: str, title: str, suffix: str = "") -> str:
     return f"{initials}_{t}{suffix}"
 
 
-def build(app_id: int, job: dict, family: str, emphasize: list[str] | None = None) -> dict:
-    r = select(job, family, emphasize)
+def build(app_id: int, job: dict, family: str, emphasize: list[str] | None = None, track: str | None = None) -> dict:
+    r = select(job, family, emphasize, track)
+    family = r["family"]
     flat = "\n".join([r["summary"], *r["skills"], *[b["text"] for role in r["roles"] for b in role["bullets"]]])
     problems = fact_guard(flat, job.get("description", ""))
     if problems:
@@ -210,9 +238,9 @@ def build(app_id: int, job: dict, family: str, emphasize: list[str] | None = Non
     write_docx(r, docx)
     sha = hashlib.sha256(pdf.read_bytes()).hexdigest()
     (folder / "resume_manifest.json").write_text(json.dumps(
-        {"family": family, "pdf": pdf.name, "docx": docx.name, "sha256": sha,
+        {"family": family, "track": r.get("track"), "pdf": pdf.name, "docx": docx.name, "sha256": sha,
          "bullets": [b["id"] for role in r["roles"] for b in role["bullets"]], "skills": r["skills"]}, indent=2))
-    return {"pdf": str(pdf), "docx": str(docx), "sha256": sha, "family": family}
+    return {"pdf": str(pdf), "docx": str(docx), "sha256": sha, "family": family, "track": r.get("track")}
 
 
 def build_baselines() -> list[str]:
@@ -225,6 +253,21 @@ def build_baselines() -> list[str]:
         pr = profile()
         last = pr["contact"]["name"].split()[-1].replace("'", "")
         stem = f"{last}_{pr['contact']['name'].split()[0]}_Resume_{fam.title()}_Baseline"
+        write_pdf(r, folder / f"{stem}.pdf")
+        write_docx(r, folder / f"{stem}.docx")
+        out.append(str(folder / f"{stem}.pdf"))
+    return out
+
+
+def build_track_baselines() -> list[str]:
+    """One untailored PDF per career track (v2) for review and hand-applications."""
+    from .tracks import TRACKS
+    out = []
+    pr = profile()
+    folder = path("materials", "baselines_v2", "x").parent
+    for trk in TRACKS:
+        r = select({"title": "", "description": "", "employer": "Baseline"}, "clinical", None, trk)
+        stem = file_stem(pr["contact"]["name"], f"Resume {trk.replace('_', ' ')}")
         write_pdf(r, folder / f"{stem}.pdf")
         write_docx(r, folder / f"{stem}.docx")
         out.append(str(folder / f"{stem}.pdf"))

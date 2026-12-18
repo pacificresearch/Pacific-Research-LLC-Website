@@ -113,6 +113,12 @@ def main(day: str) -> str:
         lines.append(f"| {k} | {a} | {i} | {j} |")
     if ivw:
         lines += ["", "Interviews:"] + [f"- **{r['employer']}** — {r['title']}" for r in ivw]
+    # Andrew 12/18: every application is a data point - conversion by career track drives tomorrow's mix
+    try:
+        from jobbot import tracks
+        lines += ["", "## Track performance and tomorrow's mix", "", "```", tracks.summary(), "```"]
+    except Exception as ex:  # never let analytics break the report
+        lines += ["", f"(track analytics unavailable: {ex})"]
     text = "\n".join(lines) + "\n"
     out = home() / "reports" / f"daily_{day}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
