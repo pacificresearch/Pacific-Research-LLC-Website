@@ -19,7 +19,7 @@ asking him, then report at the end of the day. Follow capture/oem/outreach/RULES
    manufacturers.json, and any DAY_*.json with entries still SCHEDULED.
 2. Stop rules: if yesterday had 2 or more spam bounces (550 5.7.350 or similar), or any 550 5.1.8,
    send nothing today and report why. Honor any reply asking to stop: set do_not_contact.
-3. Build today's list of at most 10: first any SCHEDULED entries carried from earlier days, then the
+3. Build today's list toward the rule 1 quota (20 delivered, or 10 after a bad bounce day): first any SCHEDULED entries carried from earlier days, then the
    next manufacturers per RULES.md (verified published email, Tier 1 CLEAR, no hold or
    do_not_contact, no address or domain in Sent Items or Drafts in the last 30 days, named
    government or channel contacts first, then by estimated net profit). Write each new email per
