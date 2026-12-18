@@ -4,12 +4,20 @@ Supersedes the wave-1 template and `QUEUE.json` (marked SUPERSEDED). Andrew said
 send without asking for approval of the list. These rules govern every manufacturer email.
 
 ## Sending
-1. No more than 10 emails in one session/day. At least 3 to 5 minutes between sends.
+1. Daily quota: 20 DELIVERED emails (Andrew 12-18, raised from 10). A send that bounces does not
+   count toward the 20; check the Inbox for "Undeliverable" about 15 minutes after each send and
+   replace each bounce with the next firm, at most 4 replacements a day (24 sends maximum).
+   Follow-ups (rule 20) count toward the 20. At least 3 to 5 minutes between sends.
+   Automatic step-down: if a day has 3 or more bounces of any kind, or any spam bounce, the next
+   sending day's quota is 10; return to 20 after one day with 1 or fewer bounces.
 2. Never the same subject twice in one day. Subject is 4 to 8 plain words naming the company's product.
 3. Before each send, search Sent Items for that address AND that domain in the last 30 days. If
    found, skip it and report it.
 4. Only addresses printed on the company's own site or another verified source. Never construct one.
-   Unverifiable: list the company for Andrew instead of sending.
+   Unverifiable: list the company for Andrew instead of sending. Generic role addresses (dealers@,
+   info@, sales@, contact@ and the like) only when the company's own website prints that exact
+   address; prefer a named person or a published government/dealer channel contact (Andrew 12-18,
+   after four guessed-or-stale generic addresses bounced 12-16/12-17).
 5. After each batch, check the Inbox for "Undeliverable". Report each bounce: company, address,
    error code. If 2 or more come back as spam (550 5.7.350 or similar), stop sending for the day.
 
