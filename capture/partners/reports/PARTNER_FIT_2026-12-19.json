@@ -1,0 +1,269 @@
+{
+ "meta": {
+  "date": "2026-12-19",
+  "days": 1,
+  "sam_count": 136,
+  "sam_failed": [],
+  "sled_failed": false
+ },
+ "flags": [
+  {
+   "notice": {
+    "source": "federal",
+    "id": "a70d5eef441a43e69f54eff6c87118b6",
+    "number": "124PCA27R0010",
+    "title": "Willow Work Center Deferred Maintenance - Intent to Solicit Directly from Suppliers IAW. RFO FAR 12.201",
+    "naics": "236220",
+    "psc": "Z1FZ",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Presolicitation",
+    "agency": "Agriculture, Department Of",
+    "office": "Usda-Fs, Csa Northwest 7",
+    "posted": "2026-12-18",
+    "due": "2027-01-04",
+    "state": "AZ",
+    "link": "https://sam.gov/opp/a70d5eef441a43e69f54eff6c87118b6/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: asphalt",
+     "team_play": "Total small business: PRG or Caliber Paving primes (confirm Caliber Paving is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "50a1b60c47994f16a17595dae8875cdc",
+    "number": "W9124M24BA002",
+    "title": "IDIQ Paving",
+    "naics": "237310",
+    "psc": "Z2LB",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Dept Of Defense",
+    "office": "W6Qm Micc-Ft Stewart",
+    "posted": "2026-12-18",
+    "due": "2027-01-04",
+    "state": "",
+    "link": "https://sam.gov/opp/50a1b60c47994f16a17595dae8875cdc/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "title: paving",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "d531994eddb440889dc5a1e68c3d5974",
+    "number": "FA568227R0002",
+    "title": "PAVING IDIQ - AVIANO AB, ITALY",
+    "naics": "237310",
+    "psc": "Z2LB",
+    "setaside_code": "NONE",
+    "setaside": "NONE",
+    "type": "Sources Sought",
+    "agency": "Dept Of Defense",
+    "office": "Fa5682 31 Cons (Unit 6102)",
+    "posted": "2026-12-18",
+    "due": "2027-01-15",
+    "state": "IT-PN",
+    "link": "https://sam.gov/opp/d531994eddb440889dc5a1e68c3d5974/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "title: paving",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "9f1464716d294b96894834123c8bb6b4",
+    "number": "W912D027QA008",
+    "title": "Crane/Material Handling Equipment Support Services at Fort Wainwright and Donnelly Training Areas, Alaska",
+    "naics": "238990",
+    "psc": "W039",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "0413 Aq Hq     Rco-Ak Wainwrig",
+    "posted": "2026-12-18",
+    "due": "2027-01-13",
+    "state": "AK",
+    "link": "https://sam.gov/opp/9f1464716d294b96894834123c8bb6b4/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "vestil",
+     "partner": "Vestil Manufacturing",
+     "why": "title: material handling",
+     "team_play": "Total small business supply buy: PRG quotes Vestil Manufacturing product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Vestil Manufacturing's size first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "fb09b30bceaa492385bb491b8d17325c",
+    "number": "75N98027Q00181",
+    "title": "Research, Operations and Logistics Support",
+    "naics": "541611",
+    "psc": "R499",
+    "setaside_code": "NONE",
+    "setaside": "NONE",
+    "type": "Sources Sought",
+    "agency": "Health And Human Services, Department Of",
+    "office": "National Institute Of Health Nih-Od",
+    "posted": "2026-12-18",
+    "due": "2027-01-04",
+    "state": "",
+    "link": "https://sam.gov/opp/fb09b30bceaa492385bb491b8d17325c/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "NAICS 541611 + scope: clinical research, medical research, biomedical research",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "38a4b06439a64360a68682129782111b",
+    "number": "SSNPDEMMC",
+    "title": "Prescription Drug Ecosystem Model Monitoring Contract",
+    "naics": "541611",
+    "psc": "",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Health And Human Services, Department Of",
+    "office": "Ofc Of Acquisition And Grants Mgmt",
+    "posted": "2026-12-18",
+    "due": "2027-01-15",
+    "state": "MD",
+    "link": "https://sam.gov/opp/38a4b06439a64360a68682129782111b/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "deltasummit",
+     "partner": "Delta Summit",
+     "why": "NAICS 541611 + scope: data collection",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "e622f52be59f44778d9d08760e6e7385",
+    "number": "N0017827Q6635",
+    "title": "Workforce Development Training",
+    "naics": "611430",
+    "psc": "U099",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Nswc Dahlgren",
+    "posted": "2026-12-18",
+    "due": "2026-12-29",
+    "state": "",
+    "link": "https://sam.gov/opp/e622f52be59f44778d9d08760e6e7385/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "symmetric",
+     "partner": "Symmetric Program Management",
+     "why": "NAICS 611430 + scope: project management training",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    },
+    {
+     "partner_id": "deltasummit",
+     "partner": "Delta Summit",
+     "why": "title: workforce development",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "44c8fe027db54ac5857615166be856eb",
+    "number": "N5005427Q0041",
+    "title": "USS STOUT (DDG-55) Expansion Joints",
+    "naics": "332919",
+    "psc": "4730",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Dept Of Defense",
+    "office": "Mid Atlantic Reg Maint Ctr",
+    "posted": "2026-12-19",
+    "due": "2026-12-28",
+    "state": "",
+    "link": "https://sam.gov/opp/44c8fe027db54ac5857615166be856eb/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: expansion joint",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "state_local",
+    "id": "LACO-HS-1171",
+    "number": "HS-1171",
+    "title": "Epic Electronic Health Records System (EPIC EHR) Implementation and Support Services RFP",
+    "naics": "",
+    "psc": "",
+    "setaside_code": "",
+    "setaside": "LA County (local preference rules)",
+    "type": "Service",
+    "agency": "Los Angeles County",
+    "office": "Health Services",
+    "posted": "",
+    "due": "12/24/2026 12:00 PM",
+    "state": "CA",
+    "link": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=HS-1171",
+    "status": "\u23f3 5d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "title: electronic health record, health records",
+     "team_play": "State/local buy: no federal set-aside rules. PRG bids as a CA DVBE/SDVOSB if the agency gives a preference; MicroHealth performs."
+    }
+   ]
+  }
+ ]
+}
