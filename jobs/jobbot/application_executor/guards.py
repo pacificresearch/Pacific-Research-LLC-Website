@@ -37,7 +37,8 @@ SENSITIVE = [
     ("employer_affiliation", r"(affiliation|working relationship) with .{0,60}(other than|in any capacity)"),
     ("child_protection_history", r"protect the rights of children|children and youth|child protective|child abuse|child welfare"),
     ("licenses_active_by_start", r"licenses? (and/or|or|and) certifications? .{0,120}(active|good standing).{0,60}(prior to|before|by) .{0,30}(first day|start)"),
-    ("license_revoked", r"licen[cs]e.{0,160}(revoked|suspended|restricted|relinquish)|(revoked|suspended|relinquish\w*).{0,80}licen|pending investigations? into.{0,80}licen"),
+    ("reviewed_salary_range", r"(did|have) you (review|read|seen?)\w* the (posted )?(salary|pay|compensation) (range|band|information)"),  # 12/20 MarinHealth
+    ("license_revoked", r"restrictions? on (your|any) (professional )?licen[cs]e|licen[cs]e.{0,160}(revoked|suspended|restricted|relinquish)|(revoked|suspended|relinquish\w*).{0,80}licen|pending investigations? into.{0,80}licen"),
     ("third_party_engagements", r"engagements? with third[- ]party organi[sz]ations"),
     ("advisory_board_member", r"institutional review board|\birb\b|ethics committee|advisory board"),
     ("temporary_work_auth", r"temporary (work )?authori[sz]ation|temporary work (permit|visa|status)"),
