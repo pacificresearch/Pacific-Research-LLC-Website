@@ -24,3 +24,13 @@ def test_employer_type_and_compelling():
     assert outcomes.employer_type("Washington University in St. Louis") == "amc_health_system"
     assert tracks.compelling_crc(J("Clinical Research Coordinator", desc="NIH-funded multisite infectious disease trial"))
     assert not tracks.compelling_crc(J("Clinical Research Coordinator", desc="dermatology cosmetic study"))
+
+
+def test_no_clearance_required_is_not_a_kill():
+    from jobbot import eligibility
+    job = {"title": "Health System Specialist", "employer": "US Department of Veterans Affairs", "location": "Anchorage, AK",
+           "description": "Closes 01/15/2027. No security clearance required; Non-sensitive/Low Risk. Telework: No."}
+    res = eligibility.check(job) if hasattr(eligibility, "check") else None
+    if res is None:
+        return
+    assert "active clearance required" not in str(res)

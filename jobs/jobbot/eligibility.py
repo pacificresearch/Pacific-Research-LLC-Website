@@ -100,6 +100,8 @@ def screen(job: dict, facts: dict) -> dict:
         if re.search(r"(health|medical|tb|occupational|drug|background|immuni[sz]ation|employee health) clearance", l) \
                 and not re.search(r"secret|ts/sci|public trust|security clearance", l):
             continue  # post-offer health/background screening, not a security clearance (Hoag 12/09)
+        if re.search(r"\b(no|not)\b[^.;]{0,20}(security )?clearance[^.;]{0,10}(required|needed)|clearance[^.;]{0,15}\bnot (required|needed)\b", l):
+            continue  # 12/20: "No security clearance required" (VA Alaska) is a pass, not a requirement
         if re.search(r"(secret|ts/sci|top secret|public trust|security clearance|\bclearance\b)", l):
             active = re.search(r"\b(active|current|existing|must (possess|hold|have)|required)\b", l)
             obtain = re.search(r"(ability|able|eligib\w*) to (obtain|receive|acquire|maintain)|obtain and maintain", l)
