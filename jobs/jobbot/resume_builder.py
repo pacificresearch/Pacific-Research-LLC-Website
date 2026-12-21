@@ -96,6 +96,9 @@ def select(job: dict, family: str, emphasize: list[str] | None = None, track: st
         if spec and spec.get("su_subtitle") and role["id"] == "su":
             # documented in su.dct_lead; the official title is kept verbatim
             r_out["title"] = f"{role['title']} (Lead Coordinator, ACTIV-6)"
+        if spec and spec["family"] == "clinical" and role["id"] == "prg":
+            from .tracks import PRG_CLINICAL_TITLE
+            r_out["title"] = PRG_CLINICAL_TITLE
         roles.append((role["id"], r_out))
     if spec:
         rank = {rid: n for n, rid in enumerate(spec["order"])}

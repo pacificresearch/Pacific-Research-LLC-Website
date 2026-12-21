@@ -121,6 +121,13 @@ def adaptive_adjustment(track: str) -> float:
     return round((1 - w_obs) * prior + w_obs * observed_pts, 1)
 
 
+CUT_TRACKS = ("crc", "clinical_ops_industry")
+
+# Andrew 12/20: clinical tracks lead with this title for the PRG role (true: he owns PRG; Managing Director kept
+# on HTM / program / international resumes and in form answers).
+PRG_CLINICAL_TITLE = "Principal Consultant, Clinical Research & Program Management"
+
+
 def allocation(total: int = 25) -> dict[str, int]:
     """Suggested daily application mix by track (exploration floor 1 for every non-routine track)."""
     scores = {t: max(0.5, 10 + adaptive_adjustment(t)) for t in TRACKS if t != "international"}
@@ -131,6 +138,11 @@ def allocation(total: int = 25) -> dict[str, int]:
         if obs.get(t, (0, 0))[1] < 10:
             mix[t] = min(mix[t], 3)
     mix["international"] = 5   # Andrew's standing quota
+    # Andrew 12/20 (AskUserQuestion): routine CRC (0/34) and industry CRA (0/22) are cut to zero;
+    # biomed / HTM / field service engineering goes to 5/day regardless of the exploration cap.
+    for t in CUT_TRACKS:
+        mix[t] = 0
+    mix["htm"] = 5
     return mix
 
 
