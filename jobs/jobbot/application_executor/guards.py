@@ -47,7 +47,8 @@ SENSITIVE = [
     ("consent_choice", r"by selecting .{0,3}yes.{0,3},? you (consent|agree)|consent to the use of (ai|artificial intelligence)|"
                        r"(do you )?consent to (us )?(using|use of) (ai|artificial intelligence|automated)|"
                        r"(do you )?(permit|allow|authori[sz]e) (the )?use of (ai|artificial intelligence|automated)|"
-                       r"automated processing.{0,120}may use (ai|artificial intelligence)"),
+                       r"automated processing.{0,120}may use (ai|artificial intelligence)|"
+                       r"may use (ai|artificial intelligence) to (create|generate|assess|evaluate|match)"),
     ("outside_business_detail", r"(describe|explain|provide (details|more information)|please specify|if yes).{0,80}(other|outside) (business|employment|work|activit)"),
     ("outside_business", r"(engaged|involved) in any other (business|employment)|(other|outside) business or employment|"
                          r"maintain any outside (employment|business|work)|outside (employment|business activit)|"
@@ -89,7 +90,7 @@ SENSITIVE = [
     ("gender", r"\bgender\b|\bsex\b|pronoun"),
     ("criminal_history", r"criminal|convict|felony|misdemeanor|offen[cs]e|background check"),
     ("age_under_18", r"under (the age of )?18|younger than 18|less than 18"),
-    ("age_18_or_over", r"1[68] years (of age )?or older|\(?18\)? years|eighteen|age of 18|\bover 18\b|date of birth|\bbirth\b|minimum age"),
+    ("age_18_or_over", r"1[68] years (of age )?or older|\(?18\)? years|eighteen|age of 18|\bover 18\b|18 or (over|older)|date of birth|\bbirth\b|minimum age"),
     ("willing_to_relocate", r"relocat"),
     ("willing_onsite", r"willing to (be|work) (on-?site|in (the )?office)|not a remote position|commute to|"
                        r"willing to work (in|at|from) (that|the|this|these|those) (specific )?locations?"),
@@ -101,6 +102,8 @@ SENSITIVE = [
     ("previously_interviewed_here", r"(ever|previously) interviewed (with|at|for)|(ever|previously) interviewed (or|and) (been )?offered"),
     ("former_affiliate", r"are you (an active|currently an?) employee (that is |who is )?currently being paid|are you currently enrolled at|former (student|employee),? (student |employee )?(or|and|,) ?(employee,? )?(or )?affiliate|(current|previous) (or (current|previous) )?affiliation\s+with|have you (ever )?(previously )?worked (with|for) [\w&.,' -]{1,40} as an? (employee|contractor)|in the (past|last) \d+ years,? have you been employed by"),
     ("previously_employed_here", r"(been|were) (an? )?(contingent worker|contractor|consultant|temp\w*) (at|for|with)|previously (been )?(an? )?(employee|employed|worked|contingent)|former (employee|worker|contractor)|worked (for|at) .* (before|previously)|ever been employed|(are|were) you (currently or )?(previously )?(an? )?(employee|contingent worker) (of|for|at)|have you (ever )?worked (for|at)|(previously|ever) (been )?affiliated with|are you currently an? (contractor|consultant|temp\w*|contingent worker)( or (temporary|contract|contingent) (employee|worker))? (of|for|at|with)"),
+    ("location_preferences", r"location preferences?|preferred (work )?locations?"),  # 12/21 TRIMEDX follow-up
+    ("willing_to_travel", r"(are you )?willing to travel"),   # 12/21 yes/no form (TRIMEDX)
     ("can_travel_percent", r"\btravel\b"),
     ("drivers_license", r"driv(er[’']?s?[’']?|ing) licen[cs]e|licen[cs]ed driver"),
     ("other_names", r"other (legal )?names?|names? (previously )?used|another name|maiden name|alias"),
