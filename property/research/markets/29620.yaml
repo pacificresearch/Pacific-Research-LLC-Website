@@ -1,0 +1,153 @@
+# research/markets/29620.yaml — Lansing-East Lansing, MI (Ingham County; CBSA also includes Eaton and Clinton counties). Filled 2026-12-21 from primary sources where marked verified. Access notes: michigan.gov/whitmer, michigan.gov/taxes, michigan.gov/mshda, news.gm.com and investor.gm.com returned 403 to this run; legislature.mi.gov, eq.ingham.org, tr.ingham.org, lansingmi.gov and cityofeastlansing.com were readable.
+cbsa: "29620"
+name: "Lansing-East Lansing, MI"
+retrieved_at: "2026-12-21"
+cities: ["Lansing", "East Lansing"]
+single_employer_dependence: true
+energy_boom_watch: false
+risks:
+  - "public-sector concentration: State of Michigan (14,805) and Michigan State University (10,104) are the two largest employers in the tri-county region (LEAP top-employers list, Nov 2026); East Lansing's rental market is an MSU student market and Lansing's is state-payroll-driven — both exposed to state budget cycles and enrollment"
+  - "Proposal A uncapping: taxable value resets to state equalized value (50% of true cash value) in the year after any transfer of ownership (MCL 211.27a(3)), and a non-owner-occupied purchase also loses the Principal Residence Exemption, adding up to 18 school-operating mills (MCL 380.1211) — the seller's bill is never the buyer's bill"
+  - "GM Lansing Grand River: current Cadillac CT4 ends June 2026 and CT5 late 2026; plant pivoted to a next-generation ICE CT5; the $500M DOE Domestic Manufacturing Conversion Grant awarded 2024-07 is unresolved as of Nov 2025 (trade press) — product and headcount outlook UNKNOWN"
+  - "LG Energy Solution Lansing (ex-Ultium Cells JV; GM sold its stake) started production 2026-08-18 with ~900 employees vs 1,700 at full scale; ramp depends on ESS demand and Toyota EV volumes"
+  - "East Lansing rental licensing is expensive and non-transferable: $1,860 initial license requiring all-trades inspection, Housing Commission and City Council approval (2-5 months), license expires on sale; rental-restriction overlay districts bar new rentals in some neighborhoods — a 2-4 unit in East Lansing must be checked for licensability before offer"
+  - "City income tax in both Lansing and East Lansing reaches net rental income of residents (East Lansing fact sheet read; rate per secondary sources 1% resident / 0.5% nonresident)"
+major_employers:
+  - "State of Michigan (state government, ~14,805 — LEAP top employers, Nov 2026) — https://www.purelansing.com/topemployers"
+  - "Michigan State University (university, ~10,104 — LEAP Nov 2026) — https://www.purelansing.com/topemployers"
+  - "University of Michigan Health-Sparrow (hospital, ~9,304 — LEAP Nov 2026) — https://www.purelansing.com/topemployers"
+  - "General Motors (Lansing Grand River + Lansing Delta Township assembly; manufacturing, ~5,000 — LEAP Nov 2026) — https://www.purelansing.com/topemployers"
+  - "Auto-Owners Insurance Group (insurance, ~3,465 — LEAP Nov 2026) — https://www.purelansing.com/topemployers"
+  - "McLaren Health / McLaren Greater Lansing (hospital, ~1,836 — LEAP Nov 2026) — https://www.purelansing.com/topemployers"
+state_income_tax: "flat 4.25% for tax year 2026 (Treasury/fiscal-agency determination letter of 2026-04-15 under MCL 206.51(1)(c), read) — https://content.govdelivery.com/attachments/MITREAS/2026/04/15/file_attachments/3619120/FY%202026%20Income%20Tax%20Rate%20Letter.pdf ; PLUS city income tax: East Lansing taxes residents on all income including net rental income and nonresidents on income earned in the city, $600 exemptions (city fact sheet read; rate not stated on it — 1% resident / 0.5% nonresident per MSU payroll FAQ, secondary) — https://www.cityofeastlansing.com/1972/Income-Tax-Fact-Sheet---Individuals ; Lansing city income tax exists (returns due April 30; rate not on city page read; 1% / 0.5% per secondary sources) — https://www.lansingmi.gov/income-tax-information"
+cost_of_living: ""
+
+catalysts:
+  - name: "LG Energy Solution Michigan-Lansing battery cell plant (226 acres, Delta Township/Lansing) — production started 2026-08-18; LFP cells for energy storage (LG ES Vertech, DTE Energy) and NMC cells for the 2027 Toyota Highlander EV; >35 GWh at full scale; ~900 employees now, 1,700 at full scale. Formerly the GM-LG Ultium Cells JV plant; GM sold its stake to LGES (announced 2024-12)"
+    company: "LG Energy Solution"
+    sector: "battery"
+    investment_usd: 2000000000
+    jobs: 1700
+    avg_wage: null
+    announced: "2022-01"
+    start: "2022"
+    completion: "2026-08"
+    status: completed
+    source_url: "https://inside.lgensol.com/en/?p=48840"
+    verified: true    # LG Energy Solution newsroom release (2026-08-18) read 2026-12-21; headcount is 900 today, 1,700 is the full-scale target
+  - name: "Leinweber Center for Engineering and Digital Innovation, MSU campus (SW corner Red Cedar Rd & W Shaw Ln, East Lansing) — Board of Trustees authorized the project 2025-10-31 (trustees page read; it names the $70M state capital-outlay request and the 2023 $30M state contribution but not the total budget); $340M budget / ~260,000 gsf / groundbreaking spring 2026 / completion ~Dec 2028 come from the board resolution title and State News coverage, not read"
+    company: "Michigan State University"
+    sector: "university"
+    investment_usd: 340000000
+    jobs: 0
+    avg_wage: null
+    announced: "2025-10"
+    start: "2026"
+    completion: "2028-12"
+    status: under_construction
+    source_url: "https://trustees.msu.edu/news-and-statements/2025/10/trustees-green-light-engineering-and-digital-innovation-center"
+    verified: false   # project authorization read on trustees.msu.edu; dollar figure and schedule from secondary sources (trustees BF2 PDF and ipf.msu.edu project page returned 404/empty)
+  - name: "UM Health-Sparrow Janice M. Granger Behavioral Health Building — 64-bed psychiatric hospital behind UM Health-Sparrow Lansing (Pennsylvania Ave & Jerome St); groundbreaking 2026-08-05, opening 2028; jobs not stated"
+    company: "University of Michigan Health-Sparrow"
+    sector: "hospital"
+    investment_usd: 83000000
+    jobs: 0
+    avg_wage: null
+    announced: "2026-02"
+    start: "2026-08"
+    completion: "2028"
+    status: under_construction
+    source_url: "https://www.uofmhealthsparrow.org/news/um-health-sparrow-breaks-ground-janice-m-granger-behavioral-health-building"
+    verified: true    # health-system release (2026-08-05) read 2026-12-21; U-M Regents approval Feb 2026
+  - name: "UM Health-Sparrow outpatient surgery center, downtown Lansing (E Michigan & Pennsylvania Aves) — four operating rooms (expandable) plus MRI; groundbreaking June 2026, opening 2028; jobs not stated"
+    company: "University of Michigan Health-Sparrow"
+    sector: "hospital"
+    investment_usd: 60000000
+    jobs: 0
+    avg_wage: null
+    announced: "2026-02"
+    start: "2026-06"
+    completion: "2028"
+    status: under_construction
+    source_url: "https://www.uofmhealthsparrow.org/news/um-health-sparrow-breaks-ground-surgery-center-downtown-lansing"
+    verified: true    # health-system release (2026-06-23) read 2026-12-21
+  - name: "Niowave second Actinium-225 production facility, Niowave Lansing campus — groundbreaking 2026-05-21, operational 2028, ~70 highly skilled jobs, multiple superconducting linear accelerators (supply agreements with AstraZeneca and Novartis per trade press). State release of 2026-09-28 (not readable, 403) describes a >$85M / 73-job project with an added Clinton County site, MEDC Capital Access support, a $2.1M MDOT TEDF road grant and a PA 198 tax abatement"
+    company: "Niowave Inc."
+    sector: "biotech"
+    investment_usd: 75000000
+    jobs: 70
+    avg_wage: null
+    announced: "2026-05"
+    start: "2026-05"
+    completion: "2028"
+    status: under_construction
+    source_url: "https://pr.enewscourier.com/article/Niowave-Breaks-Ground-on-New-dollar75-Million-Production-Facility-to-Advance-Targeted-Cancer-Therapies/6a0edd29907bd69337ecd3a5"
+    verified: true    # company PR Newswire release ('SOURCE Niowave Inc.') read 2026-12-21 on a syndication host; company site copy not located
+  - name: "GM Lansing Grand River Assembly — $500M U.S. DOE Domestic Manufacturing Conversion Grant selected 2024-07 for EV conversion; as of 2025-11 GM 'has not received any new information' on the grant, the plant pivoted to a next-generation internal-combustion Cadillac CT5, current CT4 ends June 2026 and CT5 late 2026 (WardsAuto). Treat as a retention story with an unresolved federal grant, not new investment"
+    company: "General Motors"
+    sector: "manufacturing"
+    investment_usd: 500000000
+    jobs: 0
+    avg_wage: null
+    announced: "2024-07"
+    start: ""
+    completion: ""
+    status: speculative
+    source_url: "https://www.wardsauto.com/news/gm-stellantis-ice-department-of-energy-grants-production/804563/"
+    verified: false   # trade press (2025-11-07) read; GM newsroom/investor pages and the 2024-07-12 governor release all returned 403
+
+incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI
+  - program: "City of Lansing Down Payment Assistance (Community Development Office; qualified through Capital Area Housing Partnership, 517-332-4663) — 0% forgivable loan up to $23,000 for down payment and closing costs. NOTE: single-family homes, condos and modular units only — 'No multiple-unit dwellings' — so NOT applicable to a 2-4 unit purchase"
+    dollar_value: 23000
+    cash_or_noncash: cash
+    eligibility: "low/moderate-income household under FY2026 HUD limits by household size; completed approved homebuyer-education course; pre-qualified by a first-mortgage lender; offer placed on a home inside Lansing city limits, outside the 100-year floodplain"
+    minimum_income: "none stated; maximum income by household size (FY2026 limits on linked page, figures not shown)"
+    employment_requirement: "none"
+    home_purchase_requirement: "single-family, condo or modular only (no multiple-unit dwellings); existing homes <= $219,000 (Ingham) / $226,000 (Eaton); new construction <= $294,000; assistance based on need, max $23,000"
+    residency_requirement: "owner-occupancy required; non-occupying co-signers case by case"
+    minimum_stay: "forgiven after 5 years (existing home) or 20 years (new construction); due on sale or if no longer principal residence"
+    application_deadline: "none stated"
+    funding_availability: "not stated on page; city issued an RFP for program administration services closing 2026-05-11 (procurement listing, not read)"
+    source_url: "https://www.lansingmi.gov/down-payment-assistance"
+    verified: true    # City of Lansing program page read 2026-12-21
+
+landlord_law:
+  verified: false   # statutes, East Lansing fee schedule/license pages and Lansing registration page were all read (primary); set false only because the Lansing fee/inspection cycle is UNKNOWN and the city-income-tax rate and utility-shutoff items rest on sources not read this run
+  rent_control: "no — MCL 123.411(2): a local governmental unit shall not enact, maintain or enforce an ordinance controlling the amount of rent charged for private residential property (statute read)"
+  just_cause_eviction: "no for private housing — MCL 600.5714 lists holdover after lease termination/expiry as a ground; just cause is required only for government-operated housing (600.5714(2)) and mobile-home parks (600.5714(3)) (statute read)"
+  eviction_timeline_days: 35
+  rental_licensing: "Lansing: yes — all rental properties except owner-occupied single-family must be registered and hold a Certificate of Compliance under the Lansing Housing and Premises Code (Title 6), Code Enforcement 517-483-4361; fee and renewal cycle not on city pages (Activity Fee Schedule PDF not read) — UNKNOWN. East Lansing: yes — rental license required before occupancy; initial license $1,860 (all-trades inspection within 60 days, Housing Commission review, City Council approval, 2-5 months), annual renewal $255 plus $175 annual inspection ($85 re-inspection), $100 late fee, up to $1,000/day for operating unlicensed; license expires one year after issuance OR on sale of the property (no vested right); owner-occupied overlay districts bar new rental licenses; legal agent required if owner is not local (fee schedule eff. 2024-07-01 and license pages read)"
+  rental_license_fee_annual: 430
+  inspection_frequency: "East Lansing: non-owner-occupied rentals inspected every 13 months (IPMC with local amendments). Lansing: proactive Code Enforcement inspections tied to the Certificate of Compliance; interval UNKNOWN"
+  lead_rules: "federal (pre-1978: EPA/HUD Section 1018 disclosure) plus MCL 333.5475a: owner who keeps renting a unit with a known lead-based-paint hazard for 90+ days without good-faith interim controls/abatement to a family with a child at >=10 ug/dL commits a misdemeanor (93 days / $5,000; $10,000 repeat) (statute read); no Lansing or East Lansing lead-clearance ordinance found"
+  certificate_of_occupancy_rules: "East Lansing: rental license expires on sale — buyer must obtain a new initial license ($1,860, 'new owner review' $285 on the fee schedule) before leasing; budget 2-5 months and a vacancy risk at closing. Lansing: rental registration/Certificate of Compliance runs with the owner — new owner re-registers (city page read); no point-of-sale inspection found"
+  security_deposit_limits: "max 1.5 months' rent (MCL 554.602); landlord must mail itemized notice of damages within 30 days after termination of occupancy (MCL 554.609); Truth in Renting Act (1978 PA 454) mandatory lease statements (MCL 554.634) — all read"
+  local_landlord_taxes_fees: "East Lansing and Lansing city income tax on net rental income of residents and on nonresidents' income from property in the city (East Lansing fact sheet read; rates 1% / 0.5% per secondary sources); East Lansing license/inspection fees above; Lansing registration fee UNKNOWN"
+  utility_obligations: "no Michigan statute assigning utility payment — lease governs; landlord interruption of utilities as self-help is actionable under MCL 600.2918 (not read this run); 7-day demand for possession for nonpayment (MCL 554.134(2), 600.5714(1)(a), read)"
+  sources:
+    - "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-123-411"
+    - "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-554-602"
+    - "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-554-609"
+    - "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-554-634"
+    - "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-554-134"
+    - "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-600-5714"
+    - "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-600-5735"
+    - "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-600-5744"
+    - "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-333-5475a"
+    - "https://www.lansingmi.gov/rental-registrations"
+    - "https://www.lansingmi.gov/266/Code-Enforcement"
+    - "https://www.cityofeastlansing.com/718/Housing-License-Inspection-Fee-Schedule"
+    - "https://www.cityofeastlansing.com/756/Renewing-Rental-Licenses"
+    - "https://www.cityofeastlansing.com/1079/Initial-Rental-Licenses"
+    - "https://www.cityofeastlansing.com/1972/Income-Tax-Fact-Sheet---Individuals"
+    - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
+
+tax_rules:
+  verified: true
+  post_sale_treatment: "A conveyance by deed is a transfer of ownership (MCL 211.27a(6)(a)); in the calendar year following the transfer the taxable value is uncapped to the parcel's state equalized value, i.e. 50% of true cash value (MCL 211.27a(3); Michigan Constitution and Ingham County Equalization 50% standard under MCL 211.34). Until then taxable value grows at the lesser of 5% or inflation (211.27a(2)). Buyer must file a Property Transfer Affidavit with the local assessor within 45 days (211.27a(10)). A non-owner-occupied purchase also loses the Principal Residence Exemption, so the property pays the up-to-18-mill school operating levy (MCL 380.1211(1)). Local assessors (Lansing City Assessor mails notices by end of February; March Board of Review) set values; Ingham County Equalization applies class-wide factors only; Ingham County Treasurer collects delinquent taxes (delinquent March 1). Seller's bill (often capped for years and PRE-exempt) is never the buyer's bill."
+  risk: "HIGH"
+  assessor_url: "https://eq.ingham.org/"
+  treasurer_url: "https://tr.ingham.org/"
+  source_url: "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-211-27a"
+
+listings: {}                     # per RentCast listing id: contractual_rent {monthly_gross, source, verified}, units_verified, legal_units_verified, owner_pays_utilities, vacant_units, immediate_rehab, insurance_quote {annual_premium, source}

@@ -1,15 +1,15 @@
-# research/markets/17410.yaml — Cleveland, OH (Cuyahoga principal county; CBSA also Lake, Lorain, Medina, Geauga). Filled 2026-11-23 from primary sources where marked verified.
+# research/markets/17410.yaml — Cleveland, OH (Cuyahoga principal county; CBSA also Lake, Lorain, Medina, Geauga). Filled 2026-11-23 from primary sources where marked verified. Refreshed 2026-12-21: Lakewood housing-license fee and Parma rental-registration fee resolved from city pages; 2027 triennial update confirmed (press + county event listing); Browns $600M litigation moved (suit dismissed 2026-12-16, on appeal); Flexjet (976 jobs) and MMY US (120 jobs) added — both approved 2026-07 and missed on the 11-23 pass; no JobsOhio / Team NEO / Cleveland.com announcement for the metro dated 2026-11-23 to 2026-12-21 was found; Clinic Neurological Institute standalone cost still UNKNOWN on any Clinic page.
 cbsa: "17410"
 name: "Cleveland, OH"
-retrieved_at: "2026-11-23"
+retrieved_at: "2026-12-21"
 cities: ["Cleveland", "Lakewood", "Parma"]
 single_employer_dependence: false
 energy_boom_watch: false
 risks:
   - "healthcare concentration — Cleveland Clinic (56,986 Ohio headcount) and University Hospitals (30,891) are the two largest employers; MetroHealth adds 8,034 (Ohio Dev. Services Agency Major Employers Report, 2022-12) — hospital margins/Medicaid policy move the regional job base"
-  - "Browns stadium $600M state share is litigated: Ohio funded it from escheated unclaimed funds (HB 96) and press reports a temporary court block in 2025-26; private $2B+ commitment stands but public-infrastructure cost and timeline risk remain"
-  - "Cuyahoga 2024 sexennial reappraisal already repriced values (county presented ~32% residential rise per local press); next reappraisal pushed to 2031 by ODT (2026-01) — the interim triennial update year is not published and buyers should assume a 2027 update"
-  - "City of Cleveland rentals carry the heaviest small-landlord compliance load on the board: $70/unit/yr registration + Lead Safe Certificate (pre-1978, risk assessment every 2 years, ~$350+ assessor cost) + HVAC certificate for 4+ unit buildings; Lakewood adds a point-of-sale code-compliance inspection on non-owner-occupied sales"
+  - "Browns stadium $600M state share is still litigated: Ohio funded it from escheated unclaimed funds (HB 96); a Franklin County judge issued a preliminary injunction 2026-03, then on 2026-12-16 dismissed the suit and lifted the restraining order (law not unconstitutional 'on its face'); plaintiffs appealed to the 10th District Court of Appeals with an emergency motion to freeze the funds pending (local press, 2026-12-17). Construction proceeds regardless (groundbreaking 2026-04-30, opening 2029); Brook Park's ~$245M share and the stadium-area TIF were still before council 2026-12-09"
+  - "Cuyahoga 2024 sexennial reappraisal already repriced values (county presented ~32% residential rise per local press); next reappraisal pushed to 2031 by ODT (2026-01); the interim triennial update is 2027 — county appraisal staff told local press (2026-09) the new street-level imagery 'will feed into the county's 2027 ... property update' and the Fiscal Office's fall-2026 Tax Talk Tour listed the '2027 triennial value update' (county page itself not readable this run) — expect new values for tax year 2027, bills payable 2028"
+  - "City of Cleveland rentals carry the heaviest small-landlord compliance load on the board: $70/unit/yr registration + Lead Safe Certificate (pre-1978, risk assessment every 2 years, ~$350+ assessor cost) + HVAC certificate for 4+ unit buildings; Lakewood adds a $75/unit/yr housing license (1-2 family) and a point-of-sale code-compliance inspection on non-owner-occupied sales; Parma charges $150/yr per 1-2 family rental house"
   - "Non-owner-occupied units lose Ohio's 2.5% owner-occupancy credit (county Fiscal Officer lists the credit as owner-occupied only), so an investor's bill exceeds the homesteaded seller's bill before any value change"
 major_employers:
   - "Cleveland Clinic Foundation (hospital, 56,986 Ohio headcount — #1 in Ohio) — https://dam.assets.ohio.gov/image/upload/development.ohio.gov/research/obs/Ohio-Major-Employers-Report.pdf"
@@ -22,7 +22,7 @@ state_income_tax: "flat 2.75% on nonbusiness income above $26,050 for taxable ye
 cost_of_living: ""
 
 catalysts:
-  - name: "Enclosed Huntington Bank Field (Browns dome) + adjoining mixed-use district, Brook Park — HSG commits >$2B private capital (≥$1.2B to the stadium) and Ohio HB 96 authorizes $600M from escheated unclaimed funds as a performance grant; the $2.6B total is HSG private + state share (Brook Park's ~$245M, per local press, not included); state share under litigation"
+  - name: "Enclosed Huntington Bank Field (Browns dome) + adjoining mixed-use district, Brook Park — HSG commits >$2B private capital (≥$1.2B to the stadium) and Ohio HB 96 authorizes $600M from escheated unclaimed funds as a performance grant; the $2.6B total is HSG private + state share (Brook Park's ~$245M, per local press, not included). Jobs: the team's 2025-10 construction-manager release claims 'more than 6,000 construction jobs' and the HSG-commissioned RCLCO study projects ~5,400 permanent jobs for stadium + district — team projections, disputed by Cuyahoga County, no independent count, so the jobs field stays 0. Status 2026-12: mass excavation to 80 ft underway (team update 2026-07-30), Brook Park council passed four construction easements 2026-12-08, opening 2029; state $600M suit dismissed 2026-12-16 and on appeal (10th District)"
     company: "Haslam Sports Group / Cleveland Browns"
     sector: "other"
     investment_usd: 2600000000
@@ -34,7 +34,7 @@ catalysts:
     status: under_construction
     source_url: "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-othersports-facilities-and-unclaimed-funds-bill-analysis-as-enacted-136th-general-assembly.pdf"
     verified: true
-  - name: "Cleveland Clinic main-campus capital program — 1,000,000 sq ft Neurological Institute building (210 beds expanding to 300; 14 ORs) opening January 2027, part of the $1.3B program announced 2022-05 (jobs figure is the program total: 2,000 direct / 7,500 indirect)"
+  - name: "Cleveland Clinic main-campus capital program — 1,000,000 sq ft Neurological Institute building (210 beds expanding to 300; 45 ICU beds; 14 ORs expanding to 18) 'opens to patients in January 2027' (Clinic, 2026-10-13), part of the $1.3B program announced 2022-05 (jobs figure is the program total: 2,000 direct / 7,500 indirect). Standalone building cost is NOT stated on any Clinic page read (department page, Consult QD 2026-10, newsroom); press puts it at $1B (Healthcare Design) to $1.1B (News 5 headline, unattributed) — UNKNOWN, so the $1.3B program figure stands"
     company: "Cleveland Clinic"
     sector: "hospital"
     investment_usd: 1300000000
@@ -82,6 +82,30 @@ catalysts:
     status: completed
     source_url: "https://newsroom.clevelandclinic.org/2021/09/20/cleveland-clinic-breaks-ground-on-new-mentor-hospital-set-to-open-in-early-2023/"
     verified: true
+  - name: "Flexjet global headquarters expansion, Cuyahoga County Airport, Richmond Heights — 976 new full-time jobs by 2031-12-31 and ~$62.5M new annual payroll, retaining 1,184 existing positions; Ohio Tax Credit Authority approved a 1.92%, 15-year Job Creation Tax Credit (2026-07-27 meeting per local press; legislator release 2026-08-11); new hangar, MRO and office space per press; capital investment not disclosed (UNKNOWN) — added 2026-12-21, missed on the 11-23 pass"
+    company: "Flexjet"
+    sector: "aerospace"
+    investment_usd: 0
+    jobs: 976
+    avg_wage: null
+    announced: "2026-07"
+    start: ""
+    completion: "2031-12"
+    status: announced
+    source_url: "https://www.ohiohouse.gov/members/daniel-p-troy/news/representative-troy-announces-expansion-of-the-flexjet-global-headquarters-in-richmond-heights-147573"
+    verified: true    # Ohio House member release read 2026-12-21; News 5 Cleveland corroborates credit value ~$18.6M and 18-year operations commitment
+  - name: "MMY US Inc. steel-framed modular-housing manufacturing, Wellman-Seaver-Morgan building, 7000 Central Ave, Cleveland (Central neighborhood) — 120 new jobs by late 2029; Ohio TCA approved a 1.392%, 8-year JCTC (~$760K, press) 2026-07-27; $2.56M Ohio Historic Preservation Tax Credit for the building redevelopment; company capital investment not stated (UNKNOWN); serves Canada via Port of Cleveland — added 2026-12-21"
+    company: "MMY US Inc."
+    sector: "manufacturing"
+    investment_usd: 0
+    jobs: 120
+    avg_wage: null
+    announced: "2026-07"
+    start: ""
+    completion: "2029"
+    status: announced
+    source_url: "https://www.jobsohio.com/newsroom/news-press/mmy-us-inc-to-open-new-operations-in-cleveland"
+    verified: true
 
 incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI
   - program: "Cuyahoga County Down Payment Assistance (DPA) Program, administered by Believe Mortgage (CHN Housing Partners' lending arm); parallel City of Parma DPA Program with identical eligibility for purchases in Parma. NOTE: county release says 'single-family home to be their primary residence' — eligibility of an owner-occupied 2-4 unit is UNKNOWN; loan terms (deferral/forgiveness schedule) are not published on the county page"
@@ -103,13 +127,13 @@ landlord_law:
   rent_control: "no — state preemption, ORC 5321.19(A) as amended by HB 430 (134th GA, eff. 2022-09-23): political subdivisions may not regulate rental terms 'including, without limitation, by any way imposing or requiring rent control or rent stabilization'; ORC 5321.20 declares it a matter of statewide concern"
   just_cause_eviction: "no — Ohio has no just-cause requirement; forcible entry and detainer (ORC Ch. 1923) requires a 3-day notice to leave with statutory language (ORC 1923.04(A)); hearing on possession set per local court rules but not sooner than 7 days after service is complete (ORC 1923.06(H)(1))"
   eviction_timeline_days: 21   # statutory shape: 3-day notice (1923.04) + service + hearing ≥7 days after service (1923.06) + writ/set-out — a ~3-week uncontested path is the statutory floor, not a measured median
-  rental_licensing: "yes — City of Cleveland Rental Registration, all non-owner-occupied residential units, $70 per unit per year (city rental-registration page; codified at CCO 365.03 per search result, code page not retrievable), renew annually with fees due by March 31; Certificate Approving Rental Occupancy required to rent in good standing; HVAC certificate/inspection for 4+ unit buildings; Lakewood: annual 'housing license' renewal due November 1 (fee not published on page); Parma: registration/inspection per Parma Codified Ordinances Ch. 1345 reported by a third-party guide — NOT confirmed on a city page (UNKNOWN)"
+  rental_licensing: "yes — City of Cleveland Rental Registration, all non-owner-occupied residential units, $70 per unit per year (city rental-registration page; codified at CCO 365.03 per search result, code page not retrievable), renew annually with fees due by March 31; Certificate Approving Rental Occupancy required to rent in good standing; HVAC certificate/inspection for 4+ unit buildings; Lakewood: annual 'housing license' for every non-owner-occupied unit — $75.00 per unit for one-or-two family structures, $60.00 per non-owner-occupied unit in three-family dwellings, $45.00 per unit condos / all other structures, $3,500 maximum per structure on a single multi-family license, $200 vacant-property license; renewal portal opens August 31, $25.00/unit late fee if not secured by November 1, fees not pro-rated (city housing-license page, read 2026-12-21). Parma: annual rental registration required for one- or two-family rental houses, $150.00 per house 'if paid by the due date listed on the registration form', $50.00 per month late fee, certificates expire December 31 (Parma Codified Ordinances 185.04(f) fee schedule PDF on the city site, 2018 version — current amount should be confirmed with the Building Dept; the 'Ch. 1345' cite from the third-party guide was not found)"
   rental_license_fee_annual: 70
-  inspection_frequency: "Cleveland: no routine interior inspection cycle on 1-3 unit rentals found; lead risk assessment every 2 years for pre-1978 rentals (Lead Safe Certificate) and HVAC inspection only for 4+ unit buildings; otherwise complaint-based Building & Housing enforcement. Lakewood: point-of-sale, rental and complaint-based inspections (no fixed cycle stated)"
+  inspection_frequency: "Cleveland: no routine interior inspection cycle on 1-3 unit rentals found; lead risk assessment every 2 years for pre-1978 rentals (Lead Safe Certificate) and HVAC inspection only for 4+ unit buildings; otherwise complaint-based Building & Housing enforcement. Lakewood: point-of-sale, rental and complaint-based inspections (no fixed cycle stated). Parma: no inspection cycle published; the fee schedule lists a foreclosure registration/inspection fee ($100 residential) but no routine rental inspection fee"
   lead_rules: "federal pre-1978 disclosure (EPA/HUD) PLUS City of Cleveland Lead Safe Certification (2019 council legislation): every pre-1978 non-owner-occupied rental unit must hold a Lead Safe Certificate or exemption — risk assessment by a licensed assessor (inspections start ~$350), certificate valid 2 years then re-apply, or 20-year exemption after full abatement + LIRA; no city application fee; remediation plan due within 90 days if hazards found; LSC# needed to finalize rental registration; an owner-occupied unit in a multi-unit building is exempt (other units are not)"
-  certificate_of_occupancy_rules: "Cleveland: no point-of-sale inspection found; Certificate Approving Rental Occupancy issued through registration. Lakewood: since 2019-09-01 a certificate of code compliance (formerly CO) is required before selling a non-owner-occupied residential rental, after a point-of-sale inspection of interior, exterior and yard (L.C.O. 1173.01 / 1306.53). Parma: UNKNOWN"
+  certificate_of_occupancy_rules: "Cleveland: no point-of-sale inspection found; Certificate Approving Rental Occupancy issued through registration. Lakewood: since 2019-09-01 a certificate of code compliance (formerly CO) is required before selling a non-owner-occupied residential rental, after a point-of-sale inspection of interior, exterior and yard (L.C.O. 1173.01 / 1306.53). Parma: no point-of-sale inspection found — the city's 185.04 fee schedule has no point-of-sale or transfer-inspection line and a 2024 Northeast Ohio point-of-sale list records 'Parma - No Point of Sale' from a call to the Building Department (third party, 2024-05-15); not confirmed by an ordinance text, so treat as likely-none, verify at contract"
   security_deposit_limits: "no statutory cap (ORC 5321.16); 5% annual interest owed on any portion exceeding the greater of $50 or one month's rent if tenancy lasts 6+ months; itemized deductions and balance returned within 30 days of termination + delivery of possession; wrongful withholding = amount withheld as damages plus attorney fees (tenant must give forwarding address)"
-  local_landlord_taxes_fees: "no landlord-specific tax found; $70/unit/yr Cleveland rental registration; non-owner-occupied units are not eligible for Ohio's owner-occupancy credit (2.5% rollback) listed by the County Fiscal Officer"
+  local_landlord_taxes_fees: "no landlord-specific tax found; $70/unit/yr Cleveland rental registration; $75/unit/yr Lakewood housing license (1-2 family; $60/unit 3-family); $150/yr Parma rental registration per 1-2 family house; non-owner-occupied units are not eligible for Ohio's owner-occupancy credit (2.5% rollback) listed by the County Fiscal Officer"
   utility_obligations: "landlord must supply running water, reasonable amounts of hot water and reasonable heat at all times, except where the tenant controls the heat/hot-water installation supplied by a direct public utility connection, and must keep all electrical, plumbing, sanitary, heating, ventilating and A/C fixtures the landlord supplies in good and safe working order (ORC 5321.04(A)(4),(6))"
   sources:
     - "https://codes.ohio.gov/ohio-revised-code/section-5321.19"
@@ -120,10 +144,12 @@ landlord_law:
     - "https://www.clevelandohio.gov/city-hall/departments/building-housing/divisions/records-administration/rental-registration"
     - "https://www.clevelandohio.gov/city-hall/departments/public-health/programs-services/lead-safe/landlords-owners"
     - "https://lakewoodoh.gov/housing-and-building/landlords/"
+    - "https://lakewoodoh.gov/housing-and-building/housing-license/"
+    - "https://www.cityofparma-oh.gov/DocumentCenter/View/153"
 
 tax_rules:
   verified: true
-  post_sale_treatment: "No sale-triggered reassessment in Ohio. Cuyahoga County reappraises all real property every six years by state-licensed appraisers (last sexennial reappraisal 2024, values effective tax year 2024 / bills payable 2025) with a triennial update between; the Ohio Department of Taxation's 2026-01-15 bulletin moved Cuyahoga's next reappraisal to 2031, and the interim update year is not stated (assume 2027). Market sales feed neighborhood-level mass appraisal at those updates, not a per-parcel reset at closing. A buyer's own arm's-length price can still be used against them only through a Board of Revision complaint: HB 126 (134th GA, 2022) bars school boards from filing original complaints unless the sale was in the prior year AND exceeded the auditor's value by both >10% and >$500,000 (indexed), so a sub-$400K 2-4 unit purchase is effectively shielded from school-board price complaints. Owners may file their own complaint Jan 1-Mar 31 (DTE Form 1). Two things do move the buyer's bill at once: loss of the 2.5% owner-occupancy credit if the seller was owner-occupied, and any homestead exemption the seller held. Taxes are paid in arrears (first half due ~Jan/Feb, second half ~Jul)."
+  post_sale_treatment: "No sale-triggered reassessment in Ohio. Cuyahoga County reappraises all real property every six years by state-licensed appraisers (last sexennial reappraisal 2024, values effective tax year 2024 / bills payable 2025) with a triennial update between; the Ohio Department of Taxation's 2026-01-15 bulletin moved Cuyahoga's next reappraisal to 2031; the interim triennial update is 2027 — the county's fall-2026 Tax Talk Tour listings name the '2027 triennial value update' and county appraisal staff told local press (2026-09-03) the new countywide street imagery feeds the 2027 update (county event page returned 'Request Rejected', so this rests on the listing title and press, not a read county page); new values would apply to tax year 2027, payable 2028. Market sales feed neighborhood-level mass appraisal at those updates, not a per-parcel reset at closing. A buyer's own arm's-length price can still be used against them only through a Board of Revision complaint: HB 126 (134th GA, 2022) bars school boards from filing original complaints unless the sale was in the prior year AND exceeded the auditor's value by both >10% and >$500,000 (indexed), so a sub-$400K 2-4 unit purchase is effectively shielded from school-board price complaints. Owners may file their own complaint Jan 1-Mar 31 (DTE Form 1). Two things do move the buyer's bill at once: loss of the 2.5% owner-occupancy credit if the seller was owner-occupied, and any homestead exemption the seller held. Taxes are paid in arrears (first half due ~Jan/Feb, second half ~Jul)."
   risk: "LOW"
   assessor_url: "https://www.cuyahogacounty.gov/fiscal-officer"
   treasurer_url: "https://cuyahogacounty.gov/treasury"
