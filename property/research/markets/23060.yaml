@@ -1,9 +1,14 @@
 # research/markets/23060.yaml — Fort Wayne, IN (Allen County). Filled 2026-11-23 from primary sources where marked verified.
 # NOTE: allencounty.us was unreachable through this session's proxy and cityoffortwayne.in.gov returned 403 (Cloudflare);
 # items that depend on those two sites are marked verified: false and say so.
+# REFRESH 2026-12-21: retried allencounty.us (connection fails), allencounty.in.gov (301 -> www, then 403), DLGF county-specific
+# page (404), cityoffortwayne.in.gov/code-compliance/residential-code (403 via fetch and via curl with browser UA; the old
+# fwcommunitydevelopment.org path now 301s to it), and codelibrary.amlegal.com Fort Wayne Ch. 152 (403 both routes). Newly read
+# primary: IURC Order 46276 (2026-04-29), DOR Departmental Notice #1 (eff. 2027-01-01), fwha.org/hoosier-homes, GFW Inc. 2026
+# Business Expansion Guide (PDF).
 cbsa: "23060"
 name: "Fort Wayne, IN"
-retrieved_at: "2026-11-23"
+retrieved_at: "2026-12-21"
 cities: ["Fort Wayne"]
 single_employer_dependence: false
 energy_boom_watch: false
@@ -12,7 +17,7 @@ risks:
   - "GM Fort Wayne Assembly (~4,000 jobs, full-size ICE pickups) is the largest single manufacturing payroll; 2023 $632M retool created no new jobs and the plant rides Detroit's truck cycle"
   - "Indiana circuit-breaker caps: a rental is capped at 2% of gross AV (homestead 1%) and loses the homestead standard/supplemental deductions — a duplex bought from an owner-occupant can see its bill roughly double before any value change; Allen County also values residential rentals on a gross-rent-multiplier model, so verified rents feed the assessment"
   - "Wayne Township (oldest core of Fort Wayne, where most 2-4 unit stock sits) is flagged by the county assessor for widespread unpermitted remodels and effective-age corrections found during sale validation — assessment catch-up risk on acquisition"
-  - "2025 Allen County attraction/expansion total was modest ($120.3M capital, 550 jobs across 17 projects) after the Google-driven $2.6B 2024 — the pipeline is thin behind the headline"
+  - "2025 Allen County attraction/expansion total was modest ($120.3M capital, 550 jobs across 17 projects) after the Google-driven $2.6B 2024 — the pipeline is thin behind the headline; GFW Inc.'s 2026 report to the County Commissioners (Dec 4, per fwbusiness.com 2026-12-11) was 19 announced projects, ~800 job commitments 'over the next few years', about half at firms under 50 employees — no large new 2026 headline project surfaced for Allen County"
 major_employers:
   - "Parkview Health (hospital, 20,000+ co-workers system-wide across 16 hospitals; Allen County headcount UNKNOWN — Purdue FW CRI puts Parkview + Lutheran combined at ~12,626 in Allen County) — https://www.parkview.com/about-us"
   - "Lutheran Health Network (hospital, Allen County headcount UNKNOWN from primary; #4 on GFW Inc. private-employer list) — https://www.greaterfortwayneinc.com/economic-development/doing-business-in-allen-county/major-employers/"
@@ -20,7 +25,7 @@ major_employers:
   - "Amazon (logistics, headcount UNKNOWN; #2 on GFW Inc. list) — https://www.greaterfortwayneinc.com/economic-development/doing-business-in-allen-county/major-employers/"
   - "Sweetwater Sound (e-commerce/retail HQ, headcount UNKNOWN; #5 on GFW list, #2 on Hoosiers by the Numbers Allen County) — https://hoosierdata.in.gov/major_employers.asp?areaID=003"
   - "Lincoln Financial Group / BAE Systems / Steel Dynamics / Fort Wayne Metals (insurance, defense, steel, medical devices; GFW list ranks 6-11; headcounts UNKNOWN) — https://www.greaterfortwayneinc.com/economic-development/doing-business-in-allen-county/major-employers/"
-state_income_tax: "flat 2.95% for 2026 (adjusts to 2.90% in 2027) — Indiana DOR rates page — https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/ ; Allen County local income tax is additional (rate not researched — UNKNOWN; see DOR Departmental Notice #1)"
+state_income_tax: "flat 2.95% for 2026 (adjusts to 2.90% in 2027) — Indiana DOR rates page — https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/ ; PLUS Allen County local income tax 1.59% (county code 02; DOR Departmental Notice #1, R48, effective 2027-01-01, read 2026-12-21 via pdftotext — https://www.in.gov/dor/files/dn01.pdf ); combined ~4.49% on a resident's rental income in 2027"
 cost_of_living: ""
 
 catalysts:
@@ -36,7 +41,12 @@ catalysts:
     status: under_construction
     source_url: "https://iedc.in.gov/events/news/details/2024/04/26/gov.-holcomb-announces-google-is-building-a-2b-data-center-in-northeast-indiana"
     verified: true
-    # IEDC: ground broken 2024-04-26; 'up to 200 new jobs'; 35-yr data-center sales-tax exemption on >= $800M, extendable to 50 yrs. Site Selection 2025-12: first phase under way, county plans show up to 12 facilities, ~10-year build, I&M/IURC power approval expected Q1 2026 (secondary).
+    # IEDC: ground broken 2024-04-26; 'up to 200 new jobs'; 35-yr data-center sales-tax exemption on >= $800M, extendable to 50 yrs. Site Selection 2025-12: first phase under way, county plans show up to 12 facilities, ~10-year build.
+    # STATUS 2026-12-21: first building OPERATING, campus still building out. IURC Order, Cause No. 46276, APPROVED 2026-04-29 (primary, read):
+    # 'I&M energized Google's site in November, 2024; Google has begun operation and continues to develop its Fort Wayne site' — the I&M/Google
+    # clean-capacity + custom demand-response contract was approved without modification. https://secure.in.gov/iurc/files/ord_46276_042926.pdf
+    # Inside Indiana Business 2025-12-11 (secondary): Google announced the data center operational after ~18 months of construction; site work ongoing;
+    # ~200 jobs 'over the next few years'. Kept under_construction because the 700-acre campus is a multi-building, ~10-year build.
   - name: "GM Fort Wayne Assembly retool for next-generation ICE full-size pickups (body shop + general assembly conveyors/tooling)"
     company: "General Motors"
     sector: "manufacturing"
@@ -50,6 +60,9 @@ catalysts:
     source_url: "https://www.iedc.in.gov/events/news/details/2023/06/12/gm-underscores-commitment-to-indiana-with-632-million-investment-in-fort-wayne-assembly"
     verified: true
     # Retention only — no new jobs; supports ~4,000 existing. IEDC: up to $1M training grants, $200K Manufacturing Readiness Grant, up to $10M conditional performance payments. Completion status UNKNOWN (no later release found).
+    # 2026-12-21 recheck: still no GM/IEDC release on retool completion or next-gen truck launch date (searched GM newsroom, IEDC, local press) — stays announced/UNKNOWN.
+    # Related volume signal (secondary, CBC/Unifor Jan 2026): GM cut Oshawa's third shift effective 2026-02-02 (~500 layoffs) after hiring ~250 temporary
+    # workers at Fort Wayne in 2025; GM disputes a direct production transfer. GFW Inc. lists GM at '$1.8B total' — cumulative (2015 $1.2B + 2023 $632M), not a new project.
   - name: "Bombardier business-jet service center, Fort Wayne International Airport (64,500 sq ft)"
     company: "Bombardier"
     sector: "aerospace"
@@ -76,6 +89,21 @@ catalysts:
     source_url: "https://www.greaterfortwayneinc.com/news/allen-county-continues-growth-in-2025/"
     verified: true
     # 'over $18 million', 'up to 70' jobs over four years.
+  - name: "SH America (South Korean EV-component supplier to Samsung) new plant, Stonebridge Business Park (adjacent to GM Fort Wayne Assembly)"
+    company: "SH America"
+    sector: "manufacturing"
+    investment_usd: 62000000
+    jobs: 400
+    avg_wage: null
+    announced: "2023"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://www.greaterfortwayneinc.com/wp-content/uploads/2026/08/2026-Invest-in-Fort-Wayne-and-Allen-County-Business-Expansion-Guide.pdf"
+    verified: true
+    # Added 2026-12-21. GFW Inc. 2026 Business Expansion Guide (regional EDO, PDF read via pdftotext): 'FDI Business Attraction, 2023 ... investing $62 million
+    # in a new location within the Stonebridge Business Park, adding 400 jobs ... in support of Samsung's construction of three battery plants statewide'.
+    # No IEDC release located; build/opening status UNKNOWN. Exposure: tied to the EV-battery cycle (StarPlus/Samsung-GM plants), not the ICE truck cycle.
 
 incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI
   - program: "MakeMyMove 'Fort Wayne, Indiana' remote-worker relocation package (sponsored by Northeast Indiana Regional Partnership with IEDC support) — NON-CASH perks only: 1-month Fort Wayne Museum of Art family membership + invitation to 'Meet Me at 5:05' networking; NO cash grant listed (a 2026 MakeMyMove article's '$11,700-$14,480' figure is not on the program page and is not relied on)"
@@ -91,26 +119,27 @@ incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, ne
     funding_availability: "listed as open 2026-11 on makemymove.com; number of spots not stated"
     source_url: "https://www.makemymove.com/get-paid/fort-wayne-indiana"
     verified: false
-  - program: "Hoosier Homes down payment assistance (Fort Wayne Housing Authority with Club 720; launched 2024-04) — forgivable second mortgage up to 5% of loan amount in targeted areas / up to 3% elsewhere, for down payment, closing costs or rate buy-down. Lender program sheet lists eligible property types as 1-2 unit single-family, condo, townhouse, manufactured — triplex/fourplex NOT listed; forgiveness period and Allen County income limits UNKNOWN from a primary source (fwha.org not reached)"
+  - program: "Hoosier Homes down payment assistance (Fort Wayne Housing Authority 'in partnership with Club 720'; launched 2024-04) — FWHA page (read 2026-12-21): 'eligible homebuyers can receive up to 5% assistance' for down payment and closing costs, Allen County on the approved-county list, min credit 640, first-time and repeat buyers. Lender program sheet (LHFS, secondary) adds: 5% in targeted areas / up to 3% elsewhere, rate buy-down option, eligible property types 1-2 unit single-family, condo, townhouse, manufactured — triplex/fourplex NOT listed. Forgiveness period is NOT stated on the FWHA page or the lender page — UNKNOWN"
     dollar_value: 0
     cash_or_noncash: cash
-    eligibility: "first-time and repeat buyers; min credit 620 (lender) / 640 (FWHA press); max DTI 50%; income limits vary by county/city (not published in sources read); first-time buyers complete homebuyer education"
-    minimum_income: "none stated; maximum varies by county (UNKNOWN for Allen)"
+    eligibility: "first-time and repeat buyers; min credit 640 (FWHA page) / 620 (lender sheet); max DTI 50% (lender); income limits 'vary by county' — Allen County figures not published on the FWHA page; first-time buyers must complete homebuyer education (FWHA page)"
+    minimum_income: "none stated; maximum varies by county (UNKNOWN for Allen — not on fwha.org)"
     employment_requirement: "none stated"
-    home_purchase_requirement: "purchase only; FHA/VA/USDA/conventional 30-yr fixed first mortgage through a participating lender; 1-2 unit owner-occupied (3-4 unit not listed)"
-    residency_requirement: "primary residence, occupy within 60 days of closing"
-    minimum_stay: "UNKNOWN (forgiveness schedule not published in sources read)"
+    home_purchase_requirement: "purchase only; FHA/VA/USDA/conventional 30-yr fixed first mortgage through a participating lender; 1-2 unit owner-occupied per lender sheet (3-4 unit not listed; FWHA page does not list property types)"
+    residency_requirement: "primary residence, occupy within 60 days of closing (lender sheet; FWHA page silent)"
+    minimum_stay: "UNKNOWN (forgiveness schedule not published on fwha.org/hoosier-homes or the lender sheet)"
     application_deadline: "rolling"
-    funding_availability: "UNKNOWN — program active per lender page 2026; FWHA funding level not found"
-    source_url: "https://www.wboi.org/news/2024-04-12/fort-wayne-housing-authority-creates-hoosier-homes-program"
-    verified: false
+    funding_availability: "program page live on fwha.org 2026-12-21; funding level not stated"
+    source_url: "https://fwha.org/hoosier-homes/"
+    verified: true
+    # primary page read 2026-12-21 (fwha.org/hoosier-homes/). Launch coverage: https://www.wboi.org/news/2024-04-12/fort-wayne-housing-authority-creates-hoosier-homes-program ; lender sheet: https://lhfs.com/community-lending/hoosier-homes
 
 landlord_law:
   verified: false
   rent_control: "no — state preemption, IC 32-31-1-20(b): a unit may not regulate rental rates for privately owned real property (including through zoning) unless authorized by state act; (c) also bars local regulation of tenant screening, security deposits, lease applications/terms, disclosures, and landlord fees — any violating ordinance 'is void and unenforceable'"
   just_cause_eviction: "no — no just-cause statute; nonpayment: landlord may terminate on not less than 10 days' written notice unless the lease provides otherwise or rent is paid within the period (IC 32-31-1-6); month-to-month tenancy terminable on at least one month's notice (IC 32-31-1-1); court (ejectment/small-claims) timeline after notice UNKNOWN from a primary source"
   eviction_timeline_days: 10
-  rental_licensing: "yes — City of Fort Wayne Neighborhood Code Compliance: 'all owners of residential property who do not occupy the property themselves must register the property' by filing a Housing Registration Form 'required by City ordinance' (cited by secondary sources as City Code Ch. 150); fee amount, renewal cycle and out-of-state local-agent rule NOT confirmed from the city page (403 to this session) — UNKNOWN"
+  rental_licensing: "yes — City of Fort Wayne Neighborhood Code Compliance: 'all owners of residential property who do not occupy the property themselves must register the property' by filing a Housing Registration Form 'required by City ordinance'; the city's residential-code page (search snippet 2026-12-21) places residential standards in City Code Ch. 152 Housing and Building Standards (Ch. 150 is the commercial/industrial chapter — the Ch. 150 attribution by cityrulelookup.com is wrong); fee amount, renewal cycle and out-of-state local-agent rule still NOT confirmed — cityoffortwayne.in.gov 403 (fetch and curl w/ browser UA), amlegal Fort Wayne Ch. 152 403 (both routes) on 2026-12-21 — UNKNOWN; city says call 311 / (260) 427-1088"
   rental_license_fee_annual: null
   inspection_frequency: "complaint-based Neighborhood Code enforcement; no periodic rental inspection program found (Indiana IC 36-1-20 limits municipal rental inspection/registration programs statewide); a secondary site claims exterior inspection at registration — unverified"
   lead_rules: "federal only (pre-1978 housing: EPA/HUD Section 1018 disclosure — pamphlet, known-hazard disclosure, Lead Warning Statement, records kept 3 years); no Fort Wayne or Allen County lead-registry ordinance found"
@@ -125,6 +154,8 @@ landlord_law:
     - "https://codes.findlaw.com/in/title-32-property/in-code-sect-32-31-3-12/"
     - "https://codes.findlaw.com/in/title-32-property/in-code-sect-32-31-8-5/"
     - "https://www.cityoffortwayne.in.gov/code-compliance"
+    - "https://www.cityoffortwayne.in.gov/code-compliance/residential-code"
+    - "https://codelibrary.amlegal.com/codes/ftwayne/latest/ftwayne_in/0-0-0-43579"
     - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
 
 tax_rules:
@@ -135,5 +166,6 @@ tax_rules:
   treasurer_url: "https://www.allencounty.us/treasurer"
   source_url: "https://www.in.gov/dlgf/files/2027-reports/2026-ratio-studies/ALLEN-2026-NARRATIVE.pdf"
   # risk is HIGH when the seller was homesteaded (1%->2% cap + lost deductions), LOW-MEDIUM when buying from another investor. allencounty.us was unreachable from this session; the two county URLs above are the department landing paths and were not opened — the DLGF-published Allen County narrative (source_url) and DLGF fact sheets https://www.in.gov/dlgf/files/user-guides/251113-Fact-Sheet-Annual-Adjustments.pdf and https://www.in.gov/dlgf/files/user-guides/251113-Fact-Sheet-Circuit-Breaker-Caps.pdf were read.
+  # 2026-12-21 retry: allencounty.us still fails to connect (curl exit, no HTTP); allencounty.in.gov 301s to www.allencounty.in.gov which returns 403; DLGF county-specific-information page 404. County URLs remain unopened — treat as unverified paths. DLGF 2026 approval letter (2026-03-17) is addressed to Assessor Stacey O'Day, confirming the office.
 
 listings: {}                     # per RentCast listing id: contractual_rent {monthly_gross, source, verified}, units_verified, legal_units_verified, owner_pays_utilities, vacant_units, immediate_rehab, insurance_quote {annual_premium, source}
