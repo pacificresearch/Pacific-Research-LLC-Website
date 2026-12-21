@@ -66,8 +66,10 @@ def track_for(job: dict, category: str | None = None) -> str:
         return "international"
     base = outcomes.track(title)
     etype = outcomes.employer_type(job.get("employer") or "")
-    if base == "htm":
-        return "htm"
+    if base == "htm" or re.search(r"biomed|clinical engineering|\bhtm\b|healthcare technology|\bbmet\b", t) or (
+            re.search(r"service (operations )?manager|field (service )?engineer|service engineer", t)
+            and re.search(r"medical (equipment|device|imaging)|biomed|imaging|clinical engineering|preventa?tive maintenance", text)):
+        return "htm"   # 12/21: "Biomed Services Manager" / OEM service managers were falling to healthcare_program
     if base == "cra_monitor":
         return "clinical_ops_industry"
     if base in ("pm_manager", "supervisor_lead"):

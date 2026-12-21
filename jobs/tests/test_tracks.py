@@ -34,3 +34,10 @@ def test_no_clearance_required_is_not_a_kill():
     if res is None:
         return
     assert "active clearance required" not in str(res)
+
+
+def test_biomed_service_manager_is_htm():
+    from jobbot.tracks import track_for
+    assert track_for({"title": "Biomed Services Manager - Modesto, CA", "employer": "GE HealthCare"}) == "htm"
+    assert track_for({"title": "Service Manager", "employer": "GE HealthCare",
+                      "description": "lead field engineers servicing medical imaging and biomed equipment"}) == "htm"
