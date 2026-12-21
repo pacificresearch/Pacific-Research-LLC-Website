@@ -269,6 +269,9 @@ Andrew approved, through the employer's own ATS. Docs:
 `jobs/README.md`, `jobs/OPERATIONS.md`. **One command:** "Run Job System"
 (or `/run-jobs`, skill at `.claude/skills/run-jobs/SKILL.md`).
 
+**Mission (Andrew 12/20):** `jobs/MISSION.md`. Measure the lane by interviews, referrals, offers,
+revenue and hours recovered, not application volume.
+
 **Job lane autonomy (Andrew 11/13): do NOT ask Andrew operational questions** — account logins,
 password resets on his own career-site accounts, duplicates, retries, which jobs to queue. Decide toward
 the goal (more solid applications) and report after. Only the fact guard and sensitive-answer rules below

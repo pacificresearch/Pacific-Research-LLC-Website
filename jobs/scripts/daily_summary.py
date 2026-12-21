@@ -66,8 +66,22 @@ def main(day: str) -> str:
     confirmed = [r for r in rows if r["confirmation"] and pt_day(r["submitted_at"]) == day]
     total_all = sum(1 for r in rows if r["confirmation"])
     target = sum(TARGET.values())
+    # Andrew 12/20 mission: success = interviews, referrals, offers, contracts, revenue, hours recovered - not volume.
+    from datetime import timedelta
+    wk = (datetime.now(timezone.utc) - timedelta(days=7))
+    allc = [r for r in rows if r["confirmation"]]
+    ivw_all = [r for r in allc if r["status"] in ("INTERVIEW", "OFFER")]
+    ivw_wk = [r for r in ivw_all if r["updated_at"] and _aware(r["updated_at"]) >= wk]
+    offers = [r for r in allc if r["status"] == "OFFER"]
+    notes = {x[0]: x[1] or "" for x in c.execute("SELECT id, notes FROM applications")}
+    outreach = sum(1 for n in notes.values() if "OUTREACH" in n)
+    auto = sum(1 for r in allc if (r["ats"] or "").lower() in ("workday", "greenhouse", "ashby", "oracle", "lever", "icims"))
     lines = [f"# Job applications — {day}", "",
-             f"**{len(confirmed)} confirmed today** (target {target}) · **{total_all} confirmed all-time**", "",
+             f"**{len(confirmed)} confirmed today** · **{total_all} confirmed all-time**", "",
+             "## Scorecard (results, not volume)", "",
+             f"- Interviews: {len(ivw_wk)} this week, {len(ivw_all)} all-time · offers: {len(offers)}",
+             f"- Hiring-manager notes sent: {outreach}",
+             f"- Hours recovered (estimate, ~45 min per auto-submitted application): ~{round(auto * 0.75)} h", "",
              "## Breakdown by lane", "", "| Lane | Today | Target |", "|---|---|---|"]
     for k, name in LANES.items():
         n = sum(1 for r in confirmed if lane(r) == k)
