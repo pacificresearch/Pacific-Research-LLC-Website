@@ -19,7 +19,7 @@ from reportlab.lib.enums import TA_CENTER
 from reportlab.lib.pagesizes import LETTER
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import inch
-from reportlab.platypus import ListFlowable, ListItem, Paragraph, SimpleDocTemplate, Spacer
+from reportlab.platypus import KeepTogether, ListFlowable, ListItem, Paragraph, SimpleDocTemplate, Spacer
 from xml.sax.saxutils import escape
 
 from .config import path
@@ -63,7 +63,7 @@ def select(job: dict, family: str, emphasize: list[str] | None = None, track: st
     the Stanford role annotated with the lead-coordinator responsibility it documents. Without one it is the v1
     family resume.
     """
-    from .tracks import SPECS
+    from .tracks import SPECS, STANFORD_SUBTITLE, prg_set_for
     spec = SPECS.get(track) if track else None
     if spec:
         family = spec["family"]
@@ -75,34 +75,45 @@ def select(job: dict, family: str, emphasize: list[str] | None = None, track: st
     jtok = _tokens(job_text)
     emphasize = set(emphasize or [])
     roles = []
+    prg_set = prg_set_for(job, (spec or {}).get("prg_set") or {"clinical": "crc", "program": "pm",
+                                                                 "international": "pm"}[family])
     for role in pr["experience"]:
         scored = []
-        for b in role["bullets"]:
+        pool = role["bullets"]
+        if role["id"] == "prg":   # Andrew 12/23: one approved set per resume, at most two bullets
+            pool = [b for b in pool if b.get("set") == prg_set] or pool
+        for b in pool:
             text = (b.get("variants") or {}).get(family) or b["text"]
             # a different family's variant can win when it matches the posting's language better
             for fam, v in (b.get("variants") or {}).items():
                 if len(_tokens(v) & jtok) > len(_tokens(text) & jtok) + 3:
                     text = v
             s = _relevance(text, b.get("tags", []), job_text, jtok, family) + (6 if b["id"] in emphasize else 0)
-            if spec and b["id"] in spec.get("prg_prefer", []):
-                s += 8
             scored.append((s, b["id"], " ".join(text.split())))
         k = (spec["per_role"] if spec else PER_ROLE[family]).get(role["id"], 3)
+        if role["id"] == "prg":
+            k = min(k, 2)
         if k <= 0:
             continue
         top = sorted(scored, key=lambda x: -x[0])[:k]
+        if role["id"] == "prg":   # keep the set's own order (bullet 1, bullet 2)
+            order = [b["id"] for b in pool]
+            top.sort(key=lambda x: order.index(x[1]))
         r_out = {**{x: role[x] for x in ("title", "org", "location", "dates")},
                  "bullets": [{"id": i, "text": t, "score": round(s, 2)} for s, i, t in top]}
         if spec and spec.get("su_subtitle") and role["id"] == "su":
             # documented in su.dct_lead; the official title is kept verbatim
-            r_out["title"] = f"{role['title']} (Lead Coordinator, ACTIV-6)"
-        if spec and spec["family"] == "clinical" and role["id"] == "prg":
-            from .tracks import PRG_CLINICAL_TITLE
-            r_out["title"] = PRG_CLINICAL_TITLE
+            r_out["title"] = f"{role['title']} {STANFORD_SUBTITLE}"
         roles.append((role["id"], r_out))
     if spec:
         rank = {rid: n for n, rid in enumerate(spec["order"])}
         roles.sort(key=lambda x: rank.get(x[0], 99))
+    if re.search(r"coordinator|\bcrc\b", (job.get("title") or "").lower()):
+        # Andrew 12/23: coordinator (CRC) jobs list Stanford first and PRG lower
+        ids = [rid for rid, _ in roles]
+        if "su" in ids and "prg" in ids and ids.index("prg") < ids.index("su"):
+            su = roles.pop(ids.index("su"))
+            roles.insert(ids.index("prg"), su)
     roles = [r for _, r in roles]
     skills = []
     for group in SKILL_ORDER[family]:
@@ -115,7 +126,7 @@ def select(job: dict, family: str, emphasize: list[str] | None = None, track: st
         if s.lower() not in seen:
             seen.add(s.lower())
             ordered.append(s)
-    return {"family": family, "track": track if spec else None, "contact": pr["contact"],
+    return {"family": family, "track": track if spec else None, "contact": pr["contact"], "prg_set": prg_set,
             "headline": tdef.get("headline") or pr["headlines"][family],
             "summary": " ".join((tdef.get("summary") or pr["summaries"][family]).split()), "roles": roles,
             "skills": ordered[:18 if tdef.get("skills") else 26],
@@ -124,11 +135,28 @@ def select(job: dict, family: str, emphasize: list[str] | None = None, track: st
             "field_experience": " ".join(pr["field_experience"].split()) if family == "international" else None}
 
 
+def no_em_dash(s: str) -> str:
+    """Andrew 12/23: no em dashes anywhere on a resume or cover letter."""
+    s = re.sub(r"\s*\u2014\s*", ", ", s) if isinstance(s, str) else s
+    return s.replace(", ,", ",")
+
+
+def clean(obj):
+    if isinstance(obj, str):
+        return no_em_dash(obj)
+    if isinstance(obj, list):
+        return [clean(x) for x in obj]
+    if isinstance(obj, dict):
+        return {k: clean(v) for k, v in obj.items()}
+    return obj
+
+
 def _contact_line(c: dict) -> str:
     return " | ".join(x for x in (c.get("location"), c.get("email"), c.get("phone"), c.get("linkedin")) if x)
 
 
 def write_docx(r: dict, out: Path) -> None:
+    r = clean(r)
     d = Document()
     st = d.styles["Normal"]
     st.font.name, st.font.size = "Calibri", Pt(10.5)
@@ -158,8 +186,12 @@ def write_docx(r: dict, out: Path) -> None:
         para = d.add_paragraph()
         para.add_run(f"{role['title']} | {role['org']}, {role['location']}").bold = True
         para.add_run(f" | {role['dates']}")
-        for b in role["bullets"]:
-            d.add_paragraph(b["text"], style="List Bullet")
+        para.paragraph_format.keep_with_next = True   # 12/23: a job title never sits apart from its bullets
+        for n, b in enumerate(role["bullets"]):
+            bp = d.add_paragraph(b["text"], style="List Bullet")
+            bp.paragraph_format.keep_together = True
+            if n < len(role["bullets"]) - 1:
+                bp.paragraph_format.keep_with_next = True
     if r.get("field_experience"):
         h("Global Field Experience")
         d.add_paragraph(r["field_experience"])
@@ -176,6 +208,7 @@ def write_docx(r: dict, out: Path) -> None:
 
 
 def write_pdf(r: dict, out: Path) -> None:
+    r = clean(r)
     base = ParagraphStyle("b", fontName="Helvetica", fontSize=9.6, leading=12.2)
     name = ParagraphStyle("n", parent=base, fontName="Helvetica-Bold", fontSize=15, leading=18, alignment=TA_CENTER)
     center = ParagraphStyle("c", parent=base, alignment=TA_CENTER)
@@ -193,9 +226,10 @@ def write_pdf(r: dict, out: Path) -> None:
                             start="•", leftIndent=10, bulletFontSize=8)
 
     for role in r["roles"]:
-        flow.append(Paragraph(f"<b>{e(role['title'])} | {e(role['org'])}, {e(role['location'])}</b> | "
-                              f"{e(role['dates'])}", role_st))
-        flow.append(bullets([b["text"] for b in role["bullets"]]))
+        flow.append(KeepTogether([   # 12/23: a job title stays on the same page as its bullets
+            Paragraph(f"<b>{e(role['title'])} | {e(role['org'])}, {e(role['location'])}</b> | "
+                      f"{e(role['dates'])}", role_st),
+            bullets([b["text"] for b in role["bullets"]])]))
     if r.get("field_experience"):
         flow += [Paragraph("GLOBAL FIELD EXPERIENCE", head), Paragraph(e(r["field_experience"]), base)]
     flow += [Paragraph("LICENSES AND CERTIFICATIONS", head), bullets(r["certifications"]),
@@ -211,18 +245,32 @@ def _slug(s: str, n: int = 40) -> str:
     return re.sub(r"[^A-Za-z0-9]+", "", s.title())[:n]
 
 
-def file_stem(name: str, title: str, suffix: str = "") -> str:
-    """Andrew 11/7: 'AO_' + the job title, e.g. AO_Manager_Clinical_Operations (+ '_Cover_Letter')."""
-    initials = "".join(w[0] for w in name.replace("'", "").split() if w[:1].isalpha()).upper()
-    # Andrew 12/10: SHORT job title only - drop parentheticals, "- dept/location" tails and req numbers.
+def _camel(words: list[str]) -> str:
+    return "".join(w if w.isupper() and len(w) <= 4 else w[:1].upper() + w[1:] for w in words)
+
+
+def file_stem(name: str, title: str, suffix: str = "", employer: str = "") -> str:
+    """Andrew 12/23: OA_Company_Role (e.g. OA_JohnsHopkinsUniversity_SrResearchProjectManager), + '_Cover_Letter'.
+
+    OA = last-name initial + first-name initial. Company and role are each one CamelCase token: the short
+    employer name (no parentheticals/departments/legal suffixes) and the short job title (12/10 rules: no
+    parentheticals, "- dept/location" tails or req numbers)."""
+    parts = name.replace("'", "").split()
+    initials = (parts[-1][:1] + parts[0][:1]).upper() if parts else "OA"
+    stop = {"of", "the", "and", "at", "for", "llc", "inc", "co", "corp", "corporation", "ltd", "pc", "pllc"}
+    emp = re.sub(r"\(.*?\)|\[.*?\]", " ", employer or "")
+    emp = re.split(r"\s[-–—|:/]\s|,|\s/\s", emp)[0]
+    ew = [w for w in re.findall(r"[A-Za-z0-9&]+", emp.replace("&", " ")) if w.lower() not in stop]
+    while len(ew) > 1 and len(_camel(ew)) > 28:
+        ew = ew[:-1]
+    company = _camel(ew) or "Employer"
     short = re.sub(r"\(.*?\)|\[.*?\]", " ", title)
     short = re.split(r"\s[-–—|:]\s", short)[0]
-    words = re.findall(r"[A-Za-z0-9]+", short)
-    words = words[:4]
-    while len(words) > 1 and len("_".join(words)) > 45:   # cut at a word boundary, never mid-word
+    words = re.findall(r"[A-Za-z0-9]+", short)[:5]
+    while len(words) > 1 and len(_camel(words)) > 36:   # cut at a word boundary, never mid-word
         words = words[:-1]
-    t = "_".join(words) or "_".join(re.findall(r"[A-Za-z0-9]+", title))[:45]
-    return f"{initials}_{t}{suffix}"
+    role = _camel(words) or "Role"
+    return f"{initials}_{company}_{role}{suffix}"
 
 
 def build(app_id: int, job: dict, family: str, emphasize: list[str] | None = None, track: str | None = None) -> dict:
@@ -235,14 +283,15 @@ def build(app_id: int, job: dict, family: str, emphasize: list[str] | None = Non
     folder = path("materials", f"app_{app_id:05d}", "x").parent
     last = r["contact"]["name"].split()[-1].replace("'", "")
     first = r["contact"]["name"].split()[0]
-    stem = file_stem(r["contact"]["name"], job["title"])
+    stem = file_stem(r["contact"]["name"], job["title"], employer=job.get("employer", ""))
     pdf, docx = folder / f"{stem}.pdf", folder / f"{stem}.docx"
     write_pdf(r, pdf)
     write_docx(r, docx)
     sha = hashlib.sha256(pdf.read_bytes()).hexdigest()
     (folder / "resume_manifest.json").write_text(json.dumps(
         {"family": family, "track": r.get("track"), "pdf": pdf.name, "docx": docx.name, "sha256": sha,
-         "bullets": [b["id"] for role in r["roles"] for b in role["bullets"]], "skills": r["skills"]}, indent=2))
+         "bullets": [b["id"] for role in r["roles"] for b in role["bullets"]], "skills": r["skills"],
+         "prg_set": r.get("prg_set"), "rules": "2026-12-23"}, indent=2))
     return {"pdf": str(pdf), "docx": str(docx), "sha256": sha, "family": family, "track": r.get("track")}
 
 
@@ -270,7 +319,7 @@ def build_track_baselines() -> list[str]:
     folder = path("materials", "baselines_v2", "x").parent
     for trk in TRACKS:
         r = select({"title": "", "description": "", "employer": "Baseline"}, "clinical", None, trk)
-        stem = file_stem(pr["contact"]["name"], f"Resume {trk.replace('_', ' ')}")
+        stem = file_stem(pr["contact"]["name"], f"Resume {trk.replace('_', ' ')}", employer="Baseline")
         write_pdf(r, folder / f"{stem}.pdf")
         write_docx(r, folder / f"{stem}.docx")
         out.append(str(folder / f"{stem}.pdf"))

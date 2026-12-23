@@ -20,31 +20,31 @@ SPECS = {
     "research_pm": {"family": "clinical", "label": "Clinical research project/program manager, supervisor, research ops",
                     "order": ["prg", "su", "oaw", "usaf", "choc"],
                     "per_role": {"prg": 2, "su": 7, "oaw": 2, "usaf": 1, "choc": 0},
-                    "prg_prefer": ["prg.finance", "prg.redcap"], "su_subtitle": True, "prior": 10},
+                    "prg_set": "pm", "su_subtitle": True, "prior": 10},
     "senior_crc": {"family": "clinical", "label": "Senior / lead / CRC III-IV, research nurse-equivalent coordinator",
-                   "order": ["prg", "su", "choc", "oaw", "usaf"],
-                   "per_role": {"prg": 1, "su": 8, "choc": 2, "oaw": 1, "usaf": 1},
-                   "prg_prefer": ["prg.redcap"], "su_subtitle": True, "prior": 8},
+                   "order": ["su", "prg", "choc", "oaw", "usaf"],
+                   "per_role": {"prg": 2, "su": 8, "choc": 2, "oaw": 1, "usaf": 1},
+                   "prg_set": "crc", "su_subtitle": True, "prior": 8},
     "crc": {"family": "clinical", "label": "Routine CRC I/II, research assistant/associate",
-            "order": ["prg", "su", "choc", "oaw", "usaf"],
-            "per_role": {"prg": 1, "su": 8, "choc": 2, "oaw": 1, "usaf": 1},
-            "prg_prefer": ["prg.redcap"], "su_subtitle": True, "prior": -12},
+            "order": ["su", "prg", "choc", "oaw", "usaf"],
+            "per_role": {"prg": 2, "su": 8, "choc": 2, "oaw": 1, "usaf": 1},
+            "prg_set": "crc", "su_subtitle": True, "prior": -12},
     "clinical_ops_industry": {"family": "clinical", "label": "Industry clinical ops: CTM, CRA, study/site manager",
                               "order": ["prg", "su", "oaw", "usaf", "choc"],
                               "per_role": {"prg": 2, "su": 8, "oaw": 1, "usaf": 1, "choc": 0},
-                              "prg_prefer": ["prg.redcap", "prg.ai"], "su_subtitle": True, "prior": -8},
+                              "prg_set": "pm", "su_subtitle": True, "prior": -8},
     "healthcare_program": {"family": "program", "label": "Healthcare program/operations manager, research administration",
                            "order": ["prg", "su", "oaw", "usaf", "choc"],
-                           "per_role": {"prg": 4, "su": 5, "oaw": 3, "usaf": 2, "choc": 1},
-                           "prg_prefer": [], "su_subtitle": True, "prior": 2},
+                           "per_role": {"prg": 2, "su": 5, "oaw": 3, "usaf": 2, "choc": 1},
+                           "prg_set": "pm", "su_subtitle": True, "prior": 2},
     "htm": {"family": "program", "label": "Healthcare technology management / biomedical / clinical engineering",
             "order": ["prg", "usaf", "oaw", "su", "choc"],
             "per_role": {"prg": 2, "usaf": 4, "oaw": 3, "su": 3, "choc": 1},
-            "prg_prefer": ["prg.staffing", "prg.founder"], "su_subtitle": False, "prior": 4},
+            "prg_set": "bio", "su_subtitle": False, "prior": 4},
     "international": {"family": "international", "label": "Global health / international program",
                       "order": ["prg", "su", "oaw", "usaf", "choc"],
-                      "per_role": {"prg": 3, "su": 4, "oaw": 3, "usaf": 3, "choc": 1},
-                      "prg_prefer": [], "su_subtitle": False, "prior": 0},
+                      "per_role": {"prg": 2, "su": 4, "oaw": 3, "usaf": 3, "choc": 1},
+                      "prg_set": "pm", "su_subtitle": False, "prior": 0},
 }
 TRACKS = tuple(SPECS)
 
@@ -125,9 +125,30 @@ def adaptive_adjustment(track: str) -> float:
 
 CUT_TRACKS = ("crc", "clinical_ops_industry")
 
-# Andrew 12/20: clinical tracks lead with this title for the PRG role (true: he owns PRG; Managing Director kept
-# on HTM / program / international resumes and in form answers).
-PRG_CLINICAL_TITLE = "Principal Consultant, Clinical Research & Program Management"
+# Andrew 12/23 RESUME RULES (supersede the 12/20 clinical title): the PRG role is "Operations Manager" on every
+# resume, cover letter and form (profile experience title). Each resume carries ONE of his five approved PRG bullet
+# sets, picked by posting (prg_set_for); coordinator (CRC) tracks list Stanford first and PRG lower.
+STANFORD_SUBTITLE = "(Lead CRC, ACTIV-6)"
+PRG_SET_RX = {
+    "bio": r"biomed|medical (equipment|device)|clinical engineering|\bhtm\b|\bbmet\b|field (service )?engineer|imaging",
+    "tech": r"\bai\b|artificial intelligence|machine learning|automation|informatics|digital health|health ?tech|software|data science",
+    "bd": r"business development|\bsales\b|account (manager|executive)|partnerships? (manager|lead)|market access",
+    "crc": r"coordinator|\bcrc\b|regulatory|compliance",
+    "pm": r"project manager|program manager|trial manager|operations manager|\bmanager\b|director",
+}
+
+
+def prg_set_for(job: dict, default: str = "pm") -> str:
+    """The closest of Andrew's five PRG bullet sets: the track default, moved by the posting title (strong) and
+    description (weak)."""
+    title = (job.get("title") or "").lower()
+    desc = (job.get("description") or "")[:8000].lower()
+    score = {k: (4.0 if k == default else 0.0) for k in PRG_SET_RX}
+    for k, rx in PRG_SET_RX.items():
+        if re.search(rx, title):
+            score[k] += 5
+        score[k] += min(3, len(re.findall(rx, desc)) * 0.5)
+    return max(score, key=lambda k: (score[k], k == default))
 
 
 def allocation(total: int = 25) -> dict[str, int]:

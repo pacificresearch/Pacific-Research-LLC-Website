@@ -97,6 +97,10 @@ def main(argv=None):
             approval_queue.reject(i, args.reason)
         out(f"rejected {args.ids}")
     elif args.cmd == "submit":
+        import pathlib, sys as _sys
+        _pause = pathlib.Path(__file__).resolve().parent.parent / "data" / "SUBMIT_PAUSED"
+        if _pause.exists():  # 12/23 Andrew: hold all submissions until he approves the new resume sample
+            print(f"submissions paused: {_pause.read_text().strip()}", file=_sys.stderr); _sys.exit(3)
         from .application_executor import execute
         from .scheduler import apply_approved
         if args.ids:

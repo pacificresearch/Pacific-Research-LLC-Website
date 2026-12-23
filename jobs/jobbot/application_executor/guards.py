@@ -49,6 +49,8 @@ SENSITIVE = [
                        r"(do you )?(permit|allow|authori[sz]e) (the )?use of (ai|artificial intelligence|automated)|"
                        r"automated processing.{0,120}may use (ai|artificial intelligence)|"
                        r"may use (ai|artificial intelligence) to (create|generate|assess|evaluate|match)"),
+    ("self_employed", r"(are|were) you (currently )?self[- ]employed|self[- ]employment (status|history)|do you (currently )?own (the|this|a|your) (company|business|firm)|"
+                      r"(are|were) you (the|an?) (owner|co-?owner) of (the|this|that|a|your) (company|business|firm|employer)|is this (your own|a) (company|business) you own"),  # Andrew 12/23: truthfully Yes
     ("outside_business_detail", r"(describe|explain|provide (details|more information)|please specify|if yes).{0,80}(other|outside) (business|employment|work|activit)"),
     ("outside_business", r"(engaged|involved) in any other (business|employment)|(other|outside) business or employment|"
                          r"maintain any outside (employment|business|work)|outside (employment|business activit)|"

@@ -8,6 +8,8 @@ cd "$(dirname "$0")/.." || exit 1
 Q=data/submit_queue.txt
 CHUNK=${1:-5}
 LOCK=data/runqueue.lock
+# 12/23 Andrew: submissions paused until he approves the new-resume sample. Remove data/SUBMIT_PAUSED to resume.
+[ -f data/SUBMIT_PAUSED ] && { echo "SUBMIT PAUSED $(date -u +%H:%M:%S)" >> data/logs/batch.log; exit 0; }
 exec 9>"$LOCK"; flock -n 9 || { echo "runqueue already running"; exit 0; }
 # 12/04: a container swap wiped the Python Playwright package; reinstall it if missing (the browser binary
 # itself ships with the container under /opt/pw-browsers; jobbot falls back to it).

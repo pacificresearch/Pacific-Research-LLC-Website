@@ -284,6 +284,47 @@ Every lead must be compatible with the day job: no schedule overlap, no conflict
 employer, nothing touching the employer's sponsors/vendors/IP, and respect any outside-employment policy). Until
 Andrew says "switch to evening mode", keep the full-time search exactly as is.
 
+**RESUME RULES (Andrew 12/23): apply to every application. They replace the earlier "Principal
+Consultant" and "Managing Director" job-lane titles.**
+
+1. **PRG title.** Operations Manager, Pacific Research Group LLC, Los Angeles, CA, Mar 2026 - Present.
+   - Never put Founder, Owner, CEO, Managing Director, Managing Member, Principal or Consultant on a
+     resume, cover letter or job-application form.
+   - The PRG contracting side (bids, capability statements, legal documents, `capture/`, `intl/`) is
+     out of scope and keeps Managing Director.
+   - If a form asks whether he owns the company or is self-employed, answer truthfully: Yes.
+2. **Tailor the PRG bullets to each posting.** Pick the closest set and adjust its wording to the
+   posting. Never add new facts.
+   - Clinical research coordinator:
+     - Review complex federal requirements line by line and track eligibility, documentation, and
+       deadlines.
+     - Prepared and maintained registration and certification records, including SAM.gov and SDVOSB.
+   - Clinical trial or project manager:
+     - Evaluate federal opportunities for scope, staffing, budget, risk, and timeline.
+     - Coordinate with prospective partners and suppliers on teaming, pricing, and agreements.
+   - Biomed or medical device:
+     - Assessed a federal biomedical equipment support requirement covering scheduled maintenance
+       and inventory accountability, and drafted the technician job description.
+     - Source equipment suppliers and evaluate distributor terms.
+   - Health tech or AI:
+     - Built an automated five-stage screening system that filters federal solicitations for fit.
+     - Developed the company website and digital materials.
+   - Sales or business development:
+     - Built supplier and partner relationships through direct outreach and negotiation.
+     - Develop pricing and market positioning for federal health opportunities.
+3. **Truth limits.** Never state or imply that PRG has run clinical trials, had paying clients,
+   earned revenue, won contracts or has employees. Never invent a line to cover a requirement his
+   real experience doesn't meet.
+4. **Coordinator (CRC) jobs.**
+   - Stanford comes first and PRG lower, with at most two PRG bullets.
+   - Stanford title: Clinical Research Coordinator Associate (Lead CRC, ACTIV-6), Nov 2021 - Feb 2026.
+   - Job-title fields on forms take the official title only: Clinical Research Coordinator Associate.
+5. **Format.**
+   - Name-line location: Los Angeles, CA.
+   - No em dashes.
+   - Every job title stays on the same page as its bullets.
+   - File name: OA_Company_Role.pdf.
+
 Rules that override instinct in this lane: never invent or inflate a
 qualification (the fact guard enforces it); never guess a sensitive answer
 (work authorization, veteran/disability, EEO, criminal, clearance, salary,

@@ -493,7 +493,7 @@ class AvatureAdapterTest(unittest.TestCase):
           "answer_policy": {"skip_optional": True, "decline_disclosures": True, "accept_consents": True,
                             "e_sign_when_all_answers_from_profile": True},
           "approved_answers": {"sms_consent": "Yes"},
-          "experience": [{"title": "Managing Director", "org": "Example Group LLC", "dates": "Mar 2026 - Present",
+          "experience": [{"title": "Operations Manager", "org": "Example Group LLC", "dates": "Mar 2026 - Present",
                           "bullets": [{"text": "Ran the business."}, {"text": "Priced bids."}]},
                          {"title": "Coordinator", "org": "Stanford University Department of Medicine",
                           "dates": "Nov 2021 - Feb 2026", "bullets": [{"text": "A" * 50}, {"text": "B" * 50}]}],

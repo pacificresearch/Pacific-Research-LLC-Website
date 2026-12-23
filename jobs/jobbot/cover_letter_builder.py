@@ -242,13 +242,14 @@ def words(s: str) -> int:
 
 
 def build(app_id: int, job: dict, family: str, emphasize: list[str] | None = None, polish: bool = False) -> dict:
-    body = compose(job, family, emphasize)
+    from .resume_builder import no_em_dash
+    body = no_em_dash(compose(job, family, emphasize))
     used = "template"
     if polish:
         cand = polish_with_claude(body, job)
         if cand and not fact_guard(cand, f'{job.get("title", "")}\n{job.get("description", "")}') and 200 <= words(cand) <= 350 \
                 and job["employer"] in cand:
-            body, used = cand, "claude-polished"
+            body, used = no_em_dash(cand), "claude-polished"
     problems = fact_guard(body, f'{job.get("title", "")}\n{job.get("description", "")}')
     if problems:
         raise ValueError(f"fact guard rejected cover letter: {problems}")
@@ -258,9 +259,10 @@ def build(app_id: int, job: dict, family: str, emphasize: list[str] | None = Non
     folder = path("materials", f"app_{app_id:05d}", "x").parent
     last = c["name"].split()[-1].replace("'", "")
     from .resume_builder import file_stem
-    stem = file_stem(c["name"], job["title"], "_Cover_Letter")
+    stem = file_stem(c["name"], job["title"], "_Cover_Letter", employer=job.get("employer", ""))
     header = [c["name"], " | ".join(x for x in (c["location"], c["email"], c["phone"]) if x),
-              date.today().strftime("%B %-d, %Y"), "", f"Hiring Team, {job['employer']}", f"Re: {job['title']}", "",
+              date.today().strftime("%B %-d, %Y"), "", no_em_dash(f"Hiring Team, {job['employer']}"),
+              no_em_dash(f"Re: {job['title']}"), "",
               "Dear Hiring Team,"]
     footer = ["Sincerely,", c["name"]]
     # PDF

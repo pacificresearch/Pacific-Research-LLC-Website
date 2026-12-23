@@ -50,8 +50,8 @@ def residence_answer(question: str, pr: dict) -> str | None:
 
 PROMPT = """Answer an employer's job-application screening question for ONE candidate, using ONLY the
 candidate evidence below. Do not assume anything not stated. Site-based clinical research coordination
-at an academic medical center is NOT working for a CRO, sponsor, pharma or biotech company. Founding a
-small federal contracting firm in 2026 is real but recent experience.
+at an academic medical center is NOT working for a CRO, sponsor, pharma or biotech company. Operations Manager
+at a small federal contracting firm he owns (since 2026, no clients, revenue, contracts or employees) is real but recent experience.
 
 Two kinds of questions:
 1. FACTS about the candidate (experience, credentials, history): answer only if the evidence clearly settles
