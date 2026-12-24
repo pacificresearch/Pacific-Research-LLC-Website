@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-SKIP_DIRS = {"browser", "browser_oracle", "logs", "materials"}
+SKIP_DIRS = {"browser", "browser_oracle", "browser_probe", "logs", "materials", "backups"}  # backups = local pre-change snapshots (12/23 one is 830MB)
 
 
 def backup(out_dir: Path) -> Path:
