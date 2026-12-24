@@ -126,13 +126,52 @@ def select(job: dict, family: str, emphasize: list[str] | None = None, track: st
         if s.lower() not in seen:
             seen.add(s.lower())
             ordered.append(s)
+    summary = " ".join((tdef.get("summary") or pr["summaries"][family]).split())
+    gaps = _gap_lines(job, pr, roles, summary, ordered[:18 if tdef.get("skills") else 26])
+    crc_job = prg_set == "crc" or bool(re.search(r"coordinator|\bcrc\b", (job.get("title") or "").lower()))
+    for role in roles:
+        prg_org = next((r["org"] for r in pr["experience"] if r.get("id") == "prg"), None)
+        if not gaps or role["org"] != prg_org:
+            continue
+        if crc_job:   # Andrew 12/23: CRC jobs keep at most 2 PRG bullets: the top gap line replaces the second
+            role["bullets"] = role["bullets"][:1] + gaps[:1]
+        else:
+            role["bullets"] = role["bullets"][:2] + gaps[:2]
     return {"family": family, "track": track if spec else None, "contact": pr["contact"], "prg_set": prg_set,
+            "prg_gaps": [g["id"] for g in gaps],
             "headline": tdef.get("headline") or pr["headlines"][family],
-            "summary": " ".join((tdef.get("summary") or pr["summaries"][family]).split()), "roles": roles,
+            "summary": summary, "roles": roles,
             "skills": ordered[:18 if tdef.get("skills") else 26],
             "certifications": pr["certifications"], "publications": pr["publications"],
             "education": pr["education"],
             "field_experience": " ".join(pr["field_experience"].split()) if family == "international" else None}
+
+
+GAP_BOILERPLATE = (r"equal (employment )?opportunit|federal contractor|affirmative action|vevraa|collective bargaining|"
+                   r"recaptcha|privacy|salary range|pay range|hiring range|contractual rate|work agreements? (are|is) reviewed|"
+                   r"legal duty|disabilit|accommodation|background check|e-verify|benefits?\b|drug[- ]free|discount|"
+                   r"hiring process|screen, evaluate|share this job|visitors|vendor decisions|protected categor|subject to")
+
+
+def _gap_lines(job: dict, pr: dict, roles: list[dict], summary: str, skills: list[str]) -> list[dict]:
+    """Andrew 12/23: PRG gap lines for skills the posting asks for that the rest of the resume does not show.
+
+    Only his pre-written PRG gap lines are eligible (profile bullets with set: gap); a line qualifies when its
+    gap_rx matches the posting and matches nothing else on the resume. Ranked by how often the posting asks."""
+    jt = f"{job.get('title', '')}\n{job.get('description', '')}".lower()
+    # drop legal/EEO/pay/benefits boilerplate sentences so a gap means a real duty or requirement
+    jt = " ".join(x for x in re.split(r"(?<=[.!?\u2022\n])\s+", jt) if not re.search(GAP_BOILERPLATE, x))
+    shown = "\n".join([summary, *skills, *[b["text"] for r in roles for b in r["bullets"]]]).lower()
+    prg = next((r for r in pr["experience"] if r["id"] == "prg"), {"bullets": []})
+    out = []
+    for b in prg["bullets"]:
+        rx = b.get("gap_rx")
+        if b.get("set") != "gap" or not rx:
+            continue
+        hits = len(re.findall(rx, jt))
+        if hits and not re.search(rx, shown):
+            out.append((hits, {"id": b["id"], "text": " ".join(b["text"].split()), "score": float(hits)}))
+    return [g for _, g in sorted(out, key=lambda x: -x[0])]
 
 
 def no_em_dash(s: str) -> str:

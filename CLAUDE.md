@@ -312,6 +312,25 @@ Consultant" and "Managing Director" job-lane titles.**
    - Sales or business development:
      - Built supplier and partner relationships through direct outreach and negotiation.
      - Develop pricing and market positioning for federal health opportunities.
+   - **Gap lines (Andrew 12/23: "tailor the PRG segment to hit any gaps... I run the entire LLC").**
+     When a posting asks for a skill the rest of the resume doesn't show, add one of these PRG lines
+     (profile bullets with `set: gap`; `resume_builder._gap_lines`):
+     - Manage the company budget and track operating expenses.
+     - Build cost estimates and pricing for federal bids, including labor rates, fringe, and margins.
+     - Review and negotiate NDAs, teaming agreements, and subcontract terms.
+     - Maintain SAM.gov and SDVOSB compliance and apply FAR requirements to bids.
+     - Write and assemble proposal responses against fixed submission deadlines.
+     - Source vendors and subcontractors and compare quotes and terms.
+     - Write job descriptions and position requirements for contingent roles.
+     - Build Python data tools and automated reporting for opportunity tracking.
+
+     How gap lines are added:
+     - Up to 2 gap lines per resume.
+     - On CRC jobs the top gap line replaces the second standard bullet, so there are still at most 2.
+     - Legal, EEO, pay and benefits boilerplate never counts as a gap.
+     - **Billing and invoicing stay off** (Andrew 12/23), because PRG has no clients or revenue. A billing
+       gap is covered only by his real Stanford research-billing work.
+     - Never add a gap line outside this list without Andrew confirming it is true.
 3. **Truth limits.** Never state or imply that PRG has run clinical trials, had paying clients,
    earned revenue, won contracts or has employees. Never invent a line to cover a requirement his
    real experience doesn't meet.
