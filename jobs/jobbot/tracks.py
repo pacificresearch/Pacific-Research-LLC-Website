@@ -66,10 +66,12 @@ def track_for(job: dict, category: str | None = None) -> str:
         return "international"
     base = outcomes.track(title)
     etype = outcomes.employer_type(job.get("employer") or "")
-    if base == "htm" or re.search(r"biomed|clinical engineering|\bhtm\b|healthcare technology|\bbmet\b", t) or (
+    if base == "htm" or re.search(r"biomed|clinical engineering|\bhtm\b|healthcare technology|\bbmet\b|medical instrumentation", t) or (
             re.search(r"service (operations )?manager|field (service )?engineer|service engineer", t)
             and re.search(r"medical (equipment|device|imaging)|biomed|imaging|clinical engineering|preventa?tive maintenance", text)):
         return "htm"   # 12/21: "Biomed Services Manager" / OEM service managers were falling to healthcare_program
+    if re.search(r"clinical research professional", t):
+        return "senior_crc"   # 12/26: CU "Open Rank Clinical Research Professional (Intermediate - Principal)" fell to research_pm
     if base == "cra_monitor":
         return "clinical_ops_industry"
     if base in ("pm_manager", "supervisor_lead"):
@@ -130,7 +132,7 @@ CUT_TRACKS = ("crc", "clinical_ops_industry")
 # sets, picked by posting (prg_set_for); coordinator (CRC) tracks list Stanford first and PRG lower.
 STANFORD_SUBTITLE = "(Lead CRC, ACTIV-6)"
 PRG_SET_RX = {
-    "bio": r"biomed|medical (equipment|device)|clinical engineering|\bhtm\b|\bbmet\b|field (service )?engineer|imaging",
+    "bio": r"biomed|medical (equipment|device)|clinical engineering|\bhtm\b|\bbmet\b|medical instrumentation|field (service )?engineer|imaging",
     "tech": r"\bai\b|artificial intelligence|machine learning|automation|informatics|digital health|health ?tech|software|data science",
     "bd": r"business development|\bsales\b|account (manager|executive)|partnerships? (manager|lead)|market access",
     "crc": r"coordinator|\bcrc\b|regulatory|compliance",

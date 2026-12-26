@@ -62,6 +62,8 @@ def needed(job: dict, category: str, score: float) -> tuple[bool, str]:
 TITLE_FOCUS = [
     (r"refugee|asylum|humanitarian", "humanitarian health operations"),  # 12/18
     (r"service (operations )?manager|biomed|clinical engineering|\bbmet\b", "medical equipment service operations and biomedical team leadership"),  # 12/21 HTM
+    (r"clinical research professional", "multi-study clinical research coordination"),  # 12/26 CU open-rank CRP
+    (r"medical instrumentation", "medical equipment service operations and biomedical team leadership"),  # 12/26 KP
     (r"field (service )?engineer|service engineer|imaging engineer", "medical equipment service operations and biomedical team leadership"),  # 12/22 HTM FSE
     (r"health system specialist|health science specialist", "health system operations analysis and program improvement"),  # 12/22 federal
     (r"manager,? research programs?|research programs? manager", "research program management and operations"),  # 12/22
