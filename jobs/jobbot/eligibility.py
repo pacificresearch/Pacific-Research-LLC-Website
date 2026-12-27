@@ -29,6 +29,8 @@ def _req_context(s: str) -> str:
     l = s.lower()
     if re.search(r"\b(preferred|desirable|desired|nice to have|a plus|an asset|advantage|bonus|ideally)\b", l):
         return "preferred"
+    if re.search(r"\bmay be (a )?(requirement|required) for some\b|\bfor some positions\b|\bif required by the (position|unit|department)\b", l):
+        return "neutral"   # 12/27 UNM: "RN may be a requirement for some positions in this classification"
     if re.search(r"\b(required|must|mandatory|essential|minimum|need to|is necessary|requirement)\b", l):
         return "required"
     return "neutral"
