@@ -70,7 +70,7 @@ def track_for(job: dict, category: str | None = None) -> str:
             re.search(r"service (operations )?manager|field (service )?engineer|service engineer", t)
             and re.search(r"medical (equipment|device|imaging)|biomed|imaging|clinical engineering|preventa?tive maintenance", text)):
         return "htm"   # 12/21: "Biomed Services Manager" / OEM service managers were falling to healthcare_program
-    if re.search(r"clinical research professional", t):
+    if re.search(r"clinical research professional|research service clinical professional|research services? professional", t):
         return "senior_crc"   # 12/26: CU "Open Rank Clinical Research Professional (Intermediate - Principal)" fell to research_pm
     if base == "cra_monitor":
         return "clinical_ops_industry"
