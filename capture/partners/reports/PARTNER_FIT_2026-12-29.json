@@ -1,0 +1,309 @@
+{
+ "meta": {
+  "date": "2026-12-29",
+  "days": 4,
+  "sam_count": 91,
+  "sam_failed": [],
+  "sled_failed": false
+ },
+ "flags": [
+  {
+   "notice": {
+    "source": "federal",
+    "id": "1096d11ccb8a4522b23a7f1efba100b0",
+    "number": "TYND2027AUTOHOBBY",
+    "title": "Construct Auto Hobby Shop",
+    "naics": "236220",
+    "psc": "Y1JZ",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Dept Of Defense",
+    "office": "Fa4819  325 Cons Pkp",
+    "posted": "2026-12-28",
+    "due": "2027-01-08",
+    "state": "",
+    "link": "https://sam.gov/opp/1096d11ccb8a4522b23a7f1efba100b0/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: asphalt",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "9a8fce434aa24f668747b72f5b71ece6",
+    "number": "140PP027R0051",
+    "title": "C--Multiple Award Task Order Contract (MATOC) for Construction and Repair",
+    "naics": "236220",
+    "psc": "C1AZ",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Sources Sought",
+    "agency": "Interior, Department Of The",
+    "office": "National Park Service Contracting Activity",
+    "posted": "2026-12-28",
+    "due": "2027-01-28",
+    "state": "",
+    "link": "https://sam.gov/opp/9a8fce434aa24f668747b72f5b71ece6/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: paving, parking lot",
+     "team_play": "Total small business: PRG or Caliber Paving primes (confirm Caliber Paving is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "d86816c2d4314051afde2b0806ec6113",
+    "number": "FA813727R0002",
+    "title": "WWYK250063 - INSTALL REACT VII FACILITY, B9001, POST V19",
+    "naics": "236220",
+    "psc": "Z1AA",
+    "setaside_code": "WOSB",
+    "setaside": "WOSB",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Fa8137  Afsc Pzioc",
+    "posted": "2026-12-28",
+    "due": "2027-01-15",
+    "state": "OK",
+    "link": "https://sam.gov/opp/d86816c2d4314051afde2b0806ec6113/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: parking lot",
+     "team_play": "WOSB: PRG cannot prime. Only if Caliber Paving holds that status and primes with PRG as sub."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "8cf8b5daf8c841f1b82d0b597476e64e",
+    "number": "PANAPG27P0000056586",
+    "title": "Post-Wide Pavement , Drainage, and Civil Site Work",
+    "naics": "237310",
+    "psc": "Z2LB",
+    "setaside_code": "NONE",
+    "setaside": "NONE",
+    "type": "Sources Sought",
+    "agency": "Dept Of Defense",
+    "office": "W6Qk Acc-Apg Dir",
+    "posted": "2026-12-28",
+    "due": "2027-01-27",
+    "state": "MD",
+    "link": "https://sam.gov/opp/8cf8b5daf8c841f1b82d0b597476e64e/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 237310 + scope: paving, asphalt, resurfacing",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "89620e51611144b1b26c9085b695ccf8",
+    "number": "36C26227Q0129",
+    "title": "S208--Landscaping and Grounds Maintenance Services",
+    "naics": "561730",
+    "psc": "S208",
+    "setaside_code": "SDVOSBC",
+    "setaside": "SDVOSB Set-Aside (FAR 19.14)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Veterans Affairs, Department Of",
+    "office": "262-Network Contract Office 22 (36C262)",
+    "posted": "2026-12-28",
+    "due": "2027-01-29",
+    "state": "",
+    "link": "https://sam.gov/opp/89620e51611144b1b26c9085b695ccf8/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 561730 + scope: parking lot",
+     "team_play": "SDVOSB set-aside: PRG primes, Caliber Paving subs. Caliber Paving is not SDVOSB, so PRG must self-perform at least 50% of services cost (W2 crews or similarly situated subs)."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "281466db8860491db86971fddf3011b9",
+    "number": "140RR027Q0085",
+    "title": "S--SLV-CB LAWNS AND GROUNDS MAINTENANCE",
+    "naics": "561730",
+    "psc": "S208",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Interior, Department Of The",
+    "office": "Reclamation Contracting Activity",
+    "posted": "2026-12-28",
+    "due": "2027-01-20",
+    "state": "",
+    "link": "https://sam.gov/opp/281466db8860491db86971fddf3011b9/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 561730 + scope: parking lot",
+     "team_play": "Total small business: PRG or Caliber Paving primes (confirm Caliber Paving is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "6a5bd425e457419ea763968acb8ae3f3",
+    "number": "36C25727Q0118",
+    "title": "Enterprise Mindset Coaching and Training - Brand Name or Equal",
+    "naics": "611430",
+    "psc": "U008",
+    "setaside_code": "SDVOSBC",
+    "setaside": "SDVOSB Set-Aside (FAR 19.14)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Veterans Affairs, Department Of",
+    "office": "257-Network Contract Office 17 (36C257)",
+    "posted": "2026-12-29",
+    "due": "2026-12-31",
+    "state": "TX",
+    "link": "https://sam.gov/opp/6a5bd425e457419ea763968acb8ae3f3/view",
+    "status": "\u23f3 2d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "osborne",
+     "partner": "Osborne Strategic Health Solutions",
+     "why": "NAICS 611430 + scope: organizational transformation",
+     "team_play": "SDVOSB set-aside: PRG or Osborne Strategic Health Solutions primes; both SDVOSB (similarly situated), so the sub's share counts toward the 50% limit."
+    },
+    {
+     "partner_id": "deltasummit",
+     "partner": "Delta Summit",
+     "why": "NAICS 611430 + scope: workforce development",
+     "team_play": "SDVOSB set-aside: PRG or Delta Summit primes; both SDVOSB (similarly situated), so the sub's share counts toward the 50% limit."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "d9c124ab310b45c6b6d7913689be9c9c",
+    "number": "1301444925",
+    "title": "SHH-ELP O-Level Maintenance (OEM) Training",
+    "naics": "611430",
+    "psc": "J069",
+    "setaside_code": "NONE",
+    "setaside": "NONE",
+    "type": "Sources Sought",
+    "agency": "Dept Of Defense",
+    "office": "Navsup Flc Jacksonville Erp",
+    "posted": "2026-12-28",
+    "due": "2027-01-05",
+    "state": "FL",
+    "link": "https://sam.gov/opp/d9c124ab310b45c6b6d7913689be9c9c/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "symmetric",
+     "partner": "Symmetric Program Management",
+     "why": "NAICS 611430 + scope: management development training",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "137d0615d85047c3817de7c5ec4c574c",
+    "number": "N0024427Q0025",
+    "title": "Human-Centric Knowledge Management Workforce Development Program Support",
+    "naics": "611430",
+    "psc": "R408",
+    "setaside_code": "WOSB",
+    "setaside": "WOSB",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Navsup Flt Log Ctr  San Diego",
+    "posted": "2026-12-28",
+    "due": "2027-01-01",
+    "state": "",
+    "link": "https://sam.gov/opp/137d0615d85047c3817de7c5ec4c574c/view",
+    "status": "\u23f3 3d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "deltasummit",
+     "partner": "Delta Summit",
+     "why": "title: workforce development",
+     "team_play": "WOSB: PRG cannot prime. Only if Delta Summit holds that status and primes with PRG as sub."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "c82de4f3111941dda5ecb37664edebc1",
+    "number": "SS-OMWI-27-015",
+    "title": "Behavioral Science-Based Workplace Performance Training",
+    "naics": "61143",
+    "psc": "U008",
+    "setaside_code": "NONE",
+    "setaside": "NONE",
+    "type": "Sources Sought",
+    "agency": "Treasury, Department Of The",
+    "office": "Arc Div Proc Svcs \u2013 Msc",
+    "posted": "2026-12-28",
+    "due": "2027-01-05",
+    "state": "WV",
+    "link": "https://sam.gov/opp/c82de4f3111941dda5ecb37664edebc1/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "symmetric",
+     "partner": "Symmetric Program Management",
+     "why": "PSC U008 + scope: professional development training",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    },
+    {
+     "partner_id": "osborne",
+     "partner": "Osborne Strategic Health Solutions",
+     "why": "PSC U008 + scope: program evaluation",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    },
+    {
+     "partner_id": "deltasummit",
+     "partner": "Delta Summit",
+     "why": "PSC U008 + scope: program evaluation",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  }
+ ]
+}
