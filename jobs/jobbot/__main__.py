@@ -14,6 +14,7 @@ def main(argv=None):
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("init", help="create data dir, config, and baseline resumes")
     d = sub.add_parser("discover"); d.add_argument("--only", nargs="*")
+    d.add_argument("--engine", choices=["main", "intl_affairs", "all"], default="all")
     q = sub.add_parser("qualify"); q.add_argument("--rescore", action="store_true"); q.add_argument("--no-semantic", action="store_true")
     sub.add_parser("shortlist")
     p = sub.add_parser("prepare"); p.add_argument("ids", nargs="*", type=int); p.add_argument("--polish", action="store_true"); p.add_argument("--regenerate", action="store_true")
@@ -64,7 +65,12 @@ def main(argv=None):
         out({"home": str(h), "baselines": build_baselines()})
     elif args.cmd == "discover":
         from . import job_discovery
-        out(job_discovery.run(only=args.only))
+        res = {}
+        if args.engine in ("main", "all"):
+            res["main"] = job_discovery.run(only=args.only)
+        if args.engine in ("intl_affairs", "all"):
+            res["intl_affairs"] = job_discovery.run_intl_affairs(only=args.only)
+        out(res)
     elif args.cmd == "qualify":
         from . import pipeline
         out(pipeline.qualify(rescore=args.rescore, use_semantic=False if args.no_semantic else None))

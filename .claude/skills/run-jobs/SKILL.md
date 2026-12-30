@@ -1,6 +1,6 @@
 ---
 name: run-jobs
-description: Run Andrew's personal job application system (jobs/jobbot) end to end — Indeed-connector search + import, ATS discovery, eligibility screen, scoring with Claude review, A/B/C shortlist (10 clinical research / 10 best fit / 5 international), tailored resumes and cover letters, report, and a summary of what awaits approval. Use when Andrew says "run job system", "run jobs", "/run-jobs", "find me jobs", "apply to jobs", or asks for today's job applications.
+description: Run Andrew's personal job application system (jobs/jobbot) end to end — Indeed-connector search + import, ATS discovery, eligibility screen, scoring with Claude review, v3 lane-allocated shortlist (30% international relations / 20% defense / 20% VC health-AI / 15% international BD / 10% global health security / 5% senior clinical; see jobs/STRATEGY_V3.md), tailored resumes and cover letters, report, and a summary of what awaits approval. Use when Andrew says "run job system", "run jobs", "/run-jobs", "find me jobs", "apply to jobs", or asks for today's job applications.
 ---
 
 # Run Job System

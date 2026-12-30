@@ -1,0 +1,101 @@
+# Independent international-relations search engine (Andrew 12/30, strategy v3).
+# Run: python3 -m jobbot discover --engine intl_affairs   (also runs in the daily cycle after the main engine).
+# It has its OWN title vocabulary below, so foreign-policy, diplomacy, geopolitical-risk, development,
+# national-security and cross-border roles are never filtered by the clinical lane's include list.
+# Lane assignment and the "genuinely international" test live in jobbot/strategy.py; employers here are
+# hints, never a reason on their own to call a domestic clinical-research role international.
+# Boards were curl-verified 2026-12-30 (job content checked to belong to the employer).
+
+include_title_patterns:
+  - 'foreign (policy|affairs|service|government|relations)|diplomac|diplomat|embassy|consul'
+  - 'geopolit|political risk|country risk|global risk|strategic intelligence|intelligence (analyst|manager|lead)'
+  - 'international (relations|affairs|security|development|program|operations|partnership|business|expansion|policy|cooperation)'
+  - 'global (affairs|development|policy|partnerships|operations|programs?|security|risk|health)'
+  - 'program officer|programme officer|chief of party|deputy chief of party|country (director|manager|representative|lead)'
+  - 'regional (director|manager|lead)|(emea|apac|latam|europe|asia|africa|middle east|indo-pacific)'
+  - 'government (partnerships|relations|affairs|programs?)|public sector|public[- ]private partnership'
+  - 'national security|defen[cs]e (programs?|partnerships|strategy)|mission (operations|success|lead|manager)|international defen'
+  - 'strategic (partnerships|advisor|programs?|initiatives)|partnerships? (lead|manager|director)|business development'
+  - 'chief of staff|strategy (and|&) operations|special projects|deployment (strategist|lead|manager)'
+  - 'humanitarian|crisis (response|management)|emergency (response|operations|management)|health security|biosecurity'
+  - 'policy (analyst|advisor|adviser|manager|lead|program)|governance|development finance|impact'
+  - 'program (manager|director|lead)|operations (manager|director|lead)|senior manager'
+
+exclude_title_patterns:
+  - '\b(coordinator|technician|assistant|receptionist|clerk|intern|internship|trainee|apprentice|junior|jr\.?|entry[- ]level)\b'
+  - '\b(engineer|developer|scientist|machinist|welder|technologist|designer|recruiter|accountant|payroll|counsel|attorney|paralegal)\b'
+  - '\b(account executive|sales development|sdr|bdr|copywriter|driver|warehouse|security guard|custodian)\b'
+
+workday_queries: [international, foreign, global, program officer, partnerships, policy, country, government, defense, humanitarian, chief of staff, strategy]
+usajobs_queries: ["foreign affairs", "international relations", "international affairs specialist", "foreign affairs officer",
+                  "international program", "security cooperation", "foreign military sales", "global health security",
+                  "international development", "political officer", "defense attache program"]
+
+boards:
+  # --- multilateral / U.S. government international ---
+  - {name: United Nations Secretariat, ats: un_careers, tier: 1, lane: ir}
+  - {name: USAJOBS (international affairs), ats: usajobs, tier: 1, lane: ir,
+     queries: ["foreign affairs", "international relations", "foreign affairs officer", "security cooperation",
+               "foreign military sales", "international program", "global health security", "international development"]}
+  # --- ir: geopolitical risk / think tanks / development / foundations ---
+  - {name: Teneo, ats: greenhouse, slug: teneo, tier: 2, lane: ir}  # 52
+  - {name: Recorded Future, ats: greenhouse, slug: recordedfuture, tier: 2, lane: ir}  # 68
+  - {name: Flashpoint, ats: ashby, slug: flashpoint.io, tier: 2, lane: ir}  # 1
+  - {name: RAND Corporation, ats: workday, tenant: rand, wd: wd5, site: External_Career_Site, tier: 1, lane: ir}  # 15
+  - {name: Gates Foundation, ats: workday, tenant: gatesfoundation, wd: wd1, site: Gates, tier: 1, lane: ir}  # 23
+  - {name: GiveWell, ats: greenhouse, slug: givewell, tier: 1, lane: ir}  # 8
+  - {name: Chemonics, ats: workday, tenant: chemonics, wd: wd108, site: chemonics_careers, host: wd108.myworkdaysite.com, tier: 2, lane: ir}  # 1 (myworkdaysite host; cxs path /wday/cxs/chemonics/chemonics_careers/jobs)
+  # --- ghs: global health / humanitarian implementers ---
+  - {name: PATH, ats: workday, tenant: path, wd: wd1, site: External, tier: 2, lane: ghs}  # 51
+  - {name: FHI 360, ats: workday, tenant: fhi, wd: wd1, site: FHI_360_External_Career_Portal, tier: 2, lane: ghs}  # 41
+  # --- defense: defense & national-security tech ---
+  - {name: Anduril, ats: greenhouse, slug: andurilindustries, tier: 1, lane: defense}  # 2640
+  - {name: Palantir, ats: lever, slug: palantir, tier: 1, lane: defense}  # 315
+  - {name: Shield AI, ats: ashby, slug: shield, tier: 1, lane: defense}  # 723 (board brands as "Shield")
+  - {name: Helsing, ats: ashby, slug: helsing, tier: 1, lane: defense}  # 150 (greenhouse 'helsing' mirrors same 150)
+  - {name: Vannevar Labs, ats: greenhouse, slug: vannevarlabs, tier: 1, lane: defense}  # 33
+  - {name: Epirus, ats: greenhouse, slug: epirus, tier: 2, lane: defense}  # 44
+  - {name: Skydio, ats: ashby, slug: skydio, tier: 2, lane: defense}  # 198
+  - {name: Applied Intuition, ats: ashby, slug: applied, tier: 2, lane: defense}  # 233
+  - {name: Saronic, ats: ashby, slug: saronic, tier: 2, lane: defense}  # 347
+  - {name: Castelion, ats: greenhouse, slug: castelioncorporation, tier: 2, lane: defense}  # 268
+  - {name: Hadrian, ats: ashby, slug: hadrian-automation, tier: 2, lane: defense}  # 194
+  - {name: Chaos Industries, ats: greenhouse, slug: chaosindustries, tier: 2, lane: defense}  # 180
+  - {name: True Anomaly, ats: greenhouse, slug: trueanomalyinc, tier: 2, lane: defense}  # 189
+  - {name: Second Front Systems, ats: ashby, slug: Second-Front-Systems, tier: 2, lane: defense}  # 22
+  - {name: HawkEye 360, ats: greenhouse, slug: hawkeye360, tier: 2, lane: defense}  # 32
+  - {name: BlackSky, ats: greenhouse, slug: blacksky, tier: 2, lane: defense}  # 32
+  - {name: Planet Labs, ats: greenhouse, slug: planetlabs, tier: 2, lane: defense}  # 115
+  - {name: Rhombus Power, ats: greenhouse, slug: rhombuspower, tier: 2, lane: defense}  # 14
+  - {name: Defense Unicorns, ats: ashby, slug: defenseunicorns, tier: 2, lane: defense}  # 34
+  - {name: Picogrid, ats: ashby, slug: picogrid, tier: 2, lane: defense}  # 28
+  # --- vc_health_ai ---
+  - {name: Scale AI, ats: greenhouse, slug: scaleai, tier: 1, lane: vc_health_ai}  # 152
+  - {name: Glean, ats: greenhouse, slug: gleanwork, tier: 1, lane: vc_health_ai}  # 112
+  - {name: Abridge, ats: ashby, slug: abridge, tier: 1, lane: vc_health_ai}  # 36
+# --- UNVERIFIABLE (no supported public ATS API, or wrong-owner slug) ---
+
+# --- UNVERIFIABLE (no supported public ATS API, or wrong-owner slug) ---
+# Eurasia Group: Rippling ATS (ats.rippling.com/eurasia-group) - not a supported endpoint
+# Istari: Rippling ATS (rippling.com/embed/istaridigital)
+# Control Risks: Workable (apply.workable.com/control-risks-6) - not supported
+# Crisis24: Dayforce (usr54.dayforcehcm.com CandidatePortal CRISIS24)
+# Global Rescue: UKG/saashr (secure7.saashr.com/ta/6210167.careers)
+# Kroll: own Phenom-style site careers.kroll.com; Workday guesses returned 0
+# Abt Global: Oracle HCM Cloud (us2.oraclecloud.com .../sites/JoinAbt)
+# DAI Global: ADP Workforce Now
+# CARE: Taleo (tbe.taleo.net)
+# Mercy Corps: page links Jobvite 'prosperglobal' (not Mercy Corps); own ATS not found
+# International SOS: only SmartRecruiters 'Iqarus' (ISOS subsidiary); main ATS not found
+# Oxford Analytica: careers via Dow Jones (dowjones.jobs) - parent's board, not probed
+# Atlantic Council: own WordPress job pages (atlanticcouncil.org/job-opportunity/...)
+# Brookings: lever 'brookings' is an unrelated talent-acquisition company - REJECTED
+# DGA Group (Albright Stonebridge): lever 'dga' = Democratic Governors Association - REJECTED; no ATS link on dgagroup.com
+# Primer AI: ashby 'primer' is Primer (education co.) - REJECTED; no other board found
+# Govini: govini.com/careers now serves an air.ai Greenhouse embed (for=air); no Govini board found
+# Rebellion Defense: careers page 404 (company appears defunct)
+# RTI International: careers.rti.org own portal (unreachable/no ATS link); greenhouse 'rti' is Real-Time Innovations
+# Tetra Tech, Palladium, Carnegie Endowment, RANE, MedAire: no ATS link on careers page; slug/tenant guesses failed
+# Dataminr, FiscalNote, Open Philanthropy, International Crisis Group, Save the Children US: careers page blocked (403); slug guesses failed
+# CSIS, Council on Foreign Relations, Wilson Center, Clinton Health Access Initiative: careers URLs 404; slug guesses failed
+# IRC (International Rescue Committee): Cornerstone (rescue.csod.com) - not supported / unreachable
