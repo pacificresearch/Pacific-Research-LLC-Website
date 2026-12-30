@@ -263,8 +263,10 @@ applications.
 ## JOB LANE — Andrew's personal job applications (11/3)
 
 A fourth system, personal career rather than contracting: `jobs/jobbot`
-finds, screens, scores and tailors applications daily (quotas: 10 clinical
-research, 10 best overall fit, 5 international) and submits only what
+finds, screens, scores and tailors applications daily (strategy v3, Andrew 12/30:
+30% international relations, 20% international defense/national security, 20% venture-backed health/bio/AI,
+15% international BD/partnerships, 10% global health security, 5% senior clinical; $120K floor; see
+`jobs/STRATEGY_V3.md`) and submits only what
 Andrew approved, through the employer's own ATS. Docs:
 `jobs/README.md`, `jobs/OPERATIONS.md`. **One command:** "Run Job System"
 (or `/run-jobs`, skill at `.claude/skills/run-jobs/SKILL.md`).

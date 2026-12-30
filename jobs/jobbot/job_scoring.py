@@ -225,10 +225,18 @@ def score(job: dict, elig: dict, cfg: dict, terms: dict, tiers: dict, evidence_l
     # Andrew 11/30: lean on the MA in International Studies — boost roles with real international scope
     if intl or len(INTL_SCOPE.findall((job["title"] + " " + (job.get("description") or "")[:8000]).lower())) >= 2:
         total += 6
+    out = {"category": category, "family": family_for(job, category), "track": trk, "subscores": sub, "salary": sal}
+    if cfg.get("strategy", "v3") == "v3":
+        # Andrew 12/30: v3 ranks by expected comp, conversion, advancement, international exposure, equity, employer
+        from . import strategy
+        ev = strategy.evaluate(job, interview, fit)
+        out["v3"] = ev
+        out["legacy_score"] = round(total, 1)
+        total = ev["v3_score"]
     if elig["eligibility"] == "fail":
         total = 0.0
-    return {"category": category, "family": family_for(job, category), "track": trk, "score": round(total, 1),
-            "subscores": sub, "salary": sal}
+    out["score"] = round(total, 1)
+    return out
 
 
 MASS_INDUSTRY_RX = re.compile(r"\bicon\b|iqvia|parexel|syneos|thermo fisher|\bppd\b|medtronic|\bbd\b|becton|abbott|"

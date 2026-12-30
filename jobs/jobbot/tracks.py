@@ -45,8 +45,38 @@ SPECS = {
                       "order": ["prg", "su", "oaw", "usaf", "choc"],
                       "per_role": {"prg": 2, "su": 4, "oaw": 3, "usaf": 3, "choc": 1},
                       "prg_set": "pm", "su_subtitle": False, "prior": 0},
+    # --- v3 resume versions (Andrew 12/30); text in data/profile.yaml `tracks`, chosen by strategy.resume_version
+    "intl_affairs": {"family": "international", "label": "International Affairs and Diplomacy",
+                     "order": ["prg", "oaw", "usaf", "su", "choc"],
+                     "per_role": {"prg": 2, "oaw": 3, "usaf": 3, "su": 3, "choc": 0},
+                     "prg_set": "pm", "su_subtitle": False, "prior": 0, "v3": True},
+    "natsec_defense": {"family": "international", "label": "National Security and Defense",
+                       "order": ["usaf", "prg", "oaw", "su", "choc"],
+                       "per_role": {"usaf": 4, "prg": 2, "oaw": 3, "su": 2, "choc": 0},
+                       "prg_set": "pm", "su_subtitle": False, "prior": 0, "v3": True},
+    "global_health_security": {"family": "international", "label": "Global Health Security",
+                               "order": ["oaw", "prg", "su", "usaf", "choc"],
+                               "per_role": {"oaw": 3, "prg": 2, "su": 3, "usaf": 3, "choc": 2},
+                               "prg_set": "pm", "su_subtitle": False, "prior": 0, "v3": True},
+    "healthtech_ai": {"family": "program", "label": "Healthcare Technology and AI",
+                      "order": ["prg", "su", "usaf", "oaw", "choc"],
+                      "per_role": {"prg": 2, "su": 5, "usaf": 2, "oaw": 2, "choc": 1},
+                      "prg_set": "tech", "su_subtitle": True, "prior": 0, "v3": True},
+    "partnerships_bd": {"family": "program", "label": "Strategic Partnerships and Business Development",
+                        "order": ["prg", "su", "oaw", "usaf", "choc"],
+                        "per_role": {"prg": 2, "su": 4, "oaw": 3, "usaf": 2, "choc": 0},
+                        "prg_set": "bd", "su_subtitle": False, "prior": 0, "v3": True},
+    "exec_program_ops": {"family": "program", "label": "Executive and Program Operations",
+                         "order": ["prg", "su", "oaw", "usaf", "choc"],
+                         "per_role": {"prg": 2, "su": 5, "oaw": 3, "usaf": 2, "choc": 1},
+                         "prg_set": "pm", "su_subtitle": False, "prior": 0, "v3": True},
+    "clinical_leadership": {"family": "clinical", "label": "Clinical Research Leadership",
+                            "order": ["su", "prg", "oaw", "usaf", "choc"],
+                            "per_role": {"su": 8, "prg": 2, "oaw": 2, "usaf": 1, "choc": 0},
+                            "prg_set": "pm", "su_subtitle": True, "prior": 0, "v3": True},
 }
-TRACKS = tuple(SPECS)
+V3_TRACKS = tuple(k for k, v in SPECS.items() if v.get("v3"))
+TRACKS = tuple(k for k in SPECS if k not in V3_TRACKS)   # legacy tracks (outcome measurement + allocation)
 
 RESEARCH_RX = re.compile(r"research|clinical trial|trials\b|study|studies|\bcrc\b|irb|protocol")
 COMPELLING_CRC_RX = re.compile(r"infectious|covid|long covid|pasc|vaccine|decentralized|remote trial|pragmatic|"

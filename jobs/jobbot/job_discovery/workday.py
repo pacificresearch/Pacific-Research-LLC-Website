@@ -35,7 +35,7 @@ def _known_paths(employer: str) -> set[str]:
 
 def fetch(e: dict, terms: dict):
     t, n, site = e["tenant"], e["wd"], e["site"]
-    base = f"https://{t}.{n}.myworkdayjobs.com/wday/cxs/{t}/{site}"
+    base = f"https://{e.get('host') or f'{t}.{n}.myworkdayjobs.com'}/wday/cxs/{t}/{site}"
     queries = e.get("queries") or terms.get("workday_queries", [])
     max_pages = e.get("max_pages", 2)
     max_details = e.get("max_details", 60)

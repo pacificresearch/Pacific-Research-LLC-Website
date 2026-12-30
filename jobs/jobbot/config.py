@@ -36,6 +36,9 @@ DEFAULTS: dict = {
     "mode": "review",              # review | auto  (auto requires `jobbot authorize-auto-submit`)
     "paused": False,
     "quotas": {"A": 10, "B": 10, "C": 5},
+    # Andrew 12/30 strategy v3: lane allocation (strategy.LANES) of `daily_total` applications; a lane short of
+    # qualified roles stays short unless a role clears `spill_bar` (never fill a quota with inferior positions)
+    "strategy": "v3", "daily_total": 20, "min_score_v3": 55, "spill_bar": 75, "verify_before_prepare": True,
     "min_score": 70,               # below this: never auto-apply
     "approval_score": 80,          # strong match threshold surfaced first
     "max_per_employer_per_day": 3,

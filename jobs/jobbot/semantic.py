@@ -110,6 +110,11 @@ def blend(det: dict, sem: dict, elig: dict) -> tuple[dict, dict]:
         elig["eligibility"] = "fail"
     elif elig["eligibility"] == "pass" and any(r["outcome"] == "review" for r in reasons):
         elig["eligibility"] = "review"
-    total = 0.0 if elig["eligibility"] == "fail" else sum(WEIGHTS[k] * v for k, v in sub.items())
-    out = dict(det, subscores=sub, score=round(total, 1))
+    total = sum(WEIGHTS[k] * v for k, v in sub.items())
+    out = dict(det, subscores=sub)
+    if det.get("v3"):   # v3 strategy: only the conversion component moves with the review
+        from .strategy import rescore
+        out["v3"] = rescore(det["v3"], sub["interview"], sub["fit"])
+        total = out["v3"]["v3_score"]
+    out["score"] = 0.0 if elig["eligibility"] == "fail" else round(total, 1)
     return out, elig

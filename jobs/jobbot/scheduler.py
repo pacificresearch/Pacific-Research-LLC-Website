@@ -85,6 +85,7 @@ def run_daily(submit: bool = True, headless: bool = True, use_semantic: bool | N
                     if datetime.now().weekday() in (0, 3):  # Mon/Thu: grow the employer registry via web search
                         phase("web_search", lambda: web_search.harvest(web_search.search_with_claude()))
                     phase("discovery", job_discovery.run)
+                    phase("discovery_intl_affairs", job_discovery.run_intl_affairs)   # v3 independent IR engine
                 phase("qualify", lambda: pipeline.qualify(use_semantic=use_semantic))
                 sl = pipeline.shortlist()
                 todo = [r["id"] for rows in sl.values() for r in rows if r["status"] == "QUALIFIED"]

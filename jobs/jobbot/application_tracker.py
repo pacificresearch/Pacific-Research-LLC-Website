@@ -122,8 +122,28 @@ def connect() -> sqlite3.Connection:
         con.execute("PRAGMA journal_mode=WAL")
         con.execute("PRAGMA foreign_keys=ON")
         con.executescript(SCHEMA)
+        _migrate(con)
         _local.con, _local.dbfile = con, dbfile
     return con
+
+
+# v3 strategy (Andrew 12/30): per-application tracking of lane, resume version, annualized pay, equity and
+# the separate below-floor review queue; per-job official-site verification.
+V3_COLUMNS = {
+    "applications": {"lane": "TEXT", "resume_version": "TEXT", "comp_annual_min": "REAL", "comp_annual_max": "REAL",
+                     "comp_label": "TEXT", "equity": "TEXT", "variable_pay": "TEXT", "review_queue": "TEXT",
+                     "v3_score": "REAL", "outcome": "TEXT", "outcome_at": "TEXT"},
+    "assessments": {"lane": "TEXT", "v3": "TEXT"},
+    "jobs": {"verified_status": "TEXT"},
+}
+
+
+def _migrate(con: sqlite3.Connection) -> None:
+    for table, cols in V3_COLUMNS.items():
+        have = {r[1] for r in con.execute(f"PRAGMA table_info({table})")}
+        for col, typ in cols.items():
+            if col not in have:
+                con.execute(f"ALTER TABLE {table} ADD COLUMN {col} {typ}")
 
 
 def reset_connection() -> None:
@@ -259,6 +279,16 @@ def save_assessment(job_id: int, a: dict) -> None:
                      json.dumps(a.get("subscores", {})),
                      json.dumps(a["semantic"]) if a.get("semantic") else None, now()))
         con.execute("UPDATE applications SET category=? WHERE job_id=?", (a.get("category"), job_id))
+        v3 = a.get("v3")
+        if v3:
+            eq = v3["equity"]
+            con.execute("UPDATE assessments SET lane=?, v3=? WHERE job_id=?", (v3["lane"], json.dumps(v3), job_id))
+            con.execute("""UPDATE applications SET lane=?, resume_version=?, comp_annual_min=?, comp_annual_max=?,
+                           comp_label=?, equity=?, variable_pay=?, v3_score=? WHERE job_id=?""",
+                        (v3["lane"], v3["resume_version"], v3["comp"].get("annual_min"), v3["comp"].get("annual_max"),
+                         v3["comp"]["label"], eq["status"],
+                         ",".join(k for k in ("bonus", "commission", "uncapped") if eq.get(k)) or None,
+                         a.get("score"), job_id))
 
 
 # ---------------------------------------------------------------- applications
@@ -290,6 +320,10 @@ def transition(app_id: int, to: str, reason: str = "", **fields) -> None:
             if not (row["confirmation"] or row["confirmation_evidence"]):
                 raise TransitionError("SUBMITTED requires confirmation evidence")
         sets = {"status": to, "updated_at": now(), "status_reason": reason, **fields}
+        sub = con.execute("SELECT submitted_at FROM applications WHERE id=?", (app_id,)).fetchone()["submitted_at"]
+        if to in ("INTERVIEW", "OFFER") or (to == "REJECTED" and sub and "screen:" not in reason):
+            sets.setdefault("outcome", to.lower())   # v3: subsequent outcome tracked per application
+            sets.setdefault("outcome_at", now())
         con.execute(f"UPDATE applications SET {','.join(k + '=?' for k in sets)} WHERE id=?",
                     list(sets.values()) + [app_id])
         con.execute("INSERT INTO events(application_id,ts,from_status,to_status,reason) VALUES(?,?,?,?,?)",

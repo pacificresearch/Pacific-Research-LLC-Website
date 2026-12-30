@@ -37,7 +37,9 @@ The full manual (daily operation, approvals, troubleshooting, security, recovery
 | `job_discovery/` | Greenhouse, Lever, Ashby, SmartRecruiters public APIs; Workday career-site JSON; USAJOBS API; UN Careers; `import` for Indeed-connector / LinkedIn finds |
 | `job_normalization.py` | one schema, salary parsing (advertised / estimated / unknown), location, cross-source fingerprint |
 | `eligibility.py` | mandatory requirements: clearance, citizenship / work authorization, language, licensure, degree, years, CRA/CTM specialized-experience traps |
-| `job_scoring.py` | 30/20/15/15/10/10 weighted score, category A/B/C, resume family |
+| `job_scoring.py` | legacy 30/20/15/15/10/10 sub-scores (fit, interview) feeding v3 |
+| `strategy.py` | v3: lanes + allocation, annualized comp, equity, seniority, genuine-international test, 7 resume versions, gate (see STRATEGY_V3.md) |
+| `verify.py` | vacancy check on the employer's official site before materials are built |
 | `semantic.py` | optional Claude review through headless `claude -p` (no API key needed; it can only lower eligibility, never raise a fail) |
 | `evidence.py` | evidence library loader + **fact guard** (rejects any number, credential or language claim not in your record) |
 | `resume_builder.py` | 3 families (clinical, program, international) + per-job derivative; PDF + DOCX; exact version + SHA-256 saved |

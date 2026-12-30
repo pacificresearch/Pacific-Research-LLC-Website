@@ -212,10 +212,13 @@ class Materials(unittest.TestCase):
         st = pipeline.qualify(use_semantic=False)
         self.assertEqual(st["failed_eligibility"], 1)
         sl = pipeline.shortlist()
-        ids = [r["id"] for r in sl["A"]]
+        ids = [r["id"] for r in sl["clinical"]]   # v3: lane-allocated shortlist (senior clinical lane)
         self.assertTrue(ids)
-        pipeline.prepare(ids)
-        self.assertEqual(db.app(ids[0])["status"], "AWAITING_APPROVAL")
+        from unittest import mock
+        with mock.patch("jobbot.verify.check", return_value=(True, "test")):
+            pipeline.prepare(ids)
+        self.assertEqual(db.app(ids[0])["resume_version"], "clinical_leadership")
+        self.assertEqual(db.app(ids[0])["status"], "AWAITING_APPROVAL", db.app(ids[0])["status_reason"])
         self.assertTrue(Path(db.app(ids[0])["resume_path"]).exists())
         rep = reporting.daily_report({})
         self.assertIn("Category breakdown", rep)

@@ -43,15 +43,31 @@ def search_terms() -> dict:
     return load_yaml("search.yaml", {})
 
 
-def run(only: list[str] | None = None, limit_employers: int | None = None) -> dict:
-    """Incremental discovery across every configured employer/source."""
+def intl_affairs_terms() -> dict:
+    """The independent international-relations engine (Andrew 12/30): its own title vocabulary, so foreign-policy,
+    diplomacy, geopolitical-risk, development and defense-partnership roles are never filtered by the clinical lane."""
+    return load_yaml("intl_affairs.yaml", {}) or {}
+
+
+def run_intl_affairs(only: list[str] | None = None) -> dict:
+    return run(only=only, engine="intl_affairs")
+
+
+def run(only: list[str] | None = None, limit_employers: int | None = None, engine: str = "main") -> dict:
+    """Incremental discovery across every configured employer/source.
+    engine='intl_affairs' runs intl_affairs.yaml boards with that file's own title patterns."""
     cfg = load_config()
-    reg = load_yaml("employers.yaml", {}) or {}
-    terms = search_terms()
+    if engine == "intl_affairs":
+        reg = {"employers": intl_affairs_terms().get("boards", [])}
+        terms = intl_affairs_terms()
+    else:
+        reg = load_yaml("employers.yaml", {}) or {}
+        terms = search_terms()
     excluded = {e.lower() for e in cfg["employers"].get("exclude", [])}
     stats = {"fetched": 0, "relevant": 0, "new": 0, "dupes": 0, "closed": 0, "errors": {}}
     from .web_search import load_discovered
-    entries = [e for e in reg.get("employers", []) + load_discovered() if e.get("enabled", True)]
+    entries = [e for e in reg.get("employers", []) + (load_discovered() if engine == "main" else [])
+               if e.get("enabled", True)]
     for extra in cfg["employers"].get("include", []):
         if isinstance(extra, dict):
             entries.append(extra)
