@@ -234,7 +234,7 @@ PRIORITY_TITLE_RX = re.compile(
     r"strategic advisor|senior advis[oe]r|principal|chief of staff|partnerships? lead|head of|lead|"
     r"international operations|chief of party|team lead|general manager)\b", re.I)
 EXCLUDE_TITLE_RX = re.compile(
-    r"\b(coordinator|co-ordinator|technician|tech\b|administrative|admin\b|assistant|receptionist|clerk|"
+    r"\b(coordinator|co-ordinator|technician|tech\b|inspector|assembler|operator|associate,? manufacturing|administrative|admin\b|assistant|receptionist|clerk|"
     r"entry[- ]level|junior|jr\.?|intern(ship)?|trainee|apprentice|fellow(ship)?|new grad|graduate program|"
     r"research (associate|assistant)|clinical research associate i\b|data entry|scheduler|"
     r"(analyst|associate|specialist|officer|representative)\s+(i|1)\b|level (i|1)\b)", re.I)
@@ -315,7 +315,7 @@ IR_RX = re.compile(r"foreign (policy|affairs|government)|diplomac|geopolit|polit
                    r"global (development|policy)|public[- ]private partnerships?|government relations|government affairs|"
                    r"public policy|multilateral|development finance|democracy|rule of law|sanctions|"
                    r"think tank|ministr(y|ies)|embass(y|ies)|bilateral|treaty|trade policy|export control", re.I)
-DEFENSE_RX = re.compile(r"\bdefen[cs]e\b|national security|\bdod\b|department of (war|defense)|\bnatsec\b|"
+DEFENSE_RX = re.compile(r"\bdefen[cs]e\b|national security|\bgovernment\b(?! affairs| relations)|\bdod\b|department of (war|defense)|\bnatsec\b|"
                         r"military|warfighter|armed forces|\bmod\b|ministry of defen|foreign military|\bfms\b|"
                         r"\bnato\b|allied|intelligence community|government partnerships?|public sector|"
                         r"federal (programs?|civilian|government)|mission (partner|program|success|operations)|"

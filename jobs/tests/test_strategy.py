@@ -152,3 +152,9 @@ def test_function_exclusions_and_site_manager():
     assert S.gate(J("Technical Program Manager, AI"), S.evaluate(J("Technical Program Manager, AI"), 60, 60))[0] != "reject"
     assert S.lane(J("Data Center Hardware Operations Site Manager", "Baseten", source="vc_x")) != "clinical"
     assert S.comp(J("CTM", desc="Competitive salary. $1K learning and development budget annually."))["label"] == "unknown"
+
+
+def test_inspector_excluded_and_government_title_is_defense():
+    assert S.seniority("Quality Inspector")["level"] == "excluded"
+    assert S.lane(J("Enablement Lead, Government", "OpenAI")) == "defense"
+    assert S.lane(J("Local Government Affairs Manager, Texas", "Zipline")) != "defense"
