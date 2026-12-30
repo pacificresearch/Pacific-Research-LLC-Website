@@ -1,0 +1,935 @@
+{
+ "meta": {
+  "date": "2026-12-25",
+  "days": 4,
+  "sam_count": 421,
+  "sam_failed": [],
+  "sled_failed": false
+ },
+ "flags": [
+  {
+   "notice": {
+    "source": "federal",
+    "id": "2d851d7c9c9e4ea3b865e44db29c1919",
+    "number": "W912P927QA008",
+    "title": "Rend Lake Vegetation Management IDIQ",
+    "naics": "115112",
+    "psc": "F006",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "W07V Endist St Louis",
+    "posted": "2026-12-22",
+    "due": "2027-01-08",
+    "state": "",
+    "link": "https://sam.gov/opp/2d851d7c9c9e4ea3b865e44db29c1919/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "burnbot",
+     "partner": "BurnBot",
+     "why": "title: vegetation management",
+     "team_play": "Total small business: PRG or BurnBot primes (confirm BurnBot is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "49436a00f14a4006beb9431081815108",
+    "number": "140D0427R0087",
+    "title": "US Wildland Fire Service Large Airtankers",
+    "naics": "115310",
+    "psc": "F003",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Interior, Department Of The",
+    "office": "Ibc Acq Svcs Directorate (00004)",
+    "posted": "2026-12-24",
+    "due": "2027-01-20",
+    "state": "",
+    "link": "https://sam.gov/opp/49436a00f14a4006beb9431081815108/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "burnbot",
+     "partner": "BurnBot",
+     "why": "title: wildland fire",
+     "team_play": "Total small business: PRG or BurnBot primes (confirm BurnBot is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "c2bb080e9b9c4c14aabf4cf0ca1e964a",
+    "number": "36C24227B0017",
+    "title": "Y1DA--Copy of NRM-CONST | 528-27-103 BUFFALO SALT STORAGE | FY27  NRM - VISN Base",
+    "naics": "236220",
+    "psc": "Y1DA",
+    "setaside_code": "SDVOSBC",
+    "setaside": "SDVOSB Set-Aside (FAR 19.14)",
+    "type": "Presolicitation",
+    "agency": "Veterans Affairs, Department Of",
+    "office": "242-Network Contract Office 02 (36C242)",
+    "posted": "2026-12-22",
+    "due": "2027-01-27",
+    "state": "",
+    "link": "https://sam.gov/opp/c2bb080e9b9c4c14aabf4cf0ca1e964a/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: asphalt",
+     "team_play": "SDVOSB set-aside: PRG primes, Caliber Paving subs. Caliber Paving is not SDVOSB, so PRG must self-perform at least 50% of services cost (W2 crews or similarly situated subs)."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "e4d4c1f8a4164571add4e0f27b35c81d",
+    "number": "W50SLF27RA001",
+    "title": "Construct Egress JBPHH HI",
+    "naics": "236220",
+    "psc": "Y1EB",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "W7M4 Uspfo Activity Hiang 154",
+    "posted": "2026-12-22",
+    "due": "2027-01-19",
+    "state": "",
+    "link": "https://sam.gov/opp/e4d4c1f8a4164571add4e0f27b35c81d/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: asphalt",
+     "team_play": "Total small business: PRG or Caliber Paving primes (confirm Caliber Paving is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "387d2c81abef4c67b2df39b50bcd0269",
+    "number": "W912DS27S0017",
+    "title": "Sources Sought New Athletic Fieldhouse United States Merchant Marine Academy Kings Point NY.",
+    "naics": "236220",
+    "psc": "Y1CZ",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Dept Of Defense",
+    "office": "W2Sd Endist New York",
+    "posted": "2026-12-22",
+    "due": "2027-01-07",
+    "state": "NY",
+    "link": "https://sam.gov/opp/387d2c81abef4c67b2df39b50bcd0269/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: parking lot",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "aee46f59e8974332a32dd66ea3725bc7",
+    "number": "N6449827R0013",
+    "title": "Naval Surface Warfare Center Philadelphia Division (NSWCPD) Indefinite Delivery Indefinite Quantity (IDIQ) Multiple Award Construction Contract (MACC)",
+    "naics": "236220",
+    "psc": "Y1JZ",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Nswc Philadelphia Div",
+    "posted": "2026-12-22",
+    "due": "2027-01-15",
+    "state": "",
+    "link": "https://sam.gov/opp/aee46f59e8974332a32dd66ea3725bc7/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: paving, parking lot",
+     "team_play": "Total small business: PRG or Caliber Paving primes (confirm Caliber Paving is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "d21562c4c2e448db8e9b87fde21771e1",
+    "number": "W912LM-27-R-A004",
+    "title": "MN MATOC 28",
+    "naics": "236220",
+    "psc": "Y1AZ",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Presolicitation",
+    "agency": "Dept Of Defense",
+    "office": "W7Ng Uspfo Activity Mn Arng",
+    "posted": "2026-12-21",
+    "due": "2027-01-28",
+    "state": "MN",
+    "link": "https://sam.gov/opp/d21562c4c2e448db8e9b87fde21771e1/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: paving, asphalt",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "022336ab0ddb41e2a1b0d29f6bae99e6",
+    "number": "140FF027R0019",
+    "title": "Asphalt parking rehabilitation",
+    "naics": "237310",
+    "psc": "Z2LZ",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Interior, Department Of The",
+    "office": "Fws Contracting Activity",
+    "posted": "2026-12-24",
+    "due": "2027-01-13",
+    "state": "MS",
+    "link": "https://sam.gov/opp/022336ab0ddb41e2a1b0d29f6bae99e6/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "title: asphalt",
+     "team_play": "Total small business: PRG or Caliber Paving primes (confirm Caliber Paving is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "b6e65e9533654b8485ca81816e3a9de3",
+    "number": "140FF027Q0152",
+    "title": "AR-FWS HOLLA BEND NWR- ASPHALT REPAIR",
+    "naics": "237310",
+    "psc": "Z2LB",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Interior, Department Of The",
+    "office": "Fws Contracting Activity",
+    "posted": "2026-12-23",
+    "due": "2027-01-11",
+    "state": "",
+    "link": "https://sam.gov/opp/b6e65e9533654b8485ca81816e3a9de3/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "title: asphalt",
+     "team_play": "Total small business: PRG or Caliber Paving primes (confirm Caliber Paving is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "a739310c07b549b387d16caaa080aa9b",
+    "number": "F2H2B96",
+    "title": "BAFS Asphalt Milling and Contingency Crane",
+    "naics": "237310",
+    "psc": "Z1BD",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Sources Sought",
+    "agency": "Dept Of Defense",
+    "office": "Fa5215  766 Ess Pkp",
+    "posted": "2026-12-22",
+    "due": "2027-01-04",
+    "state": "HI",
+    "link": "https://sam.gov/opp/a739310c07b549b387d16caaa080aa9b/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "title: asphalt",
+     "team_play": "Total small business: PRG or Caliber Paving primes (confirm Caliber Paving is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "338286c9eb6c4abeb3243c2ab3baba6c",
+    "number": "N40085279002",
+    "title": "P1567U Shoreline Stabilization, French Creek",
+    "naics": "237310",
+    "psc": "Z2LB",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Navfacsyscom Mid-Atlantic",
+    "posted": "2026-12-22",
+    "due": "2027-01-13",
+    "state": "NC",
+    "link": "https://sam.gov/opp/338286c9eb6c4abeb3243c2ab3baba6c/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 237310 + scope: paving",
+     "team_play": "Total small business: PRG or Caliber Paving primes (confirm Caliber Paving is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "15c1a0af13e244a5ab758ca451cb1ea9",
+    "number": "N4008427B0101",
+    "title": "Road Paving Repair and Maintenance at Various Regions in Kanto Plains Area, Japan",
+    "naics": "237310",
+    "psc": "Z2LB",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Navfacsyscom Far East",
+    "posted": "2026-12-22",
+    "due": "2027-02-05",
+    "state": "",
+    "link": "https://sam.gov/opp/15c1a0af13e244a5ab758ca451cb1ea9/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "title: paving",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "20142b715a844b9a94cc25d1393b555f",
+    "number": "140RR027R0031",
+    "title": "Y--WY REPLACEMENT OF MILLS PARKING LOT",
+    "naics": "238990",
+    "psc": "Y1LZ",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Interior, Department Of The",
+    "office": "Reclamation Contracting Activity",
+    "posted": "2026-12-24",
+    "due": "2027-01-08",
+    "state": "",
+    "link": "https://sam.gov/opp/20142b715a844b9a94cc25d1393b555f/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "title: parking lot",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "8f5c823e56b141e99b11d62d89dd5932",
+    "number": "SPE7L327U2026",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "326220",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-23",
+    "due": "2027-01-07",
+    "state": "",
+    "link": "https://sam.gov/opp/8f5c823e56b141e99b11d62d89dd5932/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "0507a87f8b5549739dcc67b4a41b94b4",
+    "number": "SPE7M427T5224",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "326220",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-22",
+    "due": "2027-01-04",
+    "state": "",
+    "link": "https://sam.gov/opp/0507a87f8b5549739dcc67b4a41b94b4/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "27ac4b63dff24ccab6d789c6f4b1f10a",
+    "number": "SPE7L327U1955",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "326220",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-21",
+    "due": "2027-01-05",
+    "state": "",
+    "link": "https://sam.gov/opp/27ac4b63dff24ccab6d789c6f4b1f10a/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "e253b317d073493d80cce991d36cb630",
+    "number": "SPE7L327U2039",
+    "title": "47--EXPANSION JOINT,PIPE",
+    "naics": "332312",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-23",
+    "due": "2027-01-07",
+    "state": "",
+    "link": "https://sam.gov/opp/e253b317d073493d80cce991d36cb630/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: expansion joint",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "cd13fb0c35d3454f941af65df5256f48",
+    "number": "SPE7M327T2286",
+    "title": "47--EXPANSION JOINT,PIP",
+    "naics": "332312",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-22",
+    "due": "2027-01-04",
+    "state": "",
+    "link": "https://sam.gov/opp/cd13fb0c35d3454f941af65df5256f48/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: expansion joint",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "6e3350e1082243a4a49fb8d25e8efd88",
+    "number": "SPE7L327U2053",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-23",
+    "due": "2027-01-07",
+    "state": "",
+    "link": "https://sam.gov/opp/6e3350e1082243a4a49fb8d25e8efd88/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "a751b668fe4840b792376b7009157da3",
+    "number": "SPE7M427T5459",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-22",
+    "due": "2027-01-04",
+    "state": "",
+    "link": "https://sam.gov/opp/a751b668fe4840b792376b7009157da3/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "6c15003339f44bd49230a5e4795f279d",
+    "number": "SPE7M427T5220",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-22",
+    "due": "2027-01-04",
+    "state": "",
+    "link": "https://sam.gov/opp/6c15003339f44bd49230a5e4795f279d/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "325d5e4761be42b7b2374c14936ef3f4",
+    "number": "SPE7M127U2892",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-22",
+    "due": "2027-01-05",
+    "state": "",
+    "link": "https://sam.gov/opp/325d5e4761be42b7b2374c14936ef3f4/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "1602df64931949c28418acdeb766b138",
+    "number": "SPE7M127U2873",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-22",
+    "due": "2027-01-05",
+    "state": "",
+    "link": "https://sam.gov/opp/1602df64931949c28418acdeb766b138/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "c6be1c76d7654c1e9f6f4b7517d2eb2d",
+    "number": "SPE7M127U2884",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-22",
+    "due": "2027-01-05",
+    "state": "",
+    "link": "https://sam.gov/opp/c6be1c76d7654c1e9f6f4b7517d2eb2d/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "6cbe75f6dd524a7fbf56bdde405b749d",
+    "number": "SPE7M127U2888",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-22",
+    "due": "2027-01-05",
+    "state": "",
+    "link": "https://sam.gov/opp/6cbe75f6dd524a7fbf56bdde405b749d/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "53d45db4838b43818528356628d07129",
+    "number": "FA8125-27-Q-0020",
+    "title": "Autoclave Bridge Replacement",
+    "naics": "333924",
+    "psc": "3920",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Fa8125  Afsc Pzima",
+    "posted": "2026-12-22",
+    "due": "2027-01-22",
+    "state": "OK",
+    "link": "https://sam.gov/opp/53d45db4838b43818528356628d07129/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "vestil",
+     "partner": "Vestil Manufacturing",
+     "why": "PSC 3920 is Vestil Manufacturing's product line",
+     "team_play": "Total small business supply buy: PRG quotes Vestil Manufacturing product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Vestil Manufacturing's size first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "daf69a8aa91846d8a9eea2d33ed62d7a",
+    "number": "W911YP27QA003",
+    "title": "Combined Synopsis/Solicitation 8(a) Competitive Set-Aside for UTARNG Case Management services",
+    "naics": "541611",
+    "psc": "Q802",
+    "setaside_code": "8A",
+    "setaside": "8(a)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "W7N3 Uspfo Activity Ut Arng",
+    "posted": "2026-12-22",
+    "due": "2027-01-04",
+    "state": "UT",
+    "link": "https://sam.gov/opp/daf69a8aa91846d8a9eea2d33ed62d7a/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "binnacle",
+     "partner": "Binnacle Services (+ Compendious IT Solutions)",
+     "why": "NAICS 541611 + scope: patient administration, medical records, medical evaluation board",
+     "team_play": "8(a): PRG cannot prime. Only if Binnacle Services holds that status and primes with PRG as sub."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "334a9598fc60494b8566807365de79aa",
+    "number": "75N98027R00042",
+    "title": "NINDS Pharmacology and Toxicology for Therapeutics Program (PTTP)",
+    "naics": "541715",
+    "psc": "AJ11",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Health And Human Services, Department Of",
+    "office": "National Institutes Of Health Olao",
+    "posted": "2026-12-22",
+    "due": "2027-01-12",
+    "state": "MD",
+    "link": "https://sam.gov/opp/334a9598fc60494b8566807365de79aa/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "NAICS 541715 + scope: clinical trial",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "31587c6c3b3b411d818f66e6ae47312e",
+    "number": "693JF726R000016",
+    "title": "A Study on Vessel Design Challenge",
+    "naics": "541720",
+    "psc": "R405",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Solicitation",
+    "agency": "Transportation, Department Of",
+    "office": "693Jf7 Dot  Maritime Administration",
+    "posted": "2026-12-21",
+    "due": "2027-01-11",
+    "state": "",
+    "link": "https://sam.gov/opp/31587c6c3b3b411d818f66e6ae47312e/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "deltasummit",
+     "partner": "Delta Summit",
+     "why": "NAICS 541720 + scope: data collection",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "a23661e3f4f647a088e55a3b49170e98",
+    "number": "75H70727Q00011",
+    "title": "Two (2) Program Assistants - Health Information Management (HIM) Dept. - Santa Fe Service Unit",
+    "naics": "561110",
+    "psc": "Q602",
+    "setaside_code": "ISBEE",
+    "setaside": "Indian small business",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Health And Human Services, Department Of",
+    "office": "Albuquerque Area Indian Health Svc",
+    "posted": "2026-12-21",
+    "due": "2027-01-06",
+    "state": "NM",
+    "link": "https://sam.gov/opp/a23661e3f4f647a088e55a3b49170e98/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "binnacle",
+     "partner": "Binnacle Services (+ Compendious IT Solutions)",
+     "why": "title: health information management",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "8e035065748e4086ae52073030160210",
+    "number": "140RR027Q0085",
+    "title": "SLV-CB LAWNS AND GROUNDS MAINTENANCE",
+    "naics": "561730",
+    "psc": "S208",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Interior, Department Of The",
+    "office": "Reclamation Contracting Activity",
+    "posted": "2026-12-23",
+    "due": "2027-01-11",
+    "state": "",
+    "link": "https://sam.gov/opp/8e035065748e4086ae52073030160210/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 561730 + scope: parking lot",
+     "team_play": "Total small business: PRG or Caliber Paving primes (confirm Caliber Paving is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "78d41e88a0a1422381039f1654348852",
+    "number": "N4008527R0060",
+    "title": "Grounds Maintenance at the Naval Support Activity Crane, Indiana and Glendora Test Facility, Sullivan, Indiana",
+    "naics": "561730",
+    "psc": "S208",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Presolicitation",
+    "agency": "Dept Of Defense",
+    "office": "Navfacsyscom Mid-Atlantic",
+    "posted": "2026-12-22",
+    "due": "2027-01-06",
+    "state": "IN",
+    "link": "https://sam.gov/opp/78d41e88a0a1422381039f1654348852/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 561730 + scope: parking lot",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "c540b61a93cc4c479d432a8bba3c557a",
+    "number": "69056727Q000014",
+    "title": "On-site Negotiation Training for Construction Staff",
+    "naics": "611430",
+    "psc": "U009",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Transportation, Department Of",
+    "office": "690567 Western Federal Lands Div",
+    "posted": "2026-12-23",
+    "due": "2027-01-05",
+    "state": "WA",
+    "link": "https://sam.gov/opp/c540b61a93cc4c479d432a8bba3c557a/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "symmetric",
+     "partner": "Symmetric Program Management",
+     "why": "NAICS 611430 + scope: management development training",
+     "team_play": "Total small business: PRG or Symmetric Program Management primes (confirm Symmetric Program Management is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  }
+ ]
+}

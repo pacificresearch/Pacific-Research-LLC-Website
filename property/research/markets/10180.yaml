@@ -1,14 +1,14 @@
-# research/markets/10180.yaml — Abilene, TX (Taylor County). Filled 2026-11-23 from web reading only; UNKNOWN beats a guess.
+# research/markets/10180.yaml — Abilene, TX (Taylor County). Filled 2026-11-23 from web reading only; refreshed 2026-12-07 (primary sources re-read where marked). UNKNOWN beats a guess.
 cbsa: "10180"
 name: "Abilene, TX"
-retrieved_at: "2026-11-23"
+retrieved_at: "2026-12-07"
 cities: ["Abilene"]
 single_employer_dependence: false
 energy_boom_watch: false
 risks:
-  - "Dyess AFB mission dependence: B-21 beddown is a decade-long federal program; timing of aircraft arrival not announced"
-  - "Stargate/Crusoe data-center construction boom: up to ~10,000 temporary construction workers; rents reported up ~25% in a year and inventory ~2 months (Stars and Stripes 2026-11-17) — risk of rent reversion when construction winds down"
-  - "Texas property tax: Taylor CAD reappraises all real property at market value every year; sale price is treated as strong evidence of market value; the 20% non-homestead circuit-breaker cap (Tax Code 23.231) expires 2026-12-31 unless renewed"
+  - "Dyess AFB mission dependence: B-21 beddown is a decade-long federal program; timing of aircraft arrival not announced (DVIDS 2026-10 summit story gives no date)"
+  - "Stargate/Crusoe data-center construction boom: up to ~10,000 temporary construction workers; rents reported up ~25% in a year and inventory ~2 months (Stars and Stripes 2026-11-17) — risk of rent reversion when construction winds down; Crusoe's 900 MW Microsoft campus (first building mid-2027) extends the build cycle but the permanent headcount is only 'hundreds'"
+  - "Texas property tax: Taylor CAD reappraises all real property at market value every year; sale price is treated as strong evidence of market value; the 20% non-homestead circuit-breaker cap (Tax Code 23.231) expires 2026-12-31 unless renewed — no extension found enacted as of 2026-12-07 (89th Leg. extension bills SB 322/HB 202 were introduced versions only; the 90th Legislature does not convene until 2027-01)"
   - "High Texas property tax rates offset the absence of a state income tax"
   - "City first-time homebuyer program could not be verified on an official page — treat as none"
 major_employers:
@@ -22,8 +22,8 @@ state_income_tax: "none (Texas has no personal income tax — https://comptrolle
 cost_of_living: ""
 
 catalysts:
-  - name: "Dyess AFB B-21 Raider beddown (third Main Operating Base): 24+ construction/renovation projects over the next decade; first B-21-dedicated facility ($78M, 46,000 sf mission-planning facility) broke ground Nov 2026"
-    company: "U.S. Air Force / Air Force Global Strike Command (Dyess AFB)"
+  - name: "Dyess AFB B-21 Raider beddown (third Main Operating Base): more than 24 military construction/renovation projects over the next decade ($1.6B roadmap; wing commander cites a 'nearly $2 billion' broader effort); first B-21-exclusive facility — $78M, 46,000 sf Mission Planning Facility — broke ground 2026-11-05; $26.7M fuels complex broke ground 2025-12-15"
+    company: "U.S. Air Force / Air Force Global Strike Command (Dyess AFB, 7th Bomb Wing)"
     sector: "defense"
     investment_usd: 1600000000
     jobs: 0
@@ -32,20 +32,32 @@ catalysts:
     start: "2026-11"
     completion: ""
     status: under_construction
-    source_url: "https://www.dyess.af.mil/News/Article/4361333/industry-day-advances-dyess-b-21-beddown/"
-    verified: false   # af.mil pages returned 403; $1.6B/24 projects confirmed only via DVIDS photo captions + Stars and Stripes; a separate Oct 2026 summit report cites ~$2B
-  - name: "Crusoe / Stargate Abilene AI data-center campus, phase 2 on the Lancium Clean Campus: 6 new buildings (8 total), ~4M sf, 1.2 GW; ~2,000 construction workers daily rising to ~5,000 at peak (permanent headcount not disclosed)"
+    source_url: "https://www.dvidshub.net/news/578843/b-21-raider-mpf-groundbreaking-ceremony"
+    verified: true    # 2026-12-07: DVIDS (DoD) 7th Bomb Wing stories read — MPF groundbreaking 2026-11-05 ($78M, 46,000 sf, '>24 projects', '$1.6 billion' roadmap, 'nearly 2 billion-dollar' quote); fuels facility https://www.dvidshub.net/news/554343/dyess-breaks-ground-new-fuels-facility ($26.7M, 2025-12-15); B-21 Summit 2026-10-08 https://www.dvidshub.net/news/577236/ cites ~$2B. dyess.af.mil / kirtland.af.mil mirrors still 403. No MPF completion date published.
+  - name: "Crusoe / Stargate Abilene AI data-center campus, phase 2 on the Lancium Clean Campus: 6 new buildings (8 total), ~4M sf, 1.2 GW; $15B joint venture (Crusoe / Blue Owl / Primary Digital Infrastructure); ~3,000 on site daily rising to ~5,000 at peak (permanent headcount not disclosed)"
     company: "Crusoe (with Lancium; tenant Oracle/OpenAI Stargate)"
     sector: "data_center"
-    investment_usd: 11600000000
+    investment_usd: 15000000000
     jobs: 0
     avg_wage: null
     announced: "2025-03"
     start: "2025-03"
-    completion: "2026-06"
+    completion: "2026-12"
     status: under_construction
-    source_url: "https://www.crusoe.ai/newsroom/crusoe-expands-ai-data-center-campus-in-abilene-to-1-2-gigawatts"
-    verified: false   # Crusoe release read (buildings, GW, construction workforce) but gives no $; $11.6B debt+equity (May 2025) comes from trade press (DCD/RCR Wireless) and was not read on a company page; mid-2026 completion not confirmed as of 2026-11
+    source_url: "https://www.crusoe.ai/newsroom/crusoe-blue-owl-capital-and-primary-digital-infrastructure-enter-joint-venture/"
+    verified: true    # 2026-12-07: Crusoe JV release (2025-05-21) read — 'second phase of a $15 billion joint-venture to fund the 1.2 gigawatt AI data center in Abilene'; $11.6B phase-2 financing figure is trade press only and dropped; Crusoe 2026-03-27 release says phase 2 'completion expected by year-end 2026' (was mid-2026 in the 2025-03-18 release https://www.crusoe.ai/newsroom/crusoe-expands-ai-data-center-campus-in-abilene-to-1-2-gigawatts). Completion not yet confirmed.
+  - name: "Crusoe 900 MW AI factory campus for Microsoft, Abilene (adjacent to the Stargate campus): 2 buildings x 336 MW critical IT + onsite behind-the-meter power plant; full Abilene site to ~2.1 GW; 'thousands' of construction and 'hundreds' of permanent jobs; first building energized mid-2027"
+    company: "Crusoe (tenant Microsoft)"
+    sector: "data_center"
+    investment_usd: 0
+    jobs: 0
+    avg_wage: null
+    announced: "2026-03"
+    start: "2026-03"
+    completion: "2027-06"
+    status: under_construction
+    source_url: "https://crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure"
+    verified: true    # 2026-12-07: Crusoe release (2026-03-27) read — 'land clearing and site preparation already underway'; no dollar figure or headcount given, so 0; release also says the first 8 buildings are expected to deliver up to 32% of City of Abilene / 25% of Taylor County FY2025 budgeted property-tax revenue
   - name: "Hendrick Medical Center Endoscopy & GI Clinic, 1750 Pine St (22,000 sf addition; first project of Hendrick's multi-phase Centennial campus expansion)"
     company: "Hendrick Health"
     sector: "hospital"
@@ -70,26 +82,51 @@ catalysts:
     status: under_construction
     source_url: "https://www.nrc.gov/reactors/non-power/new-facility-licensing/msrr-acu"
     verified: true    # NRC licensing page read; cost ($65-95M per 2022 filings) and completion window not read on a primary page so left 0/blank
+  - name: "B&J Welding Supply — new 40,000 sf facility in Abilene (industrial gas / welding supply distributor; 24 new FT jobs, 3 retained)"
+    company: "B&J Welding Supply"
+    sector: "manufacturing"
+    investment_usd: 15300000
+    jobs: 24
+    avg_wage: null
+    announced: "2026-10"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://developabilene.com/2026/10/23/bj-welding-supply-expanding-in-abilene-texas/"
+    verified: true    # 2026-12-07: DCOA release read ('will invest $15.3 million to build a new 40,000-square-foot facility'); no timeline or incentive amount given
+  - name: "Lonestar Electric Supply — wholesale electrical distributor establishing operations in a 71,000 sf DCOA-owned industrial facility (28 new jobs)"
+    company: "Lonestar Electric Supply"
+    sector: "logistics"
+    investment_usd: 2600000
+    jobs: 28
+    avg_wage: null
+    announced: "2026-11"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://developabilene.com/2026/11/20/lonestar-electric-supply-expands-into-abilene-texas/"
+    verified: true    # 2026-12-07: DCOA release (2026-11-20) read; leases a DCOA-owned building, no timeline given. Not added: AbiMar Foods $15M modernization of two Abilene plants, 550 jobs retained / 0 new (DCOA release read only on texasedc.org member-news 2026-06-18, https://texasedc.org/news/member-news/2026-06-18/1781803498)
 
 incentives: []        # City of Abilene First-Time Homebuyer (CDBG/HOME, reportedly up to $5,000, <=80% AMI, owner-occupant) appears only on third-party sites; no official abilenetx.gov page found — not listed
 
 landlord_law:
-  verified: false
+  verified: true      # 2026-12-07: every statute cited below was read on the Texas Legislature's statute site (tcss.legis.texas.gov) this run; lead rule read on EPA page; 'none found' entries are negatives; eviction_timeline_days is an estimate (3-day notice + JP filing/service + 10-21 day trial setting + 5-day appeal + writ), not a statutory figure
   rent_control: "no — Tex. Loc. Gov't Code §214.902 allows a city rent-control ordinance only on a finding of a housing emergency due to a disaster AND with the governor's approval"
-  just_cause_eviction: "no — Tex. Prop. Code §24.005: 3-day written notice to vacate (lease may set shorter/longer); nonpayment, lease breach or holdover suffice; 2025 amendments (eff. 2026-01-01) add §24.0042 time computation and summary-disposition procedure §24.005106"
+  just_cause_eviction: "no — Tex. Prop. Code §24.005: 3-day written notice to vacate (lease may set shorter/longer); nonpayment, lease breach or holdover suffice; 2025 amendments (S.B. 38, eff. 2026-01-01) add §24.0042 time computation and summary-disposition procedure §24.005106"
   eviction_timeline_days: 30
   rental_licensing: ""
   rental_license_fee_annual: null
   inspection_frequency: ""
-  lead_rules: "federal only found: pre-1978 lead-based paint disclosure (42 U.S.C. 4852d; 24 CFR 35 / 40 CFR 745); no Abilene-specific lead ordinance located"
+  lead_rules: "federal only found: pre-1978 lead-based paint disclosure (Title X §1018 / 42 U.S.C. 4852d; 24 CFR 35 / 40 CFR 745) — EPA pamphlet, disclosure of known LBP/hazards and records, Lead Warning Statement in lease, keep signed disclosures 3 years; no Abilene-specific lead ordinance located"
   certificate_of_occupancy_rules: ""
   security_deposit_limits: "no statutory cap on amount; refund within 30 days of surrender with itemized deductions (Tex. Prop. Code §92.103-.104); bad-faith retention = $100 + 3x deposit + attorney fees (§92.109)"
   local_landlord_taxes_fees: "none found — no state income tax; no city rental tax or registration fee located"
-  utility_obligations: "landlord may not interrupt tenant-paid or landlord-furnished water/wastewater/gas/electric except for bona fide repairs or emergency (Tex. Prop. Code §92.008; penalty one month's rent + $1,000); duty to repair conditions affecting health/safety and hot water >=120F (§92.052)"
+  utility_obligations: "landlord may not interrupt tenant-paid or landlord-furnished water/wastewater/gas/electric except for bona fide repairs, construction or emergency (Tex. Prop. Code §92.008); duty to repair conditions materially affecting health/safety and to maintain hot water >=120F (§92.052)"
   sources:
     - "https://tcss.legis.texas.gov/resources/lg/htm/lg.214.htm"
     - "https://tcss.legis.texas.gov/resources/pr/htm/pr.24.htm"
     - "https://tcss.legis.texas.gov/resources/pr/htm/pr.92.htm"
+    - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
 
 tax_rules:
   verified: true

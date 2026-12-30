@@ -1,0 +1,143 @@
+# research/markets/16580.yaml — Champaign-Urbana, IL (Champaign County). Filled 2026-12-21 from primary sources where marked verified. Access notes: champaigncountyil.gov (assessor/treasurer), ilga.gov (statutes), illinoisrealtors.org, wandtv.com and uillinois.edu PDFs all returned 403 to this run; those items are recorded from search-result text and left verified: false.
+cbsa: "16580"
+name: "Champaign-Urbana, IL"
+retrieved_at: "2026-12-21"
+cities: ["Champaign", "Urbana"]
+single_employer_dependence: true
+energy_boom_watch: false
+risks:
+  - "single-employer (University of Illinois Urbana-Champaign) concentration: UIUC 13,857 employees vs next-largest Carle 6,386 on the county EDC's last published top-25 list (April 2017); state higher-ed appropriations and enrollment cycles drive the rental market"
+  - "student-housing supply cycle: large purpose-built student developments near campus compete directly with small-multifamily rentals in Urbana and Champaign campus-adjacent neighborhoods (qualitative; no vacancy figure sourced this run)"
+  - "Illinois property tax is assessed at 33 1/3% of market value with quadrennial reassessment plus annual township/state equalization; the seller's bill is a weak guide to the buyer's bill after a sale above the assessor's implied market value (see tax_rules; county pages not readable this run)"
+  - "City of Champaign residential rental registry adopted 2026-04-21: registration required from 2027-01-01 (deadline 2027-03-01), local agent within 45 miles, fees waived for 2026-2027 per council staff — fee after 2027 UNKNOWN (local press only; ordinance text not read)"
+  - "Kraft Heinz Champaign plant (1,025 jobs, 2017) is NOT part of the company's 2026-12-17 Illinois reinvestment (Chicago HQ and Glenview R&D only, per press); plant-level outlook UNKNOWN"
+major_employers:
+  - "University of Illinois Urbana-Champaign (university, ~13,857 — Champaign County EDC top-25 list, data collected April 2017) — https://www.champaigncountyedc.org/wp-content/uploads/2011/09/2017-Top-25-Employers-Champaign-County.pdf"
+  - "Carle / Carle Health (hospital, ~6,386 in 2017 per county EDC; Carle careers pages cite >16,600 system-wide team members today but that page timed out this run) — https://www.champaigncountyedc.org/wp-content/uploads/2011/09/2017-Top-25-Employers-Champaign-County.pdf"
+  - "Champaign Unit 4 School District (other, ~1,624 — county EDC 2017) — https://www.champaigncountyedc.org/wp-content/uploads/2011/09/2017-Top-25-Employers-Champaign-County.pdf"
+  - "Kraft Heinz Champaign plant (manufacturing, ~1,025 — county EDC 2017) — https://www.champaigncountyedc.org/wp-content/uploads/2011/09/2017-Top-25-Employers-Champaign-County.pdf"
+  - "Christie Clinic (hospital/outpatient, ~911 — county EDC 2017) — https://www.champaigncountyedc.org/wp-content/uploads/2011/09/2017-Top-25-Employers-Champaign-County.pdf"
+state_income_tax: "flat 4.95% of net income (effective July 1, 2017; Illinois Department of Revenue tax-rate page read 2026-12-21) — https://tax.illinois.gov/research/taxrates/income.html"
+cost_of_living: ""
+
+catalysts:
+  - name: "Illinois Fermentation and Agriculture Biomanufacturing (iFAB) Tech Hub — EDA Tech Hubs Phase 2 implementation grant, UIUC-led consortium (Champaign/Piatt/Macon counties); includes expansion of the Integrated Bioprocessing Research Laboratory on campus (university sources cite ~$40M of the award for IBRL to 1,500 L scale). Jobs projection not stated in the federal release; EDA page returned 403 this run"
+    company: "University of Illinois Urbana-Champaign / iFAB consortium (U.S. EDA funding)"
+    sector: "biotech"
+    investment_usd: 51000000
+    jobs: 0
+    avg_wage: null
+    announced: "2024-07"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://www.duckworth.senate.gov/news/press-releases/duckworth-durbin-announce-illinois-fermentation-and-agriculture-biomanufacturing-tech-hub-awarded-approximately-51-million-in-eda-tech-hub-funding"
+    verified: true    # U.S. Senate (federal government) release read 2026-12-21; EDA press page and gov.illinois.gov release both unreadable (403 / empty shell)
+  - name: "Altgeld Hall renovation and Illini Hall replacement, UIUC campus (Capital Development Board project) — total budget raised to $306.5M on 2026-03-19 (+$56.0M state funds for Phase 4 interior renovation); Illini Hall demolished, Altgeld exterior nearing completion, new Illini Hall under construction; completion date not stated"
+    company: "University of Illinois Board of Trustees / Illinois Capital Development Board"
+    sector: "university"
+    investment_usd: 306500000
+    jobs: 0
+    avg_wage: null
+    announced: "2019-11"
+    start: "2022"
+    completion: ""
+    status: under_construction
+    source_url: "https://www.trustees.uillinois.edu/trustees/agenda/March-19-2026/30-Mar-26-Approve-UIUC-Project-Budget-Altgeld-Illini-Hall.docx"
+    verified: true    # Board of Trustees agenda item (approved 2026-03-19) downloaded and read 2026-12-21
+  - name: "Carle Foundation Hospital (611 W Park St, Urbana) — add 16 med/surg beds (351 to 357) and a 22-station observation unit; HFSRB project 26-037, application complete 2026-07-31, State Board consideration tentatively 2026-11-05; completion date not stated"
+    company: "The Carle Foundation Hospital / Carle Health"
+    sector: "hospital"
+    investment_usd: 34322411
+    jobs: 0
+    avg_wage: null
+    announced: "2026-07"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://hfsrb.illinois.gov/announcements/26-037-the-carle-foundation-hospital.html"
+    verified: true    # Illinois Health Facilities and Services Review Board notice read 2026-12-21
+  - name: "Combe Incorporated manufacturing expansion, Rantoul (Champaign County) — $30M expand-and-retain, relocating operations from California; >20 new full-time jobs, >100 retained; $5M state grant; timeline not stated"
+    company: "Combe Incorporated"
+    sector: "manufacturing"
+    investment_usd: 30000000
+    jobs: 20
+    avg_wage: null
+    announced: "2026-05"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://gov-pritzker-newsroom.prezly.com/gov-pritzker-announces-5-million-investment-in-combes-rantoul-expansion"
+    verified: true    # Governor's newsroom release (2026-05-06) read 2026-12-21
+  - name: "Cache Energy long-duration energy-storage manufacturing line, 10,000 sq ft, Apollo Industrial Park, Champaign — $2.5M, 20 new jobs plus retained workforce, REV Illinois agreement with DCEO; ribbon-cutting 2025-10-30"
+    company: "Cache Energy"
+    sector: "energy"
+    investment_usd: 2500000
+    jobs: 20
+    avg_wage: null
+    announced: "2025-10"
+    start: "2025"
+    completion: "2025-10"
+    status: completed
+    source_url: "https://researchpark.illinois.edu/?p=47383"
+    verified: false   # joint Governor/DCEO/company release read only as reposted on UIUC Research Park site; dceo.illinois.gov copy redirected to an empty illinois.gov shell
+  - name: "Raptor Power Systems new power-distribution manufacturing facility (>65,000 sq ft, Champaign industrial district) — opened 2025-04-29; company release states no investment or job figure (local press: ~50-75 jobs, not read)"
+    company: "Raptor Power Systems"
+    sector: "manufacturing"
+    investment_usd: 0
+    jobs: 0
+    avg_wage: null
+    announced: "2025-04"
+    start: ""
+    completion: "2025-04"
+    status: completed
+    source_url: "https://www.prnewswire.com/news-releases/raptor-power-systems-expands-manufacturing-capabilities-with-new-facility-in-champaign-illinois-302441013.html"
+    verified: true    # company press release read 2026-12-21
+
+incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI
+  - program: "IHDA Access Home (statewide Illinois down-payment/closing-cost assistance; no Champaign- or Urbana-specific cash program found this run). 2-4 unit note: IHDA's limits page publishes separate purchase-price limits for 1-unit and 2-unit properties and none for 3-4 units, so an owner-occupied 2-unit appears eligible and a 3-4 unit does not — confirm with an IHDA-approved lender (county limit figures did not load)"
+    dollar_value: 15000
+    cash_or_noncash: cash
+    eligibility: "borrower and spouse must be first-time buyers or exempt (eligible veteran, or purchase in an IHDA targeted area); 640 minimum credit score; IHDA-approved lender; income and purchase-price limits by county (ihdamortgage.org/limits, effective reservations 2026-07-01+)"
+    minimum_income: "none stated; maximum household income limit applies by county"
+    employment_requirement: "none"
+    home_purchase_requirement: "30-year fixed IHDA first mortgage (FHA/VA/USDA/FNMA/FHLMC); new or existing home; 1-unit or 2-unit purchase-price limit categories published; borrower contributes greater of $1,000 or 1% of price"
+    residency_requirement: "must occupy as primary residence"
+    minimum_stay: "assistance is a 0% second mortgage (6% of price up to $15,000) deferred until sale, refinance or payoff — no forgiveness schedule"
+    application_deadline: "none; permanent program (launched 2026-03)"
+    funding_availability: "open as of 2026-12 per IHDA site"
+    source_url: "https://www.ihda.org/?p=197"
+    verified: true    # IHDA 'Getting an IHDA Loan' page and ihdamortgage.org/limits read 2026-12-21; property-type eligibility inferred from the 1-unit/2-unit limit categories, not from a stated rule
+
+landlord_law:
+  verified: false   # ilga.gov returned 403 for every statute page this run; Urbana fee amounts and the Champaign ordinance text come from search-result snippets and local press
+  rent_control: "no — Rent Control Preemption Act, 50 ILCS 825 (units of local government may not regulate residential rent); statute text not readable this run (ilga.gov 403)"
+  just_cause_eviction: "no — Illinois Eviction Act (735 ILCS 5/Art. IX) has no just-cause requirement; no Champaign or Urbana just-cause ordinance found"
+  eviction_timeline_days: null
+  rental_licensing: "Urbana: yes — annual registration and fee for ALL rental property (single-family, duplex, multi-family, room rentals), program year Oct 15-Oct 14, online via Citizenserve (Ordinance 2006-08-109, eff. 2007); 2024-25 billing form lists $57/yr single-family or condo, $73/yr duplex, $65/yr per apartment building plus a per-unit charge (per-unit amount UNKNOWN; last confirmed $16 in Ord. 2013-10-093) — form not retrievable this run. Champaign: yes from 2027 — residential rental and vacant-commercial registry adopted unanimously 2026-04-21; owner + local agent within 45 miles reachable 24 hours; register 2027-01-01 to 2027-03-01; fees waived 2026-2027; no inspections triggered (local press; ordinance text not read)"
+  rental_license_fee_annual: 73
+  inspection_frequency: "Urbana: city aims to inspect all rental properties on a 3-to-5-year cycle (city program page read). Champaign: registry does not trigger inspections; tenant-requested interior inspections only"
+  lead_rules: "federal (pre-1978: EPA/HUD Section 1018 disclosure) plus Illinois Lead Poisoning Prevention Act, 410 ILCS 45 (IDPH mitigation-notice duties on owners of regulated dwellings where a child is poisoned) — Act text not read this run"
+  certificate_of_occupancy_rules: "no point-of-sale certificate of occupancy or rental inspection found for Champaign or Urbana; Urbana registration is per owner per program year so a buyer registers after closing"
+  security_deposit_limits: "no statutory cap in Illinois; Security Deposit Return Act 765 ILCS 710 (lessors of 5+ units: itemized statement within 30 days, refund within 45 days, 2x deposit penalty) and Security Deposit Interest Act 765 ILCS 715 (25+ units) — statute text not readable this run"
+  local_landlord_taxes_fees: "Urbana rental registration fee (above); Champaign registry fee waived through 2027, later fee UNKNOWN; no local landlord tax found"
+  utility_obligations: "Rental Property Utility Service Act 765 ILCS 735 governs landlord-paid utilities and tenant notice when service is in the landlord's name; municipal water/sewer in both cities is a lienable utility that commonly stays in the owner's name on multi-unit buildings — statute not read this run"
+  sources:
+    - "https://www.urbanail.gov/community-development-services/page/rental-registration-and-inspection-program"
+    - "https://urbanaillinois.us/sites/default/files/attachments/Rental_REG-Fill-in%202024-2025.pdf"
+    - "https://www.news-gazette.com/news/local/politics/champaign-council-oks-registry-for-rental-housing-vacant-buildings/article_b6e890e7-d75b-4229-96c5-066e9974d065.html"
+    - "https://engagechampaign.org/rental-registration-commercial-vacant-building-ordinance"
+    - "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=750&ChapterID=11"
+    - "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=2201&ChapterID=62"
+    - "https://www.illinoislegalaid.org/node/189216"
+    - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
+
+tax_rules:
+  verified: false   # Champaign County CCAO and Treasurer pages returned 403 this run; description relies on search-result text of the Treasurer FAQ and Illinois statewide rules
+  post_sale_treatment: "Illinois has no sale-triggered reassessment: property is assessed at 33 1/3% of market value, township assessors revalue as of Jan 1 in a quadrennial general assessment (only changed parcels are republished in other years), and the Supervisor of Assessments applies township multipliers plus the state equalization factor annually. Assessors do use recent arm's-length sales in valuation and sales-ratio studies, so a purchase price well above the assessor's implied market value tends to be reflected at the next reassessment rather than immediately. Owner-occupied General Homestead Exemption ($6,000 EAV) is lost on a non-owner-occupied purchase. Board of Review complaints July 1-Sept 10 (Treasurer FAQ). Bills are paid in two installments the following year."
+  risk: "MEDIUM"
+  assessor_url: "https://champaigncountyil.gov/ccao"
+  treasurer_url: "https://champaigncountyil.gov/treasurer/TreasurerFAQ.php"
+  source_url: "https://champaigncountyil.gov/treasurer/TreasurerFAQ.php"
+
+listings: {}                     # per RentCast listing id: contractual_rent {monthly_gross, source, verified}, units_verified, legal_units_verified, owner_pays_utilities, vacant_units, immediate_rehab, insurance_quote {annual_premium, source}

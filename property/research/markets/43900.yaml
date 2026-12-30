@@ -1,7 +1,7 @@
-# research/markets/43900.yaml — Spartanburg, SC (Spartanburg County). Filled 2026-11-30 from primary sources where marked verified.
+# research/markets/43900.yaml — Spartanburg, SC (Spartanburg County). Filled 2026-11-30 from primary sources where marked verified; refreshed 2026-12-14 (statutes read on scstatehouse.gov; county assessor/treasurer pages still Cloudflare-blocked).
 cbsa: "43900"
 name: "Spartanburg, SC"
-retrieved_at: "2026-11-30"
+retrieved_at: "2026-12-14"
 cities: ["Spartanburg"]
 single_employer_dependence: false
 energy_boom_watch: false
@@ -10,19 +10,21 @@ risks:
   - "Spartanburg County completed its five-year countywide reassessment for tax year 2023 (37% aggregate market-value rise, millage cut 57 to 53); next cycle due around 2028 on the statutory 5-year schedule — bill step-up risk even without a sale"
   - "Automotive concentration: BMW Plant Spartanburg plus its supplier base (ZF, Draexlmaier, Sage, Auria, Plastic Omnium) dominates manufacturing payrolls; EV transition execution and tariff/export exposure"
   - "NorthMark $2.8B computing center is capital-heavy but only ~27 direct jobs — large headline, little housing demand"
-  - "County assessor/treasurer web pages were unreachable (Cloudflare block) at retrieval; county-specific ATI/legal-residence procedures are stated from state DOR guidance only"
+  - "County assessor/treasurer web pages were unreachable (Cloudflare 403 on 2026-11-30 and again 2026-12-14 via both spartanburgcounty.org and .gov); county-specific ATI/legal-residence procedures are stated from the state statute and DOR guidance only"
+  - "Data-center wave is capital, not payroll: AIB Data Centers' four Tyger River agreements (~$8.1B combined per local press) promise ~200 permanent jobs; TigerDC's $3B Project Spero was withdrawn 2026-02 after County Council declined incentives, and a county data-center moratorium (adopted 2026-09) is in force with an exception for industrial sites at or under 65 MW — political volatility around these approvals (local press, unverified)"
+  - "City of Spartanburg Community Works down-payment program is PAUSED and not taking applications as of 2026-12-14 (Community Works program page)"
 major_employers:
-  - "BMW Manufacturing Co (manufacturing, headcount UNKNOWN — in SC DEW top-20 list, alphabetical, 2025) — https://lmi.sc.gov/_docs/Community-Profiles/21043900_Spartanburg_MSA.pdf"
-  - "Spartanburg Regional Healthcare System incl. Spartanburg Medical Center and Pelham Medical Center (hospital, headcount UNKNOWN — in SC DEW top-20 list) — https://lmi.sc.gov/_docs/Community-Profiles/21043900_Spartanburg_MSA.pdf"
-  - "Milliken & Co (manufacturing, headcount UNKNOWN — in SC DEW top-20 list) — https://lmi.sc.gov/_docs/Community-Profiles/21043900_Spartanburg_MSA.pdf"
-  - "Spartanburg School District 6 / Spartanburg County government (public sector, headcount UNKNOWN — in SC DEW top-20 list) — https://lmi.sc.gov/_docs/Community-Profiles/21043900_Spartanburg_MSA.pdf"
-  - "Sage Automotive Interiors / Spartanburg Steel Products / America Fujikura (manufacturing, headcounts UNKNOWN — in SC DEW top-20 list) — https://lmi.sc.gov/_docs/Community-Profiles/21043900_Spartanburg_MSA.pdf"
-  - "Dollar General Distribution Center (logistics, headcount UNKNOWN — in SC DEW top-20 list) — https://lmi.sc.gov/_docs/Community-Profiles/21043900_Spartanburg_MSA.pdf"
+  - "BMW Manufacturing Co (manufacturing, 5,000+ employee range per Upstate SC Alliance major-employers list compiled 2026-02-09; in SC DEW top-20 list) — https://www.upstatescalliance.com/?p=13842"
+  - "Spartanburg Regional Healthcare System incl. Spartanburg Medical Center and Pelham Medical Center (hospital, 5,000+ range per Upstate SC Alliance all-sector list compiled 2026-11-13; in SC DEW top-20 list) — https://www.upstatescalliance.com/?p=13842"
+  - "Michelin North America (manufacturing, 5,000+ range region-wide per Upstate SC Alliance; Spartanburg County share UNKNOWN) — https://www.upstatescalliance.com/?p=13842"
+  - "Milliken & Co (manufacturing, 2,501-5,000 range per Upstate SC Alliance 2026-02-09; in SC DEW top-20 list) — https://www.upstatescalliance.com/?p=13842"
+  - "ZF (manufacturing, 2,501-5,000 range per Upstate SC Alliance 2026-02-09) — https://www.upstatescalliance.com/?p=13842"
+  - "Draexlmaier Automotive of America / Magna International / Sage Automotive Interiors (manufacturing, 1,001-2,500 / 1,001-2,500 / 501-1,000 ranges per Upstate SC Alliance 2026-02-09; SC DEW top-20 list is alphabetical with no headcounts) — https://lmi.sc.gov/_docs/Community-Profiles/21043900_Spartanburg_MSA.pdf"
 state_income_tax: "TY2026 two brackets: 1.99% on taxable income to $29,999, 5.21% at $30,000+ (minus $966); Act 110 of 2026, SC DOR Information Letter #26-20 (2026-08-31); top rate ratchets down from TY2027 if revenue triggers are met — https://dor.sc.gov/sites/dor/files/policies/IL26-20.pdf"
 cost_of_living: ""
 
 catalysts:
-  - name: "BMW Group Plant Woodruff high-voltage battery assembly (Woodruff) + Plant Spartanburg EV retooling"
+  - name: "BMW Group Plant Woodruff high-voltage battery assembly (Woodruff) + Plant Spartanburg EV retooling — BMW's 2026-07-27 release scheduled the series launch for December 2026 (newsroom.bmwgroup.com, 'first glimpse into production'); trade press (electrive, BMWBlog, GCN) reports the plant formally opened and started Gen6 series production 2026-11-13 — no BMW opening release located"
     company: "BMW Manufacturing Co. / BMW Group"
     sector: "battery"
     investment_usd: 1700000000
@@ -31,10 +33,10 @@ catalysts:
     announced: "2022-10"
     start: "2023-09"
     completion: "2026-12"
-    status: under_construction
+    status: completed
     source_url: "https://newsroom.bmwgroup.com/global/ready-for-the-electric-future-groundbreaking-on-new-bmw-group-high-voltage-battery-assembly-factory-in-south-carolina-usa"
     verified: true
-  - name: "NorthMark Strategies high-performance computing center (former Kohler plant, 4000 S. Pine St.)"
+  - name: "NorthMark Strategies high-performance computing center (former Kohler plant, 4000 S. Pine St.) — development agreement given final County Council approval 2026-11-16 with a 10-year development period (local press)"
     company: "NorthMark Strategies (via Valara Holdings)"
     sector: "data_center"
     investment_usd: 2800000000
@@ -82,49 +84,75 @@ catalysts:
     status: announced
     source_url: "https://governor.sc.gov/node/5511"
     verified: true
+  - name: "AIB Data Centers CLT1 (389 Tyger River Industrial Dr., Tyger River Industrial Park, Moore) — development agreement + special source revenue credit given third/final County Council reading 2026-11-16; ~$1.2B, at least 50 permanent + ~300 construction jobs, $12.6M payments over 12 years; CLT2/CLT3/CLT4 (65 MW + 50 MW + 50 MW, ~$6.9B combined, ~150 permanent jobs) passed second reading 2026-12-07 with third reading scheduled 2026-12-14 — local press only; no state/company release located"
+    company: "AIB Data Centers Inc."
+    sector: "data_center"
+    investment_usd: 1200000000
+    jobs: 50
+    avg_wage: null
+    announced: "2026-11"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://www.foxcarolina.com/2026/11/18/spartanburg-co-council-gives-final-approval-3-data-center-agreements-advances-3-more/"
+    verified: false
+  - name: "Scout Motors Upstate supplier expansions — seven suppliers incl. Spartanburg Steel ($40M, 60 jobs, Spartanburg), Rochling Automotive ($5M, 15 jobs, Duncan), Magna Mirrors ($5M, 15 jobs, Spartanburg), Magna DRIVE ($15M, 30 jobs, Piedmont); $82M / 200 jobs across Spartanburg, Duncan and Piedmont for Scout Traveler/Terra components (deliveries from 2028) — local press; governor/SC Commerce release not located"
+    company: "Scout Motors suppliers (Spartanburg Steel, Rochling, Magna, Cooper Standard, KV Final, Bant Boru)"
+    sector: "manufacturing"
+    investment_usd: 82000000
+    jobs: 200
+    avg_wage: null
+    announced: "2026-10"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://scdailygazette.com/2026/10/14/upstate-car-parts-manufacturers-investing-82m-to-supply-scout-motors/"
+    verified: false
 
 incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI
-  - program: "City of Spartanburg Community Works Down Payment and Closing Cost Assistance (Neighborhood Services; CDBG/HOME/First-Time Homebuyer funds) — primary-residence requirement; 2-4 unit eligibility NOT stated on the page, treat as UNKNOWN"
+  - program: "City of Spartanburg Community Works Down Payment and Closing Cost Assistance (Neighborhood Services; CDBG/HOME/First-Time Homebuyer funds; administered by Community Works Carolina) — PAUSED as of 2026-12-14 ('currently paused and applications are not being received', Community Works program page); primary-residence requirement; 2-4 unit eligibility NOT stated in the city page or the 2025 program eligibility PDF ('new and existing properties in the City of Spartanburg'), treat as UNKNOWN"
     dollar_value: 20000
     cash_or_noncash: cash
-    eligibility: "qualified first-time homebuyers with household income at or below 80% Area Median Income (city income-limits document); home must be within City of Spartanburg limits"
-    minimum_income: "none stated; maximum 80% AMI applies"
+    eligibility: "first-time homebuyers (or no home owned in 3 years) with household income at or below 80% Area Median Income (80-100% AMI may qualify only for a 'qualified property'); home within City of Spartanburg limits; fixed-rate first mortgage; minimum $500 buyer contribution; ReGenesis homebuyer-education workshop; third-party home inspection; $325 origination fee at closing (City-of-Spartanburg-HBA-Program-2025 PDF)"
+    minimum_income: "none stated; maximum 80% AMI applies (city income-limits document)"
     employment_requirement: "none stated"
-    home_purchase_requirement: "home within City of Spartanburg (eligible-areas map on city page); price caps, inspections and 2-4 unit eligibility not stated — UNKNOWN"
-    residency_requirement: "must occupy as primary residence"
-    minimum_stay: "UNKNOWN — not stated on the city page (eligibility-requirements document linked but not read); third-party sources describe a 0% non-amortizing subordinate loan secured by restrictive covenant"
-    application_deadline: "none listed"
-    funding_availability: "UNKNOWN — page lists funding sources (CDBG, HOME, First-Time Homebuyer funds) but no current balance; program reported as newly launched Feb 2025 (FOX Carolina)"
+    home_purchase_requirement: "home within City of Spartanburg (eligible-areas map on city page); purchase price cap $237,000 existing / $273,000 new construction (2025 program PDF); 2-4 unit eligibility not stated — UNKNOWN"
+    residency_requirement: "must occupy as principal residence"
+    minimum_stay: "0% non-amortizing subordinate loan secured by restrictive covenant, 'forgiven over 20 years depending on the amount of assistance' (Community Works program page); no separate minimum-stay figure stated"
+    application_deadline: "none listed — program paused, applications not accepted as of 2026-12-14"
+    funding_availability: "PAUSED — Community Works page states the City of Spartanburg program is currently paused and applications are not being received (read 2026-12-14); city page lists funding sources (CDBG, HOME, First-Time Homebuyer funds) with no balance; reopening date UNKNOWN"
     source_url: "https://www.cityofspartanburg.org/213/Homeowner-Resources"
     verified: true
 
 landlord_law:
-  verified: false
-  rent_control: "no — state preemption, SC Code 27-39-60 (no county or municipality may enact, maintain, or enforce any ordinance regulating rent on privately owned residential or commercial rental property)"
-  just_cause_eviction: "no — SC Residential Landlord and Tenant Act (SC Code Title 27 Ch. 40) contains no just-cause requirement; only anti-retaliation limits (27-40-910); nonpayment: written notice and 5 days from due date to pay (27-40-710(B)), satisfiable by conspicuous lease clause"
+  verified: true
+  rent_control: "no — state preemption, SC Code 27-39-60 (no county or municipal corporation may enact, maintain, or enforce any ordinance or resolution regulating the amount of rent for privately owned single-family or multiple-unit residential or commercial rental property; 1985 Act No. 184) — read on scstatehouse.gov 2026-12-14"
+  just_cause_eviction: "no — SC Residential Landlord and Tenant Act (SC Code Title 27 Ch. 40) contains no just-cause requirement; anti-retaliation only (27-40-910: no rent increase above fair-market value, service cuts or possession action in retaliation for code complaints; damages up to 3 months' rent or treble actual damages plus fees); nonpayment: landlord may terminate when rent is unpaid 5 days after the due date following written notice (27-40-710), satisfiable by a conspicuous lease clause ('If you do not pay your rent within five days of the due date, the landlord can start to have you evicted') — read on scstatehouse.gov 2026-12-14"
   eviction_timeline_days: 30
-  rental_licensing: "none found — City of Spartanburg Property Maintenance & Housing Inspections page (IPMC 2021 + City Code Ch. 20 nuisances) shows complaint-based enforcement with no rental registration/permit program; city Business Licensing page does not address landlords (classification by activity/gross receipts — confirm with Business Licensing 864-596-2055); municode text was not reachable (403), so a registry buried in the code cannot be ruled out"
+  rental_licensing: "none found — City of Spartanburg Property Maintenance & Housing Inspections page (IPMC 2021 + City Code Ch. 20 nuisances) shows complaint-based enforcement with no rental registration/permit program; city Business Licensing page says ALL entities doing business in the city need a license and its Business License Ordinance Appendix B (2021 NAICS class schedule) lists NAICS 53 'Real estate and rental and leasing' as a licensed class, so rental income appears to be a licensable activity — applicability threshold for an owner of a single 2-4 unit and the exact rate class are UNKNOWN (ordinance body is image-only in the PDF; confirm with Business Licensing 864-596-2055); municode text not reachable (403), so a registry elsewhere in the code cannot be ruled out"
   rental_license_fee_annual: null
   inspection_frequency: "no routine cycle found — Property Maintenance & Housing Inspections acts on reported violations (online Report a Violation form)"
-  lead_rules: "federal only (pre-1978 housing: EPA/HUD Section 1018 disclosure); SC Code 44-53-1440 bars renting a dwelling posted for lead remediation to households with children until abated; no City of Spartanburg or county lead ordinance found"
-  certificate_of_occupancy_rules: "no point-of-sale CO or rental inspection found for City of Spartanburg; unincorporated county has no traditional zoning (third-party aggregator, unverified)"
-  security_deposit_limits: "no statutory cap; itemized return within 30 days of termination/possession/demand (27-40-410); treble damages plus attorney fees for wrongful withholding"
-  local_landlord_taxes_fees: "Spartanburg County assesses non-owner-occupied residential at 6% vs 4% legal residence (state law); city business license requirement for rental owners UNKNOWN"
-  utility_obligations: "landlord must make available running water and reasonable hot water at all times, provide reasonable heat, and keep electrical, gas, plumbing, heating and other facilities in reasonably good and safe working order (27-40-440(a))"
+  lead_rules: "federal only (pre-1978 housing: EPA/HUD Section 1018 disclosure); SC Code 44-53-1440 bars renting or offering a dwelling to be occupied by children once it has been posted and ordered remediated for lead-based hazards until remediated, and bars evicting a family for a lead hazard discovered after move-in (read on scstatehouse.gov 2026-12-14); no City of Spartanburg or county lead ordinance found"
+  certificate_of_occupancy_rules: "no point-of-sale CO or rental inspection found for City of Spartanburg (Residential Properties / Property Maintenance pages); county practice UNKNOWN"
+  security_deposit_limits: "no statutory cap; landlord must send itemized written notice of deductions and return the balance within 30 days after termination of tenancy, delivery of possession and tenant's demand (whichever later) to a forwarding address (27-40-410); three times the amount wrongfully withheld plus reasonable attorney's fees — read on scstatehouse.gov 2026-12-14"
+  local_landlord_taxes_fees: "Non-owner-occupied residential assessed at 6% vs 4% legal residence (state law; SC DOR SCTIED ch. 5); partial ATI exemption of 25% of ATI fair market value available on 6% property on notice to the assessor before Jan 31 of the first year claimed (12-37-3135); City of Spartanburg business license on rental gross receipts appears to apply (NAICS 53 in the ordinance class schedule) — rate/threshold UNKNOWN"
+  utility_obligations: "landlord must make available running water and reasonable amounts of hot water at all times and reasonable heat (except where the building is not required by law to provide heat or the tenant controls a separate direct-utility installation), comply with health/safety building and housing codes, keep common areas reasonably safe, and maintain electrical, plumbing, sanitary, heating, ventilating, air conditioning and other facilities in reasonably good and safe working order (27-40-440) — read on scstatehouse.gov 2026-12-14"
   sources:
     - "https://www.scstatehouse.gov/code/t27c039.php"
     - "https://www.scstatehouse.gov/code/t27c040.php"
+    - "https://www.scstatehouse.gov/code/t44c053.php"
+    - "https://www.scstatehouse.gov/code/t12c037.php"
     - "https://www.cityofspartanburg.org/383/Residential-Properties"
     - "https://www.cityofspartanburg.org/286/Business-Licensing"
-    - "https://law.justia.com/codes/south-carolina/2019/title-44/chapter-53/section-44-53-1440/"
+    - "https://www.cityofspartanburg.org/DocumentCenter/View/465/Business-License-Ordinance-PDF"
     - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
 
 tax_rules:
-  verified: false
-  post_sale_treatment: "State law (read: SC DOR Individual Property Taxes chapter, SCTIED 2025): an arm's-length sale is an Assessable Transfer of Interest (12-37-3150); the parcel's fair market value is adjusted by appraisal and the 15%/5-year countywide-reassessment cap does not apply in the year the transfer is first subject to tax. Non-owner-occupied residential is assessed at 6% (legal residence 4% on application). A partial ATI exemption of up to 25% of ATI value is available for 6% property on application (12-37-3135). Spartanburg County's last five-year reassessment took effect TY2023 (37% aggregate market-value rise; county millage cut 57 to 53 mills, per Herald-Journal 2023-12-14); next cycle ~2028. County assessor/treasurer pages were unreachable (Cloudflare 403) at retrieval, so county-specific forms, deadlines and practice are UNVERIFIED. Seller's bill (often 4%, 2023 value) is never the buyer's bill."
+  verified: true
+  post_sale_treatment: "State law, read on scstatehouse.gov 2026-12-14: an arm's-length conveyance by deed is an Assessable Transfer of Interest (12-37-3150(A)); the parcel's fair market value becomes the appraised value as of December 31 of the transfer year and the 15%-per-five-year reassessment cap (12-37-3140(B)) does not apply in the year the transfer value is first subject to tax; the new value becomes taxable the following tax year (12-37-3140(A)/(C)). Non-owner-occupied residential is assessed at 6% (legal residence 4% on application; SC DOR SCTIED ch. 5). A 25%-of-ATI-value exemption is available for 6% property transferred after 2010 if the owner notifies the county assessor before January 31 of the first tax year claimed; the exempted value may not fall below current fair market value (12-37-3135). Spartanburg County's last five-year reassessment took effect TY2023 (37% aggregate market-value rise; county millage cut 57 to 53 mills, per Herald-Journal 2023-12-14); next cycle ~2028. County assessor/treasurer pages returned Cloudflare 403 on 2026-11-30 and 2026-12-14 (spartanburgcounty.org 301-redirects to spartanburgcounty.gov, which blocks), so county forms, due dates and ATI-exemption practice are UNVERIFIED. Seller's bill (often 4%, 2023 value) is never the buyer's bill."
   risk: "HIGH"
-  assessor_url: "https://www.spartanburgcounty.gov/288/Assessor-Property-Records-Search"
-  treasurer_url: ""
-  source_url: "https://dor.sc.gov/resources-site/lawandpolicy/Documents/SCTIED-2025/Chapter%205-Individual%20Property%20Taxes.pdf"
+  assessor_url: "https://www.spartanburgcounty.gov/165/Assessor"
+  treasurer_url: "https://www.spartanburgcounty.gov/172/Treasurer"
+  source_url: "https://www.scstatehouse.gov/code/t12c037.php"
 
 listings: {}                     # per RentCast listing id: contractual_rent {monthly_gross, source, verified}, units_verified, legal_units_verified, owner_pays_utilities, vacant_units, immediate_rehab, insurance_quote {annual_premium, source}

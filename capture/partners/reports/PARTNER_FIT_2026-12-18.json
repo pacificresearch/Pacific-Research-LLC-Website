@@ -1,0 +1,303 @@
+{
+ "meta": {
+  "date": "2026-12-18",
+  "days": 1,
+  "sam_count": 112,
+  "sam_failed": [],
+  "sled_failed": false
+ },
+ "flags": [
+  {
+   "notice": {
+    "source": "federal",
+    "id": "47c06fa6de9c4cd6b5564469a531f32e",
+    "number": "SPE7M227T1426",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "326220",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-17",
+    "due": "2026-12-28",
+    "state": "",
+    "link": "https://sam.gov/opp/47c06fa6de9c4cd6b5564469a531f32e/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "d83b1ea499f74735ac088be90f0db213",
+    "number": "SPE7M227T1407",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "326220",
+    "psc": "47",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-17",
+    "due": "2026-12-28",
+    "state": "",
+    "link": "https://sam.gov/opp/d83b1ea499f74735ac088be90f0db213/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "71491bc8f52749929ab2a32d2924dbee",
+    "number": "FA860427QB002",
+    "title": "Material Handling and Storage Aid Systems at JB Lindsey Graham, SC",
+    "naics": "333922",
+    "psc": "3990",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Fa8604  Aflcmc Pzi",
+    "posted": "2026-12-17",
+    "due": "2027-01-21",
+    "state": "",
+    "link": "https://sam.gov/opp/71491bc8f52749929ab2a32d2924dbee/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "vestil",
+     "partner": "Vestil Manufacturing",
+     "why": "title: material handling",
+     "team_play": "Total small business supply buy: PRG quotes Vestil Manufacturing product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Vestil Manufacturing's size first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "cbaecf989cff45acaa0665cf98f3df9d",
+    "number": "W51AA127QA017",
+    "title": "Heavy-Duty Explosion-Proof Electric Walkie Pallet Truck (12,000 lb Capacity)",
+    "naics": "333924",
+    "psc": "3990",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "W6Qk Acc-Apg Cont Ct Tyad Ofc",
+    "posted": "2026-12-17",
+    "due": "2026-12-28",
+    "state": "PA",
+    "link": "https://sam.gov/opp/cbaecf989cff45acaa0665cf98f3df9d/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "vestil",
+     "partner": "Vestil Manufacturing",
+     "why": "title: pallet truck",
+     "team_play": "Total small business supply buy: PRG quotes Vestil Manufacturing product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Vestil Manufacturing's size first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "a5e29c7651ee4a0a81941620813ad658",
+    "number": "36C10B27Q0185",
+    "title": "R410--Request for Information for Comprehensive Outcomes through  Modernization, Performance, Analysis, Solutions & Services  Indefinite Delivery/Indefinite Quantity",
+    "naics": "541519",
+    "psc": "R410",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Veterans Affairs, Department Of",
+    "office": "Technology Acquisition Center Nj (36C10B)",
+    "posted": "2026-12-17",
+    "due": "2027-01-04",
+    "state": "",
+    "link": "https://sam.gov/opp/a5e29c7651ee4a0a81941620813ad658/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "osborne",
+     "partner": "Osborne Strategic Health Solutions",
+     "why": "PSC R410 + scope: change management",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    },
+    {
+     "partner_id": "richinthought",
+     "partner": "Rich in Thought",
+     "why": "PSC R410 + scope: process improvement, change management",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "b1067d1739884388b3579c7f5d34017a",
+    "number": "75N94026R00008",
+    "title": "Best Pharmaceuticals for Children Act Data Coordination Center",
+    "naics": "541715",
+    "psc": "AN12",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Solicitation",
+    "agency": "Health And Human Services, Department Of",
+    "office": "National Institutes Of Health Nichd",
+    "posted": "2026-12-17",
+    "due": "2026-12-18",
+    "state": "",
+    "link": "https://sam.gov/opp/b1067d1739884388b3579c7f5d34017a/view",
+    "status": "\u23f3 due today"
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "NAICS 541715 + scope: clinical research",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "524dfe228e504194b213b646f790c0b2",
+    "number": "W912P627QA005",
+    "title": "Cat Island Vegetation Management",
+    "naics": "561730",
+    "psc": "F105",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "W072 Endist Chicago",
+    "posted": "2026-12-17",
+    "due": "2027-01-11",
+    "state": "",
+    "link": "https://sam.gov/opp/524dfe228e504194b213b646f790c0b2/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "burnbot",
+     "partner": "BurnBot",
+     "why": "title: vegetation management",
+     "team_play": "Total small business: PRG or BurnBot primes (confirm BurnBot is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "814fd61be6b64bc7a9bf844c61a72730",
+    "number": "36C25727Q0118",
+    "title": "Enterprise Mindset Coaching and Training - Brand Name or Equal",
+    "naics": "611430",
+    "psc": "U008",
+    "setaside_code": "SDVOSBC",
+    "setaside": "SDVOSB Set-Aside (FAR 19.14)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Veterans Affairs, Department Of",
+    "office": "257-Network Contract Office 17 (36C257)",
+    "posted": "2026-12-17",
+    "due": "2026-12-29",
+    "state": "TX",
+    "link": "https://sam.gov/opp/814fd61be6b64bc7a9bf844c61a72730/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "osborne",
+     "partner": "Osborne Strategic Health Solutions",
+     "why": "NAICS 611430 + scope: organizational transformation",
+     "team_play": "SDVOSB set-aside: PRG or Osborne Strategic Health Solutions primes; both SDVOSB (similarly situated), so the sub's share counts toward the 50% limit."
+    },
+    {
+     "partner_id": "deltasummit",
+     "partner": "Delta Summit",
+     "why": "NAICS 611430 + scope: workforce development",
+     "team_play": "SDVOSB set-aside: PRG or Delta Summit primes; both SDVOSB (similarly situated), so the sub's share counts toward the 50% limit."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "c834daabb57b440797924d6e16727094",
+    "number": "HT942727RE006",
+    "title": "Biomedical Research Application Evaluation and Support (BRAES)",
+    "naics": "813920",
+    "psc": "R408",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Army Med Res Acq Activity",
+    "posted": "2026-12-17",
+    "due": "2027-01-06",
+    "state": "",
+    "link": "https://sam.gov/opp/c834daabb57b440797924d6e16727094/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "title: medical research, biomedical research",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "state_local",
+    "id": "LACO-HS-1171",
+    "number": "HS-1171",
+    "title": "Epic Electronic Health Records System (EPIC EHR) Implementation and Support Services RFP",
+    "naics": "",
+    "psc": "",
+    "setaside_code": "",
+    "setaside": "LA County (local preference rules)",
+    "type": "Service",
+    "agency": "Los Angeles County",
+    "office": "Health Services",
+    "posted": "",
+    "due": "12/24/2026 12:00 PM",
+    "state": "CA",
+    "link": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=HS-1171",
+    "status": "\u23f3 6d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "title: electronic health record, health records",
+     "team_play": "State/local buy: no federal set-aside rules. PRG bids as a CA DVBE/SDVOSB if the agency gives a preference; MicroHealth performs."
+    }
+   ]
+  }
+ ]
+}

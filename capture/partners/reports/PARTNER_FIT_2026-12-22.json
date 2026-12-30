@@ -1,0 +1,151 @@
+{
+ "meta": {
+  "date": "2026-12-22",
+  "days": 1,
+  "sam_count": 149,
+  "sam_failed": [],
+  "sled_failed": false
+ },
+ "flags": [
+  {
+   "notice": {
+    "source": "federal",
+    "id": "d21562c4c2e448db8e9b87fde21771e1",
+    "number": "W912LM-27-R-A004",
+    "title": "MN MATOC 28",
+    "naics": "236220",
+    "psc": "Y1AZ",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Presolicitation",
+    "agency": "Dept Of Defense",
+    "office": "W7Ng Uspfo Activity Mn Arng",
+    "posted": "2026-12-21",
+    "due": "2027-01-28",
+    "state": "MN",
+    "link": "https://sam.gov/opp/d21562c4c2e448db8e9b87fde21771e1/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: paving, asphalt",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "27ac4b63dff24ccab6d789c6f4b1f10a",
+    "number": "SPE7L327U1955",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "326220",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-21",
+    "due": "2027-01-05",
+    "state": "",
+    "link": "https://sam.gov/opp/27ac4b63dff24ccab6d789c6f4b1f10a/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "31587c6c3b3b411d818f66e6ae47312e",
+    "number": "693JF726R000016",
+    "title": "A Study on Vessel Design Challenge",
+    "naics": "541720",
+    "psc": "R405",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Solicitation",
+    "agency": "Transportation, Department Of",
+    "office": "693Jf7 Dot  Maritime Administration",
+    "posted": "2026-12-21",
+    "due": "2027-01-11",
+    "state": "",
+    "link": "https://sam.gov/opp/31587c6c3b3b411d818f66e6ae47312e/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "deltasummit",
+     "partner": "Delta Summit",
+     "why": "NAICS 541720 + scope: data collection",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "a23661e3f4f647a088e55a3b49170e98",
+    "number": "75H70727Q00011",
+    "title": "Two (2) Program Assistants - Health Information Management (HIM) Dept. - Santa Fe Service Unit",
+    "naics": "561110",
+    "psc": "Q602",
+    "setaside_code": "ISBEE",
+    "setaside": "Indian small business",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Health And Human Services, Department Of",
+    "office": "Albuquerque Area Indian Health Svc",
+    "posted": "2026-12-21",
+    "due": "2027-01-06",
+    "state": "NM",
+    "link": "https://sam.gov/opp/a23661e3f4f647a088e55a3b49170e98/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "binnacle",
+     "partner": "Binnacle Services (+ Compendious IT Solutions)",
+     "why": "title: health information management",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "state_local",
+    "id": "LACO-HS-1171",
+    "number": "HS-1171",
+    "title": "Epic Electronic Health Records System (EPIC EHR) Implementation and Support Services RFP",
+    "naics": "",
+    "psc": "",
+    "setaside_code": "",
+    "setaside": "LA County (local preference rules)",
+    "type": "Service",
+    "agency": "Los Angeles County",
+    "office": "Health Services",
+    "posted": "",
+    "due": "12/24/2026 12:00 PM",
+    "state": "CA",
+    "link": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=HS-1171",
+    "status": "\u23f3 2d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "title: electronic health record, health records",
+     "team_play": "State/local buy: no federal set-aside rules. PRG bids as a CA DVBE/SDVOSB if the agency gives a preference; MicroHealth performs."
+    }
+   ]
+  }
+ ]
+}

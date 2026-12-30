@@ -1,16 +1,17 @@
-# research/markets/25860.yaml — Hickory-Lenoir-Morganton, NC (Catawba, Burke, Caldwell counties). Filled 2026-11-23 from primary sources where read; UNKNOWN left blank.
+# research/markets/25860.yaml — Hickory-Lenoir-Morganton, NC (Catawba, Burke, Caldwell counties). Filled 2026-11-23 from primary sources where read; refreshed 2026-12-07 (verification pass only — nothing previously verified was changed). UNKNOWN left blank.
 cbsa: "25860"
 name: "Hickory-Lenoir-Morganton, NC"
-retrieved_at: "2026-11-23"
+retrieved_at: "2026-12-07"
 cities: ["Hickory", "Lenoir", "Morganton"]   # RentCast city search terms
 single_employer_dependence: false
 energy_boom_watch: false
 risks:
   - "sector concentration in fiber-optic/data-center supply chain (Corning, CommScope, Prysmian, US Conec) — hyperscaler capex cycle risk; Corning Hickory expansion is anchored on a single customer (Meta)"
-  - "Catawba County revaluation effective 2027-01-01 (4-year cycle, last 2023-01-01) — assessed values reset within weeks of this run; FY2027-28 bills will reflect 2023→2027 appreciation"
+  - "Catawba County revaluation effective 2027-01-01 (4-year cycle, last 2023-01-01) — 2027 Schedule of Values ADOPTED by the Board of Commissioners 2026-11-16; new-value notices expected January 2027 (mailing date not yet published); FY2027-28 bills will reflect 2023→2027 appreciation"
   - "Microsoft data centers (4 sites, $1B+) create ~50 permanent jobs — large capex, small payroll; do not model as a jobs catalyst"
   - "legacy furniture/textile manufacturing base still cyclical (Century, McCreary Modern, Lee Industries)"
-  - "Burke and Caldwell counties (Morganton, Lenoir) not researched for assessor cycle or local programs this run — Catawba County only"
+  - "Burke and Caldwell counties (Morganton, Lenoir) not researched for assessor cycle or local programs this run — Catawba County only; no Burke/Caldwell state-level jobs announcement found for Nov-Dec 2026"
+  - "a code-named 'Project Sandstone' economic development agreement went to a special joint Hickory City Council / Catawba BOC public hearing 2026-11-23 (Catawba EDC notice dated Nov 6) — company, investment and jobs not yet public as of 2026-12-07"
 major_employers:
   - "Catawba County Schools (K-12 education, county's largest employer per county profile; headcount not pulled) — https://www.catawbaedc.org/largest-employers"
   - "Corning Optical Communications (fiber-optic manufacturing, Hickory; ~5,000 statewide per company, Hickory headcount UNKNOWN) — https://www.catawbaedc.org/largest-employers"
@@ -70,30 +71,42 @@ catalysts:
     status: announced
     source_url: "https://governor.nc.gov/news/press-releases/2026/06/30/goldhofer-inc-selects-hickory-its-us-headquarters-and-first-north-american-production-facility"
     verified: true
-  - name: "Corning Optical Communications — Hickory optical-cable plant expansion at Trivium (Meta anchor customer; $6B multi-year supply deal)"
+  - name: "Corning Optical Communications — Hickory optical-cable plant expansion, Lot 11 Trivium Corporate Center (Meta anchor customer; $6B multi-year supply deal)"
     company: "Corning Incorporated"
     sector: "manufacturing"
-    investment_usd: 170000000      # local agreement range $170M–$267.9M (Catawba EDC, Oct 2025); low end used
-    jobs: 132                      # minimum under the local agreement; company says Meta deal supports 15-20% NC-wide growth (~750-1,000 jobs statewide, not Hickory-specific)
-    avg_wage: 65000                # 'to exceed $65,000' per Catawba EDC release (headline only read)
+    investment_usd: 170000000      # economic development agreement range $170,000,000–$267,900,000 (Catawba EDC release 2025-10-14); low end used
+    jobs: 132                      # 'a minimum of 132 jobs' under the City of Hickory / Catawba County agreement; company says Meta deal supports 15-20% NC-wide growth (~750-1,000 jobs statewide, not Hickory-specific)
+    avg_wage: 65000                # 'expected to exceed $65,000' per Catawba EDC release
     announced: "2025-10"
-    start: "2026-03"               # construction start marked 2026-03-31 per local press
+    start: "2026-03"               # Corning/Meta 'start of construction' release dated 2026-03-31 (Business Wire / Lightwave); Corning page returned 403
     completion: ""
     status: under_construction
     source_url: "https://www.catawbaedc.org/post/corning-to-expand-operations-in-trivium-with-plans-to-add-132-jobs-and-invest-170-000-000-to-267-9"
-    verified: false                # EDC page rendered headline only; Meta deal details from WFAE (2026-01-27); Corning blog returned 403; no state release found
+    verified: true                 # 2026-12-07: Catawba County EDC release (official EDA, 2025-10-14) read in full — Lot 11 (32.92 ac, $3,127,400) conveyed at no cost; 57.5% tax-receipt grants for 5 yrs capped at $2,687,782 (county) + $3,102,587 (city); min-job/investment clawbacks. Meta-anchor detail from the 2026-03-31 Corning/Meta release (corning.com and businesswire.com both 403 — read via WFAE/Lightwave only); no governor.nc.gov release exists for this project (local-incentive-only deal)
   - name: "US Conec — 200,000 sf optical-interconnect manufacturing facility, Hickory"
     company: "US Conec Ltd."
     sector: "manufacturing"
-    investment_usd: 149700000
+    investment_usd: 149700000      # 'more than $149.7 million'
     jobs: 224
-    avg_wage: null                 # 'above $56,937 county average' per EDC summary
+    avg_wage: 56982                # vs Catawba County average $56,937 (NC Commerce release)
     announced: "2026-10"
     start: ""
     completion: ""
     status: announced
-    source_url: "https://www.catawbaedc.org/news"
-    verified: false                # governor.nc.gov release not located; figures from Catawba EDC news summary + WSOC/Area Development (2026-10-24)
+    source_url: "https://www.commerce.nc.gov/news/press-releases/2026/10/22/governor-stein-announces-149-million-expansion-us-conec"
+    verified: true                 # 2026-12-07: NC Commerce / Governor Stein release (2026-10-22) read — $500,000 OneNC Fund performance grant (requires local match); Catawba EDC adds ~300 existing local jobs retained; hiring timeline not stated
+  - name: "Utili-Serve, LLC — Conover headquarters expansion + new 25,000 sf manufacturing facility (utility substation / protective-relay panel production; regional hub)"
+    company: "Utili-Serve, LLC"
+    sector: "manufacturing"
+    investment_usd: 24800000       # 'more than $24.8 million'
+    jobs: 105
+    avg_wage: 62400                # vs Catawba County average $56,937 (NC Commerce release)
+    announced: "2026-10"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://www.commerce.nc.gov/news/press-releases/2026/10/14/governor-stein-announces-105-new-jobs-utility-manufacturer-expands-catawba-county-operations"
+    verified: true                 # added 2026-12-07: NC Commerce / Governor Stein release (2026-10-14) read — $250,000 OneNC Fund performance grant; Catawba BOC approved the Utili-Serve / CLD Land economic development agreement 2026-11-02 (BOC Recap 11/2/26). Catawba EDC listing shows conflicting '$11M / 150 jobs over three years' body text — state release figures used
 
 incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI
   - program: "Unifour Consortium Down-Payment Assistance Program (WPCOG, HUD HOME consortium: Alexander, Burke, Caldwell, Catawba counties)"
@@ -109,25 +122,25 @@ incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, ne
     funding_availability: ""      # UNKNOWN — HOME allocation dependent
     source_url: "https://www.wpcog.org/unifour-consortium-homebuyer"
     verified: true
-  - program: "NCHFA Community Partners Loan Program (CPLP) via WPCOG — up to 25% of sales price (max $50,000) with NC Home Advantage Mortgage, or up to 10% with USDA 502 Direct"
-    dollar_value: 50000
+  - program: "NCHFA Community Partners Loan Pool (CPLP) via WPCOG — up to 25% of sales price (max $50,000) with NC Home Advantage Mortgage, or up to 10% with USDA 502 Direct"
+    dollar_value: 50000           # 'Up to 25% of the sales price, not to exceed $50,000' (effective 2022-09-01) with NC Home Advantage Mortgage; up to 10% with USDA Section 502 Direct
     cash_or_noncash: cash
-    eligibility: "buyer and property requirements set by NC Housing Finance Agency (not read this run); 0% deferred second, repaid at sale or end of term; stackable with other DPA"
+    eligibility: "total household income at or below 80% of Area Median Income for the county; approved homebuyer education course PLUS at least 2 hours of one-on-one in-person pre-purchase counseling before approval; 0% interest deferred second mortgage with term matching the first mortgage, no monthly payment, repaid at sale or end of term; stackable with NC 1st Home Advantage Down Payment and other DPA"
     minimum_income: ""
     employment_requirement: ""
-    home_purchase_requirement: "must pair with NC Home Advantage Mortgage or USDA 502 Direct loan; WPCOG is the local administering partner"
+    home_purchase_requirement: "must pair with NC Home Advantage Mortgage or USDA 502 Direct loan; new and existing homes must not exceed the county sales-price limit; new homes need a CO and must be <12 months old at closing; existing homes must pass a licensed NC home inspection AND a local housing-code (or HQS) inspection with significant deficiencies repaired first; WPCOG is the local administering CPLP member; unit-count eligibility (2-4 units) not stated on the NCHFA page"
     residency_requirement: "owner-occupied"
     minimum_stay: ""
     application_deadline: ""
     funding_availability: ""
-    source_url: "https://www.wpcog.org/unifour-consortium-homebuyer"
-    verified: false               # WPCOG page read; NCHFA program page (eligibility/caps) returned 404 this run
+    source_url: "https://www.nchfa.com/homeownership-partners/community-partners/community-programs/community-partners-loan-pool"
+    verified: true                # 2026-12-07: NCHFA program page read (earlier run hit a 404 on a different NCHFA path); WPCOG page read 2026-11-23
 
 landlord_law:
-  verified: false                 # every item below traces to a primary statute/agency page read this run EXCEPT the 10-day appeal period (UNC School of Government summaries, G.S. 7A-228 not opened) and the 'no local program found' negatives
+  verified: true                  # 2026-12-07: G.S. 7A-228(a) read on ncleg.gov — '10 days' written notice of appeal after judgment — closing the one gap flagged 2026-11-23; every affirmative statement below traces to a statute/agency page read. The 'none found' negatives (no Hickory rental registration, lead or point-of-sale ordinance) rest on a City of Hickory code search, which cannot prove absence
   rent_control: "no — state preemption, G.S. 42-14.1(a): no county or city may enact, maintain, or enforce any ordinance regulating the amount of rent for privately owned residential or commercial rental property"
   just_cause_eviction: "no — no just-cause statute in NC Ch. 42 and no Hickory/Catawba ordinance found; landlord uses summary ejectment (G.S. 42-26 et seq.) for breach, holdover or lease expiry"
-  eviction_timeline_days: 30      # statutory floor ≈ summons appearance ≤7 business days from issuance (G.S. 42-28) + 10-day appeal window (G.S. 7A-228, per UNC SOG) + sheriff executes writ ≤5 days of receipt (G.S. 42-36.2) + notice/filing time; uncontested cases typically ~3-5 weeks
+  eviction_timeline_days: 30      # statutory floor ≈ summons appearance ≤7 business days from issuance (G.S. 42-28) + 10-day appeal window (G.S. 7A-228(a), read 2026-12-07) + sheriff executes writ ≤5 days of receipt (G.S. 42-36.2) + notice/filing time; uncontested cases typically ~3-5 weeks
   rental_licensing: "no — no City of Hickory rental registration/permit program found (city code search returned only the Land Development Code); G.S. 160D-1207(c) bars local permits-to-lease and general rental registration; registration + fee allowed ONLY for individual properties with >4 verified violations/12 mo, 2+ in 30 days, or top-10% crime/disorder"
   rental_license_fee_annual: null  # none; statutory cap $500/12-month period applies only to violation-flagged properties (G.S. 160D-1207)
   inspection_frequency: "none periodic — G.S. 160D-1207(a) limits inspections to reasonable cause (complaint, visible violation, >2 verified violations/12 mo) or designated blighted areas; Hickory minimum-housing enforcement is complaint-driven (city ordinance not read this run)"
@@ -143,15 +156,16 @@ landlord_law:
     - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-36.2.html"
     - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-42.html"
     - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-1207.html"
+    - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_7A/GS_7A-228.html"
     - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
     - "https://www.sog.unc.edu/sites/default/files/course_materials/Proc%20for%20LLs.pdf"
 
 tax_rules:
   verified: true
-  post_sale_treatment: "No reassessment on sale. NC counties hold the value set at the last general revaluation until the next one; G.S. 105-287(b) forbids interim changes for 'inflation, deflation, or other economic changes affecting the county in general' (only physical changes, use changes or errors). Catawba County revalues every 4 years (statutory max 8, G.S. 105-286); current values effective 2023-01-01; next revaluation effective 2027-01-01 with new-value notices mailing January 2027 and appeals to the Board of E&R in 2027. The 2027 Schedule of Values is already posted. Burke and Caldwell county cycles not checked."
-  risk: "HIGH"                    # revaluation lands ~5 weeks after this run; a 2026 purchase at market will see its assessed value move from a 2021-22 sales base to a 2026 base on the FY2027-28 bill; commissioners set the rate each June and may not hold it revenue-neutral
+  post_sale_treatment: "No reassessment on sale. NC counties hold the value set at the last general revaluation until the next one; G.S. 105-287(b) forbids interim changes for 'inflation, deflation, or other economic changes affecting the county in general' (only physical changes, use changes or errors). Catawba County revalues every 4 years (statutory max 8, G.S. 105-286); current values effective 2023-01-01; next revaluation effective 2027-01-01 (~95,000 parcels, 100% market value as of that date). 2027 STATUS as of 2026-12-07: public hearing on the proposed 2027 Schedule of Values, Standards and Rules held 2026-11-02; the Board of Commissioners ADOPTED the 2027 Schedules of Values, Standards and Rules and the Present Use Value Schedule on 2026-11-16 (consent agenda, BOC Recap 11/16/26). New-value notices: mailing date NOT yet published on the county revaluation page (2023 precedent: mailed late January after the Jan 1 effective date), followed by informal review (online form / Revaluation Appointment Line) then Board of E&R appeals in 2027. Burke and Caldwell county cycles not checked."
+  risk: "HIGH"                    # revaluation effective ~3.5 weeks after this run with the schedule of values now adopted; a 2026 purchase at market will see its assessed value move from a 2021-22 sales base to a 2026 base on the FY2027-28 bill; commissioners set the rate each June and may not hold it revenue-neutral
   assessor_url: "https://catawbacountync.gov/county-services/tax/revaluation/"
   treasurer_url: "https://www.catawbacountync.gov/county-services/tax/pay-online/"
-  source_url: "https://catawbacountync.gov/county-services/tax/revaluation/"
+  source_url: "https://catawbacountync.gov/county-services/tax/revaluation/"   # 2027 SOV adoption: https://catawbacountync.gov/news/boc-recap-11-16-26/ ; hearing: https://catawbacountync.gov/news/boc-recap-11-2-26/
 
 listings: {}                     # per RentCast listing id: contractual_rent {monthly_gross, source, verified}, units_verified, legal_units_verified, owner_pays_utilities, vacant_units, immediate_rehab, insurance_quote {annual_premium, source}

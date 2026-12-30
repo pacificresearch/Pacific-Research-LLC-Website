@@ -1,0 +1,144 @@
+# research/markets/13980.yaml — Blacksburg-Christiansburg-Radford, VA (Montgomery County principal; CBSA also Pulaski County, Floyd County, Giles County, Radford city). Filled 2026-12-21 from primary sources where marked verified. Town of Blacksburg web pages (blacksburg.gov) and the eCode360 town code returned 403 to every fetch this run, so every Blacksburg-town-specific item below that could not be read on another primary page is marked UNKNOWN rather than copied from secondary sites.
+cbsa: "13980"
+name: "Blacksburg-Christiansburg-Radford, VA"
+retrieved_at: "2026-12-21"
+cities: ["Blacksburg", "Christiansburg", "Radford"]
+single_employer_dependence: true
+energy_boom_watch: false
+risks:
+  - "single-employer (Virginia Tech) concentration — the university is Montgomery County's #1 employer (Virginia Works QCEW Q3-2025 ranking) with 'more than 9,100 direct employees' at the Blacksburg campus (VT FY2025 economic impact report, 2026-02); state higher-ed appropriations, enrollment and federal research funding drive the local rental base, and the student-tenant market turns over on an August lease cycle"
+  - "2027 general reassessment lands January 1, 2027: notices mailed the week of 2026-11-23 and corrected 2026-12-11; the county says values are correct and only the printed tax estimates were wrong (Blacksburg/Christiansburg town rates swapped). One published example is a Christiansburg home going from $219,500 to $288,100 (+31%). Appeal deadline 2027-01-07, Board of Equalization request deadline 2027-02-23; the Board of Supervisors sets the rate in April — a 2026 buyer underwriting on the seller's 2023-value bill will see a new bill in 2027"
+  - "county real estate rate rose from $0.76 to $0.81 per $100 for FY2026-27 (5-2 vote, April 2026, local press); Blacksburg and Christiansburg property owners pay a separate town levy on top of the county levy (two bills) — Blacksburg's town rate could not be read this run (town site blocked), so model it as UNKNOWN, not zero"
+  - "cyclical heavy-truck manufacturing: Volvo Trucks' New River Valley plant (Dublin, Pulaski County) cut at least 350 jobs in spring 2025 and paused production for individual weeks in Q1 2026 on weak order books before announcing up to 500 new hires (Transport Topics) — Pulaski/Radford-side rental demand follows Class 8 truck orders"
+  - "Blacksburg has a Residential Rental Inspection Program under Va. Code 36-105.1:1 (named in the town's 2022 Comprehensive Plan housing chapter) but its current districts, fee and inspection cycle could not be verified this run — assume a pre-rental inspection may apply inside the designated districts until the town code is read"
+major_employers:
+  - "Virginia Polytechnic Institute and State University (university, 'more than 9,100 direct employees' Blacksburg campus FY2025; #1 Montgomery County employer by QCEW Q3-2025) — https://news.vt.edu/content/news_vt_edu/en/articles/2026/02/cm-economicimpact-2026.html"
+  - "Montgomery County School Board (K-12 education, headcount UNKNOWN; #2 Montgomery County employer, QCEW Q3-2025) — https://virginiaworks.gov/wp-content/uploads/2026/04/Montgomery-County.pdf"
+  - "Carilion New River Valley Medical Center (hospital, headcount UNKNOWN; #3, QCEW Q3-2025; Christiansburg campus) — https://virginiaworks.gov/wp-content/uploads/2026/04/Montgomery-County.pdf"
+  - "BAE Systems Ordnance Systems Inc. — operating contractor, Radford Army Ammunition Plant (defense, headcount UNKNOWN; #4, QCEW Q3-2025) — https://virginiaworks.gov/wp-content/uploads/2026/04/Montgomery-County.pdf"
+  - "Moog Inc. (manufacturing — slip rings/motion control, Falling Branch Corporate Park Christiansburg; headcount UNKNOWN; #5, QCEW Q3-2025) — https://virginiaworks.gov/wp-content/uploads/2026/04/Montgomery-County.pdf"
+  - "Volvo Trucks North America — New River Valley Plant, Dublin (Pulaski County) (manufacturing; builds every Volvo truck sold in North America; headcount UNKNOWN on a primary page — press cites ~3,500) — https://www.volvotrucks.us/news-and-stories/press-releases/2026/february/volvo-trucks-starts-production-of-new-regional-hauler-at-virginia-manufacturing-plant/"
+state_income_tax: "graduated 2% / 3% / 5% / 5.75%: 2% on taxable income to $3,000, 3% $3,000–$5,000, 5% $5,000–$17,000, 5.75% over $17,000 (Va. Code 58.1-320, unchanged since TY1990; same brackets for all filing statuses) — https://law.lis.virginia.gov/vacode/title58.1/chapter3/section58.1-320/"
+cost_of_living: ""
+
+catalysts:
+  - name: "Volvo Trucks New River Valley Plant $400M upgrade (Dublin, Pulaski County) — new 350,000 sq ft cab-welding building, paint and test-track/dynamometer upgrades; announced 2019-06 with 777 planned jobs and a VEDP Major Employment and Investment grant up to $16.5M; the program's capstone was serial production of the all-new VNR regional hauler, first units off the line February 2026 (company release). Jobs figure is the 2019 plan; actual headcount moved down (≥350 cuts spring 2025) then up (up to 500 hires announced) per Transport Topics"
+    company: "Volvo Trucks North America (Volvo Group)"
+    sector: "manufacturing"
+    investment_usd: 400000000
+    jobs: 777
+    avg_wage: null
+    announced: "2019-06"
+    start: "2019"
+    completion: "2026-02"
+    status: completed
+    source_url: "https://www.volvotrucks.us/news-and-stories/press-releases/2026/february/volvo-trucks-starts-production-of-new-regional-hauler-at-virginia-manufacturing-plant/"
+    verified: true
+  - name: "Virginia Tech New Business Building (Pamplin College, Global Business and Analytics Complex) — 92,000 sq ft, $71M construction project; groundbreaking planned fall 2025; 'open for classes by the start of the fall 2027 semester'"
+    company: "Virginia Tech (Commonwealth of Virginia)"
+    sector: "university"
+    investment_usd: 71000000
+    jobs: 0
+    avg_wage: null
+    announced: "2025-03"
+    start: "2025"
+    completion: "2027-08"
+    status: under_construction
+    source_url: "https://news.vt.edu/articles/2025/03/pamplin-new-business-building.html"
+    verified: true
+  - name: "Virginia Tech new residence halls — four five-story halls totaling approximately 1,200 beds near Duck Pond Drive, Blacksburg; Board of Visitors advanced the project 2026-06, bids received May 2026, construction to begin summer 2026, 'completion for occupancy at the start of the 2028-29 academic year' (project cost not stated in the release — UNKNOWN; adds on-campus beds that compete with off-campus student rentals)"
+    company: "Virginia Tech (Commonwealth of Virginia)"
+    sector: "university"
+    investment_usd: 0
+    jobs: 0
+    avg_wage: null
+    announced: "2026-06"
+    start: "2026"
+    completion: "2028-08"
+    status: under_construction
+    source_url: "https://news.vt.edu/content/news_vt_edu/en/articles/2026/06/cm-bov-housing.html"
+    verified: true
+  - name: "Interstate Group trailer-manufacturing expansion, Glen Lyn (Giles County) — $8.9M for automation, new machinery and facility upgrades; 46 new jobs; Governor Spanberger release 2026-03-06 ('good-paying jobs in the New River Valley')"
+    company: "Interstate Group"
+    sector: "manufacturing"
+    investment_usd: 8900000
+    jobs: 46
+    avg_wage: null
+    announced: "2026-03"
+    start: ""
+    completion: ""
+    status: announced
+    source_url: "https://www.governor.virginia.gov/newsroom/news-releases/2026/march-releases/name-1114321-en.html"
+    verified: true
+  - name: "LewisGale Hospital Montgomery (HCA Virginia) freestanding 'Radford ER' — $18M, 11,000 sq ft, 11 treatment bays incl. trauma bay, ~25 clinical staff, at Tall Oaks Crossing (Tyler Ave / Rock Rd), Radford; announced 2026-10-26; 'set to open in 2028' (part of ~$38M HCA Virginia regional emergency-care investment)"
+    company: "HCA Virginia / LewisGale Hospital Montgomery"
+    sector: "hospital"
+    investment_usd: 18000000
+    jobs: 25
+    avg_wage: null
+    announced: "2026-10"
+    start: ""
+    completion: "2028"
+    status: announced
+    source_url: "https://www.wdbj7.com/2026/10/26/lewisgale-hospital-montgomery-announces-18-million-investment-open-new-emergency-room-radford/"
+    verified: false    # local TV report read; hcavirginia.com release not located this run
+  - name: "Radford Army Ammunition Plant modernization (BAE Systems Ordnance Systems, operating contractor) — Parsons two-year $15.4M contract (2024-07-16) for preliminary design packages for the Alternate Nitrate Ester Manufacturing Facility; Hanwha Defense USA selected 2024-04-18 to modernize an existing production building for advanced chemical processing (value not stated). Dollar figure is the Parsons design contract only — construction value UNKNOWN; funding source (Army) not stated in the releases"
+    company: "BAE Systems Ordnance Systems Inc. / U.S. Army"
+    sector: "defense"
+    investment_usd: 15400000
+    jobs: 0
+    avg_wage: null
+    announced: "2024-07"
+    start: "2024"
+    completion: ""
+    status: announced
+    source_url: "https://www.baesystems.com/en-us/article/bae-systems-selects-parsons-corporation-for-modernization-project-at-radford-army-ammunition-plant"
+    verified: true
+
+incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI
+  - program: "Virginia Down Payment Assistance Pilot Program (VA DPA), Virginia DHCD — delivered through local 501(c)(3) housing providers statewide (the New River Valley provider is not named in the guidelines — UNKNOWN). NOTE on 2-4 units: guidelines permit 'attached single-family homes (duplex, triplex, townhome and condominium)' ONLY 'as long as the unit receiving VA DPA assistance is individually sold and deeded ... and the homebuyer will not own any other units as rentals in that building' — so buying a whole owner-occupied duplex/triplex/fourplex is NOT eligible"
+    dollar_value: 50000
+    cash_or_noncash: cash
+    eligibility: "first-time homebuyers with total household income up to 60% of HUD Area Median Income for the county/city and family size; homeownership education and housing counseling required; buyer contributes $500 (<50% AMI) or $1,000 (50-60% AMI) of personal funds; first come, first served"
+    minimum_income: "none stated; maximum = 60% AMI"
+    employment_requirement: "none"
+    home_purchase_requirement: "one-unit single-family (stick-built, modular, or post-1976 manufactured on owned/long-leased land); duplex/triplex/townhome/condo unit only if individually deeded and buyer owns no other rental unit in the building; primary residence; must meet Uniform Physical Condition Standards; minimum assistance $20,000, maximum $50,000 including closing costs (counts all DPA sources)"
+    residency_requirement: "principal residence for the 15-year affordability period; renting the unit out or leaving it vacant triggers repayment of the entire outstanding balance"
+    minimum_stay: "15 years for full forgiveness; forgiven 1/15 per full year after closing, prorated recapture on sale or move-out before then; loan is not assumable"
+    application_deadline: "none stated — first come, first served through the local provider"
+    funding_availability: "pilot program; guidelines dated 2025; current fund balance and the NRV provider UNKNOWN (DHCD DPA page: dhcd.virginia.gov/dpa)"
+    source_url: "https://www.dhcd.virginia.gov/sites/default/files/DocX/dpa/va-dpa-pilot-program-guidelines2025.pdf"
+    verified: true
+
+landlord_law:
+  verified: false    # every statute item below was read on law.lis.virginia.gov; set false because the Blacksburg rental-inspection program and the town/county rate layering could not be read on a primary page this run (blacksburg.gov and eCode360 returned 403)
+  rent_control: "no — Virginia has no express preemption statute; as a Dillon Rule state 'Virginia localities only possess powers expressly granted by the General Assembly. Consequently, without specific enabling legislation, Virginia localities lack the legal authority to enact rent stabilization ordinances' (Virginia Housing Commission, HB278/SB355 Local Rent Regulation Bill Study, June 2026 — the 2026 bills did not pass). Residential tenancies are governed by the Virginia Residential Landlord and Tenant Act, Va. Code 55.1-1200 et seq."
+  just_cause_eviction: "no — VRLTA has no just-cause requirement. Nonpayment: written notice, 14 days to pay or the lease terminates (Va. Code 55.1-1245(F)); NOTE the old '5-day pay or quit' is no longer the statute. Other material noncompliance: 30-day termination notice with 21 days to cure (55.1-1245(A)); immediate termination for non-remediable criminal/willful threats to health or safety (55.1-1245(C)). From 2027-07-01 landlords owning more than four units must offer a payment plan over up to six months for arrears up to one month's rent plus late fees (55.1-1245(G))"
+  eviction_timeline_days: 45   # statutory shape: 14-day pay-or-quit (55.1-1245) + unlawful detainer initial hearing 'not more than 21 days from the date of filing' (outer limit 30; 8.01-126) + 10-day appeal period + writ of eviction executed within 15 calendar days of sheriff receipt, no later than 30 days from issuance, 72-hour notice (8.01-470) — a ~6-7 week uncontested path is the statutory floor, not a measured median
+  rental_licensing: "Blacksburg: a Residential Rental Inspection Program exists (named in the 2022 Comprehensive Plan housing chapter; authority Va. Code 36-105.1:1 — districts must be limited areas, not town-wide, and units managed by a licensed property manager may be exempted) but current district boundaries, registration requirement, fee and inspection cycle are UNKNOWN — town web pages returned 403. Christiansburg: no residential rental registration or inspection program found; only short-term 'homestay' registration with the Town Treasurer (Town Code 42-664, $500 penalty). Radford city: UNKNOWN (not researched this run). Montgomery County (unincorporated): none found"
+  rental_license_fee_annual: null
+  inspection_frequency: "UNKNOWN for Blacksburg districts (statute allows an initial inspection then periodic re-inspection; exemption up to 4 years after a passing inspection is the state default under 36-105.1:1 but the town's adopted interval was not read). Christiansburg and the county: complaint-based Virginia Maintenance Code enforcement only"
+  lead_rules: "federal only — pre-1978 housing: EPA/HUD Section 1018 disclosure (pamphlet, known-hazard disclosure, Lead Warning Statement, records kept 3 years); no Blacksburg, Christiansburg or Montgomery County lead ordinance found"
+  certificate_of_occupancy_rules: "no point-of-sale inspection or CO-on-sale requirement found for Montgomery County, Christiansburg or Radford; Blacksburg UNKNOWN (town code not readable this run). Virginia has no state-level point-of-sale inspection"
+  security_deposit_limits: "cap = two months' periodic rent (Va. Code 55.1-1226(A)); return with itemized deductions within 45 days after termination or vacancy, whichever is later; deductions during tenancy reported in writing within 30 days; records kept 2 years; willful failure = deposit + actual damages + attorney fees; no interest requirement"
+  local_landlord_taxes_fees: "no landlord-specific tax found. Two real-estate levies inside the towns: Montgomery County $0.81 per $100 for FY2026-27 (raised from $0.76, local press — not read on a county page) PLUS the town levy (Blacksburg town rate UNKNOWN this run; Christiansburg UNKNOWN). Virginia has no owner-occupancy credit, so seller and investor pay the same rate on the same value"
+  utility_obligations: "landlord must 'supply running water and reasonable amounts of hot water at all times and reasonable air conditioning if provided and heat in season' and maintain in good and safe working order all electrical, plumbing, sanitary, heating, ventilating and air-conditioning facilities it supplies (Va. Code 55.1-1220(A)(4),(7)); exception where heat/hot water/AC are generated by an installation within the tenant's exclusive control or supplied by a direct public utility connection"
+  sources:
+    - "https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1226/"
+    - "https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1245/"
+    - "https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1220/"
+    - "https://law.lis.virginia.gov/vacode/title8.01/chapter3/section8.01-126/"
+    - "https://law.lis.virginia.gov/vacode/title8.01/chapter3/section8.01-470/"
+    - "https://law.lis.virginia.gov/vacode/title36/chapter6/section36-105.1:1/"
+    - "https://vhc.virginia.gov/VHC%20Local%20Rent%20Regulation%20Authority%20Bill%20Study%20(8).pdf"
+    - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
+
+tax_rules:
+  verified: true
+  post_sale_treatment: "No sale-triggered reassessment in Virginia. Montgomery County reassesses all real property 'at 100 percent of market value at least every four years' (Code of Virginia); the current general reassessment, conducted by Vision Government Solutions, takes effect January 1, 2027 and 'will remain in effect until the next reassessment' — a sale between reassessments does not change the assessed value, so the buyer inherits the seller's assessment until the next county-wide cycle. The Board of Supervisors approved an ordinance (public hearing noticed for 2026-01-26) moving to biennial reassessment 'effective for tax years beginning January 1, 2030' per the county notice; local press reports the vote as 6-1 with a three-year step for 2030 then two-year cycles (ordinance text not read). Owners may appeal the 2027 values to the assessor by 2027-01-07 and to the Board of Equalization by 2027-02-23. Virginia has no owner-occupancy credit or general homestead exemption, so an investor's bill equals a homeowner's bill on the same parcel; what moves the bill is the reassessment itself (one published 2027 example +31%) and the April rate vote (county $0.76 → $0.81 per $100 for FY2026-27). Inside Blacksburg or Christiansburg a second town levy applies; real estate taxes are billed semi-annually (county due dates June 5 and December 5 per county pages)."
+  risk: "MEDIUM"
+  assessor_url: "https://www.montgomerycountyva.gov/reassessment"
+  treasurer_url: "https://montgomerycountyva.gov/treasurer"
+  source_url: "https://www.montgomerycountyva.gov/reassessment"
+
+listings: {}                     # per RentCast listing id: contractual_rent {monthly_gross, source, verified}, units_verified, legal_units_verified, owner_pays_utilities, vacant_units, immediate_rehab, insurance_quote {annual_premium, source}

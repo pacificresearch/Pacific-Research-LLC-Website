@@ -74,6 +74,12 @@ the run PREPARES those actions but never executes them.
 python3 samgov_opportunity_matcher.py --days 4 --limit 100 \
   > capture/reports/PRG_report_YYYY-MM-DD.md
 ```
+**Partner team-ups are part of every domestic run (Andrew, 12-16).** The
+matcher reads `capture/partners/partners.json`, pulls each partner's own
+codes and LA County's open bids, and appends a "Partner team-ups" section
+(also an Excel tab). Put each partner's flags in the notification. A flag is
+a lead to raise with the partner, never a send. See `capture/partners/README.md`.
+
 **Descriptions are hydrated automatically.** SAM's search endpoint
 returns a URL in place of the notice body for 100% of notices, so the
 run fetches each description before screening (cached across runs in

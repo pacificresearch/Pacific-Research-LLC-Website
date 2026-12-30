@@ -1,7 +1,7 @@
-# research/markets/24780.yaml — Greenville, NC (Pitt County). Filled 2026-11-23 from primary sources where read; UNKNOWN left blank.
+# research/markets/24780.yaml — Greenville, NC (Pitt County). Filled 2026-11-23 from primary sources where read; refreshed 2026-12-07. UNKNOWN left blank.
 cbsa: "24780"
 name: "Greenville, NC"
-retrieved_at: "2026-11-23"
+retrieved_at: "2026-12-07"
 cities: ["Greenville"]           # RentCast city search terms
 single_employer_dependence: false
 energy_boom_watch: false
@@ -9,7 +9,8 @@ risks:
   - "public/health-sector concentration: ECU Health + East Carolina University are the two anchor employers (state budget and hospital-system exposure)"
   - "Boviet Solar (908 jobs) is exposed to solar-tariff and federal clean-energy policy swings; hiring ramp beyond the April 2025 opening not verified"
   - "Pitt County reappraises every 4 years; next effective 2028-01-01 on a 2024 base built from 2022-23 sales — expect an assessed-value step-up"
-  - "City of Greenville down-payment program page could not be read (Cloudflare block); incentive terms unverified"
+  - "City of Greenville down-payment program page could not be read (Cloudflare block, re-tried 2026-12-07); incentive terms unverified"
+  - "No major new private-sector announcement for Pitt County since the 2024 Boviet/Nipro/Attindas/UNX wave; the only 2026 state item is a $100K building-reuse grant (9 jobs) in Winterville"
 major_employers:
   - "ECU Health (hospital system HQ / ECU Health Medical Center 1,100+ beds; ~14,000 systemwide per Pitt County EDC page, not independently verified) — https://greenvillenc.gov/business/pitt-county-economic-development"
   - "East Carolina University (university, ~5,800) — https://greenvillenc.gov/our-city/about-greenville"
@@ -44,30 +45,42 @@ catalysts:
     status: announced
     source_url: "https://www.commerce.nc.gov/news/press-releases/2024/07/17/governor-cooper-announces-japanese-healthcare-company-build-first-north-american-manufacturing"
     verified: true
-  - name: "Attindas Hygiene Partners — Greenville plant expansion"
+  - name: "ECU Brody Center for Medical Education — 7-story, 195,000 sf state-funded medical-school building, Greenville (topped out 2026-06; opening ahead of the 2027-28 academic year)"
+    company: "East Carolina University (State of North Carolina)"
+    sector: "university"
+    investment_usd: 265000000
+    jobs: 0
+    avg_wage: null
+    announced: "2024-11"
+    start: "2024-11"
+    completion: "2027-08"
+    status: under_construction
+    source_url: "https://news.ecu.edu/2026/06/12/topped-out-and-just-beginning-ceremony-imagines-the-future-of-medical-education/"
+    verified: true                # 2026-12-07: ECU News Services story read ('$265 million state-funded project', 195,000 sf, seven stories, 'ahead of the 2027-28 academic year'); groundbreaking 2024-11-22 per https://news.ecu.edu/2024/11/22/ecu-hosts-groundbreaking-for-new-medical-education-building/ (title only); permanent headcount not stated
+  - name: "Attindas Hygiene Partners — Greenville plant expansion (subsidiary Attends Healthcare Products; $75K One NC Fund grant)"
     company: "Attindas Hygiene Partners"
     sector: "manufacturing"
     investment_usd: 25200000
     jobs: 25
-    avg_wage: null
+    avg_wage: 56746
     announced: "2024-07"
     start: ""
     completion: ""
     status: announced
     source_url: "https://governor.nc.gov/news/press-releases/2024/07/31/global-absorbent-hygiene-product-manufacturer-expand-25-million-investment-greenville"
-    verified: false               # figures from the release title/summary only; page not opened this run
-  - name: "UNX-Christeyns — new Pitt County chemical manufacturing facility (relocation within Greenville)"
+    verified: true                # 2026-12-07: governor.nc.gov release read ('investment of $25.2 million', '25 new jobs in Pitt County', 'average annual wage of $56,746'); no timeline in release
+  - name: "UNX-Christeyns — new 70,000 sf Pitt County chemical manufacturing facility (consolidation/relocation within Greenville; $40K One NC Fund grant)"
     company: "UNX-Christeyns"
     sector: "manufacturing"
-    investment_usd: 10000000
+    investment_usd: 10500000
     jobs: 21
-    avg_wage: null
+    avg_wage: 59857
     announced: "2024-07"
     start: ""
     completion: ""
     status: announced
     source_url: "https://governor.nc.gov/news/press-releases/2024/07/30/chemical-manufacturer-expand-operations-10-million-relocation-greenville"
-    verified: false               # figures from the release title/summary only; page not opened this run
+    verified: true                # 2026-12-07: governor.nc.gov release read — body says '$10.5 million' (headline rounds to $10M), '21 new jobs', 'average annual wage of $59,857', '70,000-square-foot facility'; no timeline. Not added as a catalyst: Winterville Machine Works $100K Building Reuse grant, 9 jobs / $474,640 (NC Commerce 2026-08-20, https://www.commerce.nc.gov/news/press-releases/2026/08/20/governor-stein-announces-more-1-billion-private-investment-and-342-new-jobs-rural-north-carolina) — too small
 
 incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI
   - program: "City of Greenville HOME Down Payment Assistance (0% forgivable second mortgage)"
@@ -82,13 +95,13 @@ incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, ne
     application_deadline: ""
     funding_availability: ""      # UNKNOWN — HUD HOME allocation dependent
     source_url: "https://greenvillenc.gov/government/neighborhood-and-business-services/community-development-division/housing/down-payment-assistance-programs"
-    verified: false               # page returned 403 (Cloudflare) to this session; terms come from search excerpts of city PDFs (doc ids 28639/29805) — re-verify before use
+    verified: false               # page returned 403 (Cloudflare) 2026-11-23 and again 2026-12-07 via curl with the proxy CA, via WebFetch, and for the two city PDFs (showpublisheddocument/28639, /29805); web.archive.org is not reachable from this session; terms come from search excerpts of city PDFs — re-verify before use
 
 landlord_law:
-  verified: false                 # every item below traces to a primary statute/agency page read this run EXCEPT the 10-day appeal period (UNC School of Government summaries, G.S. 7A-228 not opened) and the 'no local program found' negatives
+  verified: true                  # 2026-12-07: the one gap from 2026-11-23 (10-day appeal window) now read on ncleg.gov G.S. 7A-228(a) ('within 10 days after a judgment is rendered'); every other non-empty item traces to an ncleg.gov statute or EPA page read; 'no local program found' entries are negatives
   rent_control: "no — state preemption, G.S. 42-14.1(a): no county or city may enact, maintain, or enforce any ordinance regulating the amount of rent for privately owned residential or commercial rental property"
   just_cause_eviction: "no — no just-cause statute in NC Ch. 42 and no Greenville ordinance found; landlord uses summary ejectment (G.S. 42-26 et seq.) for breach, holdover or lease expiry"
-  eviction_timeline_days: 30      # statutory floor ≈ summons appearance ≤7 business days from issuance (G.S. 42-28) + 10-day appeal window (G.S. 7A-228, per UNC SOG) + sheriff executes writ ≤5 days of receipt (G.S. 42-36.2) + notice/filing time; uncontested cases typically ~3-5 weeks
+  eviction_timeline_days: 30      # statutory floor ≈ summons appearance ≤7 business days from issuance (G.S. 42-28) + 10-day appeal window (G.S. 7A-228(a)) + sheriff executes writ ≤5 days of receipt (G.S. 42-36.2) + notice/filing time; uncontested cases typically ~3-5 weeks
   rental_licensing: "no — Greenville has no rental registration/permit program found; G.S. 160D-1207(c) bars local permits-to-lease and general rental registration; registration + fee allowed ONLY for individual properties with >4 verified violations/12 mo, 2+ in 30 days, or top-10% crime/disorder"
   rental_license_fee_annual: null  # none; statutory cap $500/12-month period applies only to violation-flagged properties (G.S. 160D-1207)
   inspection_frequency: "none periodic — G.S. 160D-1207(a) limits inspections to reasonable cause (complaint, visible violation, >2 verified violations/12 mo) or designated blighted areas; Greenville Code Enforcement enforces the Minimum Housing Code (City Code Title 9 Art. F, §9-1-90 ff.) on complaint"
@@ -103,6 +116,7 @@ landlord_law:
     - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-28.html"
     - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-36.2.html"
     - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-42.html"
+    - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_7A/GS_7A-228.html"
     - "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-1207.html"
     - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
     - "https://greenvillenc.gov/government/neighborhood-and-business-services/code-enforcement-division"

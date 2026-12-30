@@ -1,13 +1,13 @@
-# research/markets/17900.yaml — Columbia, SC (Richland + Lexington counties). Filled 2026-11-23 from primary sources where marked verified.
+# research/markets/17900.yaml — Columbia, SC (Richland + Lexington counties). Filled 2026-11-23 from primary sources where marked verified. Refreshed 2026-12-07: no new governor.sc.gov / sccommerce.com economic announcements for the metro since 11-20; Scout Nov-2026 production update read; Prysmian Lexington County (Aug 2026) added.
 cbsa: "17900"
 name: "Columbia, SC"
-retrieved_at: "2026-11-23"
+retrieved_at: "2026-12-07"
 cities: ["Columbia", "West Columbia"]
 single_employer_dependence: false
 energy_boom_watch: false
 risks:
   - "SC taxes non-owner-occupied residential at a 6% assessment ratio (owner-occupied legal residence 4%); an arm's-length sale is an Assessable Transfer of Interest that resets taxable value to market (SC Code 12-37-3140) — buyer's bill will not match seller's"
-  - "Scout Motors (2027 production ramp) is the dominant private catalyst; EV-demand/execution risk concentrated in one plant"
+  - "Scout Motors (2027 production ramp) is the dominant private catalyst; EV-demand/execution risk concentrated in one plant. Timeline has already slipped from the pre-groundbreaking 2026 target: Scout's Nov-2026 Production Center update (company blog, read) shows validation builds in the body and paint shops but names no production-start year; press on the 2026-11-12 announcement says validation continues into 2027, pre-production follows, and customer deliveries begin in 2028 — hiring (>4,000) and housing demand land in 2027-28, not earlier"
   - "Employment base is government-heavy (State of SC, Fort Jackson/DoD, UofSC) — stable but exposed to state/federal budget cycles"
 major_employers:
   - "State of South Carolina (state government, ~32,000 per COLAtoday, undated) — https://colatoday.6amcity.com/columbia-sc-largest-employers"
@@ -19,7 +19,7 @@ state_income_tax: "TY2026 two brackets: 1.99% on taxable income to $29,999, 5.21
 cost_of_living: ""
 
 catalysts:
-  - name: "Scout Motors production center (Blythewood)"
+  - name: "Scout Motors production center (Blythewood) — 2026-12-07 check: still 2027. Company Nov-19-2026 Production Center update (read): 'continue to make progress in the construction phase while advancing production readiness'; body shop 'producing active Validation builds', validation bodies moving through E-Coat/paint; 'more than 4,000 permanent jobs'. Press on the 2026-11-12 announcement: validation builds continue into 2027 ahead of pre-production, customer deliveries expected 2028; local press cites plant ~85% complete and >250 production/maintenance staff hired (not read, 403). No company statement found that moves series production out of 2027"
     company: "Scout Motors Inc. (Volkswagen Group)"
     sector: "manufacturing"
     investment_usd: 2000000000
@@ -30,7 +30,7 @@ catalysts:
     completion: "2027"
     status: under_construction
     source_url: "https://governor.sc.gov/node/2386"
-    verified: true
+    verified: true    # governor release read 2026-11-23; https://blog.scoutmotors.com/november-2026-scout-motors-production-center-update/ read 2026-12-07
   - name: "Scout Motors Supplier Park (Blythewood)"
     company: "Scout Motors Inc. and suppliers"
     sector: "manufacturing"
@@ -67,6 +67,18 @@ catalysts:
     status: announced
     source_url: "https://www.governor.sc.gov/news/2025-01/cardiff-products-corporation-selects-lexington-county-first-south-carolina-operation"
     verified: true
+  - name: "Prysmian North America fiber-optic cable expansion at existing Lexington plant (700 Industrial Drive, Lexington County) — missed on the 11-23 pass, added 12-07; operations 'expected to be online in May 2028'"
+    company: "Prysmian North America"
+    sector: "manufacturing"
+    investment_usd: 80000000
+    jobs: 135
+    avg_wage: null
+    announced: "2026-08"
+    start: ""
+    completion: "2028-05"
+    status: announced
+    source_url: "https://lexingtoncountyusa.sc.gov/?p=72838"
+    verified: true    # Lexington County Economic Development (county EDA) release 2026-08-12 read 2026-12-07; sccommerce.com copy not reachable (404 on the indexed node); SC Public Radio and trade press corroborate
   - name: "AVANTech expansion (Columbia)"
     company: "AVANTech, LLC"
     sector: "manufacturing"

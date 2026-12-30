@@ -1,17 +1,18 @@
-# research/markets/12620.yaml — Bangor, ME (Penobscot County). Filled 2026-11-23 from web reading only; UNKNOWN beats a guess.
+# research/markets/12620.yaml — Bangor, ME (Penobscot County). Filled 2026-11-23 from web reading only; refreshed 2026-12-07 (verification pass — UMaine, FAME, Collins, legislature.maine.gov and courts.maine.gov primaries read; nothing previously verified was changed). UNKNOWN beats a guess.
 cbsa: "12620"
 name: "Bangor, ME"
-retrieved_at: "2026-11-23"
+retrieved_at: "2026-12-07"
 cities: ["Bangor", "Brewer"]
 single_employer_dependence: false
 energy_boom_watch: false
 risks:
   - "Healthcare concentration: Northern Light EMMC + St. Joseph + Acadia are 3 of the top 4 private employers (FY2024 ACFR); Northern Light Health system has had publicized financial stress statewide"
   - "Citywide full revaluation (KRT Appraisal) effective April 1, 2026 — first since the late 1980s; 1-4 unit median assessment ratio was 83% before the April 2025 statistical adjustment, so post-reval bills for small multifamily can move materially"
-  - "Bangor Tenants' Housing Rights Ordinance (Ch. 282, eff. 2023-03-09): 60-day notice of ANY rent increase, application fees banned — slows rent repositioning after purchase"
+  - "Bangor Tenants' Housing Rights Ordinance (Ch. 282, eff. 2023-03-09): 60-day notice of ANY rent increase, application fees banned — slows rent repositioning after purchase; state floor is now 45 days / 75 days for increases of 10%+ (14 MRS §6015, read 2026-12-07)"
   - "Maine winter utility disconnection prohibition Nov 15 - Apr 15 (35-A MRS §718) and 68F heating standard (14 MRS §6021) — landlord-paid heat in older 2-4 units is a real winter cash-flow exposure"
-  - "Maine graduated income tax 5.8-7.15% on net rental income (plus a reported 2026 high-income surcharge that could not be read on the MRS page)"
-  - "Several catalysts are University of Maine (Orono) or construction-phase projects with no disclosed permanent-job counts"
+  - "Maine graduated income tax 5.8-7.15% on net rental income, plus a 2% surcharge on Maine taxable income above $1M single / $1.5M joint for tax years beginning 2026-01-01 or later (36 MRS §5111(7), read 2026-12-07) — the surcharge is irrelevant at this portfolio size"
+  - "Three of the five catalysts are University of Maine (Orono) or construction-phase projects with no disclosed permanent-job counts; the UMaine GEM lab's 'Summer 2026' occupancy target had not been marked complete on the UMaine capital-projects page as of 2026-12-07"
+  - "The C&L Aerospace 'paint facility' item carried on 2026-11-23 is a 2013-2014 project (AIN export file was dated 2026, not the story) — it is NOT a 2023+ catalyst and is retained below only so it is not re-added; exclude it from catalyst scoring"
 major_employers:
   - "Northern Light Eastern Maine Medical Center (hospital, 2,501-3,000) — https://www.bangormaine.gov/Archive.aspx?ADID=177"
   - "St. Joseph Hospital (hospital, 1,001-1,500) — https://www.bangormaine.gov/Archive.aspx?ADID=177"
@@ -19,47 +20,47 @@ major_employers:
   - "Husson University (university, 501-1,000) — https://www.bangormaine.gov/Archive.aspx?ADID=177"
   - "Bangor Savings Bank (finance, 1-500 in city; HQ) — https://www.bangormaine.gov/Archive.aspx?ADID=177"
   - "University of Maine, Orono (university, jobs n/a in FY2024 ACFR table; was 1,000-4,000 in the 2014 column) — https://www.bangormaine.gov/Archive.aspx?ADID=177"
-state_income_tax: "graduated 5.8% / 6.75% / 7.15% (3 brackets, Maine Revenue Services 2026 rate schedule — https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/ind_tax_rate_sched_2026.pdf; PDF returned 403 so bracket thresholds not read; a revised 2026 schedule adding a 2% surcharge above ~$1M is reported by Tax Foundation/Thomson Reuters but was not read)"
+state_income_tax: "graduated 5.8% / 6.75% / 7.15% (36 MRS §5111(1-F)/(3-F): statutory base brackets single <$21,050 / $21,050-$50,000 / $50,000+; joint <$42,100 / $42,100-$100,000 / $100,000+ — these are the 2017-base figures in the statute; Maine Revenue Services indexes the thresholds annually and the MRS 2026 rate-schedule PDF still returned 403, so the indexed 2026 thresholds were not read) PLUS a 2% surcharge on Maine taxable income above $1,000,000 single / $1,500,000 married-joint and head of household for tax years beginning on or after 2026-01-01 (§5111(7)) — https://legislature.maine.gov/statutes/36/title36sec5111.html"
 cost_of_living: ""
 
 catalysts:
-  - name: "University of Maine Morse Arena — 2,660-seat basketball arena, Harold Alfond Foundation-funded (UMS TRANSFORMS athletics), construction starting after fall 2025 semester, opening targeted 2027-28 season"
+  - name: "University of Maine Morse Arena — 2,660-seat, 75,000 gsf basketball arena (home of men's and women's basketball), Harold Alfond Foundation-funded through UMS TRANSFORMS plus $10M Phillip & Susan Morse gift; part of the $170M Alfond athletics facilities master plan"
     company: "University of Maine System / Harold Alfond Foundation"
     sector: "university"
-    investment_usd: 170000000
+    investment_usd: 106000000   # 'Total Project Budget: $106 million' (UMaine capital-projects page); the $170M figure carried 2026-11-23 is the whole Athletics Facilities Master Plan, not the arena
     jobs: 0
     avg_wage: null
-    announced: "2025-10"      # ENR article date (2025-10-29); the underlying Alfond athletics gift predates it
-    start: "2025-12"
-    completion: "2027-10"
-    status: under_construction
-    source_url: "https://www.enr.com/articles/61782-construction-nearing-for-university-of-maines-new-morse-arena"
-    verified: false   # ENR (trade press) read; UMaine capital-projects page for the arena not read; a Dec 2025 BDN piece says construction begins spring 2026 instead
-  - name: "Bangor Region YMCA new downtown campus — $57.8M facility on a 7.5-acre vacant downtown site; FAME approved Maine New Markets Capital Investment tax-credit financing 2026-04-30 ($10.4M CDE investment, up to $4.06M credits); 242 permanent jobs projected"
+    announced: "2024-11"        # groundbreaking celebration for Morse Arena / New Balance Track & Field and Soccer Complex, UMaine News 2024-11-23
+    start: "2025-09"            # 'Construction Start: Fall 2025'
+    completion: "2028-01"       # 'Occupancy Date: Early 2028' (same page also shows 'Fall 2027' under Related Links; UMaine Athletics 2026-04 said in use for the 2027-28 season)
+    status: under_construction  # 'Status: In-Progress — Current Phase: Construction' (WBRC/Crawford architects; Consigli GC)
+    source_url: "https://umaine.edu/capital-projects/?p=376"
+    verified: true              # 2026-12-07: UMaine capital-projects page read; also https://umaine.edu/news/?p=114654 (2026-04-09) and https://umaine.edu/news/?p=106246
+  - name: "Bangor Region YMCA — new 82,000 sf three-story downtown campus on Main Street (Cathy Gero Bangor Region YMCA), $57.8M, replacing the 45,000 sf Second Street facility; FAME approved Maine New Markets Capital Investment credits 2026-04-30 ($10,416,666.66 CDE investment by AMCREF Fund 106, up to $4,062,500 credits); 242 permanent jobs projected"
     company: "Bangor Region YMCA (New Bangor Region YMCA Support Corporation)"
     sector: "other"
     investment_usd: 57800000
-    jobs: 242
+    jobs: 242                   # 'projected' per FAME; construction-job figure not given
     avg_wage: null
-    announced: "2026-04"
-    start: ""
-    completion: ""
-    status: announced
-    source_url: "https://www.bangordailynews.com/2026/05/10/bdn-maine/fame-approves-financing-for-bangor-ymca/"
-    verified: false   # BDN read (local press); FAME release not read; NBRC Fall 2025 Catalyst award of $1M to the project appears in a Sen. Collins grant list; construction start/completion not stated
-  - name: "University of Maine Green Engineering and Materials (GEM) laboratory / 'Factory of the Future' — 50,000 sf advanced-manufacturing and large-scale 3D-printing lab, Orono; groundbreaking 2024-10-29, opening expected mid-2026"
+    announced: "2025-10"        # groundbreaking 2025-10-17 (Sen. Collins release: $6.5M Congressionally Directed Spending FY2023-24); design was unveiled 2025-02 per BDN (not a primary)
+    start: "2025-10"
+    completion: "2027-10"       # 'fall 2027' turnover per A/Z Corp (Cianbro) contractor announcement; Mainebiz reported an August 2027 opening — neither is a primary source
+    status: under_construction
+    source_url: "https://www.famemaine.com/fame_news/fame-approves-financing-for-bangor-ymca/"
+    verified: true              # 2026-12-07: FAME (state agency) release 2026-05-12 read + Sen. Collins groundbreaking release 2025-10-17 read; YMCA's own site (bangory.org) is behind a bot-check and could not be read; NBRC $1M Catalyst award per Collins grant list + nbrc.gov public-interest waiver PDF (not opened)
+  - name: "University of Maine Green Engineering and Materials (GEM) laboratory / 'Factory of the Future' — 50,000 sf advanced-manufacturing and large-scale 3D-printing lab, Orono; groundbreaking 2024-10-29, occupancy target Summer 2026"
     company: "University of Maine (Advanced Structures and Composites Center)"
     sector: "university"
-    investment_usd: 90000000   # federal funds 'totaling more than $90 million' pay for the project 'in part' (Maine Public); total project cost not stated
+    investment_usd: 81300000    # 'Total Project Budget: $81.3 million' (UMaine capital-projects page); UMaine News 2024-10-29: 'nearly $82 million' — university, state appropriation, grants, Congressionally Directed Spending (Collins/King), DoD, NIST, Maine Jobs & Recovery, NBRC Catalyst, Alfond/UMS TRANSFORMS
     jobs: 0
     avg_wage: null
     announced: "2024-10"
-    start: "2024-10"
-    completion: "2026-06"
+    start: "2024-10"            # 'Construction Start: Fall 2024'
+    completion: "2026-06"       # 'Occupancy Date: Summer 2026' — but the page still showed 'Current Phase: Construction' on 2026-12-07 and no opening/ribbon-cutting notice was found; treat completion as slipped/unconfirmed
     status: under_construction
-    source_url: "https://www.mainepublic.org/business-and-economy/2024-10-29/umaine-breaks-ground-on-factory-of-the-future-to-scale-up-3d-printed-manufacturing"
-    verified: false   # Maine Public read; UMaine capital-projects page for GEM not read; mid-2026 opening not confirmed as of 2026-11
-  - name: "Amazon-linked last-mile delivery station, 1674 Hammond St, Hermon (former Bangor Drive-In) — 60,000 sf warehouse, ~20 acres, 365 parking spaces; $17.5M per Maine DEP filing by SPA Properties on behalf of Amazon; construction reported started April 2026"
+    source_url: "https://umaine.edu/capital-projects/?p=392"
+    verified: true              # 2026-12-07: UMaine capital-projects page read; also https://umaine.edu/news/?p=105388 (groundbreaking release)
+  - name: "Amazon-linked last-mile delivery station, 1674 Hammond St, Hermon (former Bangor Drive-In) — 60,000 sf warehouse/distribution building; $17.5M per Maine DEP filing by SPA Properties on behalf of Amazon; Amazon confirmed its $1.9M purchase of the site 2026-04; DEP application lists completion by 2027-03-01"
     company: "SPA Properties (for Amazon)"
     sector: "logistics"
     investment_usd: 17500000
@@ -67,37 +68,37 @@ catalysts:
     avg_wage: null
     announced: "2026-03"
     start: "2026-04"
-    completion: ""
+    completion: "2027-03"       # DEP application target per BDN; not confirmed by Amazon
     status: under_construction
     source_url: "https://www.bangordailynews.com/2026/03/20/bangor/bangor-business/amazon-warehouse-hermon-drive-in/"
-    verified: false   # BDN read; DEP filing not read; Amazon has not publicly confirmed; job count not disclosed (comparable Caribou station ~10 employees + ~200 contract drivers)
-  - name: "C&L Aerospace paint facility at Bangor International Airport — $3M conversion of a 17,000 sf hangar to an aircraft paint shop, plus a separate five-month $6M refurbishment of two hangars joined to a new structure (120,000 sf total MRO campus)"
+    verified: false             # 2026-12-07: still no primary read — Hermon Planning Board 2025-06-17 agenda/minutes (SPA Properties LLC site plan for a warehouse & distribution facility at 1674 Hammond St, approved 3-0, Amazon not named) are on hermonmaine.gov but the PDFs sit behind a bot-check; DEP filing not located; Amazon spokesperson confirmation of the land purchase is via Spectrum News (2026-04-15); job count not disclosed (comparable Caribou station ~10 employees + ~200 contract drivers)
+  - name: "C&L Aerospace aircraft paint hangar at Bangor International Airport — 17,000 sf hangar conversion (opened 2014-10-16) plus hangar refurbishments; a 2013-2014 project, NOT a 2023+ catalyst (mis-dated on 2026-11-23 from an AIN export file stamped 2026)"
     company: "C&L Aerospace (C&L Aviation Group)"
     sector: "aerospace"
-    investment_usd: 9000000
+    investment_usd: 9000000     # 2013-14 trade-press figures ($3M paint conversion + ~$6M hangar refurbishment); company release gives no total (cites a $2.5M air-handling system + $137,000 Efficiency Maine incentive)
     jobs: 0
     avg_wage: null
-    announced: "2026-03"
+    announced: "2013-07"
     start: ""
-    completion: "2026-03"
+    completion: "2014-10"
     status: completed
-    source_url: "https://backend.ainonline.com/sites/default/files/article_export/rtf/C&L_Aerospace_Adds_Paint_Facility-03-07-2026.rtf"
-    verified: false   # AIN (trade press) read; company release not read; no job figure given
+    source_url: "https://www.aviationpros.com/aircraft-maintenance-technology/aircraft-technology/maintenance-providers/mro/press-release/12010603/cl-aviation-group-cl-officially-opens-aircraft-paint-hangar"
+    verified: false             # 2026-12-07: C&L company release (2014-10-16, hosted by AviationPros) read; cla.aero's own 2026 news list has no facility items — no 2026 expansion exists; keep OUT of catalyst scoring
 
 incentives:
-  - program: "City of Bangor Down Payment Assistance + Closing Cost Assistance (HUD CDBG, Community & Economic Development Dept.)"
+  - program: "City of Bangor Homeownership Program — Down Payment Assistance + Closing Cost Assistance (HUD CDBG, Community & Economic Development Dept.)"
     dollar_value: 20000
     cash_or_noncash: cash
-    eligibility: "income-eligible (HUD low/moderate-income) homebuyer purchasing within Bangor city limits; higher income limits inside the Neighborhood Revitalization Strategy Area; first come, first served"
+    eligibility: "low-to-moderate income (HUD) household buying within Bangor city limits; at least one applicant a first-time homebuyer (no ownership interest in a principal home in the past 3 years — WAIVED for active-duty, veteran and retired military, K-12 educators and EMS personnel); HUD-certified homebuyer education class before purchase; higher income limits inside the Neighborhood Revitalization Strategy Area; first come, first served"
     minimum_income: ""
     employment_requirement: ""
-    home_purchase_requirement: "yes — purchase within Bangor city limits; 50% of down payment up to $10,000 + closing costs up to $10,000 (NewsCenter Maine); 2-4 unit eligibility not stated"
-    residency_requirement: ""
+    home_purchase_requirement: "yes — purchase within Bangor city limits; funds may go to down payment, non-recurring closing costs, principal reduction, rate buydown or up-front MI; 50% of down payment up to $10,000 + closing costs up to $10,000 per NewsCenter Maine (undated local TV) — caps NOT stated in the city application; 2-4 unit eligibility not stated"
+    residency_requirement: "principal residence (application asks 'Will this be your principal residence?')"
     minimum_stay: ""
-    application_deadline: "rolling (first come, first served, subject to annual CDBG allocation — $72,776 line in the 2025-2026 Action Plan per city housing page snippet)"
-    funding_availability: "annual CDBG allocation; city homebuyer page (bangormaine.gov/homebuyer) returned 404 on fetch — confirm current cap and funding"
-    source_url: "https://www.bangormaine.gov/homebuyer"
-    verified: false   # city page not readable (404); $20K cap from NewsCenter Maine (undated local TV), 2023 application PDF also 404
+    application_deadline: "rolling (first come, first served, subject to annual CDBG allocation — 'Down Payment and Closing Cost Assistance $72,776' line under both FY2023 and FY2024 on the city Housing Information page)"
+    funding_availability: "annual CDBG allocation; city homebuyer page (bangormaine.gov/homebuyer) still 404 on 2026-12-07 — confirm current cap and funding with CED (207-992-4280)"
+    source_url: "https://www.bangormaine.gov/DocumentCenter/View/359/Homebuyer-Program-Application-PDF"
+    verified: false   # 2026-12-07: city Homebuyer Program Application PDF read (eligibility rules above are from it; its income-limit table is an image and did not extract; no dollar caps in the document); city Housing Information page (https://me-bangor.civicplus.com/524/Housing-Information) read for the $72,776 funding line; the linked 'Affordable Housing (CDBG)' PDF is actually the state LD 2003 guidance (wrong link); $20K cap remains NewsCenter Maine only
   - program: "MaineHousing First Home Loan — Advantage down payment / closing cost assistance (statewide, applies in Bangor)"
     dollar_value: 5000
     cash_or_noncash: cash
@@ -113,11 +114,11 @@ incentives:
     verified: true    # MaineHousing FAQ read ($5,000 Advantage; hoMEworks class required). A May 2026 BDN guide cites $10,000 — not confirmed on the MaineHousing page
 
 landlord_law:
-  verified: false
+  verified: false   # 2026-12-07: 14 MRS §6015 (rent-increase notice) read from the legislature's Chapter 709 PDF (generated 2026-10-05); §6005 (writ) and the Maine Judicial Branch eviction guide read; still NOT read on a primary page: 22 MRS ch. 252 lead section texts (§1320/1321/1327/1331 — chapter table of contents only) and the 'Quality Housing Provider' voluntary registry guidelines PDF
   rent_control: "no state rent control and no state preemption — the municipal rent control chapters (30 MRS ch. 244; 30-A MRS ch. 167) are repealed and 30-A MRS §3007 contains no rent/registration preemption (LD 522 of 2019 proposing one did not appear in the current text); Portland has local rent control (Ch. 6 Art. XI, under litigation CUMcv-21-40); Bangor has NO rent control — its Ch. 282 Tenants' Housing Rights Ordinance regulates notice and fees only"
-  just_cause_eviction: "no — 14 MRS §6002: tenancy at will ends on 30 days' written notice without cause; 7-day notice for cause (rent 7+ days in arrears, damage, nuisance, unauthorized occupant); tenant may cure nonpayment before expiry and reinstate after by paying arrears + landlord filing/service fees; Bangor Ch. 282 adds 60 days' written notice of ANY rent increase (state default 14 MRS §6015: 45 days, 75 days if increase >= 10% per Maine AG 2026-01-29 advisory — statute page not read)"
-  eviction_timeline_days: null   # notice is 7 or 30 days; forcible entry & detainer (14 MRS §6001 et seq.) court timeline not read on a primary page
-  rental_licensing: "no general long-term rental registration or license in Bangor as of 2026-11 — only a VOLUNTARY 'Quality Housing Provider' rental registry pilot (guidelines PDF not readable) and mandatory short-term rental registration (Ch. 254, adopted 2023-10-23, $100 renewal); vacant-building registration under Ch. 223 §223-8"
+  just_cause_eviction: "no — 14 MRS §6002: tenancy at will ends on 30 days' written notice without cause; 7-day notice for cause (rent 7+ days in arrears, damage, nuisance, unauthorized occupant); tenant may cure nonpayment before expiry and reinstate after by paying arrears + landlord filing/service fees. Rent-increase notice: 14 MRS §6015(1) at least 45 days' written notice for any rent or mandatory recurring fee increase; §6015(2) at least 75 days' written notice if the increase (or cumulative increases within 12 months) is 10% or more (exempt: deed-restricted affordable units and landlord/tenant subsidy-program housing); waiver void; violator liable for sums + interest + attorney's fees (PL 2023 c. 388 / c. 594). Bangor Ch. 282 adds 60 days' written notice of ANY rent increase"
+  eviction_timeline_days: 35   # statutory/court-guide floor for an uncontested nonpayment FED: 7-day notice to quit (§6002) + sheriff service of complaint (3 attempts on 3 days before alternate service, §6004) + hearing/return day at least 14 days after service (Maine Judicial Branch guide) + writ of possession issued 7 calendar days after judgment (§6005) + 48 hours after sheriff serves the writ (§6005) ≈ 30-35 days before any appeal or continuance; contested cases and the 10-day recorded-hearing window run longer
+  rental_licensing: "no general long-term rental registration or license in Bangor as of 2026-12 — only a VOLUNTARY 'Quality Housing Provider' rental registry pilot (guidelines PDF not readable) and mandatory short-term rental registration (Ch. 254, adopted 2023-10-23, $100 renewal); vacant-building registration under Ch. 223 §223-8"
   rental_license_fee_annual: null
   inspection_frequency: "none on a cycle for long-term rentals — Code Enforcement complaint-based under Ch. 223 Property Maintenance (IPMC); STR units inspected at registration"
   lead_rules: "federal pre-1978 disclosure (42 U.S.C. 4852d; 24 CFR 35 / 40 CFR 745) plus Maine Lead Poisoning Control Act, 22 MRS ch. 252: §1320 department inspection of dwelling units, §1321 notice and removal (abatement) orders, §1327 essential maintenance practices, §1331 lead-safe leased dwelling registry — section texts not read, chapter table of contents only; no Bangor-specific lead ordinance located"
@@ -128,12 +129,16 @@ landlord_law:
   sources:
     - "https://legislature.maine.gov/statutes/30-A/title30-Asec3007.html"
     - "https://legislature.maine.gov/statutes/14/title14sec6002.html"
+    - "https://legislature.maine.gov/statutes/14/title14sec6004.html"
+    - "https://legislature.maine.gov/statutes/14/title14sec6005.html"
+    - "https://legislature.maine.gov/statutes/14/title14ch709.pdf"
     - "https://legislature.maine.gov/statutes/14/title14sec6032.html"
     - "https://legislature.maine.gov/statutes/14/title14sec6033.html"
     - "https://legislature.maine.gov/statutes/14/title14sec6021.html"
     - "https://legislature.maine.gov/statutes/14/title14sec6024.html"
     - "https://legislature.maine.gov/statutes/35-A/title35-Asec718.html"
     - "https://legislature.maine.gov/statutes/22/title22ch252sec0.html"
+    - "https://courts.maine.gov/help/eviction/evict-tenant.html"
     - "https://bangormaine.gov/697/Tenants-Rights"
     - "https://ecode360.com/41902285"
     - "https://www.bangormaine.gov/360/Short-Term-Rentals"

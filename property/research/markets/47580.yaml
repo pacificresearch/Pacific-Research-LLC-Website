@@ -1,7 +1,7 @@
-# research/markets/47580.yaml — Warner Robins, GA (Houston County). Filled 2026-11-23 from primary sources where marked verified.
+# research/markets/47580.yaml — Warner Robins, GA (Houston County). Filled 2026-11-23 from primary sources where marked verified; refreshed 2026-12-07.
 cbsa: "47580"
 name: "Warner Robins, GA"
-retrieved_at: "2026-11-23"
+retrieved_at: "2026-12-07"
 cities: ["Warner Robins"]
 single_employer_dependence: true
 energy_boom_watch: false
@@ -9,8 +9,9 @@ risks:
   - "single-employer (Robins AFB) concentration — >21,000 on-base workers and $4.48B FY2025 impact in a county of ~170K; Georgia Trend puts Robins at ~24,500 workers and roughly half of county wages; exposed to DoD budget/BRAC and program swings (E-7 Wedgetail zeroed in FY2027 request, restored by Congress)"
   - "Georgia caps next-year fair market value at the arm's-length sale price (O.C.G.A. 48-5-2(3)) — buyer's assessment typically moves to the purchase price; seller's bill is not the buyer's bill"
   - "Audi $4B plant is in adjacent Peach County, grading 2027 / production 2031 — long-dated, not yet under construction"
-  - "Jack Link's $450M Perry plant missed its 2023 and fall-2024 opening targets; opening date UNKNOWN"
+  - "Jack Link's $450M Perry plant opened 2025-06 (local press) after missing 2023 and 2024 targets; ramp to the promised 800 jobs not verified (150 filled + 350 planned as of 2025-07)"
   - "No Warner Robins rental registration/inspection ordinance found — UNKNOWN, confirm with city Code Enforcement before purchase"
+  - "No new Houston County project announcement found from the Governor/GDEcD between 2026-11-23 and 2026-12-07"
 major_employers:
   - "Robins Air Force Base (defense, ~21,000+ per 2026 State of the Base coverage; $4.48B FY2025 impact per City of Perry) — https://www.perry-ga.gov/news/robins-air-force-base-drives-readiness-and-growth-in-middle-georgia"
   - "Emory Hospital Warner Robins / Houston Healthcare (hospital, ~2,500 per Emory 2025 release) — https://www.emoryhealthcare.org/newsroom/2025/06/emory-healthcare-officially-welcomes-houston-healthcare-to-the-family"
@@ -33,7 +34,7 @@ catalysts:
     status: announced
     source_url: "https://georgia.org/press-releases/audi-ag-selects-georgia-invest-4-billion-first-us-manufacturing-facility"
     verified: true
-  - name: "Jack Link's meat-snack manufacturing plant (720 Perry Parkway, Perry)"
+  - name: "Jack Link's meat-snack manufacturing plant (720 Perry Parkway, Perry) — opened 2025-06-23; 150 hired + 'at least 350 more' planned as of 2025-07 (local press)"
     company: "Jack Link's (Link Snacks, Inc.)"
     sector: "manufacturing"
     investment_usd: 450000000
@@ -41,11 +42,11 @@ catalysts:
     avg_wage: null
     announced: "2022-04"
     start: "2022"
-    completion: ""
-    status: under_construction
+    completion: "2025-06"
+    status: completed
     source_url: "https://georgia.org/press-releases/2022/jack-links-create-800-jobs-georgia-manufacturing-facility-houston-county"
-    verified: true
-  - name: "Robins AFB new-mission construction and renovations (construction spending up $120M in 2025)"
+    verified: true    # $450M / 800 jobs from the GDEcD release (read 2026-11-23). 2026-12-07: opening date is from 13WMAZ 2025-07-17 (https://www.13wmaz.com/article/news/local/warner-robins/boomtown/jack-links-new-perry-plant-brings-hundreds-jobs-central-georgia/93-9cb5ab5a-bd16-45df-83d5-a7b0c67bb24e) and builder Stellar's project page (substantial completion 2025-07-01); no company or state release on the opening was found — treat headcount ramp as unverified
+  - name: "Robins AFB new-mission construction and renovations (base construction spending up $120M in 2025 per the 2026-04-23 State of the Base address; $109M Battle Management Combined Operations Complex broke ground 2025-05-19)"
     company: "US Air Force / Robins AFB"
     sector: "defense"
     investment_usd: 120000000
@@ -56,7 +57,19 @@ catalysts:
     completion: ""
     status: under_construction
     source_url: "https://www.41nbc.com/?p=1928554"
-    verified: false
+    verified: false   # 2026-12-07 re-try: 41NBC article re-read ('Robins increased construction spending by $120 million in 2025' — an increase, not a total; no projects named); the primary — robins.af.mil 'Final 2025 EIS' PDF — returned 403 via both WebFetch and curl with the proxy CA; City of Perry's State-of-the-Base page gives $4.48B / $2.9B payroll but no construction figure; DVIDS 78th ABW unit page 404; BMCOC groundbreaking is on DVIDS (https://www.dvidshub.net/news/498809/) but was not opened this run
+  - name: "KIHOMAC aerospace manufacturing & engineering facility, Robins International Industrial Park (130,000 sf announced / 150,000 sf at opening per local press; 75 FT jobs promised; grand opening 2026-03-23)"
+    company: "KIHOMAC"
+    sector: "aerospace"
+    investment_usd: 0
+    jobs: 75
+    avg_wage: null
+    announced: "2024-11"
+    start: "2024-11"
+    completion: "2026-03"
+    status: completed
+    source_url: "https://www.kihomac.com/news/warner-robins-aerospace-manufacturing-facility/"
+    verified: true    # 2026-12-07: company groundbreaking release read ('130,000-square-foot facility, located in the Robins International Industrial Park', '75 full-time manufacturing and engineering jobs', 'complete by the end of 2025'); groundbreaking date 2024-11-21 and the March 2026 opening / 150,000 sf / '70 new jobs' figures are local press (41NBC https://www.41nbc.com/?p=1601047 and ?p=1905937); investment $ not disclosed; site is the Peach County portion of Warner Robins
 
 incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI
   - program: "Georgia Dream Homeownership Program — Standard down payment assistance (GA DCA), 0% deferred second mortgage; statewide incl. Houston County"
@@ -74,9 +87,9 @@ incentives:                      # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, ne
     verified: true
 
 landlord_law:
-  verified: false
+  verified: false   # 2026-12-07: HB 404 enrolled text (legis.ga.gov) read — covers 44-7-13 habitability, 44-7-14.1 utilities, 44-7-30.1 two-month deposit cap, 44-7-50 three-business-day notice; GA DCA Landlord-Tenant Handbook (rev. 2024-08-29, state agency) read — 7-day answer, utility shut-off ban, 60-day notice of rent increase for tenants at will. Still NOT read on a primary page: O.C.G.A. 44-7-19 rent-control preemption (FindLaw only; Georgia's official code is served through LexisNexis and is not fetchable from this session) — so the flag stays false
   rent_control: "no — state preemption, O.C.G.A. 44-7-19 (no county or municipality may regulate the amount of rent on privately owned residential rental property)"
-  just_cause_eviction: "no — Georgia has no just-cause requirement; tenancy at will / holdover and nonpayment proceed under O.C.G.A. 44-7-50"
+  just_cause_eviction: "no — Georgia has no just-cause requirement; tenancy at will / holdover and nonpayment proceed under O.C.G.A. 44-7-50 (demand for possession); tenant at will gets 60 days' notice to terminate or of a rent increase (DCA handbook)"
   eviction_timeline_days: 30
   rental_licensing: "none found — no rental registration, rental license or rental inspection ordinance located for City of Warner Robins (UNKNOWN; confirm with city Code Enforcement and business license office)"
   rental_license_fee_annual: null
@@ -85,9 +98,10 @@ landlord_law:
   certificate_of_occupancy_rules: "none found — no point-of-sale CO or rental inspection located for Warner Robins or Houston County"
   security_deposit_limits: "capped at two months' rent for leases entered/renewed on or after 2024-07-01 (O.C.G.A. 44-7-30.1, HB 404 Safe at Home Act)"
   local_landlord_taxes_fees: "none found; Georgia assesses all real property at 40% of FMV with no owner-occupied vs rental ratio split"
-  utility_obligations: "landlord must keep premises fit for human habitation (44-7-13, HB 404) and cannot cut off 'utilities' defined as cooling, heat, light and water (44-7-14.1); nonpayment eviction requires a 3-business-day notice to pay or vacate before filing (44-7-50(c)), then 7-day answer after summons (44-7-51)"
+  utility_obligations: "landlord must keep premises fit for human habitation (44-7-13, HB 404) and cannot cut off 'utilities' defined as cooling, heat, light and water (44-7-14.1); nonpayment eviction requires a 3-business-day notice to pay or vacate before filing (44-7-50(c)), then 7-day answer after summons (44-7-51; DCA handbook)"
   sources:
     - "https://www.legis.ga.gov/api/legislation/document/20232024/229083"
+    - "https://dca.georgia.gov/document/manuals/georgia-landlord-tenant-handbook/download"
     - "https://codes.findlaw.com/ga/title-44-property/ga-code-sect-44-7-19.html"
     - "https://codes.findlaw.com/ga/title-44-property/ga-code-sect-44-7-51.html"
     - "https://codes.findlaw.com/ga/title-44-property/ga-code-sect-44-7-50.html"
@@ -95,11 +109,11 @@ landlord_law:
     - "https://www.wrga.gov/page/wr-code-enforcement"
 
 tax_rules:
-  verified: false
-  post_sale_treatment: "Georgia assesses at 40% of fair market value (O.C.G.A. 48-5-7), set by the county Board of Tax Assessors each year; the most recent arm's-length bona fide sale price is the maximum allowable FMV for the next taxable year (48-5-2(3)), and assessors commonly move value to the sale price, so a buyer paying above the prior assessment should expect the assessment to rise toward the purchase price. No separate rental ratio. HB 581's inflation-indexed floating homestead cap applies to homesteads only (Houston County Board of Education opted out in 2025) — no cap on non-homestead rental property. Every parcel must be appraised at least every three years."
+  verified: true    # 2026-12-07: 48-5-2(3) sale-price cap read verbatim in the GA DOR assessor certification course text ('the transaction amount of the most recent arm's length, bona fide sale in any year shall be the maximum allowable fair market value for the next taxable year') and in HB 295 (2013) bill text on legis.ga.gov; 40% ratio (48-5-7) and appeal right (48-5-311) read on dor.georgia.gov/property-tax-valuation; 3-year field-review rule is DOR Appraisal Procedures Manual 560-11-10-.09(2)(b)(iii) in the same course text. Houston County BOE's HB 581 opt-out is from local press + the SOS filing list (resolution not read) — hedged below
+  post_sale_treatment: "Georgia assesses at 40% of fair market value (O.C.G.A. 48-5-7), set by the county Board of Tax Assessors each year; the most recent arm's-length bona fide sale price is the maximum allowable FMV for the next taxable year (48-5-2(3)), and assessors commonly move value to the sale price, so a buyer paying above the prior assessment should expect the assessment to rise toward the purchase price. No separate rental ratio. HB 581's inflation-indexed floating homestead cap applies to homesteads only (Houston County Board of Education held opt-out hearings Jan 2025 and filed its notice with the Secretary of State 2025-02-12 — final resolution not read) — no cap on non-homestead rental property. Every real parcel is to be physically reviewed at least once every three years (DOR APM 560-11-10-.09)."
   risk: "MEDIUM"
   assessor_url: "https://www.houstoncountyga.gov/residents/tax-assessor.cms"
   treasurer_url: "https://www.houstoncountytax.com/"
-  source_url: "https://codes.findlaw.com/ga/title-48-revenue-and-taxation/ga-code-sect-48-5-2.html"
+  source_url: "https://dor.georgia.gov/document/document/course-i-certification-assessors/download"
 
 listings: {}                     # per RentCast listing id: contractual_rent {monthly_gross, source, verified}, units_verified, legal_units_verified, owner_pays_utilities, vacant_units, immediate_rehab, insurance_quote {annual_premium, source}

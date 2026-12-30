@@ -368,3 +368,8 @@ applications.
   aligned when any changes, same as the other two pairs. The pipeline's
   own `--selftest` asserts the gate logic offline and runs in CI before
   every scheduled sweep.
+- Partner team-ups (`capture/partners/`, Andrew 12-16): `partners.json`
+  holds every company PRG has met (SAM identity, relationship, team role,
+  match rules). The matcher flags notices each partner and PRG can team
+  on, federal plus LA County bids. Add a partner there when PRG meets one.
+  `partner_fit.py --selftest` asserts the matching offline.

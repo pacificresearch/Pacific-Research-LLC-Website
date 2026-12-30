@@ -1,21 +1,25 @@
 # research/markets/30780.yaml — Little Rock-North Little Rock-Conway, AR (Pulaski County). Filled 2026-11-23 from web reading only; UNKNOWN beats a guess.
+# REFRESH 2026-12-21: AEDC newsroom and Metro Little Rock Alliance news checked — no new metro-area announcement since 2026-11-23
+# (AEDC Nov/Dec releases were Camden and Osceola). Newly read primary: Trex Q3 2026 call transcript (SEC EX-99.2), Baptist Health
+# and Arkansas Children's 'about' pages. Eviction timeline and statute texts still not read on an official Arkansas site (the official
+# Arkansas Code is served through LexisNexis and is not fetchable here) — landlord_law stays verified: false.
 cbsa: "30780"
 name: "Little Rock-North Little Rock-Conway, AR"
-retrieved_at: "2026-11-23"
+retrieved_at: "2026-12-21"
 cities: ["Little Rock", "North Little Rock", "Conway"]
 single_employer_dependence: false
 energy_boom_watch: false
 risks:
   - "Property-tax reset on purchase: Ark. Code 26-26-1123 assesses a sold parcel at 20% of full appraised value at the next assessment date and denies the buyer any Amendment 79 cap until the second assessment date after transfer — the seller's capped taxable value is irrelevant to the buyer's bill"
   - "Pulaski County's 4-year reappraisal cycle ended in 2026 (AACD 2025 report), so 2026/2027 bills carry freshly reappraised values; model the bill from the purchase price, not the current owner's bill"
-  - "AVAIO Digital Leo data center ($6B phase 1, 500+ jobs) was announced 2026-01 with construction slated for Q1 2026; construction start not independently confirmed and a Wrightsville town hall (KATV) shows local opposition — treat as speculative upside"
-  - "Trex Little Rock plant is still ramping (50% of decking capacity by YE2026; efficiency benefits not until 2H2027 per company) — the 500-job figure is a build-out target, not current payroll"
+  - "AVAIO Digital Leo data center ($6B phase 1, 500+ jobs) was announced 2026-01 with construction slated for Q1 2026; as of 2026-12-21 no groundbreaking or construction start has been reported, data-center trackers still list it as planned, and Pulaski County's first data-center ordinance (passed 11-4 in 2026-09, KATV) classifies large data centers as heavy industrial requiring a conditional-use permit with NO AVAIO carve-out while AVAIO was permitting the project as warehouse/office — vested-rights litigation risk; treat as speculative upside"
+  - "Trex Little Rock plant is still ramping (production began >6 months ahead of schedule; ~50% of decking capacity targeted by YE2026; a mechanical issue in Q3 2026 raised start-up costs and was resolved; efficiency/margin benefits expected 2H2027 per the Q3 2026 call) — the 500-job figure is a build-out target, not current payroll"
   - "Employment base is government/healthcare heavy (State of Arkansas, UAMS, Baptist Health, Arkansas Children's): stable but low-growth; state income tax applies to rental income (top 3.7%)"
 major_employers:
   - "University of Arkansas for Medical Sciences (hospital/university, 12,635 employees; largest public employer in Arkansas) — https://web.uams.edu/uams-welcomes-you/about-uams/workforce/"
   - "State of Arkansas (state government, capital city; jobs n/a) — https://portal.arkansas.gov/"
-  - "Baptist Health (hospital system HQ Little Rock, jobs n/a) — https://www.baptist-health.com/"
-  - "Arkansas Children's Hospital (hospital, jobs n/a) — https://www.archildrens.org/"
+  - "Baptist Health (hospital system, 14 hospitals, 'approximately 12,000 employees' statewide per its About page read 2026-12-21; Little Rock-metro headcount not broken out) — https://www.baptist-health.org/about-us/"
+  - "Arkansas Children's Hospital (hospital, Little Rock campus: 'more than 505 physicians, 200 residents, and 4,400 support staff' per About page read 2026-12-21; system total not stated) — https://www.archildrens.org/about-us"
   - "Dillard's Inc. (retail HQ, jobs n/a) — https://www.dillards.com/"
   - "Amazon Port of Little Rock logistics facility (logistics, 1,000+ jobs when operational 2027) — https://www.arkansasedc.com/news-events/newsroom/detail/2025/07/29/amazon-breaks-ground-on-state-of-the-art-logistics-facility-in-little-rock"
 state_income_tax: "graduated; top individual rate 3.7% effective tax year 2026 (cut from 3.9% by HB1001/SB1, First Extraordinary Session, signed May 2026, retroactive to 2026-01-01; top corporate rate 4.1% from 2027) — https://senate.arkansas.gov/?p=12542 (Arkansas Senate release; the DFA individual income tax landing page does not print the rate)"
@@ -46,6 +50,11 @@ catalysts:
     status: announced
     source_url: "https://www.metrolittlerockalliance.com/news/avaio-digital-announces-new-large-scale-ai-ready-data-center-and-power-campus-in-little-rock-arkansas"
     verified: true    # company press release (2026-01-12, Little Rock dateline) read as reposted by the Metro Little Rock Alliance (regional EDO); AEDC newsroom copy not located; construction start not independently confirmed — status kept at announced
+    # 2026-12-21 status check: still no report of a groundbreaking or construction start (searched KATV, Arkansas Business, Talk Business, trackers); the Q1-2026 start date has passed unmet.
+    # KATV 2026-09-24: Pulaski County Quorum Court passed its first data-center ordinance 11-4 (heavy-industrial classification, conditional-use permit, grid/water
+    # burden showing, 500-ft residential setback, decommissioning plan + financial assurance) with no grandfathering of AVAIO, which was permitting the site as
+    # warehouse/office; sponsor acknowledged possible vested-rights litigation. Arkansas Business: AVAIO affiliate bought a further 291.58 acres for $7.07M.
+    # https://katv.com/news/local/pulaski-countys-first-data-center-ordinance-awaits-judges-signature-no-avaio-carve-out-debate-industrial-land-permits-power-grid-requirements
   - name: "Eaton (Fibrebond business) customized electrical-enclosure manufacturing facility, North Little Rock: 1,000,000 sf, $242M+, 1,200 new jobs serving data center / utility / industrial markets"
     company: "Eaton Corporation"
     sector: "manufacturing"
@@ -58,7 +67,8 @@ catalysts:
     status: announced
     source_url: "https://www.arkansasedc.com/news-events/newsroom/detail/2026/09/02/eaton-locates--242--million-state-of-the-art-manufacturing-facility-in-north-little-rock--arkansas"
     verified: true    # AEDC release 2026-09-02 read; 'intends to locate'; construction start and operational date not stated; hiring not yet open
-  - name: "Trex Company composite-decking and plastic-recycling plant, Port of Little Rock (~$400M over five years, 500+ jobs at build-out; announced 2021-10, steel topping-out 2024-08; production ramp began 2026, ~50% of decking capacity operational by year-end 2026, full efficiency benefits expected 2H2027)"
+    # 2026-12-21 status check: no groundbreaking, permit or construction report found; trade press (T&D World, secondary) cites 'fully operational by 2028'. Stays announced.
+  - name: "Trex Company composite-decking and plastic-recycling plant, Port of Little Rock (~$400M over five years, 500+ jobs at build-out; announced 2021-10, steel topping-out 2024-08; production began 2026 'more than 6 months ahead of original schedule', ~50% of decking capacity targeted by year-end 2026, full efficiency benefits expected 2H2027)"
     company: "Trex Company, Inc."
     sector: "manufacturing"
     investment_usd: 400000000
@@ -68,8 +78,8 @@ catalysts:
     start: "2022"
     completion: "2027"
     status: under_construction
-    source_url: "https://finviz.com/news/415172/trex-company-reports-strong-third-quarter-2026-results-delivering-back-to-back-record-quarters"
-    verified: false   # Q3 2026 earnings release (Business Wire 2026-11-04) read only as a Finviz repost (Trex IR site returned 403); $400M/500 jobs are the 2021 company announcement figures as reported by AEDC-linked coverage; production is partial, so kept at under_construction
+    source_url: "https://www.sec.gov/Archives/edgar/data/1069878/000119312526483137/trex-ex99_2.htm"
+    verified: true    # FLIPPED 2026-12-21: Trex Q3 2026 earnings-call transcript (2026-11-04) read on SEC EDGAR as Exhibit 99.2 — 'At our Little Rock, Arkansas facility, we began production more than 6 months ahead of original schedule'; a 'rare and high-impact mechanical issue' raised start-up costs and 'has been resolved'; 'on track to have half of the facility's decking capacity operational by year-end'; benefits 'in the second half of [2027]'. $400M/500 jobs are the 2021 company announcement figures (Trex release 'Plans for Third U.S. Production Site'); production is partial, so kept at under_construction. Earlier secondary: https://finviz.com/news/415172/trex-company-reports-strong-third-quarter-2026-results-delivering-back-to-back-record-quarters
 
 incentives:
   - program: "City of Little Rock Down Payment Assistance Program (HUD HOME-funded): up to 6% of purchase price, max $10,000, forgiven in equal monthly installments over 60 months"
@@ -104,7 +114,7 @@ landlord_law:
   verified: false    # city ordinance/registration documents read on littlerock.gov and the AG page read directly; state statute texts read on FindLaw (current as of 2024-03-28), not on the official arkleg.state.ar.us code — so not marked verified
   rent_control: "no — Ark. Code 14-16-601 and 14-54-1409: a local governmental unit (county, city, village, township) shall not enact, maintain, or enforce an ordinance or resolution that would have the effect of controlling the amount of rent charged for leasing private residential or commercial property; no local rent control exists"
   just_cause_eviction: "no — civil unlawful detainer, Ark. Code 18-60-304: holdover after the term, holdover after written demand, or nonpayment plus three (3) days' notice to quit and written demand for possession; tenant has 5 days after summons to file a written objection or the sheriff may remove (Arkansas AG); separate criminal failure-to-vacate statute, Ark. Code 18-16-101: 10 days' written notice to vacate, willful refusal is a misdemeanor, $1-$25 per day, each day a separate offense"
-  eviction_timeline_days: null
+  eviction_timeline_days: null   # 2026-12-21 retry: still no primary measured timeline. Statutory shape only — 3-day notice (18-60-304) + 5 days after summons to object (18-60-307) + hearing set by the circuit/district court + writ served by sheriff (18-60-310); secondary guides give no total and warn court scheduling is the variable, so no integer is entered. Statute texts were again available only via FindLaw/Justia, not the official (LexisNexis-hosted) Arkansas Code.
   rental_licensing: "yes — City of Little Rock Rental Housing Registration Program (Housing & Neighborhood Programs): every rental dwelling unit registered annually (registration good until Dec 31); owner/manager with 3 or fewer units pays $35/yr flat; 4 or more units pays $200 base + $7/unit for the first 100 units (+$3.50/unit beyond); duplex = 2 units, triplex = 3; failure to register = penalties/municipal fine. Fee schedule from a 2014 city flyer — confirm current amounts at 501-371-4849"
   rental_license_fee_annual: 35
   inspection_frequency: "Systematic Rental Inspection Program, Little Rock Rev. Code ch. 8 art. IX §§ 8-577 to 8-586 (Ord. 16,659 of 1994, amended 2019-09-17 effective 2020-01-01): random systematic inspection of 20% of registered rental units each year (about a 5-year cycle); additional inspection when title to the unit is conveyed or transferred (§ 8-582(4)), on complaint, after fire/storm, or at owner request; newly built units exempt from the random cycle for 5 years"
@@ -121,6 +131,7 @@ landlord_law:
     - "https://codes.findlaw.com/ar/title-18-property/ar-code-sect-18-16-304/"
     - "https://codes.findlaw.com/ar/title-18-property/ar-code-sect-18-16-303/"
     - "https://codes.findlaw.com/ar/title-18-property/ar-code-sect-18-17-502/"
+    - "https://codes.findlaw.com/ar/title-18-property/ar-code-sect-18-60-307/"
     - "https://arkansasag.gov/divisions/public-protection/homes/landlord-and-tenant-rights/"
     - "https://www.littlerock.gov/!userfiles/editor/docs/Finance/City of Little Rock Rental Housing Registration Program (2).pdf"
     - "https://www.littlerock.gov/city-administration/board-of-directors/meeting-agenda/AGENDA%20-%20WEB%20-%209-17-2019/O%20-%20Revised%20Rental%20Inspection.pdf"

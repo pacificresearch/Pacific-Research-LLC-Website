@@ -1,0 +1,67 @@
+{
+ "meta": {
+  "date": "2026-12-20",
+  "days": 1,
+  "sam_count": 14,
+  "sam_failed": [],
+  "sled_failed": false
+ },
+ "flags": [
+  {
+   "notice": {
+    "source": "federal",
+    "id": "44c8fe027db54ac5857615166be856eb",
+    "number": "N5005427Q0041",
+    "title": "USS STOUT (DDG-55) Expansion Joints",
+    "naics": "332919",
+    "psc": "4730",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Dept Of Defense",
+    "office": "Mid Atlantic Reg Maint Ctr",
+    "posted": "2026-12-19",
+    "due": "2026-12-28",
+    "state": "",
+    "link": "https://sam.gov/opp/44c8fe027db54ac5857615166be856eb/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: expansion joint",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "state_local",
+    "id": "LACO-HS-1171",
+    "number": "HS-1171",
+    "title": "Epic Electronic Health Records System (EPIC EHR) Implementation and Support Services RFP",
+    "naics": "",
+    "psc": "",
+    "setaside_code": "",
+    "setaside": "LA County (local preference rules)",
+    "type": "Service",
+    "agency": "Los Angeles County",
+    "office": "Health Services",
+    "posted": "",
+    "due": "12/24/2026 12:00 PM",
+    "state": "CA",
+    "link": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=HS-1171",
+    "status": "\u23f3 4d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "title: electronic health record, health records",
+     "team_play": "State/local buy: no federal set-aside rules. PRG bids as a CA DVBE/SDVOSB if the agency gives a preference; MicroHealth performs."
+    }
+   ]
+  }
+ ]
+}

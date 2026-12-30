@@ -1,15 +1,15 @@
-# research/markets/33860.yaml — Montgomery, AL (Montgomery + Autauga + Elmore + Lowndes counties). Filled 2026-11-23 from primary sources where marked verified.
+# research/markets/33860.yaml — Montgomery, AL (Montgomery + Autauga + Elmore + Lowndes counties). Filled 2026-11-23 from primary sources where marked verified; refreshed 2026-12-21 (Governor's newsroom scanned 11-23 to 12-18: no metro-area announcement; ALDOR 2026 millage and City business-license schedule read).
 cbsa: "33860"
 name: "Montgomery, AL"
-retrieved_at: "2026-11-23"
+retrieved_at: "2026-12-21"
 cities: ["Montgomery"]
 single_employer_dependence: false
 energy_boom_watch: false
 risks:
   - "Employment base is government-heavy (Maxwell-Gunter AFB ~12,700, State of Alabama ~9,500 per Maxwell AFB) — stable but exposed to federal/state budget cycles"
   - "Private-sector growth is concentrated in one supply chain: Hyundai Motor Manufacturing Alabama (~4,200) plus Mobis (~1,500), Hyundai Power Transformers, DAS and other Hyundai/Kia suppliers — auto-tariff and EV-demand risk lands on one cluster"
-  - "AL assesses non-owner-occupied residential as Class II at 20% vs Class III 10% owner-occupied; Montgomery County mails valuation notices annually and the Act 2024-344 7% cap is removed in the year ownership changes — an investor buying from a homesteaded seller should expect the bill to roughly double, never match the seller's"
-  - "City of Montgomery announced 2026-04 it is developing a rental property registration system and vacant building registry — fee, inspection and timeline not yet published (future compliance cost)"
+  - "AL assesses non-owner-occupied residential as Class II at 20% vs Class III 10% owner-occupied; Montgomery County mails valuation notices annually and the Act 2024-344 7% cap is removed in the year ownership changes — an investor buying from a homesteaded seller should expect the bill to roughly double, never match the seller's. Inside the City of Montgomery the Oct 2026 total is 48.5 mills (ALDOR), i.e. ~0.97% of market value for a Class II rental"
+  - "City of Montgomery announced 2026-04 it is developing a rental property registration system and vacant building registry — as of 2026-12-21 no adopted ordinance, fee, inspection regime or timeline found (city news page now returns HTTP 403; no council vote reported). Alabama Supreme Court struck Center Point's rental inspection ordinance as preempted and Clay repealed its program in 2026, so any Montgomery program faces a state-preemption ceiling (local press, not re-read)"
 major_employers:
   - "Maxwell-Gunter Air Force Base / federal government (defense, ~12,700 per Maxwell AFB employment page, undated) — https://www.maxwell.af.mil/Custom-Articles/Display/Article/2555742/employment-information/"
   - "State of Alabama (state government, ~9,500 per Maxwell AFB employment page, undated) — https://www.maxwell.af.mil/Custom-Articles/Display/Article/2555742/employment-information/"
@@ -32,8 +32,8 @@ catalysts:
     completion: ""
     status: announced
     source_url: "https://governor.alabama.gov/newsroom/2026/10/governor-ivey-joins-hyundai-to-celebrate-major-investment-in-alabama-manufacturing/"
-    verified: true
-  - name: "Hyundai Power Transformers USA (HD-HPT) large power transformer plant expansion"
+    verified: true    # no status change found 2026-12-21 (Governor's newsroom 11-23 to 12-18 scanned)
+  - name: "Hyundai Power Transformers USA (HD-HPT) large power transformer plant expansion (~312,000 sf second plant, 765-kV test/production lines; groundbreaking 2026-03-06; total Montgomery investment to reach $277M / 600 jobs)"
     company: "HD Hyundai Power Transformers USA"
     sector: "manufacturing"
     investment_usd: 200000000
@@ -42,10 +42,10 @@ catalysts:
     announced: "2026-03"
     start: "2026-03"
     completion: "2027"
-    status: announced
+    status: under_construction
     source_url: "https://www.montgomerycountyal.gov/Home/Components/News/News/292/16"
-    verified: true
-  - name: "DAS North America expansion (Hyundai/Kia seat-frame supplier)"
+    verified: true    # Montgomery County release read 2026-11-23 (start 2026-03). Refresh 2026-12-21: county page now HTTP 403; groundbreaking date 2026-03-06, sf and April/mid-2027 completion from company-sourced press (Korea Times, Trains.com, Business Alabama) — status set under_construction on that basis; no cancellation/delay reported
+  - name: "DAS North America expansion (Hyundai/Kia seat-frame supplier; ~500 current employees; cumulative Montgomery investment ~$235.8M per Chamber)"
     company: "DAS North America"
     sector: "manufacturing"
     investment_usd: 77600000
@@ -56,7 +56,7 @@ catalysts:
     completion: "2028"
     status: announced
     source_url: "https://www.montgomerychamber.com/news/details/news-release-2-26-2026-807"
-    verified: false
+    verified: false   # Chamber release only. Refresh 2026-12-21: a Montgomery County government release exists (https://www.montgomerycountyal.gov/Home/Components/News/News/290/16, also via mc-ala.org redirect) but returned HTTP 403 twice and web.archive.org is unreachable from this session; Made in Alabama has no post on it (only a 2013 DAS story); Area Development (2026-03-19) prints $77M — left unverified
   - name: "MOBIS Alabama 460,000 sq ft aftermarket parts expansion"
     company: "MOBIS Alabama (Hyundai Mobis)"
     sector: "manufacturing"
@@ -68,22 +68,22 @@ catalysts:
     completion: ""
     status: under_construction
     source_url: "https://www.madeinalabama.com/2024/10/alabamas-auto-supply-chain-growth-accelerates-with-major-investments/"
-    verified: true
+    verified: true    # no completion announcement found 2026-12-21 (madeinalabama.com news index behind a bot-check page; not re-read)
 
-incentives: []                   # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI — none found: City of Montgomery Community Development Division page lists no down-payment or homebuyer program as of 2026-11; no MakeMyMove-style relocation cash program found for the metro
+incentives: []                   # ONE-TIME money => YEAR-1 PERSONAL BENEFIT, never NOI — none found: City of Montgomery Community Development Division page lists no down-payment or homebuyer program as of 2026-11; no MakeMyMove-style relocation cash program found for the metro (re-checked 2026-12-21: nothing new)
 
 landlord_law:
   verified: true
   rent_control: "no — state preemption, Ala. Code 11-80-8.1 (no local governmental unit may enact, maintain or enforce any ordinance, resolution or rule controlling the amount of rent charged for leasing private property; Acts 1993 No. 93-421)"
   just_cause_eviction: "no — Alabama Uniform Residential Landlord and Tenant Act (Ala. Code Title 35 Ch. 9A) has no just-cause requirement; termination for breach governed by 35-9A-421"
   eviction_timeline_days: 7
-  rental_licensing: "no adopted ordinance — City of Montgomery announced 2026-04-02 it is developing a rental property registration system and vacant building registration framework ('still in development'; no fee, inspection or effective date published); UNKNOWN whether a general city business license is required of a small landlord"
-  rental_license_fee_annual: null
-  inspection_frequency: "no routine rental inspection cycle found; any inspection regime would come with the proposed 2026 registration system (not yet published)"
+  rental_licensing: "no rental-specific registration adopted — City of Montgomery announced 2026-04-02 it is developing a rental property registration system and vacant building registration framework ('still in development'); re-checked 2026-12-21: no ordinance, fee, inspection or effective date found (city news page HTTP 403; no council vote reported). BUT a general city BUSINESS LICENSE does apply to landlords: the City of Montgomery FY2025 business-license schedule filed with ALDOR (Act 2025-408) carries classification 531110 'Lessors of Residential Buildings and Dwellings — rental/leasing of single family houses; Duplexes; Town homes; apartments': $160 on gross receipts $0-50,000; $160 + $1.30/1,000 on $50,001-100,000; $260 + $1.45/1,000 on $100,001-150,000; $320 + $1.15/1,000 above (Ordinance 44-2024); an AL Real Estate Qualifying Broker's License is required for non-owner-operated properties / third-party managers. The enrolled 2026 HB315 (vacant-property registration authority) applies to Class 1 municipalities only per LegiScan — Birmingham, not Montgomery (bill PDF returned HTTP 503, not read)"
+  rental_license_fee_annual: 160
+  inspection_frequency: "no routine rental inspection cycle found; any inspection regime would come with the proposed 2026 registration system (not yet published as of 2026-12-21)"
   lead_rules: "federal only (pre-1978 housing: EPA/HUD Section 1018 disclosure — pamphlet, known-hazard disclosure, available reports, Lead Warning Statement in lease, signed records kept 3 years); no City of Montgomery or Montgomery County lead ordinance found"
-  certificate_of_occupancy_rules: "no point-of-sale certificate of occupancy or rental inspection requirement found for City of Montgomery"
+  certificate_of_occupancy_rules: "no point-of-sale certificate of occupancy or rental inspection requirement found for City of Montgomery (city business-license application notes a C.O. is required before a business 'commences operations' at a commercial address; whether License & Revenue applies that to a residential lessor is UNKNOWN)"
   security_deposit_limits: "capped at one month's periodic rent, except for pets, alterations or increased liability risk (35-9A-201(a)); itemized return within 60 days of termination and delivery of possession; landlord who misses the 60 days owes double the deposit (35-9A-201(f))"
-  local_landlord_taxes_fees: "no local landlord-specific tax or fee found; non-owner-occupied residential is Class II assessed at 20% vs Class III 10% owner-occupied (Ala. Code 40-8-1); Montgomery County/city millage UNKNOWN (not published on the pages read)"
+  local_landlord_taxes_fees: "city business license on rental gross receipts (531110, min $160/yr — see rental_licensing); non-owner-occupied residential is Class II assessed at 20% vs Class III 10% owner-occupied (Ala. Code 40-8-1). Millage October 2026 (ALDOR MILLS26, read 2026-12-21): inside City of Montgomery = state 6.5 + county 7.5 + school district 2/3 22.0 + city 12.5 = 48.5 mills; Pike Road 6.5 + 7.5 + 29.0 + 26.0 = 69.0; unincorporated county 6.5 + 12.5 + 22.0 = 41.0. Prattville (Autauga) = 6.5 + 7.5 + 10.0 + 7.0 = 31.0; Millbrook (Autauga side) = 6.5 + 10.5 + 10.0 + 5.0 = 32.0"
   utility_obligations: "landlord must maintain electrical, plumbing, sanitary, heating, ventilating and A/C facilities and supply running water, reasonable hot water and reasonable heat unless the unit is separately metered under the tenant's exclusive control via direct utility connection (35-9A-204(a)(4),(6))"
   sources:
     - "https://alison.legislature.state.al.us/code-of-alabama?section=11-80-8.1"
@@ -93,10 +93,12 @@ landlord_law:
     - "https://www.montgomeryal.gov/Home/Components/News/News/4893/16"
     - "https://www.epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
     - "https://www.revenue.alabama.gov/?p=56781"
+    - "https://www.revenue.alabama.gov/wp-content/uploads/2026/04/City-of-Montgomery.pdf"
+    - "https://www.revenue.alabama.gov/wp-content/uploads/2026/11/MILLS26-Formatted-11-19-2026.pdf"
 
 tax_rules:
   verified: true
-  post_sale_treatment: "No sale-triggered reassessment as such, but three mechanisms move the buyer's bill: (1) Montgomery County Revenue Commissioner appraises at fair market value by mass appraisal under Act 160 and mails valuation notices to all owners every year (2026 notices ~April 15); values move on 'sales review indicating the market has increased in value for that neighborhood' using the prior Oct 1-Sep 30 sales window, with a 30-day, no-fee appeal to the Board of Equalization; (2) the Act 2024-344 7% annual cap on assessed-value increases (ALDOR Rule 810-4-1-.28) is REMOVED for the parcel in the year ownership changes (other than between family members or on death/foreclosure redemption), so any gap between capped taxable value and true value closes at once; (3) a rental loses Class III (10%) and is assessed as Class II (20%) — a homesteaded seller's bill doubles before any value change. Tax year Oct 1-Sep 30, lien date Oct 1, paid in arrears (due Oct 1, delinquent after Dec 31)."
+  post_sale_treatment: "No sale-triggered reassessment as such, but three mechanisms move the buyer's bill: (1) Montgomery County Revenue Commissioner appraises at fair market value by mass appraisal under Act 160 and mails valuation notices to all owners every year (2026 notices ~April 15); values move on 'sales review indicating the market has increased in value for that neighborhood' using the prior Oct 1-Sep 30 sales window, with a 30-day, no-fee appeal to the Board of Equalization; (2) the Act 2024-344 7% annual cap on assessed-value increases (ALDOR Rule 810-4-1-.28) is REMOVED for the parcel in the year ownership changes (other than between family members or on death/foreclosure redemption), so any gap between capped taxable value and true value closes at once; (3) a rental loses Class III (10%) and is assessed as Class II (20%) — a homesteaded seller's bill doubles before any value change. Tax year Oct 1-Sep 30, lien date Oct 1, paid in arrears (due Oct 1, delinquent after Dec 31). Rate check (ALDOR October 2026 millage, read 2026-12-21): City of Montgomery 48.5 mills, so a Class II 2-4 unit pays ~0.97% of market value/yr (e.g. $300K -> ~$2,910) vs ~0.485% for the homesteaded seller (https://www.revenue.alabama.gov/wp-content/uploads/2026/11/MILLS26-Formatted-11-19-2026.pdf)."
   risk: "HIGH"
   assessor_url: "https://www.montgomerycountyal.gov/departments/appraisal"
   treasurer_url: "https://www.mc-ala.org/departments/property-tax"
