@@ -210,10 +210,13 @@ def shortlist_v3(total: int | None = None) -> dict[str, list]:
     total = total or cfg.get("daily_total", 20)
     alloc = strategy.allocate(total)
     recent = (datetime.now(timezone.utc) - timedelta(days=3)).isoformat()
-    rows = [r for r in db.pipeline_rows(limit=5000) if r["lane"] and (
+    rows = [r for r in db.pipeline_rows(limit=5000) if r["lane"] and not r["approved_at"]
+            and (r["score"] or 0) >= _bar(cfg, r["lane"]) - (10 if r["review_queue"] else 0) and (
         r["status"] in ("QUALIFIED", "MATERIALS_READY", "AWAITING_APPROVAL")
         or (r["status"] == "NEEDS_HUMAN_ACTION" and r["updated_at"] >= recent))]
-    main = sorted([r for r in rows if not r["review_queue"]], key=lambda r: -(r["score"] or 0))
+    # roles that already passed the requirement review outrank unreviewed ones (a passed review is evidence)
+    main = sorted([r for r in rows if not r["review_queue"]],
+                  key=lambda r: (r["status"] in ("AWAITING_APPROVAL", "MATERIALS_READY"), r["score"] or 0), reverse=True)
     out: dict[str, list] = {ln: [] for ln in alloc}
     per_emp: dict = {}
     used, seen_role = set(), set()
