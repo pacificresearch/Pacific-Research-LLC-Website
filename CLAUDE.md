@@ -272,6 +272,15 @@ Andrew approved, through the employer's own ATS. Docs:
 **Mission (Andrew 12/20):** `jobs/MISSION.md`. Measure the lane by interviews, referrals, offers,
 revenue and hours recovered, not application volume.
 
+**DAILY FLOOR: 25 applications a day, every day, no exceptions (Andrew 12/30):** "You can never. And I
+mean never not apply to at least the 25 jobs per day." The floor is met by searching wider, never by
+lowering standards ("There are literally millions of jobs available around the world… you dont need
+to sacrifice anything or lower any standards"). Keep every requirement, pay floor, degree rule and
+truth limit. When a lane comes up short, widen the posting window (30 days, still open), sweep more
+employers, systems, regions and countries, and keep going until 25 qualified roles are found. "Make it
+ambitious" (12/30): fill each lane from the top, highest level and pay he fully qualifies for. A
+shortfall is a failure to report plainly, never an acceptable result.
+
 **Job lane autonomy (Andrew 11/13): do NOT ask Andrew operational questions** — account logins,
 password resets on his own career-site accounts, duplicates, retries, which jobs to queue. Decide toward
 the goal (more solid applications) and report after. Only the fact guard and sensitive-answer rules below
