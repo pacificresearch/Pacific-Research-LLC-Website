@@ -60,6 +60,10 @@ def needed(job: dict, category: str, score: float) -> tuple[bool, str]:
 # The TITLE decides the focus first (12/03: description-wide matching produced "laboratory project delivery" for a
 # clinical program manager because the posting mentioned a lab, and "federal health programs" for Amgen).
 TITLE_FOCUS = [
+    (r"\bdme\b|consign|durable medical equipment", "medical equipment program management and inventory accountability"),
+    (r"operations analyst", "operations analysis and process improvement"),
+    (r"manager,? operations.*(outpatient|clinic)|occupational medicine|clinic operations", "outpatient clinic operations and team leadership"),
+    (r"project administrator", "clinical department project administration and operations"),
     # 12/30 any-field public-sector / operations titles
     (r"chief of staff", "executive operations and cross-agency program management"),
     (r"efficiency program manager|operational efficiency|process improvement", "operations improvement and program management"),
