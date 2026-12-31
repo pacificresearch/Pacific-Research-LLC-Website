@@ -82,6 +82,9 @@ def screen(job: dict, facts: dict) -> dict:
         if is_health_system(job, {}) or (HEALTH_SYSTEM_RX.search(emp) and not re.search(r"health(care)? (tech|ai)", emp)) \
                 or re.search(r"medical center|\bva\b|research (and|&) education foundation|research institute", emp):
             floor = min(floor, float(facts.get("amc_research_min_posted_pay_max", 95000)))
+    # 12/30: an hourly posted rate (contract roles, e.g. $83-$88/hr) is annualized at 2,080 h before the floor check
+    if smax and float(smax) < 500:
+        smax = float(smax) * 2080
     if smax and not crc_lane and (job.get("salary_currency") or "USD") == "USD" and float(smax) < floor:
         add("pay_floor", "fail", f"posted pay tops out at ${float(smax):,.0f} (< ${floor:,.0f} floor)")
 
