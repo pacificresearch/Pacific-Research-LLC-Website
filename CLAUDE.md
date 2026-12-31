@@ -281,6 +281,15 @@ employers, systems, regions and countries, and keep going until 25 qualified rol
 ambitious" (12/30): fill each lane from the top, highest level and pay he fully qualifies for. A
 shortfall is a failure to report plainly, never an acceptable result.
 
+**Accounts and pharma/biotech (Andrew 12/30):** "If you need to create a username and password for
+whatever fucking individual company gilead abbvie whoever just fucking do it!!!!" Create candidate
+accounts on any employer ATS with his Gmail and a strong generated password, without asking. If a site
+has a robot blocker (CAPTCHA, bot wall, proxy block), do not bypass it: mark the app NEEDS_HUMAN_ACTION,
+put it in the packet, and tell him. Pharma and biotech are a standing daily lane (Gilead, J&J, AbbVie,
+the big-pharma Workday tenants, and thousands of biotech startups on Greenhouse/Lever/Ashby): "you
+have to continuously look... and you need to apply to them all the time. Don't wait for me." Same
+requirement rules apply (no CRA, and a required sponsor/CRO-years line still fails).
+
 **Job lane autonomy (Andrew 11/13): do NOT ask Andrew operational questions** — account logins,
 password resets on his own career-site accounts, duplicates, retries, which jobs to queue. Decide toward
 the goal (more solid applications) and report after. Only the fact guard and sensitive-answer rules below

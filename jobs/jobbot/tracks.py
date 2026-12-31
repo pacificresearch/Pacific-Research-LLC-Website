@@ -125,7 +125,10 @@ def adaptive_adjustment(track: str) -> float:
     return round((1 - w_obs) * prior + w_obs * observed_pts, 1)
 
 
-CUT_TRACKS = ("crc", "clinical_ops_industry")
+CUT_TRACKS = ("crc",)
+# Andrew 12/30: "you have to continuously look at companies like Gilead, Johnson & Johnson, all of these biotech
+# startups... apply to them all the time." Industry clinical ops (pharma/biotech, non-CRA) is back as a lane.
+PHARMA_BIOTECH_DAILY = 8
 
 # Andrew 12/23 RESUME RULES (supersede the 12/20 clinical title): the PRG role is "Operations Manager" on every
 # resume, cover letter and form (profile experience title). Each resume carries ONE of his five approved PRG bullet
@@ -168,6 +171,7 @@ def allocation(total: int = 25) -> dict[str, int]:
     for t in CUT_TRACKS:
         mix[t] = 0
     mix["htm"] = 5
+    mix["clinical_ops_industry"] = PHARMA_BIOTECH_DAILY
     return mix
 
 
