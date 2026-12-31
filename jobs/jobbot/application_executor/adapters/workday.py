@@ -421,7 +421,8 @@ def _choose_multiselect(page, field, text, exact=False):
         # Andrew 11/6: source "can be anything — click whatever is easiest". Prefer site/job-board wording; never an
         # option that asserts something untrue (referral, recruiter contact, current worker) or needs follow-ups.
         unsafe = re.compile(r"referr|employee|recruiter|contingent|worker|agency|campus|university|fair|event|"
-                            r"intern|former|current|other \(please|specify", re.I)
+                            r"intern|former|current|other \(please|specify|alliance|association|society|hispanic|latin|black|women|veteran|military|"
+                            r"diversity|affinity|network|organization|professional|club|chapter|conference|magazine|publication", re.I)
         prefs = [r"(company|corporate|career).*(site|website|page)|careers? (site|page|website)|website",
                  r"job board|indeed|linkedin|internet|online|search engine|glassdoor|social"]
         for rx in prefs:
