@@ -272,6 +272,16 @@ Andrew approved, through the employer's own ATS. Docs:
 **Mission (Andrew 12/20):** `jobs/MISSION.md`. Measure the lane by interviews, referrals, offers,
 revenue and hours recovered, not application volume.
 
+**WHAT ANDREW WANTS — the three priorities (Andrew 12/30, supersede every earlier mix, lane and preference):**
+1. **Land the highest-paying job he can win.** Rank every search and every queue by posted max pay.
+2. **Quality over quantity.** Only roles where he is a genuinely competitive candidate, each one tailored.
+   The 25/day is the minimum return on what the system costs to run, not the goal.
+3. **No company preference and no field preference.** Not limited to healthcare or clinical research: any
+   industry where his real record makes him competitive (operations, program/project management,
+   defense and government contractors, logistics, healthcare administration, research administration,
+   HTM, pharma/biotech, international). Never assume a preferred employer (no "Stanford or Siemens").
+In his words: "I just want you to deliver." Act; report results, not plans.
+
 **DAILY FLOOR: 25 applications a day, every day, no exceptions (Andrew 12/30):** "You can never. And I
 mean never not apply to at least the 25 jobs per day." The floor is met by searching wider, never by
 lowering standards ("There are literally millions of jobs available around the world… you dont need
@@ -295,8 +305,7 @@ password resets on his own career-site accounts, duplicates, retries, which jobs
 the goal (more solid applications) and report after. Only the fact guard and sensitive-answer rules below
 stay gated.
 
-**Future mode — NOT ACTIVE until Andrew says so (11/17):** once Andrew lands a full-time role (Stanford or
-Siemens are the hoped-for ones), switch the job lane from full-time search to EXTRA-INCOME work that fits around it:
+**Future mode — NOT ACTIVE until Andrew says so (11/17):** once Andrew lands a full-time role, switch the job lane from full-time search to EXTRA-INCOME work that fits around it:
 evening/after-hours part-time roles, same-day gig work, freelance/contract projects, or fully remote part-time roles.
 Every lead must be compatible with the day job: no schedule overlap, no conflict of interest (no competitor of the
 employer, nothing touching the employer's sponsors/vendors/IP, and respect any outside-employment policy). Until
