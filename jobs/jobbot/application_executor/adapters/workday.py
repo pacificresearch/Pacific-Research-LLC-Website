@@ -409,14 +409,17 @@ def _choose_multiselect(page, field, text, exact=False):
     if not pick and re.search(r"website|career", text, re.I) and not any(
             re.search(r"(company|corporate|career).*(site|website|page)|careers? (site|page|website)|website", t, re.I)
             for t in texts):
-        for term in ("website", "career"):  # long, virtualized lists: filter by typing
+        for term in ("website", "career", "company", "linkedin", "indeed", "job board"):  # long, virtualized lists: filter by typing
             inp.fill(term)
             inp.press("Enter")
             page.wait_for_timeout(1500)
-            more = _open_options(page)
+            more = [t for t in _open_options(page) if not re.fullmatch(r"\s*no (items|results)( found)?\.?\s*", t, re.I)]
             if more:
                 texts = more
                 break
+    if not pick and re.search(r"website|career", text, re.I) and not texts:
+        page.keyboard.press("Escape")
+        return None, texts
     if not pick and re.search(r"website|career", text, re.I):
         # Andrew 11/6: source "can be anything — click whatever is easiest". Prefer site/job-board wording; never an
         # option that asserts something untrue (referral, recruiter contact, current worker) or needs follow-ups.
@@ -1124,6 +1127,10 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                     elif f["id"] in ("fieldOfStudy", "fieldsOfStudy") or key == "discipline":
                         # closest truthful entries for an MA in International Studies; "Other" is always true
                         cands = [str(val), "International Relations", "International Affairs", "Global Studies", "Other"]
+                    if key == "how_did_you_hear" or f["id"] == "source":
+                        # 12/31 Fresenius: alphabetical job-board list with no "Website" entry
+                        cands += ["Company Website", "Career Site", "Careers Website", "LinkedIn",
+                                  "Indeed", "Internet", "Online Job Board", "Job Board"]
                     if key == "work_auth_type" and re.search(r"citizen", str(val), re.I):
                         cands += ["US Citizen", "U.S. Citizen", "United States Citizen", "Citizen", "USC",
                                   "US Citizen/National", "N/A - U.S. Citizen"]
