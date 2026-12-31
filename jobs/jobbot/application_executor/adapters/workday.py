@@ -1127,6 +1127,8 @@ def fill_step(page, job, pr, app_row, log) -> list[str]:
                     elif f["id"] in ("fieldOfStudy", "fieldsOfStudy") or key == "discipline":
                         # closest truthful entries for an MA in International Studies; "Other" is always true
                         cands = [str(val), "International Relations", "International Affairs", "Global Studies", "Other"]
+                    if f["id"] == "phoneType" or re.search(r"phone device type", label, re.I):
+                        cands += ["Cell Phone", "Cell", "Mobile Phone", "Mobile/Cell", "Personal Cell"]  # 12/31 Oregon
                     if key == "how_did_you_hear" or f["id"] == "source":
                         # 12/31 Fresenius: alphabetical job-board list with no "Website" entry
                         cands += ["Company Website", "Career Site", "Careers Website", "LinkedIn",
