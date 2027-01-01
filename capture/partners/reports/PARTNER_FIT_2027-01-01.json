@@ -1,0 +1,779 @@
+{
+ "meta": {
+  "date": "2027-01-01",
+  "days": 4,
+  "sam_count": 325,
+  "sam_failed": [],
+  "sled_failed": false
+ },
+ "flags": [
+  {
+   "notice": {
+    "source": "federal",
+    "id": "8cd0035036f74296a3fc5d61c1f135c1",
+    "number": "W912P927QA008",
+    "title": "Rend Lake Vegetation Management IDIQ",
+    "naics": "115112",
+    "psc": "F006",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "W07V Endist St Louis",
+    "posted": "2026-12-30",
+    "due": "2027-01-08",
+    "state": "",
+    "link": "https://sam.gov/opp/8cd0035036f74296a3fc5d61c1f135c1/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "burnbot",
+     "partner": "BurnBot",
+     "why": "title: vegetation management",
+     "team_play": "Total small business: PRG or BurnBot primes (confirm BurnBot is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "60ad486784354043870a4d131a645867",
+    "number": "140D0427R0087",
+    "title": "F--US Wildland Fire Service Large Airtankers",
+    "naics": "115310",
+    "psc": "F003",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Interior, Department Of The",
+    "office": "Ibc Acq Svcs Directorate (00004)",
+    "posted": "2026-12-31",
+    "due": "2027-01-25",
+    "state": "",
+    "link": "https://sam.gov/opp/60ad486784354043870a4d131a645867/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "burnbot",
+     "partner": "BurnBot",
+     "why": "title: wildland fire",
+     "team_play": "Total small business: PRG or BurnBot primes (confirm BurnBot is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "d8565b8017764dfc82af4f4ace2ec325",
+    "number": "W912KC27BA001",
+    "title": "ADAL BUILDING 78, BCE AND FIRE FACILITY",
+    "naics": "236220",
+    "psc": "Z2JZ",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "W7Nx Uspfo Activity Pa Arng",
+    "posted": "2026-12-31",
+    "due": "2027-01-30",
+    "state": "",
+    "link": "https://sam.gov/opp/d8565b8017764dfc82af4f4ace2ec325/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: asphalt",
+     "team_play": "Total small business: PRG or Caliber Paving primes (confirm Caliber Paving is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "7a22c14bd2d14c268415e55a4d35a3b2",
+    "number": "W912PL279A002",
+    "title": "Consolidated Airfield Control Tower, Fire Station 41, and Base Operations Facility (ATCT) Progressive Design-Build (PDB) Other Transaction Agreement (OTA) Project",
+    "naics": "236220",
+    "psc": "Y1BZ",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "W075 Endist Los Angeles",
+    "posted": "2026-12-30",
+    "due": "2027-02-04",
+    "state": "",
+    "link": "https://sam.gov/opp/7a22c14bd2d14c268415e55a4d35a3b2/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: paving, asphalt",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "e85c861d96904b4198b994d44b53c147",
+    "number": "W912QR27RA005",
+    "title": "Design-Build-to-Budget (DB2B) - Fort McCoy Indoor Multipurpose Athletic Facility - Army Combat Fitness Testing",
+    "naics": "236220",
+    "psc": "Y1FB",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "W072 Endist Louisville",
+    "posted": "2026-12-30",
+    "due": "2027-01-14",
+    "state": "",
+    "link": "https://sam.gov/opp/e85c861d96904b4198b994d44b53c147/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: paving",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "d19c998280084f08bc1d071ec2660b84",
+    "number": "655",
+    "title": "36C25027B0006 655-23-101 Site Water Loop Replacement",
+    "naics": "236220",
+    "psc": "Z1DA",
+    "setaside_code": "SDVOSBC",
+    "setaside": "SDVOSB Set-Aside (FAR 19.14)",
+    "type": "Solicitation",
+    "agency": "Veterans Affairs, Department Of",
+    "office": "250-Network Contract Office 10 (36C250)",
+    "posted": "2026-12-30",
+    "due": "2027-01-07",
+    "state": "MI",
+    "link": "https://sam.gov/opp/d19c998280084f08bc1d071ec2660b84/view",
+    "status": "\u23f3 6d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: asphalt, parking lot",
+     "team_play": "SDVOSB set-aside: PRG primes, Caliber Paving subs. Caliber Paving is not SDVOSB, so PRG must self-perform at least 50% of services cost (W2 crews or similarly situated subs)."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "656d76f0028e4d688bdde45fe4bc663d",
+    "number": "W912QR26RA059",
+    "title": "Design/Build Maintenance and Repair Army Reserve (MRAR) of the Charleston Armed Forces Reserve Center, Building 17001 located in Charleston (Cross Lanes), West Virginia (WV)",
+    "naics": "236220",
+    "psc": "Z2JZ",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "W072 Endist Louisville",
+    "posted": "2026-12-29",
+    "due": "2027-01-29",
+    "state": "",
+    "link": "https://sam.gov/opp/656d76f0028e4d688bdde45fe4bc663d/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: paving",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "1096d11ccb8a4522b23a7f1efba100b0",
+    "number": "TYND2027AUTOHOBBY",
+    "title": "Construct Auto Hobby Shop",
+    "naics": "236220",
+    "psc": "Y1JZ",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Dept Of Defense",
+    "office": "Fa4819  325 Cons Pkp",
+    "posted": "2026-12-28",
+    "due": "2027-01-08",
+    "state": "",
+    "link": "https://sam.gov/opp/1096d11ccb8a4522b23a7f1efba100b0/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: asphalt",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "9a8fce434aa24f668747b72f5b71ece6",
+    "number": "140PP027R0051",
+    "title": "C--Multiple Award Task Order Contract (MATOC) for Construction and Repair",
+    "naics": "236220",
+    "psc": "C1AZ",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Sources Sought",
+    "agency": "Interior, Department Of The",
+    "office": "National Park Service Contracting Activity",
+    "posted": "2026-12-28",
+    "due": "2027-01-28",
+    "state": "",
+    "link": "https://sam.gov/opp/9a8fce434aa24f668747b72f5b71ece6/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: paving, parking lot",
+     "team_play": "Total small business: PRG or Caliber Paving primes (confirm Caliber Paving is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "d86816c2d4314051afde2b0806ec6113",
+    "number": "FA813727R0002",
+    "title": "WWYK250063 - INSTALL REACT VII FACILITY, B9001, POST V19",
+    "naics": "236220",
+    "psc": "Z1AA",
+    "setaside_code": "WOSB",
+    "setaside": "WOSB",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Fa8137  Afsc Pzioc",
+    "posted": "2026-12-28",
+    "due": "2027-01-15",
+    "state": "OK",
+    "link": "https://sam.gov/opp/d86816c2d4314051afde2b0806ec6113/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 236220 + scope: parking lot",
+     "team_play": "WOSB: PRG cannot prime. Only if Caliber Paving holds that status and primes with PRG as sub."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "6f60acac8a0f41c69f0dfe7067044ef0",
+    "number": "REQUIREMENTS-27-MLO0001",
+    "title": "Mauna Loa Access Road Paving",
+    "naics": "237310",
+    "psc": "Z2LB",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Sources Sought",
+    "agency": "Commerce, Department Of",
+    "office": "Dept Of Commerce Noaa",
+    "posted": "2026-12-30",
+    "due": "2027-01-19",
+    "state": "HI",
+    "link": "https://sam.gov/opp/6f60acac8a0f41c69f0dfe7067044ef0/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "title: paving",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "2fe03b8523594bf3ab9dc383b7bfd6c0",
+    "number": "W912QR27QA003",
+    "title": "LITTCARR CAMPGROUND PAVING AT CARR CREEK LAKE, KENTUCKY",
+    "naics": "237310",
+    "psc": "Z2LB",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "W072 Endist Louisville",
+    "posted": "2026-12-30",
+    "due": "2027-01-14",
+    "state": "KY",
+    "link": "https://sam.gov/opp/2fe03b8523594bf3ab9dc383b7bfd6c0/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "title: paving",
+     "team_play": "Total small business: PRG or Caliber Paving primes (confirm Caliber Paving is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "f188be34196b4b3e9ce8769a82ebe903",
+    "number": "6982AF27B000008",
+    "title": "HI FLAP CR562(1) Kilauea Point",
+    "naics": "237310",
+    "psc": "Y1LB",
+    "setaside_code": "NONE",
+    "setaside": "NONE",
+    "type": "Solicitation",
+    "agency": "Transportation, Department Of",
+    "office": "6982Af Central Federal Lands Divisi",
+    "posted": "2026-12-29",
+    "due": "2027-01-05",
+    "state": "HI",
+    "link": "https://sam.gov/opp/f188be34196b4b3e9ce8769a82ebe903/view",
+    "status": "\u23f3 4d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 237310 + scope: resurfacing",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "8cf8b5daf8c841f1b82d0b597476e64e",
+    "number": "PANAPG27P0000056586",
+    "title": "Post-Wide Pavement , Drainage, and Civil Site Work",
+    "naics": "237310",
+    "psc": "Z2LB",
+    "setaside_code": "NONE",
+    "setaside": "NONE",
+    "type": "Sources Sought",
+    "agency": "Dept Of Defense",
+    "office": "W6Qk Acc-Apg Dir",
+    "posted": "2026-12-28",
+    "due": "2027-01-27",
+    "state": "MD",
+    "link": "https://sam.gov/opp/8cf8b5daf8c841f1b82d0b597476e64e/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 237310 + scope: paving, asphalt, resurfacing",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "74351191e4fc46b7a8fa84c074762d3b",
+    "number": "127EAX27Q0013",
+    "title": "Forest Wide Decommissioning Project",
+    "naics": "238910",
+    "psc": "P500",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Agriculture, Department Of",
+    "office": "Usda-Fs, Csa Southwest 7",
+    "posted": "2026-12-31",
+    "due": "2027-01-21",
+    "state": "AZ",
+    "link": "https://sam.gov/opp/74351191e4fc46b7a8fa84c074762d3b/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 238910 + scope: asphalt, parking lot",
+     "team_play": "Total small business: PRG or Caliber Paving primes (confirm Caliber Paving is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "958de52c3c634178897fde6fc9750bc0",
+    "number": "040ADV-27-R-0009",
+    "title": "GPO Headquarters Fence Removal and Replacement",
+    "naics": "238990",
+    "psc": "Z2PZ",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Presolicitation",
+    "agency": "United States Government Publishing Office",
+    "office": "Acquisition Services",
+    "posted": "2026-12-30",
+    "due": "",
+    "state": "DC",
+    "link": "https://sam.gov/opp/958de52c3c634178897fde6fc9750bc0/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 238990 + scope: parking lot",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "8bcf6d3ac4574bd68837e6ed7a1cc3e0",
+    "number": "N0040627Q0115",
+    "title": "4720 FLEXIBLE HOSE",
+    "naics": "326220",
+    "psc": "4720",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Presolicitation",
+    "agency": "Dept Of Defense",
+    "office": "Navsup Flt Log Ctr Puget Sound",
+    "posted": "2026-12-31",
+    "due": "2027-02-12",
+    "state": "",
+    "link": "https://sam.gov/opp/8bcf6d3ac4574bd68837e6ed7a1cc3e0/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: flexible hose",
+     "team_play": "Total small business supply buy: PRG quotes Penflex product. Nonmanufacturer rule: product must come from a small US manufacturer; confirm Penflex's size first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "a611dcf8d3434a34815b6800fa69ec90",
+    "number": "SPE7L327U2132",
+    "title": "47--HOSE ASSEMBLY,METALLIC",
+    "naics": "332999",
+    "psc": "47",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Dla Weapons Support",
+    "posted": "2026-12-29",
+    "due": "2027-01-13",
+    "state": "",
+    "link": "https://sam.gov/opp/a611dcf8d3434a34815b6800fa69ec90/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "penflex",
+     "partner": "Penflex",
+     "why": "title: hose assembly,metal",
+     "team_play": "Unrestricted supply buy: PRG quotes Penflex product as dealer. Part-numbered (NSN) buy: only the listed part or an approved source qualifies; send the NSN to Penflex first."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "9e0c8ce66ef9458bb2c6dc5176b19fef",
+    "number": "75H70727Q00011",
+    "title": "Amendment 0001 - Two (2) Program Assistants - Health Information Management (HIM) Dept. - Santa Fe Service Unit",
+    "naics": "561110",
+    "psc": "Q602",
+    "setaside_code": "ISBEE",
+    "setaside": "Indian small business",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Health And Human Services, Department Of",
+    "office": "Albuquerque Area Indian Health Svc",
+    "posted": "2026-12-29",
+    "due": "2027-01-08",
+    "state": "NM",
+    "link": "https://sam.gov/opp/9e0c8ce66ef9458bb2c6dc5176b19fef/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "binnacle",
+     "partner": "Binnacle Services (+ Compendious IT Solutions)",
+     "why": "title: health information management",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "89620e51611144b1b26c9085b695ccf8",
+    "number": "36C26227Q0129",
+    "title": "S208--Landscaping and Grounds Maintenance Services",
+    "naics": "561730",
+    "psc": "S208",
+    "setaside_code": "SDVOSBC",
+    "setaside": "SDVOSB Set-Aside (FAR 19.14)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Veterans Affairs, Department Of",
+    "office": "262-Network Contract Office 22 (36C262)",
+    "posted": "2026-12-28",
+    "due": "2027-01-29",
+    "state": "",
+    "link": "https://sam.gov/opp/89620e51611144b1b26c9085b695ccf8/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 561730 + scope: parking lot",
+     "team_play": "SDVOSB set-aside: PRG primes, Caliber Paving subs. Caliber Paving is not SDVOSB, so PRG must self-perform at least 50% of services cost (W2 crews or similarly situated subs)."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "281466db8860491db86971fddf3011b9",
+    "number": "140RR027Q0085",
+    "title": "S--SLV-CB LAWNS AND GROUNDS MAINTENANCE",
+    "naics": "561730",
+    "psc": "S208",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Interior, Department Of The",
+    "office": "Reclamation Contracting Activity",
+    "posted": "2026-12-28",
+    "due": "2027-01-20",
+    "state": "",
+    "link": "https://sam.gov/opp/281466db8860491db86971fddf3011b9/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "caliberpaving",
+     "partner": "Caliber Paving",
+     "why": "NAICS 561730 + scope: parking lot",
+     "team_play": "Total small business: PRG or Caliber Paving primes (confirm Caliber Paving is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "550802316f974d73a50a21b519206871",
+    "number": "69056727Q000014",
+    "title": "On-site Negotiation Training for Construction Staff",
+    "naics": "611430",
+    "psc": "U009",
+    "setaside_code": "SBA",
+    "setaside": "Total Small Business Set-Aside (FAR 19.5)",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Transportation, Department Of",
+    "office": "690567 Western Federal Lands Div",
+    "posted": "2026-12-30",
+    "due": "2027-01-05",
+    "state": "WA",
+    "link": "https://sam.gov/opp/550802316f974d73a50a21b519206871/view",
+    "status": "\u23f3 4d left (under the 7-day bid floor)"
+   },
+   "fits": [
+    {
+     "partner_id": "symmetric",
+     "partner": "Symmetric Program Management",
+     "why": "NAICS 611430 + scope: management development training",
+     "team_play": "Total small business: PRG or Symmetric Program Management primes (confirm Symmetric Program Management is small under the notice NAICS). 50% limit applies to the prime unless the sub is also small."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "d9c124ab310b45c6b6d7913689be9c9c",
+    "number": "1301444925",
+    "title": "SHH-ELP O-Level Maintenance (OEM) Training",
+    "naics": "611430",
+    "psc": "J069",
+    "setaside_code": "NONE",
+    "setaside": "NONE",
+    "type": "Sources Sought",
+    "agency": "Dept Of Defense",
+    "office": "Navsup Flc Jacksonville Erp",
+    "posted": "2026-12-28",
+    "due": "2027-01-05",
+    "state": "FL",
+    "link": "https://sam.gov/opp/d9c124ab310b45c6b6d7913689be9c9c/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "symmetric",
+     "partner": "Symmetric Program Management",
+     "why": "NAICS 611430 + scope: management development training",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "137d0615d85047c3817de7c5ec4c574c",
+    "number": "N0024427Q0025",
+    "title": "Human-Centric Knowledge Management Workforce Development Program Support",
+    "naics": "611430",
+    "psc": "R408",
+    "setaside_code": "WOSB",
+    "setaside": "WOSB",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Navsup Flt Log Ctr  San Diego",
+    "posted": "2026-12-28",
+    "due": "2027-01-01",
+    "state": "",
+    "link": "https://sam.gov/opp/137d0615d85047c3817de7c5ec4c574c/view",
+    "status": "\u23f3 due today"
+   },
+   "fits": [
+    {
+     "partner_id": "deltasummit",
+     "partner": "Delta Summit",
+     "why": "title: workforce development",
+     "team_play": "WOSB: PRG cannot prime. Only if Delta Summit holds that status and primes with PRG as sub."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "f3e3232580f446ad9e1d3541d977ca06",
+    "number": "HT001427QE024",
+    "title": "International Telehealth Consultation Services",
+    "naics": "621999",
+    "psc": "Q999",
+    "setaside_code": "NONE",
+    "setaside": "NONE",
+    "type": "Combined Synopsis/Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Defense Health Agency",
+    "posted": "2026-12-30",
+    "due": "2027-01-27",
+    "state": "MD",
+    "link": "https://sam.gov/opp/f3e3232580f446ad9e1d3541d977ca06/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "title: telehealth",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "f457e6c51978473189f6d3318fb9fc89",
+    "number": "HT942727RE006",
+    "title": "Biomedical Research Application Evaluation and Support (BRAES)",
+    "naics": "813920",
+    "psc": "R408",
+    "setaside_code": "",
+    "setaside": "None",
+    "type": "Solicitation",
+    "agency": "Dept Of Defense",
+    "office": "Army Med Res Acq Activity",
+    "posted": "2026-12-30",
+    "due": "2027-01-08",
+    "state": "",
+    "link": "https://sam.gov/opp/f457e6c51978473189f6d3318fb9fc89/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "microhealth",
+     "partner": "MicroHealth",
+     "why": "title: medical research, biomedical research",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  },
+  {
+   "notice": {
+    "source": "federal",
+    "id": "c82de4f3111941dda5ecb37664edebc1",
+    "number": "SS-OMWI-27-015",
+    "title": "Behavioral Science-Based Workplace Performance Training",
+    "naics": "61143",
+    "psc": "U008",
+    "setaside_code": "NONE",
+    "setaside": "NONE",
+    "type": "Sources Sought",
+    "agency": "Treasury, Department Of The",
+    "office": "Arc Div Proc Svcs \u2013 Msc",
+    "posted": "2026-12-28",
+    "due": "2027-01-05",
+    "state": "WV",
+    "link": "https://sam.gov/opp/c82de4f3111941dda5ecb37664edebc1/view",
+    "status": ""
+   },
+   "fits": [
+    {
+     "partner_id": "symmetric",
+     "partner": "Symmetric Program Management",
+     "why": "PSC U008 + scope: professional development training",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    },
+    {
+     "partner_id": "osborne",
+     "partner": "Osborne Strategic Health Solutions",
+     "why": "PSC U008 + scope: program evaluation",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    },
+    {
+     "partner_id": "deltasummit",
+     "partner": "Delta Summit",
+     "why": "PSC U008 + scope: program evaluation",
+     "team_play": "Unrestricted: the larger, more experienced firm primes; the other subs. No set-aside advantage for PRG."
+    }
+   ]
+  }
+ ]
+}
