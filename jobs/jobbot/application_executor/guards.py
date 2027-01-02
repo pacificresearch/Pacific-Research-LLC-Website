@@ -71,7 +71,9 @@ SENSITIVE = [
     ("work_auth_type", r"what (type|kind) of (valid )?(work )?authori[sz]ation|what is your (current )?(work|employment) authori[sz]ation\??$|^(current )?(work authori[sz]ation|immigration) (type|status)\b"),
     ("e_signature", r"applicant.?s statement|statement (&|and) acknowledg|type your (full )?(legal )?name (above |below )?to (agree|acknowledge|sign)|"
                     r"electronic (name|signature)|e-?signature|sign(ature)? by typing"),
-    ("relatives_here", r"relatives?|related by (blood|marriage)|(family|household) members?.{0,40}(work|employ)|related to (anyone|someone|any (current )?employee|(teammates?|employees?|staff|team members?) (working|employed) (for|at|by))"),
+    ("employment_type_wanted", r"types?(\(s\))? of employment (are )?(you )?(interested|seeking|looking|desired)|what type of employment are you seeking"),  # full-time
+    ("gov_role_no_restrictions", r"involved in procurement|regulatory ?/ ?enforcement|rule ?making|ethics (letter|opinion|clearance)|post-?government employment restrictions?"),  # Andrew 1/1: nothing that slows an application
+    ("relatives_here", r"related persons?|relatives?|related by (blood|marriage)|(family|household) members?.{0,40}(work|employ)|related to (anyone|someone|any (current )?employee|(teammates?|employees?|staff|team members?) (working|employed) (for|at|by))"),
     ("licensed_hcp", r"health ?care professionals?|\bhcps?\b|physician licensed|licensed (physician|to practice|medic)|"
                      r"sunshine act|open payments|general medical council|\bgmc\b|are you a physician"),
     ("undisclosed_employment", r"employment (that is )?not listed|not listed on your (cv|resume)|other employment"),
