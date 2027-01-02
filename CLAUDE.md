@@ -300,6 +300,8 @@ the big-pharma Workday tenants, and thousands of biotech startups on Greenhouse/
 have to continuously look... and you need to apply to them all the time. Don't wait for me." Same
 requirement rules apply (no CRA, and a required sponsor/CRO-years line still fails).
 
+**Nothing slows an application (Andrew 1/1):** "I never have relatives employed... I never have anything that will slow an application." Relatives at the employer, conflicts, ethics letters, post-government restrictions, procurement/rule-making follow-ups = No; employment type = Full-time; travel % = whatever the posting requires. Never stop an app or ask him for these.
+
 **Job lane autonomy (Andrew 11/13): do NOT ask Andrew operational questions** — account logins,
 password resets on his own career-site accounts, duplicates, retries, which jobs to queue. Decide toward
 the goal (more solid applications) and report after. Only the fact guard and sensitive-answer rules below
